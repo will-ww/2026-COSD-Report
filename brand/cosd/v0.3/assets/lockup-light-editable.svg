@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="156" viewBox="0 0 96 26" role="img" aria-labelledby="title desc">
+<title id="title">COSD 开卷中英组合</title><desc id="desc">不对称墨色书叶及一方朱记，右侧为 COSD、中国开源发展报告及英文名称。</desc>
+<polygon points="1,8.95 4.5833,10.3833 8.4533,21.85 5.3717,20.7033" fill="#38564E"/>
+<polygon points="5.1567,5.0083 9.17,6.7283 11.75,22.1367 9.0267,23.4267" fill="#38564E"/>
+<polygon points="10.46,5.51 17.4833,3.5033 16.5517,18.5533 12.825,22.065" fill="#38564E"/>
+<polygon points="18.7017,2.5 22.5,2.5 22.5,6.2983 18.7017,6.2983" fill="#963D32"/>
+<text xml:space="preserve" x="27" y="11" font-family="Liberation Serif, serif" font-weight="700" font-size="10.5833" text-anchor="start" fill="#1F2C2A">COSD</text>
+<text xml:space="preserve" x="27.4" y="17.4" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="4.1628" text-anchor="start" fill="#1F2C2A">中国开源发展报告</text>
+<text xml:space="preserve" x="27.4" y="22.3" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="2.8222" text-anchor="start" fill="#1F2C2A">CHINA OPEN SOURCE DEVELOPMENT REPORT</text>
+</svg>

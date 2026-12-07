@@ -1,0 +1,579 @@
+{
+  "version": "0.3",
+  "claims": [
+    {
+      "id": "CN-01",
+      "chapter": 2,
+      "title": "参与规模与平台覆盖",
+      "status": "年度待重算",
+      "question": "中国活跃参与增长到什么程度？",
+      "unit_denominator": "计量为估计账号数；同比以上期同序列为分母。",
+      "sources": [
+        "S01",
+        "S29"
+      ],
+      "countercheck": "若两期归属算法或覆盖变化，重算同范围趋势。约 370 万的跨平台扩展估计仍待身份重叠核对。",
+      "action": "平台按月对账，保留未知与重叠区间。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D01"
+      ],
+      "monitor_ids": [
+        "M01"
+      ],
+      "reference_evidence": "GOSD 的 GitHub 国家表估计中国主期有 250.48 万个活跃账号。上一报告年度为 220.08 万，增幅约 13.8%。",
+      "reference_window": "2025.07—2026.06 对上一个报告年度",
+      "reference_type": "GOSD跨年基线",
+      "statement": "冻结全国及已定位地区的账号，同期同比并公布跨平台重合范围。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-02",
+      "chapter": 2,
+      "title": "资产存量与持续供给",
+      "status": "定日或个案证据",
+      "question": "能归属中国的代码资产积累了多少？",
+      "unit_denominator": "单位为公开仓库；按管理权限成员归属，中国合并内地及港澳台。",
+      "sources": [
+        "S02",
+        "S18"
+      ],
+      "countercheck": "改变镜像、地域或历史快照规则会改变同季可比性；休眠仓也在存量内。",
+      "action": "对受支持版本另核发行和维护记录。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D03"
+      ],
+      "monitor_ids": [
+        "M18"
+      ],
+      "reference_evidence": "中国可归属的公开代码仓库在 2026 年第二季度为 33,881,385 个，上一年同季为 33,600,790 个。",
+      "reference_window": "2025 Q2、2026 Q2 快照",
+      "reference_type": "季度库存快照",
+      "statement": "以年末库存及上年同日复核，另列期间持续维护的资产。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-03",
+      "chapter": 2,
+      "title": "区域的参与和贡献",
+      "status": "年度待重算",
+      "question": "活跃份额与贡献份额的地区格局相似吗？",
+      "unit_denominator": "各地区组占该表中国活跃账号或中国贡献分的份额，两个分母分别计算。",
+      "sources": [
+        "S01",
+        "S03",
+        "S18"
+      ],
+      "countercheck": "省份缺失率、归属层级或分母变化时重算；份额差无法换算劳动生产率。",
+      "action": "回看当地团队参与的项目与评审角色。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D01",
+        "D06"
+      ],
+      "monitor_ids": [
+        "M01",
+        "M07"
+      ],
+      "reference_evidence": "在同一中国省级样本中，京、沪、粤合计占活跃账号的 52.6%、贡献分的 52.9%。台湾与浙江合计的两项占比分别为 18.9% 和 24.3%。",
+      "reference_window": "主统计期",
+      "reference_type": "GOSD跨年基线",
+      "statement": "将各省市的活跃账号与开发者贡献分分别按全国对应分母重算。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-04",
+      "chapter": 2,
+      "title": "固定十城的人才结构",
+      "status": "年度待重算",
+      "question": "人才存量、当年净增和当年增速指向同一城市吗？",
+      "unit_denominator": "原表以个人全域 OpenRank 前 5% 识别高影响参与者，城市比较限固定十城。",
+      "sources": [
+        "S04",
+        "S18"
+      ],
+      "countercheck": "城市标签变化、机器人或阈值变化须重核；人数差无法识别迁移或培训效果。",
+      "action": "按进入、再次贡献和评审角色追踪同一队列。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D01"
+      ],
+      "monitor_ids": [
+        "M17"
+      ],
+      "reference_evidence": "固定十城里，北京存量居首（971 人），上海年度净增居首（118 人），杭州年度增速居首（17.4%）。",
+      "reference_window": "2025、2026 两个报告年度",
+      "reference_type": "固定十城历史窗",
+      "statement": "固定十城与影响力阈值，分别读期末存量、净增、增速。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-05",
+      "chapter": 3,
+      "title": "中国项目的全球位置",
+      "status": "年度待重算",
+      "question": "中国年度百强里有哪些项目也进入全球百强？",
+      "unit_denominator": "单位为项目标签；交集基于同次冻结的榜单及其项目标识。",
+      "sources": [
+        "S05",
+        "S18"
+      ],
+      "countercheck": "更名、合并或标签边界改变须重算交集；不能把年度筛选当作报告主期。",
+      "action": "建立有生效日期的项目与仓库名录。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D06"
+      ],
+      "monitor_ids": [
+        "M07"
+      ],
+      "reference_evidence": "同版中国项目榜的前二十项中，十项同时进入全球百强。中国第十一名 Milvus 在全球列第 101。",
+      "reference_window": "年度 2026 筛选，2026-12-01 取数；逐日起止未披露",
+      "reference_type": "GOSD跨年基线",
+      "statement": "同窗重编中国与全球榜，核对项目唯一标识和相同名次范围。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-06",
+      "chapter": 3,
+      "title": "基金会组合与版本责任",
+      "status": "年度待重算",
+      "question": "影响力和治理各能用什么材料核对？",
+      "unit_denominator": "单位分别为项目组合分、毕业项目；基金会榜名次按最终榜表的合组规则。",
+      "sources": [
+        "S06",
+        "S07",
+        "S29",
+        "S38",
+        "S39",
+        "S43"
+      ],
+      "countercheck": "把 Linux 及子基金会拆成多个席位会改变榜面。月度超越早于主期。毕业、托管和后续维护须另看治理档案。",
+      "action": "征集版本负责人、备份维护者与交接记录。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D06",
+        "D09"
+      ],
+      "monitor_ids": [
+        "M07",
+        "M08"
+      ],
+      "reference_evidence": "按 GOSD 原主期 F-Ranking 合组口径，开放原子项目组合以 99,965.35 分列全球第二，关联项目有 23,173 个活跃开发者。历史月表显示，2025 年 6 月其分值超过 Apache。",
+      "reference_window": "主统计期；毕业公告 2025-11-21",
+      "reference_type": "GOSD跨年榜及历史月榜",
+      "statement": "按同一标签版本和同一自然年重排全球基金会合组榜，并追查毕业项目的维护责任。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-07",
+      "chapter": 4,
+      "title": "中国团队发起的云原生项目",
+      "status": "定日或个案证据",
+      "question": "哪些项目有证据可以追至中国发起团队？",
+      "unit_denominator": "单位为项目；互斥分列中国发起、共同发起。阶段按期末目录。",
+      "sources": [
+        "S08",
+        "S18"
+      ],
+      "countercheck": "若沿革证据或发起类别被修订，分别改计数；现时贡献者可来自多地。",
+      "action": "研究发起项目进入国际治理后怎样吸引外部评审者。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D03",
+        "D09"
+      ],
+      "monitor_ids": [
+        "M08",
+        "M16"
+      ],
+      "reference_evidence": "期末 CNCF 的 225 个托管项目中，34 个可核实为中国团队发起（毕业 5、孵化 6、沙箱 23），另有 3 个共同发起。",
+      "reference_window": "2026-06-30 托管目录",
+      "reference_type": "期内定日托管名录",
+      "statement": "按同一日名录区分发起、共同发起、托管层级和上游责任。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-08",
+      "chapter": 4,
+      "title": "中国开发者参与上游工具",
+      "status": "年度待重算",
+      "question": "PyTorch 生态中能观察到多少来自中国的修改请求？",
+      "unit_denominator": "单位为修改请求，地域可识别率 32.8%；生态名录与基金会正式托管清单分别登记。",
+      "sources": [
+        "S09",
+        "S18"
+      ],
+      "countercheck": "地域缺失分布可能不均；请求是否合并、进入哪个发行版需另查记录。",
+      "action": "抽查代表仓的评审、合并与发行记录。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D02",
+        "D06"
+      ],
+      "monitor_ids": [
+        "M16"
+      ],
+      "reference_evidence": "75 个主仓共记录 32,104 份修改请求，其中 10,522 份可定位作者地区，2,308 份来自中国，占可定位请求的 21.9%。",
+      "reference_window": "主统计期",
+      "reference_type": "GOSD跨年基线",
+      "statement": "以当期可定位请求为分母，核对总覆盖及被采纳、承担维护的证据。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-09",
+      "chapter": 5,
+      "title": "中国基座的跨国接续",
+      "status": "定日或个案证据",
+      "question": "在能识别双方的关系里，中国模型如何被接着开发？",
+      "unit_denominator": "单位为关系对；4,639 占 5,888 的 78.8%，占 10,943 的 42.4%。原始关系能识别两端的约 2.59% 含同国。",
+      "sources": [
+        "S10",
+        "S11",
+        "S14",
+        "S18"
+      ],
+      "countercheck": "补齐发布地或修改基座声明后重算；关系边不能推定生产部署。一个案例不代表所有边。",
+      "action": "在样本中追踪训练材料、独立改编和回馈。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D04",
+        "D07"
+      ],
+      "monitor_ids": [
+        "M09",
+        "M12"
+      ],
+      "reference_evidence": "HF 可定位双方的 10,943 对跨国直接派生中，5,888 对从中国基座出发，其中 4,639 对指向美国新版。Open R1 的数据卡与模型卡另能定位示范和起始模型。",
+      "reference_window": "2026-09-13 派生快照；案例采用固定卡片版本",
+      "reference_type": "期内HF派生快照",
+      "statement": "在HF定日快照中追踪中国基座和境外新版，分别记录回流贡献。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-10",
+      "chapter": 5,
+      "title": "许可与再训练材料",
+      "status": "定日或个案证据",
+      "question": "开放许可和可再训练是否覆盖同一批中国版本？",
+      "unit_denominator": "单位为版本；同组分母 415。全球受评 889 个，仅作另列参照。",
+      "sources": [
+        "S12",
+        "S13",
+        "S18"
+      ],
+      "countercheck": "若版本、许可或材料改变，重做相应评级；未入样或未知不默认为低开放。",
+      "action": "优先补足环境、数据依据和训练说明，再由第二团队复跑。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D04"
+      ],
+      "monitor_ids": [
+        "M10"
+      ],
+      "reference_evidence": "HF 相关受评样本中的 415 个中国版本，354 个许可达到 O2–O4，68 个材料达到 L3–L5，其中 56 个同时达标。",
+      "reference_window": "OpenGauge 2026-11-11 评级快照",
+      "reference_type": "期内分级快照",
+      "statement": "在同批受评版本中核对许可、开放材料和复现记录。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-11",
+      "chapter": 5,
+      "title": "电力设备采购与互通",
+      "status": "定日或个案证据",
+      "question": "公开成交证明到哪一步？",
+      "unit_denominator": "单位分别为标的与供应商；按同一采购编号和供应商名称匹配。",
+      "sources": [
+        "S15",
+        "S16",
+        "S18"
+      ],
+      "countercheck": "采购取消或公告更正时重计；缺少版本、采购方验收与第二单位复测时，不写互通率。",
+      "action": "A03 征集设备版本、阈值、验收与回滚记录。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D09",
+        "D10"
+      ],
+      "monitor_ids": [
+        "M13"
+      ],
+      "reference_evidence": "广东电网同一电鸿化设备采购批次公示 8 个标的，7 个成交，成交供应商去重后为 5 家。跨厂商独立换用仍待验证。",
+      "reference_window": "期后；2026-09-08 公示、09-15 成交结果",
+      "reference_type": "已发生的采购事件",
+      "statement": "采购成交后追踪使用单位自主适配、换用与验收。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-12",
+      "chapter": 5,
+      "title": "电子制造的换型工时",
+      "status": "定日或个案证据",
+      "question": "焊接换型的结果能否归因于开源？",
+      "unit_denominator": "单个匿名现场；工时口径涉及编程、示教和调试。批次与对照条件待补。",
+      "sources": [
+        "S17",
+        "S18"
+      ],
+      "countercheck": "工艺复杂度、设备更新或其他自动化投入可能解释变化。未经使用方核验，不能推算行业平均节省。",
+      "action": "A04 取得同任务基线、产线日志、失败条件与独立复测。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D10"
+      ],
+      "monitor_ids": [
+        "M13",
+        "M14"
+      ],
+      "reference_evidence": "供应方披露某家电工厂换型停线从 3—5 天降至 4 小时以内。现有材料支持对该方披露的转述。",
+      "reference_window": "主期内发布；2026-06-08",
+      "reference_type": "供应方个案",
+      "statement": "由使用方核对版本、工况、换型计时和比较条件。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-13",
+      "chapter": 6,
+      "title": "可持续维护能否跨组织交接",
+      "status": "待验证",
+      "question": "维护支持能否使第二个组织独立交付？",
+      "unit_denominator": "分母为预登记应验组件，分别报告已试、成功、失败及未试。",
+      "sources": [
+        "S06",
+        "S07",
+        "S08",
+        "S19",
+        "S18"
+      ],
+      "countercheck": "若仍需原厂权限、专用环境或未列出的人员操作，按具体环节收窄或否定判断。",
+      "action": "A02 建议基金会与第二维护团队各保留一次独立交接记录。",
+      "depends_on": [
+        "CN-06",
+        "CN-07"
+      ],
+      "osdgs_dimensions": [
+        "D09"
+      ],
+      "monitor_ids": [
+        "M08"
+      ],
+      "reference_evidence": "拟检验具备版本责任表、可重建材料与备份发布权限的组件，能否由第二组织完成发布和回滚。",
+      "reference_window": "拟议下一报告年度；先登记同批版本",
+      "reference_type": "预登记待实测",
+      "statement": "由第二支团队在相同版本上独立构建、发布与回滚。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-14",
+      "chapter": 6,
+      "title": "参与增长能否形成持续贡献",
+      "status": "待验证",
+      "question": "新增参与能否转为再次贡献和评审责任？",
+      "unit_denominator": "分母为同一项目范围内、观察窗完整的首次可见账号；另报匹配和机器过滤状态。",
+      "sources": [
+        "S01",
+        "S04",
+        "S18"
+      ],
+      "countercheck": "若账号增长源于平台扩容或身份合并，或再次贡献率未改善，不能归功于培养措施。",
+      "action": "A01 平台分表，按同一入口、活动定义和窗口复算。",
+      "depends_on": [
+        "CN-01",
+        "CN-04"
+      ],
+      "osdgs_dimensions": [
+        "D01",
+        "D09"
+      ],
+      "monitor_ids": [
+        "M02"
+      ],
+      "reference_evidence": "拟以首次可见账号同月队列追踪 90 天再次贡献，再查是否承担评审或维护。已有账号增长与城市读数只提供基线。",
+      "reference_window": "未来固定队列；完整追踪 90 天",
+      "reference_type": "预登记待实测",
+      "statement": "新账号满90天后核其再次贡献及上游采纳。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照"
+    },
+    {
+      "id": "CN-15",
+      "chapter": 1,
+      "title": "国家建设与政策依据",
+      "status": "政策或历史事实可核",
+      "question": "国家建设与政策依据如何观察？",
+      "unit_denominator": "政策文本与本报告提案分别标识。",
+      "sources": [
+        "S30",
+        "S31",
+        "S32",
+        "S33"
+      ],
+      "countercheck": "建议进入国家监测体系，须经试点、适用性验证及相应程序。",
+      "action": "组织跨主体试算，公开原值、覆盖和纠错记录。",
+      "osdgs_dimensions": [
+        "D09",
+        "D10"
+      ],
+      "monitor_ids": [
+        "M01",
+        "M08",
+        "M14"
+      ],
+      "reference_evidence": "十五五规划纲要部署开源体系建设，国务院人工智能政策提出开源贡献评价与激励。报告据此提议建立持续观测机制。",
+      "reference_window": "政策文件各按公布日",
+      "reference_type": "政策文件",
+      "statement": "按国家政策任务组织监测与公共数据，登记政策依据和实施结果。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照",
+      "depends_on": []
+    },
+    {
+      "id": "CN-16",
+      "chapter": 3,
+      "title": "企业的年度位置与月度变化",
+      "status": "年度待重算",
+      "question": "企业的年度位置与月度变化如何观察？",
+      "unit_denominator": "以发起项目组合归集，同期同榜比较。",
+      "sources": [
+        "S29"
+      ],
+      "countercheck": "员工参与、发起、捐赠需分别归属。",
+      "action": "检视关键仓谁评审、谁维护、谁获益。",
+      "osdgs_dimensions": [
+        "D06"
+      ],
+      "monitor_ids": [
+        "M07"
+      ],
+      "reference_evidence": "GOSD 全球企业主期榜微软第一、华为第二。2026 年 3 月的月度榜上，华为的发起项目组合超过微软。",
+      "reference_window": "主期总榜与2026年3月月榜",
+      "reference_type": "跨年榜与期内月榜",
+      "statement": "分列当期月度交叉和自然年组织组合排名。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照",
+      "depends_on": []
+    },
+    {
+      "id": "CN-17",
+      "chapter": 2,
+      "title": "平台结构与建设成效",
+      "status": "待验证",
+      "question": "平台结构与建设成效如何观察？",
+      "unit_denominator": "GitHub、AtomGit 等纳入平台，未知和镜像单列。",
+      "sources": [
+        "S18",
+        "S29"
+      ],
+      "countercheck": "标签迁移、镜像双计、事件缺采或单独计算的图分值均会破坏可比性。",
+      "action": "公布三种分母及同一项目迁移前后的留存和外部评审。",
+      "osdgs_dimensions": [
+        "D03",
+        "D06",
+        "D09"
+      ],
+      "monitor_ids": [
+        "M04",
+        "M05",
+        "M06"
+      ],
+      "reference_evidence": "主托管项目、已合入的修改请求和项目影响力可以给出三种不同的平台分布。能否据此识别国内平台的持续建设成效，需同窗同样本复测。",
+      "reference_window": "拟按季，同一冻结图谱",
+      "reference_type": "预登记待对账",
+      "statement": "对账后分别计算主托管项目、有效合入和同图影响力份额。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照",
+      "depends_on": []
+    },
+    {
+      "id": "CN-18",
+      "chapter": 6,
+      "title": "国际交流与境外独立采用",
+      "status": "政策或历史事实可核",
+      "question": "国际交流与境外独立采用如何观察？",
+      "unit_denominator": "公开交流、独立复算、制度采纳各留一种凭证。",
+      "sources": [
+        "S36",
+        "S37",
+        "S38",
+        "S39"
+      ],
+      "countercheck": "境外采用需具名机构、公开版本或决定文件。",
+      "action": "发布中英字段、汇总样表与复算说明，接受伙伴修订。",
+      "osdgs_dimensions": [
+        "D02",
+        "D09"
+      ],
+      "monitor_ids": [
+        "M15"
+      ],
+      "reference_evidence": "2026 年 7 月 9 日，专委会在日内瓦 AI for Good 全球峰会边会上发布 GOSD 预览版。拟由国际伙伴对中国试刊数据独立复算，记录版本和差异。",
+      "reference_window": "已记录交流为期后，复算为后续试点",
+      "reference_type": "已有国际交流与拟议合作",
+      "statement": "在国内与国际场合介绍中国实践，由境外伙伴复算并反馈。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照",
+      "depends_on": []
+    },
+    {
+      "id": "CN-19",
+      "chapter": 6,
+      "title": "排名能否带来持续改进",
+      "status": "待验证",
+      "question": "排名能否带来持续改进如何观察？",
+      "unit_denominator": "按同层级、可比规模及任务分组。",
+      "sources": [
+        "S29",
+        "S30",
+        "S32"
+      ],
+      "countercheck": "规模、平台覆盖、同期项目迁移等均可能解释名次变化。",
+      "action": "记录用榜决策、投入和独立结果，条件允许时设匹配参照。",
+      "osdgs_dimensions": [
+        "D09",
+        "D10"
+      ],
+      "monitor_ids": [
+        "M02",
+        "M08",
+        "M13",
+        "M14"
+      ],
+      "reference_evidence": "榜单可帮助城市、企业和高校定位改进机会。评价公开后能否促成持续投入及更好的维护结果，需用基线和后续年度验证。",
+      "reference_window": "拟在试点前记录基线，12个月复测",
+      "reference_type": "预登记待实测",
+      "statement": "跟踪评价公布后城市、企业、高校采取的行动及一年后的结果。",
+      "annual_window": "自然年；编制期采用同窗1–11月，点时数据保留单独快照",
+      "depends_on": []
+    },
+    {
+      "id": "CN-20",
+      "chapter": 1,
+      "title": "一个中国发起项目怎样参与国际共建",
+      "status": "历史事实与同窗单仓样例",
+      "question": "一个项目有哪些可复核的协作及治理记录？",
+      "statement": "Apache Doris 的公开沿革和维护角色支持追踪中国发起、国际托管与共同维护。同期月表与原始平台计数支持检查计量边界。",
+      "reference_evidence": "ASF 记载项目源自百度 Palo，2017 年开源，2018 年进入 Apache 孵化器，2022 年毕业。",
+      "reference_window": "历史事件分别列年；样表记录 2026 与 2025 同窗",
+      "reference_type": "历史沿革＋单仓同窗样例",
+      "annual_window": "随数据版本冻结",
+      "unit_denominator": "单仓合作分值与合入请求数分别统计，同期指数以上年同月范围为基期。",
+      "sources": [
+        "S46",
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51"
+      ],
+      "countercheck": "两源计数有差异，需核对事件覆盖、入库日期与合入边界。行业效果需使用方验收。",
+      "action": "先公布可复算的样例，再独立复核覆盖；将下一步调查落到有使用记录的单位。",
+      "depends_on": [],
+      "osdgs_dimensions": [
+        "D03",
+        "D06",
+        "D09"
+      ],
+      "monitor_ids": [
+        "M07",
+        "M08"
+      ]
+    }
+  ]
+}

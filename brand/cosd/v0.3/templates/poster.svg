@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 135 180" role="img" aria-labelledby="title desc">
+<title id="title">COSD 竖版 · 全球协作</title><desc id="desc">从中国发起项目的历史，追踪今天的上游维护与共同发布。</desc>
+<polygon points="0,0 135,0 135,180 0,180" fill="#173C37"/>
+<polygon points="9,11 10.6667,11.6667 12.4667,17 11.0333,16.4667" fill="#D6E5D9"/>
+<polygon points="10.9333,9.1667 12.8,9.9667 14,17.1333 12.7333,17.7333" fill="#D6E5D9"/>
+<polygon points="13.4,9.4 16.6667,8.4667 16.2333,15.4667 14.5,17.1" fill="#D6E5D9"/>
+<polygon points="17.2333,8 19,8 19,9.7667 17.2333,9.7667" fill="#F0A99A"/>
+<text xml:space="preserve" x="25" y="15" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.5278" text-anchor="start" fill="#D6E5D9">COSD   /   2026</text>
+<text xml:space="preserve" x="9" y="46" font-family="Noto Serif CJK SC, serif" font-weight="700" font-size="8.1139" text-anchor="start" fill="#FFFFFF">从中国发起，</text>
+<text xml:space="preserve" x="9" y="63" font-family="Noto Serif CJK SC, serif" font-weight="700" font-size="8.1139" text-anchor="start" fill="#FFFFFF">到共同维护</text>
+<text xml:space="preserve" x="9" y="82" font-family="Liberation Serif, serif" font-weight="700" font-size="5.9972" text-anchor="start" fill="#F0A99A">Apache Doris</text>
+<line x1="9" y1="95" x2="126" y2="95" stroke="#D6E5D9" stroke-width="0.1588"/>
+<text xml:space="preserve" x="9" y="102" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.8806" text-anchor="start" fill="#D6E5D9">2017</text>
+<text xml:space="preserve" x="37" y="102" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="3.8806" text-anchor="start" fill="#FFFFFF">项目开放源码</text>
+<line x1="9" y1="111" x2="126" y2="111" stroke="#D6E5D9" stroke-width="0.1588"/>
+<text xml:space="preserve" x="9" y="118" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.8806" text-anchor="start" fill="#D6E5D9">2018</text>
+<text xml:space="preserve" x="37" y="118" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="3.8806" text-anchor="start" fill="#FFFFFF">进入 Apache 孵化器</text>
+<line x1="9" y1="127" x2="126" y2="127" stroke="#D6E5D9" stroke-width="0.1588"/>
+<text xml:space="preserve" x="9" y="134" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.8806" text-anchor="start" fill="#D6E5D9">2022</text>
+<text xml:space="preserve" x="37" y="134" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="3.8806" text-anchor="start" fill="#FFFFFF">成为 Apache 顶级项目</text>
+<text xml:space="preserve" x="9" y="157" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.175" text-anchor="start" fill="#FFFFFF">中国开源发展报告   ·   第一章</text>
+<text xml:space="preserve" x="9" y="168" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="2.7517" text-anchor="start" fill="#D6E5D9">项目沿革据 Apache 软件基金会，2022 年 6 月。</text>
+</svg>

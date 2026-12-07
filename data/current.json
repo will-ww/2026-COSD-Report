@@ -1,0 +1,12 @@
+{
+  "report_year": 2026,
+  "target_start": "2026-01-01",
+  "target_end": "2026-12-31",
+  "current_start": "2026-01-01",
+  "current_end": "2026-11-30",
+  "through_month": 11,
+  "snapshot_date": "2026-12-07",
+  "edition": "编制期观察",
+  "release": "data/releases/2026-12-07-m11",
+  "national_series": "全国系列逐项另审覆盖与质量。"
+}

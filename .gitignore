@@ -1,0 +1,12 @@
+*.pdf
+*.zip
+*.otf
+*.ttf
+*.ttc
+__pycache__/
+.build/
+build/
+*.aux
+*.log
+*.out
+*.xdv

@@ -1,0 +1,21 @@
+{
+  "version": "0.3",
+  "role": "OSIDX 开源发展指数、监测机制与开放数据集",
+  "indices": [
+    {
+      "id": "X01",
+      "name": "项目协作影响力分项（单仓示范）",
+      "indicator": "M07",
+      "series": "openrank",
+      "base_year": 2025,
+      "base": 100,
+      "scope": "github/apache/doris",
+      "aggregation": "等权月均；两期使用同一组日历月份",
+      "formula": "100 * mean(current_months) / mean(base_months)",
+      "rounding": "十进制四舍五入一位",
+      "coverage": "全窗完整，缺1个月即暂停。同期源质量提示须披露。",
+      "interpretation": "单仓协作网络分值的变化；全国指数、正式年度榜及产业成效另取证。"
+    }
+  ],
+  "national_composite": "待样本、权重、敏感性与覆盖检验通过后另审"
+}

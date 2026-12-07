@@ -1,0 +1,12 @@
+{
+  "version": "0.3",
+  "identity": "开卷",
+  "design_reference": "编写组 2026-12-07 附件",
+  "direction": "红绿主色、三枚书叶和朱记",
+  "leads": [
+    "开放原子国际开源基金会",
+    "奇点智能研究院"
+  ],
+  "cover": "v0.3/templates/cover.svg",
+  "approval": "方向已确认；具体版式评审中"
+}

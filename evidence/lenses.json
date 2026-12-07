@@ -1,0 +1,34 @@
+[
+  {
+    "code": "COSO",
+    "name": "中国开源生态地图",
+    "english": "China Open Source Observatory",
+    "origin": "GOSO",
+    "question": "开发者在哪里，贡献与项目影响在哪里形成？",
+    "chapter": "第2章。活跃、贡献、项目影响与人才四图。"
+  },
+  {
+    "code": "COSR",
+    "name": "中国开源影响力榜",
+    "english": "China Open Source Rankings",
+    "origin": "GOSR",
+    "question": "谁组织协作、维护项目并承担公共责任？",
+    "chapter": "第3章。行政区划、企业、基金会、项目、新势力与模型六榜。"
+  },
+  {
+    "code": "COSL",
+    "name": "中国开源技术全景",
+    "english": "China Open Source Landscapes",
+    "origin": "GOSL",
+    "question": "中国团队在哪一层发起项目、向哪些上游贡献？",
+    "chapter": "第4章。六类技术生态，分清发起、贡献、上游采纳和维护权限。"
+  },
+  {
+    "code": "COSA",
+    "name": "中国开源应用与全球协作",
+    "english": "China Open Source Adoption and Global Collaboration",
+    "origin": "GOSM＋行业证据",
+    "question": "谁在国内行业或境外社区接着使用？换用、维护和成本如何？",
+    "chapter": "第5章。模型派生、开放材料、产业采用及双向合作。"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-07-m11",
+  "scope": "github/apache/doris",
+  "snapshot_date": "2026-12-07",
+  "through_month": 11,
+  "report_year": 2026,
+  "target_period": [
+    "2026-01-01",
+    "2026-12-31"
+  ],
+  "edition": "编制期观察",
+  "base_year": 2025,
+  "sources": {
+    "openrank.json": "https://oss.open-digger.cn/github/apache/doris/openrank.json",
+    "change_requests_accepted.json": "https://oss.open-digger.cn/github/apache/doris/change_requests_accepted.json"
+  },
+  "reads": "月值只读 YYYY-MM 键；GitHub 两个查询见 github-search.json。",
+  "observations": [
+    {
+      "year": 2025,
+      "start": "2025-01-01",
+      "end": "2025-11-30",
+      "months": 11,
+      "openrank_mean": "239.54",
+      "accepted_events": 7564,
+      "github_merged_prs": 9876,
+      "osidx_X01": "100.0"
+    },
+    {
+      "year": 2026,
+      "start": "2026-01-01",
+      "end": "2026-11-30",
+      "months": 11,
+      "openrank_mean": "120.76",
+      "accepted_events": 3223,
+      "github_merged_prs": 7846,
+      "osidx_X01": "50.4"
+    }
+  ],
+  "sha256": {
+    "openrank.json": "b4f5d8237cefffd2498f67af817e48c59b4a9718c231f93d299a6adf2f8271d3",
+    "change_requests_accepted.json": "f68bc8c0d61614ee48d4952c0bba950d29732ba4f2667d665e3f39bc2bb372bc",
+    "github-search.json": "efb9190610b682dfb7cbdb670640f7efb6784ece77d804fcc70b9263991c690c",
+    "window.csv": "e28f7a7d335f3d303cb3f4fae6baa2af1b8c85b25f14d98de3bde88459682a4d",
+    "monthly.csv": "88d485c7565de8ec455d855ecf6ec48e22d3b0bd456638836fa32cc26e2fd292"
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 160 90" role="img" aria-labelledby="title desc">
+<title id="title">COSD 横屏 · 开源发展怎样度量</title><desc id="desc">方向、测量和指数三层，适用于国内与国际联合研讨。</desc>
+<polygon points="0,0 160,0 160,90 0,90" fill="#F7F5EC"/>
+<polygon points="7,8.4 8.3333,8.9333 9.7733,13.2 8.6267,12.7733" fill="#38564E"/>
+<polygon points="8.5467,6.9333 10.04,7.5733 11,13.3067 9.9867,13.7867" fill="#38564E"/>
+<polygon points="10.52,7.12 13.1333,6.3733 12.7867,11.9733 11.4,13.28" fill="#38564E"/>
+<polygon points="13.5867,6 15,6 15,7.4133 13.5867,7.4133" fill="#963D32"/>
+<text xml:space="preserve" x="19" y="11" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.175" text-anchor="start" fill="#38564E">COSD   /   2026</text>
+<text xml:space="preserve" x="7" y="32" font-family="Noto Serif CJK SC, serif" font-weight="700" font-size="7.0556" text-anchor="start" fill="#1F2C2A">同一个发展问题，怎样逐年追踪？</text>
+<line x1="7" y1="43" x2="51" y2="43" stroke="#38564E" stroke-width="0.4233"/>
+<text xml:space="preserve" x="7" y="55" font-family="Liberation Serif, serif" font-weight="700" font-size="5.6444" text-anchor="start" fill="#38564E">OSDGs</text>
+<text xml:space="preserve" x="7" y="65" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.8806" text-anchor="start" fill="#1F2C2A">发展目标</text>
+<text xml:space="preserve" x="7" y="75" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="3.1397" text-anchor="start" fill="#4D605B">希望看到什么改变</text>
+<line x1="56" y1="43" x2="100" y2="43" stroke="#38564E" stroke-width="0.4233"/>
+<text xml:space="preserve" x="56" y="55" font-family="Liberation Serif, serif" font-weight="700" font-size="5.6444" text-anchor="start" fill="#38564E">OSDI</text>
+<text xml:space="preserve" x="56" y="65" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.8806" text-anchor="start" fill="#1F2C2A">原始测量</text>
+<text xml:space="preserve" x="56" y="75" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="3.1397" text-anchor="start" fill="#4D605B">对象、时间与证据</text>
+<line x1="105" y1="43" x2="149" y2="43" stroke="#963D32" stroke-width="0.4233"/>
+<text xml:space="preserve" x="105" y="55" font-family="Liberation Serif, serif" font-weight="700" font-size="5.6444" text-anchor="start" fill="#963D32">OSIDX</text>
+<text xml:space="preserve" x="105" y="65" font-family="Noto Sans CJK SC, sans-serif" font-weight="700" font-size="3.8806" text-anchor="start" fill="#1F2C2A">指数与监测</text>
+<text xml:space="preserve" x="105" y="75" font-family="Noto Sans CJK SC, sans-serif" font-weight="400" font-size="3.1397" text-anchor="start" fill="#4D605B">基期、开放数据和复算</text>
+</svg>

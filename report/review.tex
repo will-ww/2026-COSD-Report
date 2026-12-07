@@ -1,0 +1,88 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=18mm,top=22mm,bottom=24mm,headheight=13pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{fontspec,graphicx,xcolor,array,tabularx,booktabs,fancyhdr}
+\input{fonts.tex}
+\input{cosd-colors.tex}
+\input{observations.tex}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus .4pt
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.0pt}\linespread{1.16}
+\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{1.42}
+\raggedbottom\color{cosdink}\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\color{cosdjade}\fontsize{8.5}{11}\selectfont\bfseries COSD　/　中国开源发展报告}
+\fancyhead[R]{\sffamily\color{cosdmuted}\fontsize{8}{11}\selectfont 2026　·　联合编制基线 v0.3}
+\fancyfoot[L]{\sffamily\color{cosdmuted}\fontsize{8}{10}\selectfont 开放原子国际开源基金会　／　奇点智能研究院}
+\fancyfoot[R]{\sffamily\bfseries\color{cosdred}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}\renewcommand{\footrulewidth}{0pt}
+\newcommand{\ey}[1]{{\sffamily\bfseries\small\color{cosdred}#1\par}\vspace{1.5mm}}
+\newcommand{\headline}[1]{{\bfseries\fontsize{25}{34}\selectfont #1\par}\vspace{2mm}}
+\newcommand{\lead}[1]{{\sffamily\color{cosdjade}\fontsize{11.5}{18}\selectfont #1\par}\vspace{3mm}}
+\newcommand{\subt}[1]{\par\vspace{5mm plus .36fill}{\sffamily\bfseries\color{cosdjade}\fontsize{14}{20}\selectfont #1\par}\vspace{.5mm}}
+\newcommand{\note}[1]{{\sffamily\color{cosdmuted}\fontsize{8.7}{13}\selectfont #1\par}}
+\newcommand{\basebox}[2]{\par\vspace{2mm}\noindent\colorbox{cosdlight}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{2mm}\hspace{2mm}{\sffamily\bfseries\color{cosdjade}#1}\par\vspace{.5mm}\leftskip=2mm\rightskip=2mm #2\par\vspace{2mm}}}\par}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\field}[1]{{\sffamily\bfseries\color{cosdjade}#1}}
+\begin{document}\setcounter{page}{2}\fontsize{12}{18}\selectfont
+\ey{编制基线　/　联合年度报告}\headline{从中国贡献到全球共创}
+\lead{一项在中国发起的技术，谁接着使用和维护？投入怎样变成可持续的公共能力？全书跟踪同一条证据线。}
+\subt{四个视角构成主体}
+\begin{tabularx}{\linewidth}{@{}L{19mm}L{45mm}Y@{}}\toprule
+\field{COSO}&中国开源生态地图&从活跃、贡献、项目影响和人才四种分布中，寻找区域差异。\\\midrule
+\field{COSR}&中国开源影响力榜&从全球同组读到中国地区、企业、基金会、项目、新势力与模型。\\\midrule
+\field{COSL}&中国开源技术全景&沿六个技术领域，核对中国团队的发起、上游参与及发布责任。\\\midrule
+\field{COSA}&中国开源应用与全球协作&追踪模型接续、产业采用与境外回馈，找到实际使用者。\\\bottomrule\end{tabularx}
+\subt{同一年度、两个观测窗口}
+本报告以 2026 年 1 月 1 日至 12 月 31 日为年度。当前冻结样本覆盖 \CurrentLabel，和 2025 年相同月份比较。跨年全球榜、模型评级快照及历史事件均注明各自日期。
+\basebox{从方法到行动}{OSDGs 定方向，OSDI 定测量，OSIDX 定指数并提供监测机制与开放数据集。第一章讲清方法，第六章用同一套证据连接判断、前瞻和政策。}
+\vfill\note{中文报告面向国内决策与社区协作。国际传播配套英文摘要、数据字典与可复算的中国案例。}
+\clearpage
+\ey{第一章　/　策划与评审}\headline{从开放协作到公共价值}
+\lead{本章让读者掌握一套可以自己使用的判断方法。先从一个具体项目入手，再把问题扩展到国家年度观察。}
+\subt{1.1　从中国发起，到共同维护}
+用 Apache Doris 的公开沿革区分技术发起方、国际托管方与维护人员。读一张同仓同窗数据表，找到月度得分、合入记录和使用结果之间的证据边界。
+\subt{1.2　国家要追踪哪些开源发展目标}
+把持续供给、采用与复用、组织治理、人才与区域支撑、全球协作放回 OSDGs 四支柱十维度。解释城市、高校、企业、基金会和使用单位各能提供什么证据。
+\subt{1.3　把目标写进年度监测}
+从 OSDI 的指标定义进入 OSIDX 分项指数。读者可查到单位、分母、观察窗、基期、来源、缺失和修订，再把同一方法用于自己的项目。
+\basebox{首次评审检查什么}{第一小节能否说清「中国发起」与「全球共同治理」之间的关系？拟扩充的行业案例，能否由一个独立使用单位提供任务、成本与维护结果？}
+\vfill\note{首节样稿见随后两页。1.2、1.3 按首节评审结果细化，附录 A、B 同步完善指标定义与复算说明。}
+\clearpage
+\ey{1.1　/　正文试样}\headline{谁能发布下一个版本？}
+\lead{如果明天最初写下代码的团队退出，谁还能审查修改、发布下一个版本？Apache Doris 的发展提供了一条可以逐段核实的线索。}
+\subt{图 1-1　一个项目的三次身份变化}
+\begin{tabularx}{\linewidth}{@{}L{23mm}L{43mm}Y@{}}\toprule
+\field{2017}&开源&起源于百度的 Palo 项目对外开放源码。\\\midrule
+\field{2018.07}&进入 Apache 孵化器&项目进入新的治理环境，开始按 Apache 社区的流程共同建设。\\\midrule
+\field{2022.06}&成为 Apache 顶级项目&项目管理委员会承担治理和发布责任，有具体角色可查。\\\bottomrule\end{tabularx}
+\subt{发起者、提交者和维护者}
+一份修改从开发者的电脑进入公共版本，需要有人提出、评审和合入。Doris 的贡献者可以提交代码、文档或问题。Committer 负责评审与合入，项目管理委员会承担版本发布、项目治理等责任。历史沿革和当前角色各自回答一类问题。
+\subt{使用单位还要提供什么？}
+登记投入使用的版本、适配工时、运行质量和负责升级的人。如果第二支团队能独立完成部署，还能把发现的问题和修改交回上游，就能看到开放如何支持下一次创新。
+\vfill\note{资料　Apache 软件基金会 2022 年 6 月 16 日顶级项目公告，Apache Doris 社区角色说明。两项原始资料分别登记为 S49、S50。行业独立验收待补。}
+\clearpage
+\ey{1.1　/　同窗观测样页}\headline{同一个仓库，该怎样读数？}
+\lead{Apache Doris 主仓的两组月度数据，把可测量的协作和需要继续核验的活动放在同一页。}
+\includegraphics[width=\linewidth]{monitor.pdf}
+\vspace{1mm}
+\noindent{\sffamily\small\bfseries 表 1-1　同一仓库，两年各取 \MonthNum 个月}\par
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
+\field{观察量}&\field{2025 年同期}&\field{2026 年同期}\\\midrule
+OpenDigger 月均 OpenRank&\BaseMean&\CurMean\\
+OSIDX 协作影响力分项 X01&100.0&\CurIndex\\
+OpenDigger 接受的变更请求&\BaseOD&\CurOD\\
+GitHub 按合入日期检索的 PR&\BaseGH&\CurGH\\\bottomrule\end{tabularx}
+\par\vspace{3mm}原始均值反映这一个仓库在可观察网络中的分值。以上年同窗为 100，使用未舍入均值换算为 \CurIndex。两源合入计数有差异，核对事件覆盖、检索规则与日期后，才能解释变化。\par
+\vfill\note{图 1-2、表 1-1　GitHub 主仓 apache/doris。来源 S46–S48、S51。月键取自 OpenDigger；GitHub 以 UTC 合入日期查询。冻结日期 \FreezeDate。}
+\clearpage
+\ey{方法与出版　/　由中国观察走向共同复算}\headline{让同行能用同一份证据}
+\lead{国家层面的年度监测，需要一套公开的语言，也需要可以逐项核验的数据。}
+\subt{OSDGs　先问希望看到什么改变}
+从参与、供给、复用、治理与公共价值提出问题。对于一个发起于中国的项目，可以关心它是否吸引了独立贡献者，是否有外部团队接续开发，关键版本能否由第二支团队维护。
+\subt{OSDI　固定测量对象和统计口径}
+记录实体、平台、年度或快照日期、样本覆盖与单位。流量按事件计，账号按窗口去重，库存取期末。跨平台影响力份额还需同一协作图与可核的主托管映射。
+\subt{OSIDX　发布指数、原值与版本}
+首个分项保留两年同期的月表、基期、公式和缺失规则。年末将两端窗口一起补至 12 月，重算月均、指数与相关图表。全国、城市、企业和高校的结果再按各自样本复核。
+\basebox{通过开源结识合作伙伴}{两家牵头单位拟面向国内外重要场合传播，包括联合国相关交流场景。境外伙伴可先用双语词典复算中国样本，再提交在当地采用、维护或回馈的公开记录。}
+\vfill\note{评审范围　联合封面、国家监测规则和第一章打样。当前仓库同时提供数据字典、来源登记、开放样表及勘误入口。}
+\end{document}

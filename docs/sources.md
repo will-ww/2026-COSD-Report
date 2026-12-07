@@ -1,0 +1,426 @@
+# 来源与版本
+
+S01–S43 沿用 v0.2 的原始证据目录。原资料给出的「主期」或「期后」相对于 GOSD，COSD 的年度归属另在主张卡中登记。S44 起为本轮核对的机构、数据和章节材料。
+
+GOSD 已批宪法参照 `fff392e957bab9fb6d89d49dea712af47484efaa`，v0.2 底稿核对的 GOSD 工作仓库提交为 `8a3679057e20a2e5bfe2a737d71e6a622f9d9064`。COSD 执行本仓库自然年口径。
+
+<a id="s01"></a>
+### S01　中国活跃账号 · 地域冻结表
+
+2022—2026 报告年度。china.active、increase、domestic_dedup_supplement_approx；扩展估计另列。
+
+[editions/insights/distributions/shared/chapter2/v0.2/source/data/participation.json](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter2/v0.2/source/data/participation.json)
+
+SHA-256　cfab8a54184caa652e0dbf0592f634c727b98b212c6efb5ec4c697938b6c2a04
+
+<a id="s02"></a>
+### S02　公开代码资产存量
+
+各年第二季度快照。code.series.CN，地区归属按有管理权限成员；中国合并内地及港澳台。
+
+[editions/insights/distributions/shared/chapter2/v0.2/source/data/assets.json](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter2/v0.2/source/data/assets.json)
+
+SHA-256　9d6e782f6ffae11e3adfe22c32c7d01229ecbfae080a70e8e423e922cb97f1b3
+
+<a id="s03"></a>
+### S03　省级贡献及同组份额
+
+主统计期。china_current_shares；参与份额与贡献份额各用本口径中国合计为分母。
+
+[editions/insights/distributions/shared/chapter2/v0.2/source/data/contribution.json](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter2/v0.2/source/data/contribution.json)
+
+SHA-256　04d9684c5237b1cbeefc5701ed16afa4ce64361a9d0c5b1538a1614cc6b650dd
+
+<a id="s04"></a>
+### S04　固定十城高影响力参与者
+
+2022—2026 报告年度。cities_annual.cities；固定十城、个人全域 OpenRank 前 5% 原表口径。
+
+[editions/insights/distributions/shared/chapter2/v0.2/source/data/talent.json](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter2/v0.2/source/data/talent.json)
+
+SHA-256　767995fed905dab1c4ad362681b9528e86578f4a00c8e7fecdddd4850ada499d
+
+<a id="s05"></a>
+### S05　中国项目年度百强
+
+2026 年度筛选；12 月 1 日读取。rank、global_rank、in_both_100；原榜未列逐日起止。
+
+[editions/insights/distributions/shared/chapter3/v0.3/source/data/annual-2026-1201/china-top100.csv](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter3/v0.3/source/data/annual-2026-1201/china-top100.csv)
+
+SHA-256　b0cc10613b5a3281df7fb0d33f69415dc0e4f6b81f3b2ab4fbc45b55832f76c6
+
+<a id="s06"></a>
+### S06　基金会项目组合
+
+主统计期。开放原子标签分值；名次以 GOSD v1.10 第 44 页合组榜表为准。
+
+[editions/insights/distributions/shared/chapter3/v0.3/source/data/12/foundation-statistics.json](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter3/v0.3/source/data/12/foundation-statistics.json)
+
+SHA-256　90c0c86c44554ff3b27fb4d933ae944a063daed21b28c2f5632372d15077905d
+
+<a id="s07"></a>
+### S07　首批毕业项目公告
+
+2025-11-21。开放原子公告确认开源鸿蒙、开源欧拉的治理阶段。
+
+[https://www.openatom.org/journalism/detail/L0BmdtLsbEg9](https://www.openatom.org/journalism/detail/L0BmdtLsbEg9)
+
+<a id="s08"></a>
+### S08　CNCF 中国发起项目沿革
+
+2026-06-30 托管目录。性质、阶段、项目、发起方、逐项目沿革来源。
+
+[editions/insights/distributions/shared/chapter4/v0.4/source/data/4.3/07_中国发起项目.csv](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter4/v0.4/source/data/4.3/07_%E4%B8%AD%E5%9B%BD%E5%8F%91%E8%B5%B7%E9%A1%B9%E7%9B%AE.csv)
+
+SHA-256　17cb6eb4c3ce663be554d6816a7c3060aaa9c0124cf413c6f3c47d7fa9eef738
+
+<a id="s09"></a>
+### S09　PyTorch 生态 75 仓提案
+
+主统计期。逐仓相加「观测 PR、可定位 PR、中国 PR」。
+
+[editions/insights/distributions/shared/chapter4/v0.4/source/data/4.6/08_75仓中美PR.csv](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter4/v0.4/source/data/4.6/08_75%E4%BB%93%E4%B8%AD%E7%BE%8EPR.csv)
+
+SHA-256　91a8a109a9aec44089bea70b3efb79cbc255697cda39d52436fefb4aa05ad687
+
+<a id="s10"></a>
+### S10　HF 直接跨国派生边
+
+2026-09-13 快照。source 为基座地，target 为新版地，weight 为有向关系对数。
+
+[editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv)
+
+SHA-256　d60ab0efcc1f24297b690330b5b3eb216b09be63ab04c70348948ab6db32dc59
+
+<a id="s11"></a>
+### S11　跨国关系与模型评级复核表
+
+9 月 13 日、11 月 11 日，分别使用。07 跨国派生；09 评级地区分母及双高比例。
+
+[editions/insights/distributions/shared/chapter6/v0.5/source/图表数据/C_中国模型与全球协作.json](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/C_%E4%B8%AD%E5%9B%BD%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%85%A8%E7%90%83%E5%8D%8F%E4%BD%9C.json)
+
+SHA-256　76b10b3de10228160bb233b052a616308bab847571249eeae3dddb15d44f8133
+
+<a id="s12"></a>
+### S12　开放分级 · 同批版本交叉表
+
+2026-11-11 快照。发布地 China 行与全球全部受评版本行；入样、许可高、材料高及交集。
+
+[editions/insights/distributions/shared/chapter5/v0.3/source/data/开放分级_地区与发布团队复算表.csv](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/%E5%BC%80%E6%94%BE%E5%88%86%E7%BA%A7_%E5%9C%B0%E5%8C%BA%E4%B8%8E%E5%8F%91%E5%B8%83%E5%9B%A2%E9%98%9F%E5%A4%8D%E7%AE%97%E8%A1%A8.csv)
+
+SHA-256　354462a137a7a4b208fb6c27443cd46ad7337d0ffd4f4861f1de2f4900150fdf
+
+<a id="s13"></a>
+### S13　模型分级标准与实施日
+
+2026-12-01 实施。工信部公告及原附件行位置。11 月评级是期后观察，早于实施日。
+
+[editions/insights/distributions/shared/chapter5/v0.3/source/data/standard.json](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/standard.json)
+
+SHA-256　35b91a43c954a181b538c513db0f269284279851dae000049bd1fa42f7d6a130
+
+<a id="s14"></a>
+### S14　Open R1 固定模型卡与训练来源
+
+逐卡固定版本；作为案例。每行附模型卡或数据卡的版本指纹；DeepSeek 提供示范，Qwen 是起始模型。
+
+[editions/insights/distributions/shared/chapter5/v0.3/source/data/open-r1.csv](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/open-r1.csv)
+
+SHA-256　c8a7a72fc7d6412bfd6f8a2d433cf63d10f1c0998410bd9720da2bc86345db5a
+
+<a id="s15"></a>
+### S15　广东电网采购候选公示
+
+2026-09-08。采购编号 CG0300062002384310；含未成交标的说明。
+
+[https://www.bidding.csg.cn/zbhxrgs/1200441763.jhtml](https://www.bidding.csg.cn/zbhxrgs/1200441763.jhtml)
+
+<a id="s16"></a>
+### S16　广东电网成交结果
+
+2026-09-15。同编号，七个成交标的；按供应商全称去重为五家。
+
+[https://www.bidding.csg.cn/zbhxrgs/1200442662.jhtml](https://www.bidding.csg.cn/zbhxrgs/1200442662.jhtml)
+
+<a id="s17"></a>
+### S17　电子制造智慧工厂方案发布
+
+2026-06-08。华为与华龙讯达发布；换型停线读数为供应方披露的单个匿名工厂。
+
+[https://e.huawei.com/cn/news/2026/industries/manufacturing/openharmony-smart-factory-solution](https://e.huawei.com/cn/news/2026/industries/manufacturing/openharmony-smart-factory-solution)
+
+<a id="s18"></a>
+### S18　中国版 v0.1 基金会评审稿
+
+2026-12-06；38 页。编写组留存评审档，按书名、版本、页码定位；项目外读者由编写组提供。
+
+COSD_2026_中国开源发展报告_基金会评审稿_v0.1.pdf
+
+SHA-256　3e161f073736529889cc58d48df2ea2e51af63d86f3c6665307c47a31535ae07
+
+<a id="s19"></a>
+### S19　openEuler 服务包公开发行记录
+
+2026-06-30。定位 openEuler 24.03 LTS SP4，与托管或下游安装证据区分。
+
+[https://www.openeuler.org/zh/download/archive/detail/](https://www.openeuler.org/zh/download/archive/detail/)
+
+<a id="s20"></a>
+### S20　GOSD 根报告宪法
+
+获批 v0.3 · 2026-11-04。方法基线，原获批提交 fff392e957bab9fb6d89d49dea712af47484efaa。
+
+[docs/report-constitution.md](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/docs/report-constitution.md)
+
+SHA-256　5b1cbeae9869507cdb3bcbd049137a17bae22f4ae16481ee92b5602daf9f800b
+
+<a id="s21"></a>
+### S21　GOSD 根主张地图
+
+章节职责 v0.3。上游章节职责获批；C1—C6 仍按各自证据判定。
+
+[docs/claims-map.md](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/docs/claims-map.md)
+
+SHA-256　77161de607705615ba5f46b7f0a4d4c856ee0849a1b7ca96ff7fc8fb01e57cfd
+
+<a id="s22"></a>
+### S22　OSDGs 官方版本指针
+
+母版 v2.0.0；配套标识 v0.1.0。报告应用 v0.6.0；完整品牌批准范围见对应评审记录。
+
+[brand/osdgs/current.json](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/brand/osdgs/current.json)
+
+SHA-256　68f16bd3ebc7c9e199a19a314cc1b87f3615ec0d915eb71398e1793838dee57d
+
+<a id="s23"></a>
+### S23　GOSD 精要版宪法补充
+
+精要版管理基线。保留六章四视角、五段和主统计期；PyTorch 为组织型案例。
+
+[editions/insights/constitution.md](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/constitution.md)
+
+SHA-256　d2438ecaf4f9ce550d074e70d2fcaa667e5add1711622ebbfb3d87140c3389a8
+
+<a id="s24"></a>
+### S24　六章分册与口径校订
+
+2026-12-06。用于区别历史方法批准、分册归档与 COSD 提案。
+
+[editions/insights/reviews/2026-12-06-chapter6-cossi-print.md](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/reviews/2026-12-06-chapter6-cossi-print.md)
+
+SHA-256　06ccb8f1af9c515c884ee4c1b6b4ad6617237a5ac7acb581fd37ba5f4931235a
+
+<a id="s25"></a>
+### S25　OSDGs 应用规则
+
+v2.0.0。十维名称、编号、色彩、尺度及净空沿用官方母版。
+
+[brand/osdgs/v2.0/USAGE.md](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/brand/osdgs/v2.0/USAGE.md)
+
+SHA-256　757dd6620b81c208e06e1bb205272603260c6e8aea2a9df18a1794b8483b9117
+
+<a id="s26"></a>
+### S26　OSDGs 配套标识评审记录
+
+2026-11-12。四支柱与十维辅助标识的批准边界。
+
+[docs/reviews/2026-11-12-osdgs-identity-v0.1.md](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/docs/reviews/2026-11-12-osdgs-identity-v0.1.md)
+
+SHA-256　e8c579447de70e391e59fd0f62ab136e009cbd96f26b6223ff2d55fbdd7cefb2
+
+<a id="s27"></a>
+### S27　GOSD 材料与版本清单
+
+仓库冻结提交。区分材料身份、引用权限、事实核验与编辑决定。
+
+[docs/material-inventory.md](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/docs/material-inventory.md)
+
+SHA-256　11ed7d2f0ffd235ef4801d06855a7b67a02ced2903f60e801630648c00e24489
+
+<a id="s28"></a>
+### S28　GOSD 评审决定清单
+
+仓库冻结提交。复用样节验收及分层记录的工作方式。
+
+[docs/review-checklist.md](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/docs/review-checklist.md)
+
+SHA-256　80ca4c0955b8f8f15c7cba4f109dfa62873b009f8634114813d4af0a8beb1ea7
+
+<a id="s29"></a>
+### S29　GOSD 2026 中文精要版 v1.12
+
+2026-12-07 核对，166 个物理页。以书页为准。x、xii–xiii、xiv、xvi–xvii、xix 直用。ix、1–140 核对目录、主张和方法。
+
+GOSD_2026_全球开源发展报告_中文精要版_v1.12.pdf
+
+SHA-256　5fa8625357dc2de3ad1e93ec07bf8a50915146137575b5329d6348662a130cee
+
+<a id="s30"></a>
+### S30　编写组附件《中国主张》
+
+本轮输入。五类能力和国家政策叙事。政策效力另据下列原文核对。
+
+中国主张.docx
+
+SHA-256　14455931751629e2cf9f984667b74128f76f6b26b0075d3eea9a8a0adea575f1
+
+<a id="s31"></a>
+### S31　十五五规划纲要
+
+2026-03，主期。开源体系建设与运行机制提供国家问题的起点。
+
+[促进实体经济和数字经济深度融合](https://www.tjjw.gov.cn/toutiao/2026/03/19/detail_2026031490002.html)
+
+<a id="s32"></a>
+### S32　国务院关于深入实施“人工智能+”行动的意见
+
+2025-08，主期。开源贡献评价和激励、学生学分认证与教师成果认定。
+
+[国发〔2025〕11号，发展开源生态](https://www.cac.gov.cn/2025-08/27/c_1758018277755538.htm)
+
+<a id="s33"></a>
+### S33　2026 年政府工作报告
+
+2026-03，主期。AI 社区与生态政策依据。
+
+[支持人工智能开源社区建设](https://wap.miit.gov.cn/xwfb/szyw/art/2026/art_a0f73af7d13b44b080ae9b71903939af.html)
+
+<a id="s34"></a>
+### S34　国家标准 GB/T 44272—2024
+
+已发布、现行。中国电子技术标准化研究院为主要起草单位之一。此项用于许可。
+
+[信息技术 开源 开源许可证框架，起草单位字段](https://std.samr.gov.cn/gb/search/gbDetailed?id=208E903AB63279F3E06397BE0A0AB2B9)
+
+<a id="s35"></a>
+### S35　OpenRank 算法文档
+
+12 月核对。X-lab 提出，网络评价模型有开源实现。
+
+[OpenRank 算法与《信息技术 开源治理》](https://open-digger.cn/docs/user-docs/metrics/openrank)
+
+<a id="s36"></a>
+### S36　AI for Good 峰会边会发布 GOSD 预览版
+
+2026-07-09，期后。发布主体为中国科协联合国咨商开源创新专委会。
+
+[中国科协学会服务中心，中国通信学会供稿](https://www.castscs.org.cn/lm22/art/2026/art_3f2fa8afbfb27d08a56a20492b39073d.html)
+
+<a id="s37"></a>
+### S37　ITU 的 AI for Good 边会报道
+
+2026-11-20 报道，期后。报道记录了会上对 OpenDigger 的介绍。
+
+[开源生态讨论段，OpenDigger](https://aiforgood.itu.int/ubiquitous-open-accountable-inclusive-what-it-will-take-to-bring-mobile-ai-to-everyone/)
+
+<a id="s38"></a>
+### S38　基金会官网
+
+2026-12-07 核对，期后。中文现名开放原子国际开源基金会，英文 OpenAtom International Foundation。
+
+[关于我们 / About Us](https://www.openatom.org/about)
+
+<a id="s39"></a>
+### S39　基金会宣布获批更名
+
+2026-11-28，期后。名称与使命信息属于期后治理事件。
+
+[C114，理事长在开源鸿蒙技术大会宣布](https://www.c114.com.cn/4app/3542/a1321818.html)
+
+<a id="s40"></a>
+### S40　中国联通年报中的品牌说明
+
+历史材料。用于对照闭合绳结和回环轮廓。
+
+[公司标志取自盘长纹样](https://static.cninfo.com.cn/finalpage/2010-03-25/57726854.PDF#page=180)
+
+<a id="s41"></a>
+### S41　APEC 领导人会议第二阶段讲话
+
+2025-11-01，主期。深化技术开源开放合作。
+
+[外交部刊发讲话原文](https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/xjpfhgcxytjhzzdssecldrfzshybdhgjxgsfw/zxxx_145604/202511/t20251101_11745396.shtml)
+
+<a id="s42"></a>
+### S42　2026 世界人工智能大会开幕式主旨讲话
+
+2026-07-17，期后。体现国际合作方向。
+
+[有关开源开放、合作共享与产业应用](https://www.miit.gov.cn/xwfb/szyw/art/2026/art_127e069252e14ddb971fd6226c552e05.html)
+
+<a id="s43"></a>
+### S43　GOSD 公开网站第三章
+
+2025-07 至 2026-06。核对前三名及月度交替。印刷页以 S29 第44页为准。
+
+[§3.3 F-Ranking，月度位次与主期总榜](https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/)
+
+<a id="s44"></a>
+### S44　开放原子国际开源基金会官方中英标识
+
+2026-12-07 核对。官网提供的 SVG，图形与中英文名一体。
+
+[https://res.oafimg.cn/openatom-www/home/assets/logo-with-title-CbILswVX.svg](https://res.oafimg.cn/openatom-www/home/assets/logo-with-title-CbILswVX.svg)
+
+<a id="s45"></a>
+### S45　奇点智能研究院官方中英标识
+
+2026-12-07 核对。核对官网 SVG 署名与原色。
+
+[https://singintelligence.com/logo.svg](https://singintelligence.com/logo.svg)
+
+<a id="s46"></a>
+### S46　OpenDigger 单仓全域 OpenRank 月表
+
+2026-12-07 核对。观察对象为 GitHub 主仓 apache/doris。只读取 YYYY-MM 月键。
+
+[https://oss.open-digger.cn/github/apache/doris/openrank.json](https://oss.open-digger.cn/github/apache/doris/openrank.json)
+
+<a id="s47"></a>
+### S47　OpenDigger 单仓接受的变更请求月表
+
+2026-12-07 核对。同窗分月合计，保存源文件校验值。
+
+[https://oss.open-digger.cn/github/apache/doris/change_requests_accepted.json](https://oss.open-digger.cn/github/apache/doris/change_requests_accepted.json)
+
+<a id="s48"></a>
+### S48　GitHub 合入日期检索
+
+2026-12-07 核对。限定 repo:apache/doris、is:pr、is:merged 及 merged 日期。快照附两个查询及 total_count。
+
+[https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests)
+
+<a id="s49"></a>
+### S49　ASF 宣布 Apache Doris 成为顶级项目
+
+2022-06-16。中国团队发起、捐赠孵化与国际托管的历史事实。
+
+[https://news.apache.org/foundation/entry/the-apache-software-foundation-announces81](https://news.apache.org/foundation/entry/the-apache-software-foundation-announces81)
+
+<a id="s50"></a>
+### S50　Apache Doris 社区角色
+
+2026-07 更新。区分提交、评审合入与版本治理权。
+
+[https://doris.apache.org/community/team/](https://doris.apache.org/community/team/)
+
+<a id="s51"></a>
+### S51　OpenDigger 接受的变更请求与统计定义
+
+2026-12-07 核对。该指标描述开发活动，须与其他证据合读。
+
+[https://open-digger.cn/docs/user_docs/metrics/change_requests_accepted](https://open-digger.cn/docs/user_docs/metrics/change_requests_accepted)
+
+<a id="s52"></a>
+### S52　OpenDigger 指标使用指南
+
+2026-12-07 核对。静态月度指标、聚合及数据覆盖说明。
+
+[https://open-digger.cn/docs/user_docs/metrics/metrics_usage_guide](https://open-digger.cn/docs/user_docs/metrics/metrics_usage_guide)
+
+<a id="s53"></a>
+### S53　COSD 联合编制决定
+
+2026-12-07 核对。2026-12-07 编写组确认组织、自然年、四视角、三层方法、国际传播及指定工作仓库。
+
+编写组评审决定（2026-12-07）
