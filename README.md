@@ -2,35 +2,20 @@
 
 [English](README.en.md)
 
-**从中国贡献到全球共创**
+开放原子国际开源基金会、奇点智能研究院共同牵头编制。报告关注中国团队开放的代码、模型和数据由谁接着改进，哪些成果能被独立维护，政府、行业和社区可以据此支持什么工作。
 
-**China Open Source Development Report 2026**
+[![2026 中国开源发展报告联合署名封面](brand/cosd/print-v0.13/cover-preview.png)](brand/cosd/print-v0.13/cover.svg)
 
-开放原子国际开源基金会、奇点智能研究院共同牵头组织撰写。报告关注中国开发者、组织和产业怎样提供开放成果，怎样与境内外伙伴共同改进，以及这些成果在什么条件下成为可持续的公共能力。
+## 编制基线 v0.4
 
-[![报告联合署名封面](brand/cosd/v0.3/templates/cover-preview.png)](brand/cosd/v0.3/templates/cover.svg)
-
-## 编制基线 v0.3
-
-报告年度为 **2026 年 1 月 1 日至 12 月 31 日**。2026 年 12 月 7 日编制稿采用 1—11 月可核数据。12 月数据齐备后按同一规则更新全年。历史参照、定日快照与实际观察期在各自图表中标明。[当前观测窗口与数据版本](data/current.json) · [数据及更新办法](data/README.md)
-
-| 研究入口 | 读者可以找到什么 |
+| 本次入库 | 阅读与复核 |
 | --- | --- |
-| COSO · 中国开源生态地图 | 人才与区域。活跃、贡献、项目影响和人才的地域分布 |
-| COSR · 中国开源影响力榜 | 地区、企业、基金会、项目、新势力与模型。全球参照与中国详读 |
-| COSL · 中国开源技术全景 | 在六个技术领域中辨认中国团队的发起、上游工作与维护责任 |
-| COSA · 中国开源应用与全球协作 | 产业使用何以持续，境内外团队如何接续开发、共同维护与回馈 |
+| [卷首 v0.13](chapters/front-matter/README.md)，封面及 i–xv | 序言、三页目录、执行摘要、三种观察、八大全球变化与八项中国发现、从标准到行动、综合图读法。 |
+| [第一章 v0.3　从开放协作到公共价值](chapters/01/README.md)，正文第 1–8 页 | 从开源鸿蒙的协作与治理出发，读懂开源发展目标、指标与指数。[项目与标准三角图](chapters/01/figures/figure-1-5.svg) · [六个月的复算值](chapters/01/data/OpenHarmony_OSIDX_example.csv) |
+| [编制宪法](docs/report-constitution.md) · [评审记录](docs/review-record.md) | [全书主张与证据](docs/claims-map.md) · [材料版本清单](docs/material-inventory.md) · [单页评审要点](docs/review-checklist.md) · [视觉手册](brand/README.md) |
 
-OSDGs 定方向，OSDI 定测量，**OSIDX 定指数，并承载监测机制和开放数据集**。第一章解释方法，第六章用可观测的证据支持判断、前瞻和行动。报告面向国内外重要场合传播，包括拟在联合国相关交流场合介绍中国实践、开放方法和双语材料。
+报告年度为 **2026 年 1 月 1 日至 12 月 31 日**。本轮采用前 11 个月可核数据。历史比较、短窗示范、月榜和定日快照随图标注。12 月数据齐备后重算两年的对应窗口。OSDGs 定方向，OSDI 定测量，编写组提出 OSIDX 分项指数、监测机制与开放数据集。[监测建议与复算方法](docs/national-monitoring.md)
 
-## 编写与评审入口
+第一章之后，第二章 COSO 关注人才与区域，第三章 COSR 追踪组织与项目，第四章 COSL 梳理中国开源技术全景，第五章 COSA 追踪中国大模型开源与全球协作。第六章据此形成关键洞察与政策建议。[逐章规划](docs/migration.md) · [政策建议工作页](docs/policy-agenda.md)
 
-| 入口 | 文件 |
-| --- | --- |
-| 共同基线 | [报告宪法](docs/report-constitution.md) · [评审记录](docs/review-record.md) · [执行摘要工作页](docs/executive-summary.md) |
-| 全书内容 | [六章与逐节迁移](docs/migration.md) · [20 项主张与核验任务](docs/claims-map.md) · [第六章政策议程](docs/policy-agenda.md) |
-| 方法和来源 | [国家监测与指数](docs/national-monitoring.md) · [指标字典](data/osdi-dictionary.csv) · [来源与版本](docs/sources.md) |
-| 视觉与署名 | [视觉手册](brand/README.md) · [中英主标](brand/cosd/v0.3/assets/lockup-light.svg) · [版式与原件](brand/cosd/v0.3/templates/) |
-| 本轮首章 | [第一章策划](chapters/01/README.md) · [1.1 试写与证据](chapters/01/01-open-cooperation.md) · [打印评审稿生成说明](report/README.md) |
-
-研究主张、章节样稿、指数算法和总体数字分别履行评审。GitHub 维护文字、来源、数据和制图源文件。印刷 PDF 单独送审。
+仓库维护文字、版式、数据、图件及其生成方法。印刷 PDF 单独送审。[重新生成两份评审稿](report/README.md) · [版本与文件指纹](report/opening-baseline.json)

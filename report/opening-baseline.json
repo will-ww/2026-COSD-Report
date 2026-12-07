@@ -1,0 +1,51 @@
+{
+  "baseline": "0.4",
+  "archived_on": "2026-12-07",
+  "status": "编写组同意入库。卷首与第一章保留评审稿版次。机构终审及全年数据定稿另行记录。",
+  "repository_base": "519b551d4e4f062f681579c7b67577680697fe33",
+  "parts": {
+    "front": {
+      "version": "0.13",
+      "reviewed_pdf": "COSD_2026_中国开源发展报告_卷首评审稿_v0.13.pdf",
+      "reviewed_sha256": "e7c43ab9b89f2beff2edbfcb224fd2048d5869e799c9cd6f2fcbe4919aba7483",
+      "pages": 16,
+      "folio_range": "封面、i–xv",
+      "bookmarks": 18,
+      "print_source": "chapters/front-matter/front.py",
+      "attachments": []
+    },
+    "chapter1": {
+      "version": "0.3",
+      "reviewed_pdf": "COSD_2026_中国开源发展报告_第一章_从开放协作到公共价值_评审稿_v0.3.pdf",
+      "reviewed_sha256": "8de90e891bfea468111ea2fb2df0857daf3f6c63ec3bd2898cbb9db8c01d869b",
+      "pages": 8,
+      "folio_range": "1–8",
+      "bookmarks": 9,
+      "print_source": "chapters/01/chapter.py",
+      "attachments": [
+        "OSDI_29_candidates.csv",
+        "osdi-dictionary.csv",
+        "model-flows-2026-09-13.csv",
+        "osdi-crosswalk.csv",
+        "OpenHarmony_OSIDX_example.csv"
+      ]
+    }
+  },
+  "reference_inputs": {
+    "gosd_print": {
+      "filename": "GOSD_2026_全球开源发展报告_中文精要版_v1.12.pdf",
+      "sha256": "5fa8625357dc2de3ad1e93ec07bf8a50915146137575b5329d6348662a130cee",
+      "edition": "v1.12",
+      "page_index": 38,
+      "printed_page": "15",
+      "figure": "2-1",
+      "upstream": "https://github.com/will-ww/2026-GOSD-Report/tree/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights"
+    },
+    "certificate": {
+      "id": "OAOH20220900019",
+      "sha256": "f3f5ec7cf6f6702e250b0483eb5d86145c787066fd2e3485ede182b20a8f4e6a",
+      "page_index": 0,
+      "url": "https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Certificate/Ai-WB1-12F%E6%A8%A1%E7%BB%84%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99%E8%AF%81%E4%B9%A6.pdf"
+    }
+  }
+}

@@ -21,14 +21,14 @@
     "english": "China Open Source Landscapes",
     "origin": "GOSL",
     "question": "中国团队在哪一层发起项目、向哪些上游贡献？",
-    "chapter": "第4章。六类技术生态，分清发起、贡献、上游采纳和维护权限。"
+    "chapter": "第4章。操作系统、数据库、AI 与具身智能、工业软件与物联网、智能体、基金会长期维护。"
   },
   {
     "code": "COSA",
-    "name": "中国开源应用与全球协作",
+    "name": "中国大模型开源与全球协作",
     "english": "China Open Source Adoption and Global Collaboration",
     "origin": "GOSM＋行业证据",
-    "question": "谁在国内行业或境外社区接着使用？换用、维护和成本如何？",
-    "chapter": "第5章。模型派生、开放材料、产业采用及双向合作。"
+    "question": "谁沿中国模型继续开发，发布条件允许复用到哪一步？",
+    "chapter": "第5章。模型供给与贡献、复用网络与影响力、模型开源开放分级。"
   }
 ]

@@ -1,0 +1,323 @@
+{
+  "report_year": 2026,
+  "cutoff": "2026-11-30",
+  "extraction_date": "2026-12-07",
+  "scope": "AtomGit/openharmony/docs",
+  "series": {
+    "openrank": {
+      "2024-12": "4.49",
+      "2025-03": "11",
+      "2025-04": "5.06",
+      "2025-05": "2.71",
+      "2025-06": "20.54",
+      "2025-07": "220.9",
+      "2025-08": "671.8",
+      "2025-09": "633.43",
+      "2025-10": "609.14",
+      "2025-11": "721.41",
+      "2025-12": "740.54",
+      "2026-01": "781.1",
+      "2026-02": "696.68",
+      "2026-03": "809.93",
+      "2026-04": "1045.27",
+      "2026-05": "1057.2",
+      "2026-06": "999.44",
+      "2026-07": "1043.02",
+      "2026-08": "980.21",
+      "2026-09": "840.8",
+      "2026-10": "917.23",
+      "2026-11": "924.59"
+    },
+    "change_requests_accepted": {
+      "2025-07": "3334",
+      "2025-08": "4512",
+      "2025-09": "4035",
+      "2025-10": "2891",
+      "2025-11": "3241",
+      "2025-12": "1349",
+      "2026-01": "3761",
+      "2026-02": "2087",
+      "2026-03": "3573",
+      "2026-04": "4650",
+      "2026-05": "3642",
+      "2026-06": "3296",
+      "2026-07": "4445",
+      "2026-08": "3239",
+      "2026-09": "1979",
+      "2026-10": "2405",
+      "2026-11": "2731"
+    }
+  },
+  "accepted_2026": 35808,
+  "openrank_mean_2026": "917.77",
+  "sep_nov_means": [
+    "654.66",
+    "894.21"
+  ],
+  "sep_nov_index": "136.6",
+  "model_openness": {
+    "source": "GOSD 图 5-11 / OpenGauge",
+    "as_of": "2026-11-11",
+    "unit": "模型版本，按发布者归属",
+    "license_levels": [
+      "O2",
+      "O3",
+      "O4"
+    ],
+    "retraining_material_levels": [
+      "L3",
+      "L4",
+      "L5"
+    ],
+    "world_assessed": 889,
+    "world_high_license": 617,
+    "china_assessed": 415,
+    "china_high_license": 354,
+    "china_high_license_and_materials": 56
+  },
+  "territories": {
+    "reportYear": 2025,
+    "start": "2025-01-01",
+    "endExclusive": "2026-01-01",
+    "totalSnapshotQuarter": null
+  },
+  "references": [
+    {
+      "title": "AtomGit / openharmony / docs 的月度仓库 OpenRank",
+      "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json",
+      "sha256": "09d159fdaf3e8b842f486e8840d8161f42c1b9004ccd07ee0127a0c405c7025b"
+    },
+    {
+      "title": "AtomGit / openharmony / docs 的月度已接受变更请求",
+      "url": "https://oss.open-digger.cn/atomgit/openharmony/docs/change_requests_accepted.json",
+      "sha256": "8716c6cc0ec5541c5f594092ce87d1c3879bad2e47272933ba479b36ac6542c3"
+    },
+    {
+      "title": "基金会项目名录：操作系统、数据库、具身智能及工业软件",
+      "url": "https://www.openatom.org/projects"
+    },
+    {
+      "title": "开源鸿蒙、开源欧拉毕业公告，2025-11-21",
+      "url": "https://www.openatom.org/journalism/detail/L0BmdtLsbEg9"
+    },
+    {
+      "title": "OpenHarmony 社区与兼容性测评入口",
+      "url": "https://www.openharmony.cn/"
+    },
+    {
+      "title": "开源九问项目与技术架构",
+      "url": "https://github.com/openJiuwen-ai"
+    },
+    {
+      "title": "OpenShare 全球地域数据的自然年元数据",
+      "url": "https://selfoss.open-digger.cn/openshare/overview/meta.json"
+    },
+    {
+      "title": "GOSD v1.12 印刷本：图 2-10、2-12、3-8、5-6、5-11 至 5-13",
+      "url": "https://github.com/will-ww/2026-GOSD-Report/tree/8a3679057e20a2e5bfe2a737d71e6a622f9d9064"
+    },
+    {
+      "title": "Open R1 模型卡",
+      "url": "https://huggingface.co/open-r1/OpenR1-Qwen-7B"
+    },
+    {
+      "title": "Open R1 训练数据卡",
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k"
+    },
+    {
+      "title": "广东电网电鸿化设备采购候选人公示、2026-09-08",
+      "url": "https://www.bidding.csg.cn/zbhxrgs/1200441763.jhtml"
+    },
+    {
+      "title": "广东电网电鸿化设备采购成交公告、2026-09-15",
+      "url": "https://www.bidding.csg.cn/zbhxrgs/1200442662.jhtml"
+    },
+    {
+      "title": "国务院关于深入实施“人工智能+”行动的意见，国发〔2025〕11号",
+      "url": "https://www.miit.gov.cn/xwfb/szyw/art/2025/art_f8bd63905b384841a84e643c1b9455c7.html"
+    },
+    {
+      "key": "ten_cities",
+      "title": "第 ix 页发现 1｜GOSD 图 2-12，固定十城高影响力开发者",
+      "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter2/v0.2/README.md"
+    },
+    {
+      "key": "supply",
+      "title": "第 ix 页发现 2 及第 x 页发现 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量",
+      "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json"
+    },
+    {
+      "key": "five_cities",
+      "title": "第 ix 页发现 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项",
+      "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/annual-changes/v1/shared/chart-data.json"
+    },
+    {
+      "key": "jan",
+      "title": "第 ix 页发现 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache",
+      "url": "https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20261/data.json",
+      "sha256": "cadb77296db51dd135692b0821b67192680a5b5c01f2361a4e658d51dc32bd02"
+    },
+    {
+      "key": "feb",
+      "title": "第 ix 页发现 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache",
+      "url": "https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20262/data.json",
+      "sha256": "d177665935411e68f408728c73634aa5eb3207fdf465e075fb9b45c231d495fd"
+    },
+    {
+      "key": "projects",
+      "title": "第 ix 页发现 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号",
+      "url": "https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json",
+      "sha256": "8788d7d36407154df6a2d0417f0a44c33644936b3e56bfd5ce1065da2645cf81"
+    },
+    {
+      "key": "emerging",
+      "title": "第 x 页发现 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作",
+      "url": "https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/"
+    },
+    {
+      "key": "gosd_projects",
+      "title": "第 ix 页发现 4｜GOSD 主期（2025 年 7 月至 2026 年 6 月）全球项目榜，开源鸿蒙 75,809.42 分居首",
+      "url": "https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/"
+    },
+    {
+      "key": "ant",
+      "title": "第 x 页发现 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体",
+      "url": "https://insights.inclusion-ai.org/presentations/260807_CommunityOverCode"
+    },
+    {
+      "key": "grading",
+      "title": "第 x 页发现 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本",
+      "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/pages.json"
+    },
+    {
+      "key": "model_relations",
+      "title": "第 x 页发现 8｜GOSD 图 5-6，2026-09-13 可识别跨国直接派生关系",
+      "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/pages.json"
+    }
+  ],
+  "china_findings": {
+    "talent": {
+      "period": "2025-07-01/2026-06-30",
+      "fixed_cities": 10,
+      "eligibility": "个人全域 OpenRank 前 5%",
+      "beijing_stock": 971,
+      "shanghai_net_gain": 118,
+      "hangzhou_growth_pct": 17.4
+    },
+    "city_models": {
+      "as_of": "2026-10-17",
+      "model_downloads_cn": 7831721004,
+      "cn_organizations": 147,
+      "hangzhou_accounts": {
+        "Qwen": 3822678399,
+        "deepseek-ai": 402686562
+      },
+      "city_rule": "按机构发布者归属，杭州的两个互异账号之和给出该市城市份额的下限。全国分母包括省级归属待补的中国账号。",
+      "five_cities": {
+        "as_of": "2026-07-17",
+        "cities": [
+          "北京",
+          "上海",
+          "深圳",
+          "杭州",
+          "合肥"
+        ],
+        "first": [
+          "模型累计下载",
+          "模型点赞",
+          "直接衍生数"
+        ],
+        "direct_derivatives_hangzhou": 160204
+      }
+    },
+    "foundation": {
+      "unit": "两会关联项目的月度 OpenRank，按原榜分别比较",
+      "year": 2026,
+      "monthly": {
+        "1": {
+          "apache": 7013.21,
+          "openatom": 6651.32
+        },
+        "2": {
+          "openatom": 6791.89,
+          "apache": 6529.49
+        }
+      }
+    },
+    "project_board": {
+      "scope": "全球项目 OpenRank",
+      "month": "2026-11",
+      "top3": [
+        {
+          "rank": 1,
+          "name": "OpenHarmony",
+          "openrank": 5974.36,
+          "participants": 2724
+        },
+        {
+          "rank": 2,
+          "name": "CANN",
+          "openrank": 5779.67,
+          "participants": 5723
+        },
+        {
+          "rank": 3,
+          "name": "vLLM",
+          "openrank": 3003.26,
+          "participants": 4110
+        }
+      ],
+      "gosd_period": "2025-07-01/2026-06-30",
+      "gosd_openharmony_score": 75809.42
+    },
+    "emerging": {
+      "period": "2025-07-01/2026-06-30",
+      "top3": [
+        "CANN",
+        "Hermes Agent",
+        "DeepAgents"
+      ],
+      "cann_openrank": 14719.47,
+      "cann_repos": 68,
+      "eligible_accounts_excluding_bots": 5282,
+      "accounts_in_multiple_repos": 1868
+    },
+    "ant": {
+      "team": "InclusionAI",
+      "account": "inclusionAI",
+      "snapshot": "2026-10-17",
+      "datasets": 31,
+      "dataset_downloads": 1281950,
+      "zhejiang_sample_download_rank": 1,
+      "opengauge_as_of": "2026-11-11",
+      "assessed": 40,
+      "high_license": 40,
+      "dual_high": 8,
+      "layers": [
+        [
+          "模型",
+          "Ling / Ring"
+        ],
+        [
+          "训练",
+          "AReaL"
+        ],
+        [
+          "推理",
+          "dInfer"
+        ],
+        [
+          "智能体",
+          "AWorld"
+        ]
+      ]
+    },
+    "cross_border": {
+      "as_of": "2026-09-13",
+      "known_both_cross_border": 10943,
+      "china_base": 5888,
+      "china_to_us": 4639,
+      "all_direct_known_both_pct": 2.59
+    }
+  }
+}

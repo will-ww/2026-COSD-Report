@@ -1,6 +1,6 @@
 # 来源与版本
 
-S01–S43 沿用 v0.2 的原始证据目录。原资料给出的「主期」或「期后」相对于 GOSD，COSD 的年度归属另在主张卡中登记。S44 起为本轮核对的机构、数据和章节材料。
+S01–S43 沿用 v0.2 的原始证据目录。原资料给出的「主期」或「期后」相对于 GOSD，COSD 的年度归属另在主张卡中登记。S44–S53 记录初版机构与方法材料，S54–S72 补入卷首 v0.13 与第一章 v0.3 的产品证书、榜单、标准、模型与活动来源。
 
 GOSD 已批宪法参照 `fff392e957bab9fb6d89d49dea712af47484efaa`，v0.2 底稿核对的 GOSD 工作仓库提交为 `8a3679057e20a2e5bfe2a737d71e6a622f9d9064`。COSD 执行本仓库自然年口径。
 
@@ -424,3 +424,136 @@ SHA-256　14455931751629e2cf9f984667b74128f76f6b26b0075d3eea9a8a0adea575f1
 2026-12-07 核对。2026-12-07 编写组确认组织、自然年、四视角、三层方法、国际传播及指定工作仓库。
 
 编写组评审决定（2026-12-07）
+
+<a id="s54"></a>
+### S54　拓维信息公告（2021-09-03），回溯 2020 年 9 月开放原子接收华为捐赠基础能力代码
+
+2020-09 历史捐赠。第 1–2 页。分辨原始捐赠方与项目托管方。
+
+[拓维信息公告（2021-09-03），回溯 2020 年 9 月开放原子接收华为捐赠基础能力代码](https://static.cninfo.com.cn/finalpage/2021-09-03/1210964792.PDF#page=1)
+
+<a id="s55"></a>
+### S55　深圳市博安通科技股份有限公司 Ai-WB1-12F 模组生态产品兼容性证书，编号 OAOH20220900019，2022-09-27，第 1、2 页
+
+2022-09-27 单件证书。第 2 页。Ai-WB1-12F 与 OpenHarmony 3.1 Release 的兼容性证书。
+
+[深圳市博安通科技股份有限公司 Ai-WB1-12F 模组生态产品兼容性证书，编号 OAOH20220900019，2022-09-27，第 1、2 页](https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Certificate/Ai-WB1-12F%E6%A8%A1%E7%BB%84%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99%E8%AF%81%E4%B9%A6.pdf)
+
+<a id="s56"></a>
+### S56　OpenDigger，AtomGit/openharmony/docs，逐月全域 OpenRank；读取于 2026-12-07
+
+2025、2026 各 9–11 月。第 7 页。原始月值按单仓单平台归集，均值先计算后舍入。
+
+[OpenDigger，AtomGit/openharmony/docs，逐月全域 OpenRank；读取于 2026-12-07](https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json)
+
+<a id="s57"></a>
+### S57　第 ix 页发现 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache
+
+2026-01 月榜。卷首 ix。用于开放原子与 Apache 的同期分值比较。
+
+[第 ix 页发现 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache](https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20261/data.json)
+
+<a id="s58"></a>
+### S58　第 ix 页发现 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache
+
+2026-02 月榜。卷首 ix。与 1 月比较两家基金会的相对次序。
+
+[第 ix 页发现 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache](https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20262/data.json)
+
+<a id="s59"></a>
+### S59　第 ix 页发现 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号
+
+2026-11 项目月榜。卷首 ix、第一章第 2 页。项目月榜分别给出协作分值和参与账号数。
+
+[第 ix 页发现 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号](https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json)
+
+<a id="s60"></a>
+### S60　第 ix 页发现 2 及第 x 页发现 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量
+
+2026-10-17 固定发布机构样本。卷首 ix、x。机构所在地、账号覆盖、累计下载各有边界。
+
+[第 ix 页发现 2 及第 x 页发现 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量](https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json)
+
+<a id="s61"></a>
+### S61　第 ix 页发现 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项
+
+2026-07-17 五城调查。卷首 ix。城市间比较沿用调查样本。
+
+[第 ix 页发现 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/annual-changes/v1/shared/chart-data.json)
+
+<a id="s62"></a>
+### S62　第 x 页发现 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作
+
+GOSD 主期 2025-07 至 2026-06。卷首 x。按新建仓库归集的新势力项目。
+
+[第 x 页发现 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作](https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/)
+
+<a id="s63"></a>
+### S63　第 x 页发现 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体
+
+活动项目及 2026-10 定日数据。卷首 x。技术层以公开项目的实际用途分类。
+
+[第 x 页发现 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体](https://insights.inclusion-ai.org/presentations/260807_CommunityOverCode)
+
+<a id="s64"></a>
+### S64　2026-11-20 第三届开源技术学术论坛，共同成立开源标准工作组。编制组提供的会议材料及《开源之道》11 月 25 日记录
+
+2026-11-20 会议记录。第 5 页。编写组提供的会议材料与公开转述，成立与后续产出分列。
+
+[2026-11-20 第三届开源技术学术论坛，共同成立开源标准工作组。编制组提供的会议材料及《开源之道》11 月 25 日记录](https://opensourceway.blog/tags/daily/#:~:text=On%202026-11-20%2C%20at%20the%20third)
+
+<a id="s65"></a>
+### S65　T/CESA 1270.3—2023，《信息技术 开源治理 第 3 部分：社区治理框架》，附录 C（资料性）
+
+已发布的团体标准及资料性附录。第 5 页。附录 C 举例说明全域 OpenRank。
+
+[T/CESA 1270.3—2023，《信息技术 开源治理 第 3 部分：社区治理框架》，附录 C（资料性）](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNjk5#page=21)
+
+<a id="s66"></a>
+### S66　IEEE SA，P4209 Project Evaluation Model，2026-09-25 批准立项
+
+2026-09-25 批准立项。第 5 页。P4209 的项目状态与研制议题。
+
+[IEEE SA，P4209 Project Evaluation Model，2026-09-25 批准立项](https://standards.ieee.org/ieee/4209/12744/)
+
+<a id="s67"></a>
+### S67　IEEE SA，P4210 Open Source Contributor Assessment Model，2026-09-25 批准立项
+
+2026-09-25 批准立项。第 5 页。P4210 的项目状态与研制议题。
+
+[IEEE SA，P4210 Open Source Contributor Assessment Model，2026-09-25 批准立项](https://standards.ieee.org/ieee/4210/12745/)
+
+<a id="s68"></a>
+### S68　GOSD 精要版图 5-6，Hugging Face 上 2026-09-13 双端可定位的跨国直接派生关系。见网络与影响力第 5.2.2 节。
+
+2026-09-13 Hugging Face 快照。第 6 页。只在两端地区可识别的跨国直接派生关系内计算份额。
+
+[GOSD 精要版图 5-6，Hugging Face 上 2026-09-13 双端可定位的跨国直接派生关系。见网络与影响力第 5.2.2 节。](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv)
+
+<a id="s69"></a>
+### S69　Open R1，OpenR1-Qwen-7B 模型卡
+
+Open R1 2025 年公开案例。第 4 页。训练起点由发布者模型卡指向 Qwen2.5-Math-7B-Instruct。
+
+[Open R1，OpenR1-Qwen-7B 模型卡](https://huggingface.co/open-r1/OpenR1-Qwen-7B)
+
+<a id="s70"></a>
+### S70　中国科协学会服务中心，2026 人工智能向善全球峰会边会及 GOSD 预览版发布
+
+2026-07 已发生的交流。第 4 页。日内瓦峰会边会发布 GOSD 预览版。
+
+[中国科协学会服务中心，2026 人工智能向善全球峰会边会及 GOSD 预览版发布](https://www.castscs.org.cn/lm22/art/2026/art_3f2fa8afbfb27d08a56a20492b39073d.html)
+
+<a id="s71"></a>
+### S71　数字公共品联盟，Digital Public Goods Standard，九项要求；本章中文概述按 CC BY-SA 4.0 提供。
+
+数字公共品标准。第 3 页。数字公共品联盟的九项要求，改写许可见图注。
+
+[数字公共品联盟，Digital Public Goods Standard，九项要求；本章中文概述按 CC BY-SA 4.0 提供。](https://www.digitalpublicgoods.net/standard)
+
+<a id="s72"></a>
+### S72　第 x 页发现 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本
+
+2026-11-11 OpenGauge 定日评级。卷首 x。版本数、开放许可与训练材料分列。
+
+[第 x 页发现 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/pages.json)

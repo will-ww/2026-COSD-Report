@@ -7,6 +7,9 @@
     "开放原子国际开源基金会",
     "奇点智能研究院"
   ],
-  "cover": "v0.3/templates/cover.svg",
-  "approval": "方向已确认；具体版式评审中"
+  "cover": "print-v0.13/cover.svg",
+  "approval": "基础标识 v0.3。印刷卷首依 v0.13 入库，内文章法依第一章 v0.3。",
+  "print_version": "0.13",
+  "cover_preview": "print-v0.13/cover-preview.png",
+  "print_palette": "print-v0.13/palette.json"
 }

@@ -50,7 +50,7 @@ def check():
         references(m["sources"], srcs, m["id"])
         ensure(m["english_name"] and m["annual_status"], m["id"])
     claims = doc("evidence/claims.json")["claims"]
-    cids = keys(claims, 20)
+    cids = keys(claims, 26)
     for c in claims:
         references(c["sources"], srcs, c["id"])
         references(c["monitor_ids"], mids, c["id"])
@@ -60,19 +60,14 @@ def check():
             c["reference_window"] and c["annual_window"] and c["countercheck"], c["id"]
         )
     ins = doc("evidence/insights.json")
-    fs = doc("evidence/outlook.json")
     ps = doc("evidence/policies.json")
     keys(ins, 12)
-    fids = keys(fs, 10)
     keys(ps, 10)
     for i in ins:
         references(i["claims"], cids, i["id"])
-    for f in fs:
-        references(f["metrics"], mids, f["id"])
     for p in ps:
         references(p["metrics"], mids, p["id"])
         references(p["claims"], cids, p["id"])
-        references(p["outlook"], fids, p["id"])
         ensure(
             all(p[a] for a in ("actor", "deliverable", "baseline", "followup")), p["id"]
         )
@@ -124,6 +119,11 @@ def check():
     for svg in [*brand.glob("assets/*.svg"), *brand.glob("templates/*.svg")]:
         root = ET.parse(svg).getroot()
         ensure(root.find("{http://www.w3.org/2000/svg}title") is not None, svg.name)
+    print_brand = doc("brand/cosd/current.json")
+    for field in ("cover", "cover_preview", "print_palette"):
+        ensure((ROOT / "brand/cosd" / print_brand[field]).is_file(), field)
+    from check_opening import check_sources
+    check_sources()
     meta = verify(default_release())
     current = doc("data/current.json")
     ensure(
@@ -133,7 +133,7 @@ def check():
         "Time windows",
     )
     print(
-        "Verified 20 claims, 18 OSDI observations, 29 global candidates, 12/10/10 agenda, sources, links, official artwork and annual snapshot:",
+        "Verified 26 claims, 18 observations, 29 candidates, 12 insights and 10 policy proposals, print sources, links, artwork and the archived snapshot:",
         meta["id"],
     )
 

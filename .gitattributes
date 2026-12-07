@@ -1,0 +1,6 @@
+# Preserve the original bytes of the five CSVs attached to the reviewed chapter.
+chapters/01/data/OSDI_29_candidates.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+chapters/01/data/OpenHarmony_OSIDX_example.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+chapters/01/data/model-flows-2026-09-13.csv -text
+data/osdi-crosswalk.csv -text
+data/osdi-dictionary.csv -text

@@ -1,0 +1,146 @@
+{
+  "plan": [
+    "《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，第十三章第一节",
+    "https://paper.people.com.cn/rmrb/pad/content/202603/14/content_30145235.html"
+  ],
+  "eco": [
+    "隆云滔、刘海波、朱其罡等，《我国人工智能开源创新生态的模式研究与思考》，《中国科学院院刊》2026 年第 3 期，第 544 页图 1",
+    "https://doi.org/10.3724/j.issn.1000-3045.20241130004"
+  ],
+  "history": [
+    "拓维信息公告（2021-09-03），回溯 2020 年 9 月开放原子接收华为捐赠基础能力代码",
+    "https://static.cninfo.com.cn/finalpage/2021-09-03/1210964792.PDF#page=1"
+  ],
+  "graduation": [
+    "开放原子开源基金会，开源鸿蒙和开源欧拉成为首批毕业项目，2025-11-21",
+    "https://www.openatom.org/journalism/detail/L0BmdtLsbEg9"
+  ],
+  "test": [
+    "开源鸿蒙社区，兼容性测评常见问题解答与 PCS、XTS 操作步骤",
+    "https://forums.openharmony.cn/forum.php?mod=viewthread&tid=4452"
+  ],
+  "cert": [
+    "深圳市博安通科技股份有限公司 Ai-WB1-12F 模组生态产品兼容性证书，编号 OAOH20220900019，2022-09-27，第 1、2 页",
+    "https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Certificate/Ai-WB1-12F%E6%A8%A1%E7%BB%84%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99%E8%AF%81%E4%B9%A6.pdf"
+  ],
+  "month": [
+    "2026 年 11 月全球项目月榜（OpenShare / OpenDigger）",
+    "https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json"
+  ],
+  "speech": [
+    "习近平在 2026 世界人工智能大会暨人工智能全球治理高级别会议开幕式上的主旨讲话，2026-07-17",
+    "https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202607/t20260717_11984704.shtml"
+  ],
+  "chair": [
+    "2026 世界人工智能大会暨人工智能全球治理高级别会议主席声明，第三条",
+    "https://www.mfa.gov.cn/gjhdq_676201/gjhdqzz_681964/zgzyjz_148206/zywj_688970/202607/t20260717_11984707.shtml"
+  ],
+  "four": [
+    "新华社《循道而行，推动建设一个更加美好的世界》，最高人民法院转载，2025-12-21",
+    "https://www.court.gov.cn/zixun/xiangqing/484561.html"
+  ],
+  "un": [
+    "联合国大会，变革我们的世界：2030 年可持续发展议程，A/RES/70/1",
+    "https://sdgs.un.org/2030agenda"
+  ],
+  "ungoals": [
+    "联合国，可持续发展目标中文目录与各项目标",
+    "https://www.un.org/sustainabledevelopment/zh/sustainable-development-goals/"
+  ],
+  "unai": [
+    "联合国大会第 78/311 号决议，加强人工智能能力建设方面的国际合作，2024-07-01",
+    "https://digitallibrary.un.org/record/4054005"
+  ],
+  "gosd": [
+    "《2026 全球开源发展报告》精要版，印刷页 6、7、9，图 1-4、图 1-5 与表 1-1（精要版 v1.12）",
+    "https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/01/"
+  ],
+  "gosd6": [
+    "GOSD 精要版第 6 页，公共能力图与标准条件；作者批准的分册文字快照",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/front-chapter1/v0.3/source/content/pages.json#L234"
+  ],
+  "gosd7": [
+    "GOSD 精要版第 7 页，四支柱、十维度与全书五段主线；批准分册快照",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/front-chapter1/v0.3/source/content/pages.json#L240"
+  ],
+  "gosd9": [
+    "GOSD 精要版第 9 页，OSDI 的 29 项候选指标、用途与 SDG 关联的结构化原表",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/front-chapter1/v0.3/source/content/indicators.json"
+  ],
+  "summit": [
+    "中国科协学会服务中心，2026 人工智能向善全球峰会边会及 GOSD 预览版发布",
+    "https://www.castscs.org.cn/lm22/art/2026/art_3f2fa8afbfb27d08a56a20492b39073d.html"
+  ],
+  "model": [
+    "Open R1，OpenR1-Qwen-7B 模型卡",
+    "https://huggingface.co/open-r1/OpenR1-Qwen-7B"
+  ],
+  "training": [
+    "Open R1，OpenR1-Math-220k 数据卡",
+    "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k"
+  ],
+  "std": [
+    "T/CESA 1270.3—2023，《信息技术 开源治理 第 3 部分：社区治理框架》，附录 C（资料性）",
+    "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNjk5#page=21"
+  ],
+  "group": [
+    "2026-11-20 第三届开源技术学术论坛，共同成立开源标准工作组。编制组提供的会议材料及《开源之道》11 月 25 日记录",
+    "https://opensourceway.blog/tags/daily/#:~:text=On%202026-11-20%2C%20at%20the%20third"
+  ],
+  "method": [
+    "OpenDigger，OpenRank 算法与公开数据说明",
+    "https://open-digger.cn/docs/user_docs/metrics/openrank"
+  ],
+  "schema": [
+    "COSD 指标词典，18 项国内观察量",
+    "https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/osdi-dictionary.csv"
+  ],
+  "mapping": [
+    "OSDI 四支柱下十维度、29 项候选指标与 18 项国内观察量的对应",
+    "https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/osdi-crosswalk.csv"
+  ],
+  "idx": [
+    "COSD，OSIDX 分项指数的计算规则、基期与舍入",
+    "https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/docs/national-monitoring.md"
+  ],
+  "rawor": [
+    "OpenDigger，AtomGit/openharmony/docs，逐月全域 OpenRank；读取于 2026-12-07",
+    "https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json"
+  ],
+  "dpg": [
+    "数字公共品联盟，Digital Public Goods Standard，九项要求；本章中文概述按 CC BY-SA 4.0 提供。",
+    "https://www.digitalpublicgoods.net/standard"
+  ],
+  "cc": [
+    "数字公共品标准中文概述的许可，CC BY-SA 4.0",
+    "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  "release": [
+    "中电标〔2023〕027 号；含 T/CESA 1270.3 和 1270.5 发布清单",
+    "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEwMTY5OQ%28eq%29%28eq%29#page=2"
+  ],
+  "std4": [
+    "T/CESA 1270.4—2023，《信息技术 开源治理 第 4 部分：项目评估模型》",
+    "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsODY2MjA%28eq%29#page=1"
+  ],
+  "ieee1": [
+    "IEEE SA，P4209 Project Evaluation Model，2026-09-25 批准立项",
+    "https://standards.ieee.org/ieee/4209/12744/"
+  ],
+  "ieee2": [
+    "IEEE SA，P4210 Open Source Contributor Assessment Model，2026-09-25 批准立项",
+    "https://standards.ieee.org/ieee/4210/12745/"
+  ],
+  "opendigger": [
+    "OpenDigger 项目，公开协作指标与数据服务、数据标签及源代码",
+    "https://github.com/X-lab2017/open-digger"
+  ],
+  "flows": [
+    "GOSD 精要版图 5-6，Hugging Face 上 2026-09-13 双端可定位的跨国直接派生关系。见网络与影响力第 5.2.2 节。",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv"
+  ],
+  "appendix": [
+    "COSD 开放数据字典、分项定义、数据发布与复算说明",
+    "https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/README.md"
+  ]
+}

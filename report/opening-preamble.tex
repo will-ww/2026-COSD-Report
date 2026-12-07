@@ -1,0 +1,15 @@
+\documentclass{article}
+\usepackage[paperwidth=210mm,paperheight=297mm,margin=0pt]{geometry}
+\usepackage{fontspec,graphicx,tikz,xcolor}
+\defaultfontfeatures{Ligatures=NoCommon}
+\setmainfont[Path=./,BoldFont=SerifBold.otf]{SerifRegular.otf}
+\setsansfont[Path=./,BoldFont=SansBold.otf]{SansRegular.otf}
+\newfontfamily\cosdwordface{Liberation Serif}
+\newfontfamily\cosddisplayface{Noto Serif Display}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus .4pt
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\cosdpos}[2]{([xshift=#1mm,yshift=-#2mm]current page.north west)}
+\newcommand{\cosdpagebegin}{\null\begin{tikzpicture}[remember picture,overlay]}
+\newcommand{\cosdpageend}{\end{tikzpicture}}

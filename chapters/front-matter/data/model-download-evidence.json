@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "title": "OpenGauge model and dataset supply snapshot",
+    "retrievedDate": "2026-10-17",
+    "retrievedAtUTC": "2026-10-17T14:46:56.679563+00:00",
+    "dataStatus": "observed",
+    "containsSimulatedData": false,
+    "platformAsOf": "2026-10-16",
+    "geographyAsOf": "not_documented",
+    "geographyMatchesEarlier20261017Snapshot": true
+  },
+  "national": {
+    "organizations": 147,
+    "models": 6093,
+    "downloads": 7831721004,
+    "likes": 579038
+  },
+  "org": [
+    {
+      "name": "deepseek-ai",
+      "countryCode": "CN",
+      "divisionCodes": [
+        "CN-ZJ"
+      ],
+      "url": "https://huggingface.co/deepseek-ai",
+      "models": {
+        "models": 105,
+        "downloads": 402686562,
+        "likes": 81558
+      },
+      "datasets": {
+        "datasets": 2,
+        "downloads": 19758,
+        "likes": 121
+      },
+      "assetProfile": "both"
+    },
+    {
+      "name": "inclusionAI",
+      "countryCode": "CN",
+      "divisionCodes": [
+        "CN-ZJ"
+      ],
+      "url": "https://huggingface.co/inclusionAI",
+      "models": {
+        "models": 214,
+        "downloads": 4416179,
+        "likes": 10184
+      },
+      "datasets": {
+        "datasets": 31,
+        "downloads": 1281950,
+        "likes": 452
+      },
+      "assetProfile": "both"
+    },
+    {
+      "name": "Qwen",
+      "countryCode": "CN",
+      "divisionCodes": [
+        "CN-ZJ"
+      ],
+      "url": "https://huggingface.co/Qwen",
+      "models": {
+        "models": 469,
+        "downloads": 3822678399,
+        "likes": 146216
+      },
+      "datasets": {
+        "datasets": 12,
+        "downloads": 330403,
+        "likes": 720
+      },
+      "assetProfile": "both"
+    }
+  ],
+  "topZJdatasets": [
+    [
+      "inclusionAI",
+      {
+        "datasets": 31,
+        "downloads": 1281950,
+        "likes": 452
+      }
+    ],
+    [
+      "zjunlp",
+      {
+        "datasets": 55,
+        "downloads": 435409,
+        "likes": 341
+      }
+    ],
+    [
+      "ATH-MaaS",
+      {
+        "datasets": 8,
+        "downloads": 341591,
+        "likes": 94
+      }
+    ]
+  ],
+  "urls": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json"
+}
