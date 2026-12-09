@@ -1,0 +1,263 @@
+{
+  "1": {
+    "dimension": "D01",
+    "dimension_name": "规模与密度",
+    "candidate": "活跃开发者规模",
+    "question": "有多少开发者参与协作？",
+    "use": "核",
+    "sdg_research_reference": "8,9",
+    "print_question": "有多少开发者参与了公开协作？"
+  },
+  "2": {
+    "dimension": "D01",
+    "dimension_name": "规模与密度",
+    "candidate": "人才聚集密度",
+    "question": "人才在哪些地方聚集？",
+    "use": "诊",
+    "sdg_research_reference": "9,11",
+    "print_question": "开发者在哪些地方比较集中？"
+  },
+  "3": {
+    "dimension": "D01",
+    "dimension_name": "规模与密度",
+    "candidate": "新晋开发者增速",
+    "question": "新加入的开发者增长多快？",
+    "use": "驱",
+    "sdg_research_reference": "4,8",
+    "print_question": "新加入的开发者人数增长多快？"
+  },
+  "4": {
+    "dimension": "D02",
+    "dimension_name": "生态多样性",
+    "candidate": "全球开源协作占比",
+    "question": "跨国协作占多大比例？",
+    "use": "诊",
+    "sdg_research_reference": "10,17",
+    "print_question": "跨国协作占全部协作的多大比例？"
+  },
+  "5": {
+    "dimension": "D02",
+    "dimension_name": "生态多样性",
+    "candidate": "学术机构贡献占比",
+    "question": "高校与科研机构贡献多少？",
+    "use": "诊",
+    "sdg_research_reference": "4,9",
+    "print_question": "高校与科研机构的贡献占多少？"
+  },
+  "6": {
+    "dimension": "D03",
+    "dimension_name": "代码产出",
+    "candidate": "有效活跃仓库规模",
+    "question": "有多少仓库保持有效活动？",
+    "use": "核",
+    "sdg_research_reference": "9",
+    "print_question": "多少仓库的活动达到统计要求？"
+  },
+  "7": {
+    "dimension": "D03",
+    "dimension_name": "代码产出",
+    "candidate": "代码协作贡献度",
+    "question": "开发者协作分值怎样分布？",
+    "use": "核",
+    "sdg_research_reference": "9,17",
+    "print_question": "不同开发者各自贡献了多少？"
+  },
+  "8": {
+    "dimension": "D03",
+    "dimension_name": "代码产出",
+    "candidate": "高质量 PR 合入量",
+    "question": "符合标准并被采纳的修改有多少？",
+    "use": "驱",
+    "sdg_research_reference": "9",
+    "print_question": "多少修改请求（PR）达标并获采纳？"
+  },
+  "9": {
+    "dimension": "D04",
+    "dimension_name": "模型开放供给",
+    "candidate": "开源模型发布量",
+    "question": "发布了多少符合开放条件的模型？",
+    "use": "驱",
+    "sdg_research_reference": "9",
+    "print_question": "发布了多少符合开放条件的模型？"
+  },
+  "10": {
+    "dimension": "D04",
+    "dimension_name": "模型开放供给",
+    "candidate": "模型供给方多样性",
+    "question": "模型由哪些类型的主体提供？",
+    "use": "诊",
+    "sdg_research_reference": "9,10",
+    "print_question": "哪些类型的机构或个人发布了模型？"
+  },
+  "11": {
+    "dimension": "D05",
+    "dimension_name": "数据开放供给",
+    "candidate": "开源数据集发布量",
+    "question": "发布了多少符合开放条件的数据集？",
+    "use": "驱",
+    "sdg_research_reference": "9",
+    "print_question": "发布了多少符合开放条件的数据集？"
+  },
+  "12": {
+    "dimension": "D05",
+    "dimension_name": "数据开放供给",
+    "candidate": "数据供给方多样性",
+    "question": "数据由哪些类型的主体提供？",
+    "use": "诊",
+    "sdg_research_reference": "9,10",
+    "print_question": "哪些类型的机构或个人提供了数据？"
+  },
+  "13": {
+    "dimension": "D06",
+    "dimension_name": "代码影响力",
+    "candidate": "代码仓库影响力",
+    "question": "仓库在协作网络中处于什么位置？",
+    "use": "核",
+    "sdg_research_reference": "9,17",
+    "print_question": "这个仓库在协作网络中有多大影响？"
+  },
+  "14": {
+    "dimension": "D06",
+    "dimension_name": "代码影响力",
+    "candidate": "高影响力区域数量",
+    "question": "哪些地区形成较高协作影响？",
+    "use": "诊",
+    "sdg_research_reference": "10,11",
+    "print_question": "有多少地区达到较高的影响力水平？"
+  },
+  "15": {
+    "dimension": "D06",
+    "dimension_name": "代码影响力",
+    "candidate": "高影响力组织数量",
+    "question": "哪些组织形成较高协作影响？",
+    "use": "诊",
+    "sdg_research_reference": "17",
+    "print_question": "有多少组织达到这一水平？"
+  },
+  "16": {
+    "dimension": "D06",
+    "dimension_name": "代码影响力",
+    "candidate": "高影响力项目数量",
+    "question": "哪些项目形成较高协作影响？",
+    "use": "诊",
+    "sdg_research_reference": "9",
+    "print_question": "有多少项目达到这一水平？"
+  },
+  "17": {
+    "dimension": "D06",
+    "dimension_name": "代码影响力",
+    "candidate": "高影响力人才数量",
+    "question": "哪些人才形成较高协作影响？",
+    "use": "诊",
+    "sdg_research_reference": "8,9",
+    "print_question": "有多少开发者达到这一水平？"
+  },
+  "18": {
+    "dimension": "D07",
+    "dimension_name": "模型影响力",
+    "candidate": "模型采用度",
+    "question": "模型有哪些可观察的使用记录？",
+    "use": "驱",
+    "sdg_research_reference": "9",
+    "print_question": "哪些公开记录表明有人用了这个模型？"
+  },
+  "19": {
+    "dimension": "D07",
+    "dimension_name": "模型影响力",
+    "candidate": "模型社区热度",
+    "question": "围绕模型有多少关注与交流？",
+    "use": "驱",
+    "sdg_research_reference": "9,17",
+    "print_question": "多少人关注、讨论这个模型？"
+  },
+  "20": {
+    "dimension": "D07",
+    "dimension_name": "模型影响力",
+    "candidate": "模型生态衍生力",
+    "question": "哪些后续模型在其基础上发展？",
+    "use": "核",
+    "sdg_research_reference": "9",
+    "print_question": "哪些新模型在它的基础上继续开发？"
+  },
+  "21": {
+    "dimension": "D08",
+    "dimension_name": "数据集影响力",
+    "candidate": "数据集采用度",
+    "question": "数据集有哪些可观察的使用记录？",
+    "use": "驱",
+    "sdg_research_reference": "9",
+    "print_question": "哪些公开记录表明有人用了这些数据？"
+  },
+  "22": {
+    "dimension": "D08",
+    "dimension_name": "数据集影响力",
+    "candidate": "数据社区热度",
+    "question": "围绕数据集有多少关注与交流？",
+    "use": "驱",
+    "sdg_research_reference": "9,17",
+    "print_question": "围绕数据集有多少关注和讨论？"
+  },
+  "23": {
+    "dimension": "D08",
+    "dimension_name": "数据集影响力",
+    "candidate": "数据生态复用率",
+    "question": "数据被哪些后续项目继续使用？",
+    "use": "核",
+    "sdg_research_reference": "9,12",
+    "print_question": "被其他项目继续使用的数据集占多少？"
+  },
+  "24": {
+    "dimension": "D09",
+    "dimension_name": "治理成熟度",
+    "candidate": "基金会托管比例",
+    "question": "有多少项目由基金会托管？",
+    "use": "核",
+    "sdg_research_reference": "16,17",
+    "print_question": "由基金会托管的项目占多少？"
+  },
+  "25": {
+    "dimension": "D09",
+    "dimension_name": "治理成熟度",
+    "candidate": "治理主体均衡度",
+    "question": "哪些主体共同参与规则制定？",
+    "use": "诊",
+    "sdg_research_reference": "10,16",
+    "print_question": "制定规则时，各方参与是否均衡？"
+  },
+  "26": {
+    "dimension": "D09",
+    "dimension_name": "治理成熟度",
+    "candidate": "合规许可覆盖率",
+    "question": "明确符合核验要求的许可占多少？",
+    "use": "诊",
+    "sdg_research_reference": "16",
+    "print_question": "许可符合核验要求的项目占多少？"
+  },
+  "27": {
+    "dimension": "D10",
+    "dimension_name": "公共福祉",
+    "candidate": "数字公共品共建度",
+    "question": "哪些主体参与数字公共品共建？",
+    "use": "核",
+    "sdg_research_reference": "9,10,17",
+    "print_question": "哪些机构和个人在共建数字公共品？"
+  },
+  "28": {
+    "dimension": "D10",
+    "dimension_name": "公共福祉",
+    "candidate": "高开放度许可占比",
+    "question": "采用高开放度许可的资源占多少？",
+    "use": "诊",
+    "sdg_research_reference": "9,16",
+    "print_question": "采用高开放度许可的资源占多少？"
+  },
+  "29": {
+    "dimension": "D10",
+    "dimension_name": "公共福祉",
+    "candidate": "AI 资产透明度",
+    "question": "来源、用途、开放内容和限制是否清楚？",
+    "use": "诊",
+    "sdg_research_reference": "9,16",
+    "print_question": "来源、用途、开放范围和限制清楚吗？"
+  }
+}

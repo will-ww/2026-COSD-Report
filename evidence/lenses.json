@@ -4,31 +4,31 @@
     "name": "中国开源生态地图",
     "english": "China Open Source Observatory",
     "origin": "GOSO",
-    "question": "开发者在哪里，贡献与项目影响在哪里形成？",
-    "chapter": "第2章。活跃、贡献、项目影响与人才四图。"
+    "question": "开发者在哪里，贡献又留在哪里？",
+    "chapter": "第 2 章。活跃、贡献、项目影响与人才四图。"
   },
   {
     "code": "COSR",
     "name": "中国开源影响力榜",
     "english": "China Open Source Rankings",
     "origin": "GOSR",
-    "question": "谁组织协作、维护项目并承担公共责任？",
-    "chapter": "第3章。行政区划、企业、基金会、项目、新势力与模型六榜。"
+    "question": "哪些人和组织在持续贡献？",
+    "chapter": "第 3 章。行政区划、企业、基金会、项目、新势力与高校六榜。"
   },
   {
     "code": "COSL",
-    "name": "中国开源技术全景",
-    "english": "China Open Source Landscapes",
+    "name": "中国开源技术与产业全景",
+    "english": "Open Source Technologies and Industry in China",
     "origin": "GOSL",
-    "question": "中国团队在哪一层发起项目、向哪些上游贡献？",
-    "chapter": "第4章。操作系统、数据库、AI 与具身智能、工业软件与物联网、智能体、基金会长期维护。"
+    "question": "哪些项目支撑了行业应用？",
+    "chapter": "第 4 章。项目百强与开放原子全景、开源鸿蒙、服务器与桌面、数据库、企业实践。"
   },
   {
     "code": "COSA",
     "name": "中国大模型开源与全球协作",
     "english": "China Open Source Adoption and Global Collaboration",
     "origin": "GOSM＋行业证据",
-    "question": "谁沿中国模型继续开发，发布条件允许复用到哪一步？",
-    "chapter": "第5章。模型供给与贡献、复用网络与影响力、模型开源开放分级。"
+    "question": "谁在中国模型上继续开发？",
+    "chapter": "第 5 章。供给、模型复用网络、开源开放分级。"
   }
 ]

@@ -1,0 +1,16 @@
+{
+  "certificate": {
+    "pdf_page": 20,
+    "object_stream_sha256": "57c5f32bfbc7e225267986a9cdf8d8a2ca78c942d0bcd34f77363a06d08dbd55",
+    "width": 540,
+    "height": 780
+  },
+  "cesi": {
+    "pdf_page": 23,
+    "pixels_sha256": "b7a22d9d0e5656c6431f8471fcb3041b1a1a59ca7864638d747f6258b4e466f8"
+  },
+  "ieee": {
+    "pdf_page": 23,
+    "pixels_sha256": "37e01485c633d2e37d933218bc7faf88a1a4d00bc1279cb1ee70e85e78abe11f"
+  }
+}

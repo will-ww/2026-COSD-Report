@@ -1,6 +1,6 @@
 # 来源与版本
 
-S01–S43 沿用 v0.2 的原始证据目录。原资料给出的「主期」或「期后」相对于 GOSD，COSD 的年度归属另在主张卡中登记。S44–S53 记录初版机构与方法材料，S54–S72 补入卷首 v0.13 与第一章 v0.3 的产品证书、榜单、标准、模型与活动来源。
+S01–S72 保留历次资料及其观察期。S73–S98 对应本版[26 条政策及国际材料](../chapters/01/policy-index.csv)。另见[卷首证据索引](../chapters/front-matter/data/卷首证据索引.csv)和[第一章来源](../chapters/01/sources.json)。
 
 GOSD 已批宪法参照 `fff392e957bab9fb6d89d49dea712af47484efaa`，v0.2 底稿核对的 GOSD 工作仓库提交为 `8a3679057e20a2e5bfe2a737d71e6a622f9d9064`。COSD 执行本仓库自然年口径。
 
@@ -428,132 +428,314 @@ SHA-256　14455931751629e2cf9f984667b74128f76f6b26b0075d3eea9a8a0adea575f1
 <a id="s54"></a>
 ### S54　拓维信息公告（2021-09-03），回溯 2020 年 9 月开放原子接收华为捐赠基础能力代码
 
-2020-09 历史捐赠。第 1–2 页。分辨原始捐赠方与项目托管方。
+2020-09 历史捐赠。第一章第 3 页。分辨原始捐赠方与项目托管方。
 
 [拓维信息公告（2021-09-03），回溯 2020 年 9 月开放原子接收华为捐赠基础能力代码](https://static.cninfo.com.cn/finalpage/2021-09-03/1210964792.PDF#page=1)
 
 <a id="s55"></a>
 ### S55　深圳市博安通科技股份有限公司 Ai-WB1-12F 模组生态产品兼容性证书，编号 OAOH20220900019，2022-09-27，第 1、2 页
 
-2022-09-27 单件证书。第 2 页。Ai-WB1-12F 与 OpenHarmony 3.1 Release 的兼容性证书。
+2022-09-27 单件证书。第一章第 3 页。Ai-WB1-12F 与 OpenHarmony 3.1 Release 的兼容性证书。
 
 [深圳市博安通科技股份有限公司 Ai-WB1-12F 模组生态产品兼容性证书，编号 OAOH20220900019，2022-09-27，第 1、2 页](https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Certificate/Ai-WB1-12F%E6%A8%A1%E7%BB%84%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99%E8%AF%81%E4%B9%A6.pdf)
 
 <a id="s56"></a>
 ### S56　OpenDigger，AtomGit/openharmony/docs，逐月全域 OpenRank；读取于 2026-12-07
 
-2025、2026 各 9–11 月。第 7 页。原始月值按单仓单平台归集，均值先计算后舍入。
+2025、2026 各 9–11 月。第一章第 8 页、卷首 xiv。原始月值按单仓单平台归集，均值先计算后舍入。
 
 [OpenDigger，AtomGit/openharmony/docs，逐月全域 OpenRank；读取于 2026-12-07](https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json)
 
 <a id="s57"></a>
-### S57　第 ix 页发现 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache
+### S57　第 x 页切面 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache
 
-2026-01 月榜。卷首 ix。用于开放原子与 Apache 的同期分值比较。
+2026-01 月榜。卷首 x。用于开放原子与 Apache 的同期分值比较。
 
-[第 ix 页发现 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache](https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20261/data.json)
+[第 x 页切面 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache](https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20261/data.json)
 
 <a id="s58"></a>
-### S58　第 ix 页发现 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache
+### S58　第 x 页切面 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache
 
-2026-02 月榜。卷首 ix。与 1 月比较两家基金会的相对次序。
+2026-02 月榜。卷首 x。与 1 月比较两家基金会的相对次序。
 
-[第 ix 页发现 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache](https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20262/data.json)
+[第 x 页切面 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache](https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20262/data.json)
 
 <a id="s59"></a>
-### S59　第 ix 页发现 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号
+### S59　第 x 页切面 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号
 
-2026-11 项目月榜。卷首 ix、第一章第 2 页。项目月榜分别给出协作分值和参与账号数。
+2026-11 项目月榜。卷首 x、第一章第 3 页。项目月榜分别给出协作分值和参与账号数。
 
-[第 ix 页发现 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号](https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json)
+[第 x 页切面 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号](https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json)
 
 <a id="s60"></a>
-### S60　第 ix 页发现 2 及第 x 页发现 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量
+### S60　第 x 页切面 2 及第 xi 页切面 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量
 
-2026-10-17 固定发布机构样本。卷首 ix、x。机构所在地、账号覆盖、累计下载各有边界。
+2026-10-17 固定发布机构样本。卷首 x、xi。机构所在地、账号覆盖、累计下载各有边界。
 
-[第 ix 页发现 2 及第 x 页发现 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量](https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json)
+[第 x 页切面 2 及第 xi 页切面 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量](https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json)
 
 <a id="s61"></a>
-### S61　第 ix 页发现 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项
+### S61　第 x 页切面 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项
 
-2026-07-17 五城调查。卷首 ix。城市间比较沿用调查样本。
+2026-07-17 五城调查。卷首 x。城市间比较沿用调查样本。
 
-[第 ix 页发现 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/annual-changes/v1/shared/chart-data.json)
+[第 x 页切面 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/annual-changes/v1/shared/chart-data.json)
 
 <a id="s62"></a>
-### S62　第 x 页发现 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作
+### S62　第 xi 页切面 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作
 
-GOSD 主期 2025-07 至 2026-06。卷首 x。按新建仓库归集的新势力项目。
+GOSD 主期 2025-07 至 2026-06。卷首 xi。按新建仓库归集的新势力项目。
 
-[第 x 页发现 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作](https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/)
+[第 xi 页切面 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作](https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/)
 
 <a id="s63"></a>
-### S63　第 x 页发现 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体
+### S63　第 xi 页切面 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体
 
-活动项目及 2026-10 定日数据。卷首 x。技术层以公开项目的实际用途分类。
+活动项目及 2026-10 定日数据。卷首 xi。技术层以公开项目的实际用途分类。
 
-[第 x 页发现 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体](https://insights.inclusion-ai.org/presentations/260807_CommunityOverCode)
+[第 xi 页切面 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体](https://insights.inclusion-ai.org/presentations/260807_CommunityOverCode)
 
 <a id="s64"></a>
 ### S64　2026-11-20 第三届开源技术学术论坛，共同成立开源标准工作组。编制组提供的会议材料及《开源之道》11 月 25 日记录
 
-2026-11-20 会议记录。第 5 页。编写组提供的会议材料与公开转述，成立与后续产出分列。
+2026-11-20 会议记录。卷首 xiii、第一章第 6 页。编写组提供的会议材料与公开转述，成立与后续产出分列。
 
 [2026-11-20 第三届开源技术学术论坛，共同成立开源标准工作组。编制组提供的会议材料及《开源之道》11 月 25 日记录](https://opensourceway.blog/tags/daily/#:~:text=On%202026-11-20%2C%20at%20the%20third)
 
 <a id="s65"></a>
 ### S65　T/CESA 1270.3—2023，《信息技术 开源治理 第 3 部分：社区治理框架》，附录 C（资料性）
 
-已发布的团体标准及资料性附录。第 5 页。附录 C 举例说明全域 OpenRank。
+已发布的团体标准及资料性附录。第一章第 6 页。附录 C 举例说明全域 OpenRank。
 
 [T/CESA 1270.3—2023，《信息技术 开源治理 第 3 部分：社区治理框架》，附录 C（资料性）](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNjk5#page=21)
 
 <a id="s66"></a>
 ### S66　IEEE SA，P4209 Project Evaluation Model，2026-09-25 批准立项
 
-2026-09-25 批准立项。第 5 页。P4209 的项目状态与研制议题。
+2026-09-25 批准立项。卷首 xiii、第一章第 6 页。P4209 的项目状态与研制议题。
 
 [IEEE SA，P4209 Project Evaluation Model，2026-09-25 批准立项](https://standards.ieee.org/ieee/4209/12744/)
 
 <a id="s67"></a>
 ### S67　IEEE SA，P4210 Open Source Contributor Assessment Model，2026-09-25 批准立项
 
-2026-09-25 批准立项。第 5 页。P4210 的项目状态与研制议题。
+2026-09-25 批准立项。卷首 xiii、第一章第 6 页。P4210 的项目状态与研制议题。
 
 [IEEE SA，P4210 Open Source Contributor Assessment Model，2026-09-25 批准立项](https://standards.ieee.org/ieee/4210/12745/)
 
 <a id="s68"></a>
 ### S68　GOSD 精要版图 5-6，Hugging Face 上 2026-09-13 双端可定位的跨国直接派生关系。见网络与影响力第 5.2.2 节。
 
-2026-09-13 Hugging Face 快照。第 6 页。只在两端地区可识别的跨国直接派生关系内计算份额。
+2026-09-13 Hugging Face 快照。卷首 vi、xi、第一章第 7 页。只在两端地区可识别的跨国直接派生关系内计算份额。
 
 [GOSD 精要版图 5-6，Hugging Face 上 2026-09-13 双端可定位的跨国直接派生关系。见网络与影响力第 5.2.2 节。](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv)
 
 <a id="s69"></a>
 ### S69　Open R1，OpenR1-Qwen-7B 模型卡
 
-Open R1 2025 年公开案例。第 4 页。训练起点由发布者模型卡指向 Qwen2.5-Math-7B-Instruct。
+Open R1 2025 年公开案例。卷首 vi。训练起点由发布者模型卡指向 Qwen2.5-Math-7B-Instruct。
 
 [Open R1，OpenR1-Qwen-7B 模型卡](https://huggingface.co/open-r1/OpenR1-Qwen-7B)
 
 <a id="s70"></a>
 ### S70　中国科协学会服务中心，2026 人工智能向善全球峰会边会及 GOSD 预览版发布
 
-2026-07 已发生的交流。第 4 页。日内瓦峰会边会发布 GOSD 预览版。
+2026-07 已发生的交流。v0.4 历史对照，未在本版第 4 页引用。日内瓦峰会边会发布 GOSD 预览版。
 
 [中国科协学会服务中心，2026 人工智能向善全球峰会边会及 GOSD 预览版发布](https://www.castscs.org.cn/lm22/art/2026/art_3f2fa8afbfb27d08a56a20492b39073d.html)
 
 <a id="s71"></a>
 ### S71　数字公共品联盟，Digital Public Goods Standard，九项要求；本章中文概述按 CC BY-SA 4.0 提供。
 
-数字公共品标准。第 3 页。数字公共品联盟的九项要求，改写许可见图注。
+数字公共品标准。第一章第 4 页，现行标准另见 S82。数字公共品联盟的九项要求，改写许可见图注。
 
 [数字公共品联盟，Digital Public Goods Standard，九项要求；本章中文概述按 CC BY-SA 4.0 提供。](https://www.digitalpublicgoods.net/standard)
 
 <a id="s72"></a>
-### S72　第 x 页发现 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本
+### S72　第 xi 页切面 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本
 
-2026-11-11 OpenGauge 定日评级。卷首 x。版本数、开放许可与训练材料分列。
+2026-11-11 OpenGauge 定日评级。卷首 xi。版本数、开放许可与训练材料分列。
 
-[第 x 页发现 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/pages.json)
+[第 xi 页切面 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本](https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/pages.json)
+
+<a id="s73"></a>
+### S73　中共中央办公厅、国务院办公厅《关于加快公共数据资源开发利用的意见》第二部分，2024 年
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 xv、2。区分政务共享、公共数据开放及授权运营。
+
+[原文与适用范围](https://www.mee.gov.cn/zcwj/zyygwj/202410/t20241010_1087779.shtml)
+
+<a id="s74"></a>
+### S74　中央网信办、国家发展改革委《政务领域人工智能大模型部署应用指引》第三、四部分，2025 年
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 xv。县级及以下原则上复用上级智能算力和模型资源，人工智能承担辅助功能。
+
+[原文与适用范围](https://www.cac.gov.cn/2025-10/10/c_1761819469929310.htm)
+
+<a id="s75"></a>
+### S75　中共中央、国务院《党政机关厉行节约反对浪费条例》第五十条，2025 年修订
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 xv、1。政务系统统筹规划、共享共用，防止分散重复建设。
+
+[原文与适用范围](https://www.samr.gov.cn/jjz/ywdt/art/2025/art_e8096b6082cd4c8894b5d16a66dad017.html)
+
+<a id="s76"></a>
+### S76　国务院《关于加强数字政府建设的指导意见》国发〔2022〕14 号
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 xv。提高自主可控水平，推动平台共建共享。
+
+[原文与适用范围](https://app.www.gov.cn/govdata/gov/202206/23/486412/article.html)
+
+<a id="s77"></a>
+### S77　国家数据局综合司《关于做好公共数据资源授权运营信息披露工作的通知》，2026 年 1 月
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 2。实施、运营机构按年披露。中央企业在承担相应职责时使用国家平台。
+
+[原文与适用范围](https://www.nda.gov.cn/sjj/zwgk/tzgg/0210/20260210160454974499283_pc.html)
+
+<a id="s78"></a>
+### S78　国家发展改革委、国家数据局《公共数据资源授权运营实施规范（试行）》，2025 年
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 2。依授权范围开发公共数据产品和服务。
+
+[原文与适用范围](https://www.gov.cn/zhengce/zhengceku/202501/P020250121384936317065.pdf)
+
+<a id="s79"></a>
+### S79　国务院令第 809 号《政务数据共享条例》第十九条，2025 年
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 2。通过共享足以满足履职需要时，不得重复收集。
+
+[原文与适用范围](https://nxca.miit.gov.cn/zwgk/zcwj/wjfb/art/2025/art_6018aa56617b40bba8d58745718e66ae.html)
+
+<a id="s80"></a>
+### S80　国家数据局《全国数据资源调查报告（2025年）》“公共数据资源开发利用不断深化”一节，2026 年发布
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 2。2025 年同比增长 31.71% 和 53.96%，授权运营的产品和服务 1.02 万个。
+
+[原文与适用范围](https://www.nda.gov.cn/sjj/ywpd/sjzy/0429/ff808081-9b5e8626-019d-d86d1ac9-115b.pdf)
+
+<a id="s81"></a>
+### S81　武汉市人民政府办公厅《武汉市加快培育发展开源鸿蒙生态的实施方案》武政办〔2026〕3 号，第一部分
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 3。到 2027 年完成 50 款终端设备适配，为目标，不以历史模组证书充抵。
+
+[原文与适用范围](https://jxj.wuhan.gov.cn/xxgk_9/wjcx/gfxwjsjk/202604/P020260413553590230668.pdf)
+
+<a id="s82"></a>
+### S82　数字公共品联盟 Digital Public Goods Standard，九项指标与适用范围，CC BY-SA 4.0
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 4。核心方案的设计与本地实施效果分别验证。
+
+[原文与适用范围](https://www.digitalpublicgoods.net/standard)
+
+<a id="s83"></a>
+### S83　北京市经济和信息化局《北京市开源生态体系建设实施方案（2026—2028年）》京经信发〔2025〕56 号
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 5。力争培育 10 个具有国际影响力的开源项目。
+
+[原文与适用范围](https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260507_4639888.html)
+
+<a id="s84"></a>
+### S84　上海市人民政府办公厅《上海市加强开源体系建设实施方案》沪府办〔2025〕33 号，第（八）项
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 5。鼓励市属国企将开源贡献作为职称评聘、职务晋升和业绩考核等的重要参考。
+
+[原文与适用范围](https://www.shanghai.gov.cn/nw12344/20251225/7ccd262a2d094d5792a13fa896a892a2.html)
+
+<a id="s85"></a>
+### S85　浙江省经济和信息化厅《浙江省人工智能应用服务商培育行动方案（2026—2028年）》第 13 项，浙江省政府网站 2026 年 11 月 24 日刊载
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 5。推进模型和数据开源社区建设，提供模型、工具与高质量数据集支持。
+
+[原文与适用范围](https://www.zjb.zj.gov.cn/zwgk/fdzdgknr/zczx/art/2026/art_11b35923fda743c49bfa069165a97096.html)
+
+<a id="s86"></a>
+### S86　武汉市政府《武汉市关于进一步促进软件和信息技术服务业高质量发展若干政策措施》武政规〔2024〕13 号，第（六）、（八）、（九）项
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 5。列明优秀项目奖励、捐赠被接收奖励、年度运营补助及就高不重复原则。政策自 2024 年 11 月 13 日起施行，有效期三年。
+
+[原文与适用范围](https://www.wuhan.gov.cn/zwgk/xxgk/zfwj/gfxwj/202410/P020241014657626600970.pdf)
+
+<a id="s87"></a>
+### S87　国务院国资委《国务院国资委发布2026央企人工智能战略性高价值场景等系列成果》，2026 年 7 月 27 日
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 5。公布行业高质量数据集和 AI 开源“焕新社区”2.0，后续复用须另核。
+
+[原文与适用范围](https://wap.sasac.gov.cn/n2588020/n2588072/n2590902/n2590904/c35690985/content.html)
+
+<a id="s88"></a>
+### S88　国务院《关于深入实施“人工智能+”行动的意见》第（十一）项，2025 年
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 5、6。支持发展人工智能开源社区，健全开源贡献评价和激励机制。
+
+[原文与适用范围](https://www.cac.gov.cn/2025-08/27/c_1758018277755538.htm)
+
+<a id="s89"></a>
+### S89　工业和信息化部《“人工智能+软件”专项行动实施方案》新闻发布会，2026 年 9 月
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 6。到 2028 年孵化 5 个以上重点开源项目为政策目标。
+
+[原文与适用范围](https://www.miit.gov.cn/xwfb/xwfbh/bxwfbh/art/2026/art_95c0b992336a4cb1b87ec3ccc576a669.html)
+
+<a id="s90"></a>
+### S90　国务院办公厅《国家政务信息化项目建设管理办法》国办发〔2019〕57 号，第二、二十、二十七、三十二条
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 9。适用项目在建设期及投运后开展评价，评价结果为下年度安排政府投资和运行维护经费的重要依据。
+
+[原文与适用范围](https://www.cac.gov.cn/2020-01/22/c_1581231256888477.htm)
+
+<a id="s91"></a>
+### S91　Open Source Initiative，The Open Source Definition
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 xv。获取源代码以及按照许可使用、修改、再分发，与限定范围内的内部共享区分。
+
+[原文与适用范围](https://opensource.org/osd)
+
+<a id="s92"></a>
+### S92　习近平在 2026 世界人工智能大会暨人工智能全球治理高级别会议开幕式上的主旨讲话，2026-07-17
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 4。第一点意见中的开源开放主张。末段宣布未来五年面向发展中国家提供 5,000 个专题研修培训名额，为中方承诺，非组织实绩。
+
+[原文与适用范围](https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202607/t20260717_11984704.shtml)
+
+<a id="s93"></a>
+### S93　2026 世界人工智能大会暨人工智能全球治理高级别会议主席声明，第三条
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 4。第三条谈开源开放与普惠发展。声明另述组织宗旨，相关表述与个人讲话分别署明。
+
+[原文与适用范围](https://www.mfa.gov.cn/gjhdq_676201/gjhdqzz_681964/zgzyjz_148206/zywj_688970/202607/t20260717_11984707.shtml)
+
+<a id="s94"></a>
+### S94　外交部，李强出席 2025 世界人工智能大会暨人工智能全球治理高级别会议开幕式并致辞，2025-07-26
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 4。增加开源开放、开展联合技术攻关。中国政府倡议成立世界人工智能合作组织。
+
+[原文与适用范围](https://www.mfa.gov.cn/web/zyxw/202507/t20250726_11677829.shtml)
+
+<a id="s95"></a>
+### S95　外交部，成立世界人工智能合作组织协定签署仪式在上海举行，2026-07-16
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 4。《关于成立世界人工智能合作组织的协定》签署于上海。
+
+[原文与适用范围](https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202607/t20260716_11984399.shtml)
+
+<a id="s96"></a>
+### S96　全国人大常委会关于批准《关于成立世界人工智能合作组织的协定》的决定，2026-11-06，新华社通稿、人民网刊载
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 4。十四届全国人大常委会第二十五次会议通过批准决定。与签署、协定生效、组织运行分别核实。
+
+[原文与适用范围](https://politics.people.com.cn/n1/2026/1106/c461001-40829328.html)
+
+<a id="s97"></a>
+### S97　新华社《循道而行，推动建设一个更加美好的世界》，最高人民法院转载，2025-12-21
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 4。四大全球倡议与提出年份。圆内的观察角度是编写组对开源问题的归纳。
+
+[原文与适用范围](https://www.court.gov.cn/zixun/xiangqing/484561.html)
+
+<a id="s98"></a>
+### S98　联合国，可持续发展目标中文目录与各项目标
+
+核对日 2026-12-09，文件日期和适用期见原文。见印刷页 4。十七项可持续发展目标。重点关注第 4、10、17 项系本报告的选择。
+
+[原文与适用范围](https://www.un.org/sustainabledevelopment/zh/sustainable-development-goals/)

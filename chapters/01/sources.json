@@ -142,5 +142,93 @@
   "appendix": [
     "COSD 开放数据字典、分项定义、数据发布与复算说明",
     "https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/README.md"
+  ],
+  "data": [
+    "中共中央办公厅、国务院办公厅《关于加快公共数据资源开发利用的意见》第二部分，2024 年",
+    "https://www.mee.gov.cn/zcwj/zyygwj/202410/t20241010_1087779.shtml"
+  ],
+  "modelGuide": [
+    "中央网信办、国家发展改革委《政务领域人工智能大模型部署应用指引》第三、四部分，2025 年",
+    "https://www.cac.gov.cn/2025-10/10/c_1761819469929310.htm"
+  ],
+  "frugal": [
+    "中共中央、国务院《党政机关厉行节约反对浪费条例》第五十条，2025 年修订",
+    "https://www.samr.gov.cn/jjz/ywdt/art/2025/art_e8096b6082cd4c8894b5d16a66dad017.html"
+  ],
+  "digital": [
+    "国务院《关于加强数字政府建设的指导意见》国发〔2022〕14 号",
+    "https://app.www.gov.cn/govdata/gov/202206/23/486412/article.html"
+  ],
+  "disclosure": [
+    "国家数据局综合司《关于做好公共数据资源授权运营信息披露工作的通知》，2026 年 1 月",
+    "https://www.nda.gov.cn/sjj/zwgk/tzgg/0210/20260210160454974499283_pc.html"
+  ],
+  "operation": [
+    "国家发展改革委、国家数据局《公共数据资源授权运营实施规范（试行）》，2025 年",
+    "https://www.gov.cn/zhengce/zhengceku/202501/P020250121384936317065.pdf"
+  ],
+  "sharing": [
+    "国务院令第 809 号《政务数据共享条例》第十九条，2025 年",
+    "https://nxca.miit.gov.cn/zwgk/zcwj/wjfb/art/2025/art_6018aa56617b40bba8d58745718e66ae.html"
+  ],
+  "survey": [
+    "国家数据局《全国数据资源调查报告（2025年）》“公共数据资源开发利用不断深化”一节，2026 年发布",
+    "https://www.nda.gov.cn/sjj/ywpd/sjzy/0429/ff808081-9b5e8626-019d-d86d1ac9-115b.pdf"
+  ],
+  "whosh": [
+    "武汉市人民政府办公厅《武汉市加快培育发展开源鸿蒙生态的实施方案》武政办〔2026〕3 号，第一部分",
+    "https://jxj.wuhan.gov.cn/xxgk_9/wjcx/gfxwjsjk/202604/P020260413553590230668.pdf"
+  ],
+  "dpg2026": [
+    "数字公共品联盟 Digital Public Goods Standard，九项指标与适用范围，CC BY-SA 4.0",
+    "https://www.digitalpublicgoods.net/standard"
+  ],
+  "beijing": [
+    "北京市经济和信息化局《北京市开源生态体系建设实施方案（2026—2028年）》京经信发〔2025〕56 号",
+    "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260507_4639888.html"
+  ],
+  "shanghai": [
+    "上海市人民政府办公厅《上海市加强开源体系建设实施方案》沪府办〔2025〕33 号，第（八）项",
+    "https://www.shanghai.gov.cn/nw12344/20251225/7ccd262a2d094d5792a13fa896a892a2.html"
+  ],
+  "zhejiang": [
+    "浙江省经济和信息化厅《浙江省人工智能应用服务商培育行动方案（2026—2028年）》第 13 项，浙江省政府网站 2026 年 11 月 24 日刊载",
+    "https://www.zjb.zj.gov.cn/zwgk/fdzdgknr/zczx/art/2026/art_11b35923fda743c49bfa069165a97096.html"
+  ],
+  "wuhan": [
+    "武汉市政府《武汉市关于进一步促进软件和信息技术服务业高质量发展若干政策措施》武政规〔2024〕13 号，第（六）、（八）、（九）项",
+    "https://www.wuhan.gov.cn/zwgk/xxgk/zfwj/gfxwj/202410/P020241014657626600970.pdf"
+  ],
+  "sasac": [
+    "国务院国资委《国务院国资委发布2026央企人工智能战略性高价值场景等系列成果》，2026 年 7 月 27 日",
+    "https://wap.sasac.gov.cn/n2588020/n2588072/n2590902/n2590904/c35690985/content.html"
+  ],
+  "ai": [
+    "国务院《关于深入实施“人工智能+”行动的意见》第（十一）项，2025 年",
+    "https://www.cac.gov.cn/2025-08/27/c_1758018277755538.htm"
+  ],
+  "miit": [
+    "工业和信息化部《“人工智能+软件”专项行动实施方案》新闻发布会，2026 年 9 月",
+    "https://www.miit.gov.cn/xwfb/xwfbh/bxwfbh/art/2026/art_95c0b992336a4cb1b87ec3ccc576a669.html"
+  ],
+  "budget": [
+    "国务院办公厅《国家政务信息化项目建设管理办法》国办发〔2019〕57 号，第二、二十、二十七、三十二条",
+    "https://www.cac.gov.cn/2020-01/22/c_1581231256888477.htm"
+  ],
+  "osi": [
+    "Open Source Initiative，The Open Source Definition",
+    "https://opensource.org/osd"
+  ],
+  "li": [
+    "外交部，李强出席 2025 世界人工智能大会暨人工智能全球治理高级别会议开幕式并致辞，2025-07-26",
+    "https://www.mfa.gov.cn/web/zyxw/202507/t20250726_11677829.shtml"
+  ],
+  "waico": [
+    "外交部，成立世界人工智能合作组织协定签署仪式在上海举行，2026-07-16",
+    "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202607/t20260716_11984399.shtml"
+  ],
+  "ratify": [
+    "全国人大常委会关于批准《关于成立世界人工智能合作组织的协定》的决定，2026-11-06，新华社通稿、人民网刊载",
+    "https://politics.people.com.cn/n1/2026/1106/c461001-40829328.html"
   ]
 }

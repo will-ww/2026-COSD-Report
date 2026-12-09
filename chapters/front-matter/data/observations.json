@@ -138,60 +138,60 @@
     },
     {
       "key": "ten_cities",
-      "title": "第 ix 页发现 1｜GOSD 图 2-12，固定十城高影响力开发者",
+      "title": "第 x 页切面 1｜GOSD 图 2-12，固定十城高影响力开发者",
       "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter2/v0.2/README.md"
     },
     {
       "key": "supply",
-      "title": "第 ix 页发现 2 及第 x 页发现 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量",
+      "title": "第 x 页切面 2 及第 xi 页切面 6｜2026-10-17 发布组织样本底表，含全国模型下载量、千问和深度求索两个杭州账号、蚂蚁数据集下载量",
       "url": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json"
     },
     {
       "key": "five_cities",
-      "title": "第 ix 页发现 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项",
+      "title": "第 x 页切面 2｜五城机构归属及模型复用调查，2026-07-17；GOSD 年度变化专题数据第 5 项",
       "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/annual-changes/v1/shared/chart-data.json"
     },
     {
       "key": "jan",
-      "title": "第 ix 页发现 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache",
+      "title": "第 x 页切面 3｜OpenShare 2026 年 1 月全球基金会榜，开放原子与 Apache",
       "url": "https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20261/data.json",
       "sha256": "cadb77296db51dd135692b0821b67192680a5b5c01f2361a4e658d51dc32bd02"
     },
     {
       "key": "feb",
-      "title": "第 ix 页发现 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache",
+      "title": "第 x 页切面 3｜OpenShare 2026 年 2 月全球基金会榜，开放原子与 Apache",
       "url": "https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20262/data.json",
       "sha256": "d177665935411e68f408728c73634aa5eb3207fdf465e075fb9b45c231d495fd"
     },
     {
       "key": "projects",
-      "title": "第 ix 页发现 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号",
+      "title": "第 x 页切面 4｜OpenShare 2026 年 11 月全球项目榜，前三名与项目参与账号",
       "url": "https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json",
       "sha256": "8788d7d36407154df6a2d0417f0a44c33644936b3e56bfd5ce1065da2645cf81"
     },
     {
       "key": "emerging",
-      "title": "第 x 页发现 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作",
+      "title": "第 xi 页切面 5｜GOSD 图 3-16、3-17，全球新势力项目排名与 CANN 跨仓协作",
       "url": "https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/"
     },
     {
       "key": "gosd_projects",
-      "title": "第 ix 页发现 4｜GOSD 主期（2025 年 7 月至 2026 年 6 月）全球项目榜，开源鸿蒙 75,809.42 分居首",
+      "title": "第 x 页切面 4｜GOSD 主期（2025 年 7 月至 2026 年 6 月）全球项目榜，开源鸿蒙 75,809.42 分居首",
       "url": "https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/03/"
     },
     {
       "key": "ant",
-      "title": "第 x 页发现 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体",
+      "title": "第 xi 页切面 6｜蚂蚁 InclusionAI 开放项目全景，模型、训练、推理和智能体",
       "url": "https://insights.inclusion-ai.org/presentations/260807_CommunityOverCode"
     },
     {
       "key": "grading",
-      "title": "第 x 页发现 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本",
+      "title": "第 xi 页切面 6、7｜GOSD 图 5-11、5-12，889 个版本的 OpenGauge 分级与蚂蚁的 40 个受评版本",
       "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/pages.json"
     },
     {
       "key": "model_relations",
-      "title": "第 x 页发现 8｜GOSD 图 5-6，2026-09-13 可识别跨国直接派生关系",
+      "title": "第 xi 页切面 8｜GOSD 图 5-6，2026-09-13 可识别跨国直接派生关系",
       "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/pages.json"
     }
   ],
@@ -321,3 +321,4 @@
     }
   }
 }
+

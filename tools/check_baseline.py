@@ -50,7 +50,7 @@ def check():
         references(m["sources"], srcs, m["id"])
         ensure(m["english_name"] and m["annual_status"], m["id"])
     claims = doc("evidence/claims.json")["claims"]
-    cids = keys(claims, 26)
+    cids = keys(claims, doc("report/opening-baseline.json")["claims"])
     for c in claims:
         references(c["sources"], srcs, c["id"])
         references(c["monitor_ids"], mids, c["id"])
@@ -133,7 +133,7 @@ def check():
         "Time windows",
     )
     print(
-        "Verified 26 claims, 18 observations, 29 candidates, 12 insights and 10 policy proposals, print sources, links, artwork and the archived snapshot:",
+        f"Verified {len(claims)} claims, 18 observations, 29 candidates, 12 insights and 10 policy proposals, print sources, links, artwork and the archived snapshot:",
         meta["id"],
     )
 

@@ -1,17 +1,19 @@
 # 材料与版本清单
 
-**编制基线 v0.4，2026 年 12 月 7 日。** 两份送审件合计 24 个版面。页码分别沿用卷首和正文编号。可从[印刷清单](../report/opening-baseline.json)核对文件名、SHA-256、页数、书签和嵌入数据。
+**工作基线 v0.5　·　2026 年 12 月 9 日**　[印刷清单](../report/opening-baseline.json)登记卷首及第一章 v0.9.4 送审件的文件名、SHA-256、页数、导航和待核事项。[编制宪法](report-constitution.md)与[逐页清单](review-checklist.md)供后续修订。
 
-| 入库单元 | 文字、制图或数据原件 | 版本与边界 |
-| --- | --- | --- |
-| 卷首 | [读本与页次](../chapters/front-matter/README.md) · [排版原稿](../chapters/front-matter/front.py) · [序言](../chapters/front-matter/foreword.json) · [数据及引用](../chapters/front-matter/data/observations.json) | v0.13，封面及 i–xv。序言三段为送审文本。目录中第二章以后的章节为写作规划。 |
-| 第一章 | [读本与节次](../chapters/01/README.md) · [排版原稿](../chapters/01/chapter.py) · [逐项来源](../chapters/01/sources.json) | v0.3，第 1–8 页。1.1、1.2、1.3 分别为两页、两页、四页。 |
-| 联合视觉 | [卷首封面](../brand/cosd/print-v0.13/cover.svg) · [印刷色表](../brand/cosd/print-v0.13/palette.json) · [机构标识](../brand/partners/) · [图 1-5](../chapters/01/figures/figure-1-5.svg) | 基础标识 v0.3，封面版式随卷首 v0.13，扁三角图随第一章 v0.3。 |
-| 观察与试算 | [29 项候选指标](../chapters/01/data/OSDI_29_candidates.csv) · [18 项国内观察量](../data/osdi-dictionary.csv) · [十维对应表](../data/osdi-crosswalk.csv) · [开源鸿蒙六个月值](../chapters/01/data/OpenHarmony_OSIDX_example.csv) · [跨国派生底表](../chapters/01/data/model-flows-2026-09-13.csv) | 保留单仓逐月原始值、计算式、模型关系的观察日与分母。 |
-| 图件底本 | [观察地图底图](../chapters/front-matter/figures/map-land.svg) · [读图缩图](../chapters/front-matter/figures/gosd-figure-2-1.png) · [产品证书图](../chapters/01/figures/OAOH20220900019.jpg) | 卷首 xv 的内嵌示例沿用 GOSD v1.12 印刷第 15 页图 2-1。合稿时用 COSD 正文图替换并核定图号。证书对应特定产品及系统版本。原件校验值在印刷清单中。 |
-| 历史基线 | [Doris 试写](../chapters/01/01-open-cooperation.md) · [原始月表](../data/releases/2026-12-07-m11/monthly.csv) · [v0.3 前瞻研究备忘](../evidence/history/v0.3-outlook.json) | 历史对照。当前开篇主例为 OpenHarmony，第六章按“关键洞察与政策建议”两节规划。 |
+| 资料 | 现行版本与查阅路径 | 使用边界 |
+|---|---|---|
+| 卷首 | [封面及 i–xvi](../chapters/front-matter/README.md) · [逐页文字](../chapters/front-matter/manuscript.md) · [序言与机构角色](../chapters/front-matter/foreword.json) | 17 个物理页面，含编委会预留页。全书目录供后续协同。 |
+| 卷首图表 | [证据索引](../chapters/front-matter/data/卷首证据索引.csv) · [八项全球变化](../chapters/front-matter/data/annual-source.json) · [观察数据](../chapters/front-matter/data/observations.json) · [复算](../chapters/front-matter/data/recalculation.json) | 分列全球比较、平台年报、国内月榜、定日快照与全年测算。 |
+| 第一章 | [三节九页](../chapters/01/README.md) · [逐页文字](../chapters/01/manuscript.md) · [可编辑图文排版](../chapters/01/chapter.py) | 章首页 1，1.1 为 2–3，1.2 为 4–5，1.3 为 6–9。第 9 页兼作回望与预告。 |
+| 第 4 页 | [版式与图 1-3](../chapters/01/figures/page-04.png) · [主张 CN-29](claims-map.md#cn-29) · [五份讲话及组织文件](sources.md#s92) | 讲话归属、协定状态、培训承诺与实际成果分列。数字公共品标准改写见[许可说明](../chapters/01/README.md)。 |
+| 政策与标准 | [26 条原文索引](../chapters/01/policy-index.csv) · [页脚引用](../chapters/01/page-sources.json) · [技术与政策来源](../chapters/01/sources.json) · [来源登记](sources.md) | 2026 年 12 月 9 日核对。政策工具、目标与实绩分列。 |
+| 观察与试算 | [29 项候选指标](../chapters/01/data/OSDI_29_candidates.csv) · [18 项观察量](../data/osdi-dictionary.csv) · [十维对应](../data/osdi-crosswalk.csv) · [月度原值](../chapters/01/data/OpenHarmony_OSIDX_example.csv) · [模型派生](../chapters/01/data/model-flows-2026-09-13.csv) | 保留[复算参数](../chapters/01/data/reproduction.json)及[29 个问题](../chapters/01/data/indicator-questions.json)。不外推单仓、定日或有限可识别样本。 |
+| 版式与图件 | [印刷封面](../brand/cosd/print-v0.9.4/cover.svg) · [机构原标](../brand/partners/) · [读图示例](../chapters/front-matter/figures/cosd-figure-2-3.svg) · [证书](../chapters/01/figures/OAOH20220900019.jpg) | 中国版全书第 14 页图 2-3 和 2022 年模组历史证书。重建可选校验原件。 |
+| 历史对照 | [原基线提交](https://github.com/will-ww/2026-COSD-Report/tree/93091ddf54a17cb401e72c2e9f77fc3ec5a7ebe8) · [Doris 试写](../chapters/01/01-open-cooperation.md) · [早期预测备忘](../evidence/history/v0.3-outlook.json) | 旧卷首 v0.13、第一章 v0.3、旧图 2-1 和早期研究卡保留追溯。现行页码以 v0.9.4 为准。 |
 
-待合稿时核查卷首 xv 的替换图、12 月实测数据、全年榜单和全国分项覆盖。两家机构的署名终审与对外发布在取得相应记录后登记。[来源目录](sources.md) · [重建和核验](../report/README.md)
+[重建及复核](../report/README.md) · [评审记录](review-record.md) · [主张与证据](claims-map.md)
 
 ## GOSD 方法的版本依据
 

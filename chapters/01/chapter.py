@@ -1,600 +1,525 @@
-"""Typeset the COSD chapter and retain its source data and citations."""
-from __future__ import annotations
-
-import csv
-import json
-import math
+"""COSD 2026 精要版 · 第一章　从开放协作到公共价值。A4, XeLaTeX/TikZ."""
+from book import *
+from opening import fan,preface,contents
+from front import executive,global_pages,china_pages,methods
+from compile import compilepdf
 import sys
-from decimal import Decimal, ROUND_HALF_UP
-from pathlib import Path
-from urllib.parse import quote
-from xml.etree import ElementTree as ET
-
-import fitz
-
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-WORK = ROOT / 'build/opening'
-TEX = WORK / 'chapter1'
-DATA = ROOT / 'data'
-INPUT = HERE / 'data'
-sys.path.insert(0, str(ROOT / 'report'))
-from opening_layout import Canvas, width, preamble
-
-MM = 72 / 25.4
-TITLE = '从开放协作到公共价值'
-EDITION = 'COSD_2026_中国开源发展报告_第一章_从开放协作到公共价值_评审稿_v0.3.pdf'
-REPO = 'https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/'
-GOSD_SOURCE = ('https://github.com/will-ww/2026-GOSD-Report/blob/'
-               '8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/')
-GOSD_CH1 = GOSD_SOURCE + 'front-chapter1/v0.3/source/content/'
-CERT = 'https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Certificate/' + quote('Ai-WB1-12F模组开源鸿蒙证书.pdf')
-SOURCES = {
-    'plan': ('《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，第十三章第一节', 'https://paper.people.com.cn/rmrb/pad/content/202603/14/content_30145235.html'),
-    'eco': ('隆云滔、刘海波、朱其罡等，《我国人工智能开源创新生态的模式研究与思考》，《中国科学院院刊》2026 年第 3 期，第 544 页图 1', 'https://doi.org/10.3724/j.issn.1000-3045.20241130004'),
-    'history': ('拓维信息公告（2021-09-03），回溯 2020 年 9 月开放原子接收华为捐赠基础能力代码', 'https://static.cninfo.com.cn/finalpage/2021-09-03/1210964792.PDF#page=1'),
-    'graduation': ('开放原子开源基金会，开源鸿蒙和开源欧拉成为首批毕业项目，2025-11-21', 'https://www.openatom.org/journalism/detail/L0BmdtLsbEg9'),
-    'test': ('开源鸿蒙社区，兼容性测评常见问题解答与 PCS、XTS 操作步骤', 'https://forums.openharmony.cn/forum.php?mod=viewthread&tid=4452'),
-    'cert': ('深圳市博安通科技股份有限公司 Ai-WB1-12F 模组生态产品兼容性证书，编号 OAOH20220900019，2022-09-27，第 1、2 页', CERT),
-    'month': ('2026 年 11 月全球项目月榜（OpenShare / OpenDigger）', 'https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json'),
-    'speech': ('习近平在 2026 世界人工智能大会暨人工智能全球治理高级别会议开幕式上的主旨讲话，2026-07-17', 'https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202607/t20260717_11984704.shtml'),
-    'chair': ('2026 世界人工智能大会暨人工智能全球治理高级别会议主席声明，第三条', 'https://www.mfa.gov.cn/gjhdq_676201/gjhdqzz_681964/zgzyjz_148206/zywj_688970/202607/t20260717_11984707.shtml'),
-    'four': ('新华社《循道而行，推动建设一个更加美好的世界》，最高人民法院转载，2025-12-21', 'https://www.court.gov.cn/zixun/xiangqing/484561.html'),
-    'un': ('联合国大会，变革我们的世界：2030 年可持续发展议程，A/RES/70/1', 'https://sdgs.un.org/2030agenda'),
-    'ungoals': ('联合国，可持续发展目标中文目录与各项目标', 'https://www.un.org/sustainabledevelopment/zh/sustainable-development-goals/'),
-    'unai': ('联合国大会第 78/311 号决议，加强人工智能能力建设方面的国际合作，2024-07-01', 'https://digitallibrary.un.org/record/4054005'),
-    'gosd': ('《2026 全球开源发展报告》精要版，印刷页 6、7、9，图 1-4、图 1-5 与表 1-1（精要版 v1.12）', 'https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/01/'),
-    'gosd6': ('GOSD 精要版第 6 页，公共能力图与标准条件；作者批准的分册文字快照',GOSD_CH1+'pages.json#L234'),
-    'gosd7': ('GOSD 精要版第 7 页，四支柱、十维度与全书五段主线；批准分册快照',GOSD_CH1+'pages.json#L240'),
-    'gosd9': ('GOSD 精要版第 9 页，OSDI 的 29 项候选指标、用途与 SDG 关联的结构化原表',GOSD_CH1+'indicators.json'),
-    'summit': ('中国科协学会服务中心，2026 人工智能向善全球峰会边会及 GOSD 预览版发布', 'https://www.castscs.org.cn/lm22/art/2026/art_3f2fa8afbfb27d08a56a20492b39073d.html'),
-    'model': ('Open R1，OpenR1-Qwen-7B 模型卡', 'https://huggingface.co/open-r1/OpenR1-Qwen-7B'),
-    'training': ('Open R1，OpenR1-Math-220k 数据卡', 'https://huggingface.co/datasets/open-r1/OpenR1-Math-220k'),
-    'std': ('T/CESA 1270.3—2023，《信息技术 开源治理 第 3 部分：社区治理框架》，附录 C（资料性）', 'https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNjk5#page=21'),
-    'group': ('2026-11-20 第三届开源技术学术论坛，共同成立开源标准工作组。编制组提供的会议材料及《开源之道》11 月 25 日记录', 'https://opensourceway.blog/tags/daily/#:~:text=On%202026-11-20%2C%20at%20the%20third'),
-    'method': ('OpenDigger，OpenRank 算法与公开数据说明', 'https://open-digger.cn/docs/user_docs/metrics/openrank'),
-    'schema': ('COSD 指标词典，18 项国内观察量', REPO + 'data/osdi-dictionary.csv'),
-    'mapping': ('OSDI 四支柱下十维度、29 项候选指标与 18 项国内观察量的对应', REPO + 'data/osdi-crosswalk.csv'),
-    'idx': ('COSD，OSIDX 分项指数的计算规则、基期与舍入', REPO + 'docs/national-monitoring.md'),
-    'rawor': ('OpenDigger，AtomGit/openharmony/docs，逐月全域 OpenRank；读取于 2026-12-07', 'https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json'),
-    'dpg': ('数字公共品联盟，Digital Public Goods Standard，九项要求；本章中文概述按 CC BY-SA 4.0 提供。', 'https://www.digitalpublicgoods.net/standard'),
-    'cc': ('数字公共品标准中文概述的许可，CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'),
-    'release': ('中电标〔2023〕027 号；含 T/CESA 1270.3 和 1270.5 发布清单', 'https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEwMTY5OQ%28eq%29%28eq%29#page=2'),
-    'std4': ('T/CESA 1270.4—2023，《信息技术 开源治理 第 4 部分：项目评估模型》', 'https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsODY2MjA%28eq%29#page=1'),
-    'ieee1': ('IEEE SA，P4209 Project Evaluation Model，2026-09-25 批准立项', 'https://standards.ieee.org/ieee/4209/12744/'),
-    'ieee2': ('IEEE SA，P4210 Open Source Contributor Assessment Model，2026-09-25 批准立项', 'https://standards.ieee.org/ieee/4210/12745/'),
-    'opendigger': ('OpenDigger 项目，公开协作指标与数据服务、数据标签及源代码', 'https://github.com/X-lab2017/open-digger'),
-    'flows': ('GOSD 精要版图 5-6，Hugging Face 上 2026-09-13 双端可定位的跨国直接派生关系。见网络与影响力第 5.2.2 节。', GOSD_SOURCE+'chapter5/v0.3/source/data/flow-all.csv'),
-    'appendix': ('COSD 开放数据字典、分项定义、数据发布与复算说明', REPO + 'data/README.md'),
-}
-pages, links, placements, sections = [], [], [], []
-
-
-def text(p, x, y, s, size=10, col='ink', bold=False, face='sans', anchor='left', limit=None):
-    p.text(x, y, s, size, col, bold, face, anchor, limit)
-
-
-def paragraph(p, x, y, w, s, size=11.2, step=6.05, col='ink', face='serif', bold=False):
-    return p.para(x, y, w, s, size, step, col, face, bold)
-
-
-def rule(p, y, start=20, end=190, tone='rule', weight=.55):
-    p.line(start, y, end, y, tone, weight)
-
-
-def arrow(p, x, y, xx, yy, col='jade', weight=1.05, head=1.85):
-    angle = math.atan2(yy - y, xx - x)
-    u, v = math.cos(angle), math.sin(angle)
-    bx, by = xx - head * u, yy - head * v
-    p.line(x, y, bx + .15 * u, by + .15 * v, col, weight)
-    p.poly([(xx, yy), (bx - .45 * head * v, by + .45 * head * u),
-            (bx + .45 * head * v, by - .45 * head * u)], col)
-
-
-def new_page(sec, section_title, main, lead):
-    p = Canvas(210, 297, main)
-    pages.append(p)
-    sections.append(sec)
-    text(p, 20, 16.55, 'COSD', 13.6, 'jade', True, 'word')
-    text(p, 36, 16.2, '2026 中国开源发展报告', 8.3, 'muted')
-    text(p, 190, 16.2, '第一章　' + TITLE, 8.2, 'muted', anchor='right')
-    rule(p, 21)
-    p.rect(20, 20.65, 10, .65, 'jade')
-    p.rect(30.75, 20.65, 2.4, .65, 'red')
-    text(p, 20, 33.15, sec, 12, 'red', True, 'word')
-    text(p, 29.3, 33, section_title, 10.5, 'muted', True)
-    text(p, 19.7, 49.7, main, 27.8, 'ink', True, 'serif', limit=170.5)
-    end = paragraph(p, 20, 61.0, 170, lead, 11.05, 6.15, face='sans')
-    assert end < 80.8, (main, end)
+from decimal import Decimal
+from collections import defaultdict
+from textwrap import dedent
+S=json.loads((HERE/'sources.json').read_text())
+GEO={}
+MAPPING={}
+SAMPLE={}
+CHECK={}
+SOURCES={}
+def records(name):
+    return list(csv.DictReader((DATA/name).read_text(encoding='utf-8-sig').splitlines()))
+def url(k):
+    if not isinstance(k,str)or k in ['f7'] or k.startswith('https://'):return k
+    return S[k][1]
+def refs(p,*args):
+    p.rule(52,758,542,758,'rule',.53)
+    p.text(52,777,'来源',8.25,'muted',True)
+    x=82
+    for i,(lab,key) in enumerate(args):
+        if i:p.circle(x-6.8,774,1.02,'med')
+        w=p.text(x,777,lab,8.05,'jade')
+        p.link((x-1,764,x+w+1,784),url(key))
+        x+=w+14
+    assert x<560,('refs',p.n,x)
+    SOURCES[p.n]=args
+def graphic(p,name,x,y,w):
+    p.raw.append(r'\node[inner sep=0pt,outer sep=0pt,anchor=north west] at %s {\includegraphics[width=%.4fbp]{%s}};'%(xy(x,y),w,name))
+def ring(p,x,y,r,stroke='med',fill=None,sw=1):
+    if fill:p.circle(x,y,r,fill)
+    p.raw.append(r'\draw[color=C%s,line width=%.3fbp] %s circle[radius=%.4fbp];'%(stroke,sw,xy(x,y),r))
+def diag(p,x1,y1,x2,y2,col='jade',lw=.97):
+    s=math.atan2(y2-y1,x2-x1)
+    p.rule(x1,y1,x2,y2,col,lw)
+    p.polygon([(x2,y2)]+[(x2-5.3*math.cos(s+t),y2-5.3*math.sin(s+t)) for t in (.37,-.37)],col)
+def para(p,x,y,w,s,z=10.75,dy=16.8,cap=3,c='ink',f='Serif'):
+    candidates=[]
+    for ratio in [1,.993,.984,.97,.958,.941,.928,.91,.89]:
+        lines=breaks(s,z,w*ratio,f)
+        penalty=0
+        if len(lines)>cap:penalty+=120*(len(lines)-cap)
+        for u in lines:
+            if u[0]in'。，！、？％%）〉》’”：-':penalty+=35
+        if len(lines)>1 and width(lines[-1],z,f)<.21*w:penalty+=6
+        if any(len(u)>0 and u[-1:].isdigit() and v[:1]in '月日年个万项'for u,v in zip(lines,lines[1:])):penalty+=2
+        penalty+=(1-ratio)*14
+        candidates.append((penalty,lines))
+    _,lines=min(candidates,key=lambda a:a[0])
+    if len(lines)>cap:print('OVERFLOW',p.n,y,'need',len(lines),'cap',cap,lines)
+    if len(lines)>1 and width(lines[-1],z,f)<.18*w:print('SHORT',p.n,y,lines)
+    p.items.append(("paragraph",x,y,s,z,False))
+    p.in_paragraph=True
+    for i,item in enumerate(lines):p.text(x,y+i*dy,item,z,c,False,f)
+    p.in_paragraph=False
+    return y+(len(lines)-1)*dy
+def main(n,section,title,lead,tag='',maxsize=24.85):
+    p=Page(n);p.title=title;head(p);foot(p)
+    p.text(52,93,'1.'+str(section),10.85,'bright',True)
+    p.text(79,93,SECS[1][section-1][0],10.55,'jade',True)
+    if tag:right(p,542,93,tag,8.65,'muted')
+    p.text(52,133,title,maxsize,'ink',True,'Serif',fit=489)
+    para(p,52,162,489,lead,10.85,16.8,3,'ink','Sans')
+    p.link((51,76,249,101),1)
+    p.link((505,797,545,823),1)
     return p
+def caption(p,y,num,t,dest=None):
+    p.text(52,y,num,8.4,'jade',True);p.text(92,y,t,8.4,'muted',fit=450)
+    if dest:p.link((51,y-12,544,y+3),url(dest))
+def note(p,y,no,h,t,limit=3,sz=10.9):
+    num(p,no,60,y-1);p.text(78,y,h,13,'jade',True,'Serif',fit=464)
+    return para(p,52,y+24,489,t,sz,16.7,limit)
+def chapter_gate():
+    p=Page(1);p.title='第一章　从开放协作到公共价值'
+    p.box(0,0,596,235,'vellum');p.box(0,235,596,1.15,'jade')
+    fan(p,468,235,115,0)
+    mark(p,52,31,20.2);p.text(79,46.5,'COSD',13.1,'jade',True,'Word')
+    p.text(125,46.5,'2026 中国开源发展报告',8.1,'muted')
+    p.link((45,22,233,58),'f3');p.rule(52,66,542,66)
+    p.text(52,104,'第一章   /   CHAPTER 01',10.9,'bright',True)
+    p.text(51,156,TITLES[1],29.4,'ink',True,'Serif')
+    p.text(52,186,EN[1],12.3,'jade',False,'Word')
+    p.box(52,211,46,2.3,'bright')
+    p.text(52,278,'公共资金形成的数字成果，怎样持续惠民？',17.6,'deep',True,'Serif')
+    para(p,52,305,489,'同一套软件，能否少建几次、多用几年？从政务数据共享到大模型集约部署，国家文件给出了方向。评价公共投入，还要看谁能继续改进、多少单位实际复用、长期维护花了多少钱。',10.8,17,2)
+    p.link((51,252,543,336),'f15')
+    y=352;h=71;w=490/3
+    p.box(52,y,490,h,'deep')
+    stats=[('4 个支柱','开源发展目标',5),('29 项','全球候选指标',7),('18 项','中国场景观察量',8)]
+    GEO['band']=[]
+    for i,(v,t,d)in enumerate(stats):
+        x=52+w*i;cx=x+w/2
+        if i:p.rule(x,y+12,x,y+h-12,'twig',.7)
+        center(p,cx,y+33.25,v,21.15,'white',True)
+        center(p,cx,y+54.45,t,9.35,'softwhite')
+        p.link((x+1,y+1,x+w-1,y+h-1),d)
+        GEO['band'].append([v,t,cx,y+h/2])
+    h2(p,462,'本章阅读路径','从政策要求到评价依据')
+    rows=[('哪些数据可以用？核实开源鸿蒙的设备适配目标，需要哪些记录？',2),('对照国际做法与北京、上海、浙江、武汉的政策，看公共投入支持了谁。',4),('复算协作影响力，再查维护交接、跨单位复用与服务成本。',6)]
+    for j,((t,_,rng,_),(desc,dest))in enumerate(zip(SECS[1],rows)):
+        yy=477+82*j;p.rule(52,yy,542,yy,'line',.56)
+        p.text(52,yy+37,'1.'+str(j+1),11.5,'red',True)
+        p.text(91,yy+37,t,11.85,'deep',True)
+        right(p,542,yy+37,rng,10.3,'deep',True)
+        p.text(91,yy+55,desc,9.85,'muted',False,'Serif',fit=443)
+        p.link((51,yy+1,543,yy+81),dest)
+    p.rule(52,723,542,723)
+    p.text(52,766,'第一章回望与第二章预告',9.5,'jade',True)
+    right(p,542,766,'第 9 页    →',9.5,'red',True)
+    p.link((52,745,543,777),9)
+    foot(p);p.link((503,794,546,823),'f3')
+def public_value():
+    p=Page('f15');p.title='公共投入形成的成果，怎样开放？'
+    head(p,'从标准到行动');foot(p)
+    p.text(52,93,'政策依据　／　公共投入与成果复用',10.55,'red',True)
+    right(p,542,93,'国家政策文件　·　2022—2025 年',8.65,'muted')
+    p.text(52,134,p.title,23.9,'ink',True,'Serif')
+    para(p,52,163,489,'一项通用功能，几个部门各建一套，开发、维护和升级都要反复花钱。2025 年修订的《党政机关厉行节约反对浪费条例》第五十条要求统筹建设政务信息系统，防止分散重复建设和频繁升级。哪些成果可以共用，哪些可以向社会开放？',10.85,16.8,3,'ink','Sans')
+    p.link((50,147,544,201),url('frugal'))
+    h2(p,229,'三类数字成果，各有怎样的使用条件？','小标题为本报告归纳')
+    rows=[
+      ('公共数据','分类供给与授权运营','中共中央办公厅、国务院办公厅《关于加快公共数据资源开发利用的意见》','政府部门履职需要的数据，可以按规定共享。适合向社会开放的数据，列入开放目录。实行授权运营的，运营机构在授权范围内开发产品和服务，使用者依约使用。','data','2024'),
+      ('政务软件','自主可控与共建共享','国务院《关于加强数字政府建设的指导意见》及《党政机关厉行节约反对浪费条例》','先查现有平台能否提供共同功能，再决定需要新建什么。单位之间可以共用一套系统。要让社会各方也能修改和分发程序，还需查清代码权属，取得相应授权。','digital','2022／2025'),
+      ('政务大模型','集约复用与安全合规','中央网信办、国家发展改革委《政务领域人工智能大模型部署应用指引》','县级及以下原则上复用上级的智能算力和模型资源，不再独立建设部署。模型承担辅助工作，使用部门须把好数据和输出内容的安全关。复用服务不意味着公开模型权重或训练数据。','modelGuide','2025')]
+    for i,(what,key,src,t,link,year) in enumerate(rows):
+        y=242+i*107
+        p.box(52,y,490,102,'pale' if i!=1 else 'paper')
+        p.box(52,y,3.1,102,'jade' if i!=1 else 'golden')
+        p.text(65,y+23,what,12.7,'deep',True,'Serif')
+        p.rule(146,y+11,146,y+25,'neutral',.75)
+        p.text(160,y+23,key,12,'jade',True)
+        right(p,529,y+22,year,9.25,'muted',True)
+        p.text(65,y+43,src,9.3,'jade',True,fit=461)
+        para(p,65,y+63,461,t,10.25,14.65,3)
+        p.link((52,y,542,y+102),url(link))
+    p.rule(52,579,542,579,'med',.7)
+    p.text(52,605,'从内部共用到向社会开源，还差哪一步？',14.15,'jade',True,'Serif')
+    right(p,542,604,'本报告建议',8.85,'red',True)
+    para(p,52,630,489,'开源软件公开源代码，并通过许可允许他人使用、修改和再分发。采购时，建议把已有商业产品与本次出资开发的通用代码分开列明，约定交付哪些源代码、文档和测试材料，谁有权修改、委托维护或向社会发布。',10.85,16.7,3)
+    para(p,52,697,489,'对权利清晰、通过安全和保密审查的通用代码，可优先考虑开源。涉及个人信息、商业秘密或第三方权利的部分，须逐项核查。即使只能在限定范围内共享，也可以检验第二家单位能否复用、另一支团队能否接手维护。',10.85,16.7,3)
+    p.link((52,587,542,670),url('osi'));p.link((52,681,542,745),9)
+    refs(p,('《条例》第五十条','frugal'),('公共数据意见','data'),('数字政府建设指导意见','digital'),('政务大模型指引','modelGuide'),('开源定义','osi'))
+def actors():
+    p=main(2,1,'公共数据，谁能用、怎样用？','政府部门之间可以共享的数据，开发开源模型的企业就能拿来训练吗？中共中央办公厅、国务院办公厅《关于加快公共数据资源开发利用的意见》区分三种供给方式。判断数据能否用于训练，还需核对数据类别、使用目的和授权范围。','公共数据　／　供给与使用权限')
+    p.box(52,214,490,287,'pale')
+    p.rule(304,228,304,487,'rule',.7)
+    p.text(65,239,'人工智能开源创新生态',12.2,'jade',True,'Serif')
+    p.text(320,239,'公共数据的三种供给方式',12.2,'jade',True,'Serif')
+    # An equilateral constellation makes the center of the three-way overlap unambiguous.
+    cx,cy,dist,r=178,380,55,64.4
+    centers=[(cx,cy-dist),(cx-math.sqrt(3)*dist/2,cy+dist/2),(cx+math.sqrt(3)*dist/2,cy+dist/2)]
+    for x,y in centers:ring(p,x,y,r,'med',None,1.12)
+    for i,(x,y) in enumerate(centers):
+        h,l1,l2=[('开源生态','社区、项目与组织','开发者与开放许可'),('技术生态','数据、算力、算法','从基础设施到应用'),('创新生态','主体、资源、环境','协作与激励机制')][i]
+        dx=[0,-8,8][i];dy=[-11,7,7][i]
+        center(p,x+dx,y+dy-11,h,12.6,'jade',True,'Serif')
+        center(p,x+dx,y+dy+9,l1,9.35,'ink')
+        center(p,x+dx,y+dy+24,l2,9.35,'ink')
+    gx=sum(x for x,y in centers)/3;gy=sum(y for x,y in centers)/3
+    p.circle(gx,gy,4.32,'bright')
+    GEO['venn']={'centres':centers,'radius':r,'red':[gx,gy],'dist':dist}
+    data=[('政务数据共享','政府部门为履职共享数据。通过共享就能满足需要的，不得再向个人和单位收集同一数据。','sharing'),('公共数据开放','公众和企业按开放目录和条件获取数据。涉及个人信息、商业秘密的，须依法保护。','data'),('公共数据授权运营','运营机构按授权开发数据产品和服务。用户取得产品，并不因此取得全部原始数据。','operation')]
+    for j,(t,s,k)in enumerate(data):
+        y=270+j*77
+        p.text(320,y,t,11.2,'deep',True)
+        para(p,320,y+18.5,208,s,9.45,13.65,3,'ink','Sans')
+        if j<2:p.rule(320,y+56,528,y+56,'line',.55)
+        p.link((311,y-15,535,y+56),url(k))
+    caption(p,519,'图 1-1','左图据《中国科学院院刊》研究改绘。数据是技术资源，使用权限取决于右列所示的制度安排。','eco')
+    p.rule(52,534,542,534)
+    h2(p,554,'全国公共数据的开放与授权运营','国家数据局　／　2025 年历史数据')
+    p.box(52,566,490,60,'paper')
+    for i,(v,cap) in enumerate([('31.71%','公共数据开放数据量同比增长'),('53.96%','授权运营数据量同比增长'),('1.02 万个','授权运营的数据产品和服务')]):
+        x=52+i*490/3
+        if i:p.rule(x,575,x,617,'rule',.68)
+        center(p,x+490/6,594,v,18.35,'deep',True)
+        center(p,x+490/6,614,cap,9.35,'muted',fit=152)
+    p.text(52,644,'两项增幅各以上年同类数据量为基数。产品和服务按个数统计。仅凭供给增加，还无法判断节省了多少费用。',8.93,'muted',fit=486)
+    p.link((51,537,543,654),url('survey'))
+    note(p,670,1,'中央企业参与授权运营，哪些信息要披露？','国家数据局综合司 2026 年 1 月印发通知。开展授权运营后，实施机构披露授权信息和收费上限，运营机构披露产品、服务清单及具体收费标准。承担相应职责的中央企业应在每年 3 月底前，通过国家公共数据资源登记平台披露上年情况。',3,10.48)
+    p.link((52,655,542,742),url('disclosure'))
+    refs(p,('两办意见','data'),('共享条例第十九条','sharing'),('授权运营规范','operation'),('全国数据资源调查报告','survey'),('披露通知','disclosure'),('生态图','eco'))
+def certificate():
+    p=main(3,1,'开源鸿蒙适配了多少款终端，怎样核实？','武汉市政府办公厅印发的《武汉市加快培育发展开源鸿蒙生态的实施方案》提出，到 2027 年，完成 50 款终端设备的开源鸿蒙适配。适配，就是让设备与操作系统配合运行。能直接按兼容性证书的张数来统计吗？','开源鸿蒙　／　适配目标与测评证据')
+    p.link((51,145,543,201),url('whosh'))
+    p.box(52,213,490,310,'paper')
+    p.text(67,239,'从代码捐赠到产品测评',12.55,'jade',True,'Serif')
+    center(p,437,238,'模组兼容性证书',10.65,'jade',True)
+    p.rule(346,246,528,246)
+    p.rule(77,270,77,462,'neutral',.8)
+    entries=[('2020.09','华为捐赠基础代码','开放原子接收基础代码。开源鸿蒙社区据此持续开发操作系统。'),('2022.09','博安通的模组通过测评','证书列明模组型号 Ai-WB1-12F，适用的系统版本为 OpenHarmony 3.1 Release。'),('2025.11','开源鸿蒙通过毕业评审','“毕业”指通过基金会的阶段评审。开源鸿蒙和开源欧拉是首批毕业项目。'),('2026.11','当月有 2,724 个账号参与','全球项目月榜按公开协作记录统计账号数，同一个人可能使用多个账号。')]
+    for i,(date,name,t)in enumerate(entries):
+        y=274+i*64
+        col='bright' if i==1 else 'jade'
+        p.circle(77,y-4,4.65,col)
+        p.text(90,y,date,9.65,col,True,'Word')
+        p.text(148,y,name,10.75,'ink',True)
+        para(p,90,y+19,238,t,9.55,14.4,2,'muted','Sans')
+        p.link((66,y-17,332,y+42),url(['history','cert','graduation','month'][i]))
+    w=166.6;graphic(p,'certificate.pdf',437-w/2,255,w)
+    center(p,437,511,'证书编号  OAOH20220900019',8.45,'jade')
+    p.link((343,218,532,520),url('cert'))
+    caption(p,540,'图 1-2','左侧分别记录捐赠、产品测评、项目毕业和当月协作。右侧为历史证书，仅示范读法。','cert')
+    p.rule(52,553,542,553)
+    note(p,580,1,'这张证书对应一个部件和一个系统版本','模组是装进终端、承担某项功能的部件。2022 年 9 月 27 日，开源鸿蒙项目群工作委员会向深圳市博安通科技股份有限公司颁证，确认厂商为该型号模组提交的测试报告符合相应要求。证书记载了适用版本，不能据此推断所有采用该模组的整机都已通过测试。',3,10.57)
+    note(p,670,2,'核实 50 款的目标，建议逐款核对终端清单','同一款模组可用于多款终端，一款终端也可能适配多个系统版本。建议按终端型号去重，逐款保留产品名称、系统版本和整机测试记录，另查升级后由谁维护。图中是深圳企业 2022 年取得的模组证书，不能用来证明武汉已经完成了多少款终端适配。',3,10.6)
+    refs(p,('武政办〔2026〕3 号','whosh'),('项目沿革','history'),('毕业公告','graduation'),('证书原件','cert'),('测评流程','test'),('11 月项目榜','month'))
+
+def policy():
+    p=main(4,2,'开源开放怎样让人工智能惠及更多人？','2026 年 7 月 17 日，习近平主席在世界人工智能大会暨人工智能全球治理高级别会议开幕式上提出“鼓励开源开放、合作共享”。大会主席声明指出，“开源开放是人工智能普惠发展的重要路径”。怎样看出合作伙伴具备了自主开发和维护的能力？','中国主张　／　人工智能国际合作')
+    p.box(52,212,232,204,'pale');p.box(290,212,252,204,'paper')
+    p.text(63,235,'中国提出的四大全球倡议',11.75,'jade',True,'Serif')
+    p.text(302,235,'联合国可持续发展目标',11.75,'jade',True,'Serif')
+    p.text(302,254,'重点关注能力建设、机会均等与伙伴关系。',9.35,'muted')
+    d=[(116,287),(220,287),(116,369),(220,369)]
+    for x,y in d:p.rule(168,328,x,y,'med',1.05)
+    p.circle(168,328,4.25,'bright')
+    for (x,y),(date,title,lab) in zip(d,[('2021','全球发展倡议','参与机会'),('2022','全球安全倡议','安全保障'),('2023','全球文明倡议','语言适配'),('2025','全球治理倡议','参与规则制定')]):
+        ring(p,x,y,36,'med','white',.72)
+        center(p,x,y-13,date,9.15,'bright',True,'Word')
+        center(p,x,y+3.5,title,9.9,'deep',True,'Serif')
+        center(p,x,y+19,lab,8.75,'muted')
+    p.link((52,212,284,416),url('four'));p.link((290,212,542,416),url('ungoals'))
+    goals=['无贫穷','零饥饿','良好健康与福祉','优质教育','性别平等','清洁饮水和卫生设施','经济适用的清洁能源','体面工作和经济增长','产业、创新和基础设施','减少不平等','可持续城市和社区','负责任消费和生产','气候行动','水下生物','陆地生物','和平、正义与强大机构','促进目标实现的伙伴关系']
+    for j,t in enumerate(goals):
+        x=301+(j//9)*111.3;y=274+(j%9)*15.95
+        mark=j in (3,9,16)
+        p.text(x,y,f'{j+1:02}',8.2,'bright' if mark else 'jade',True,'Word')
+        p.text(x+15,y,t,8.15,'red' if mark else 'ink',mark,fit=106 if j>=9 else 94)
+    p.box(52,423,490,99,'mist')
+    p.text(63,444,'数字公共品标准',11.6,'jade',True,'Serif')
+    p.text(166,444,'数字公共品联盟用九项要求评估开放成果的设计，实际使用效果需另行核验。',8.95,'muted')
+    criteria=[('目标相关性','对应发展需求'),('开放许可','采用获认可的许可'),('权属清晰','确认权利人'),('平台独立性','查关键依赖'),('文档','查部署与使用说明'),('数据导出机制','查能否导出数据'),('隐私与适用法律','查合规措施'),('标准与最佳实践','查遵循情况'),('设计上避免伤害','查防护措施')]
+    for j,(t,ex)in enumerate(criteria):
+        x=[63,220,386][j//3];y=465+(j%3)*20.05
+        p.text(x,y,f'{j+1:02}',8.1,'jade',True,'Word')
+        w=p.text(x+14,y,t,8.75,'ink',True)
+        p.text(x+20+w,y,ex,8.32,'muted',fit=[151,159,148][j//3]-w-20)
+    p.link((52,423,542,522),url('dpg2026'))
+    p.text(52,545,'从共享开放成果到合作伙伴独立维护',11.6,'jade',True,'Serif')
+    for j,(a,b) in enumerate([('可获得','能取得代码和许可吗？'),('可复用','能按当地需求改进吗？'),('可维护','当地团队能独立更新吗？'),('有成效','更多人能持续使用吗？')]):
+        x=52+j*124
+        p.rule(x,553,x+118,553,'med',.75)
+        p.text(x,570,a,10.5,'jade',True);p.text(x,586,b,9.2,'ink')
+    caption(p,607,'图 1-3','四项倡议下的短语为本报告观察角度。数字公共品联盟标准的中文概述按 CC BY-SA 4.0 许可改写。','cc')
+    p.rule(52,621,542,621)
+    num(p,1,60,645);p.text(78,646,'从中国倡议到世界人工智能合作组织',13.15,'jade',True,'Serif')
+    right(p,542,646,'2025—2026 年',8.8,'muted',True)
+    para(p,52,667,489,'2025 年 7 月，李强总理在世界人工智能大会上提出加大开源开放力度，并宣布中国政府倡议成立世界人工智能合作组织。2026 年 7 月 16 日，《关于成立世界人工智能合作组织的协定》在上海签署。11 月 6 日，全国人大常委会决定批准该协定。',10.52,15.45,3)
+    para(p,52,720,489,'习近平主席在 2026 年大会上宣布，未来五年中国将为发展中国家提供 5,000 个人工智能专题研修培训名额。衡量合作成效，还要看受训团队能否独立改进开源软件、发布新版本并长期维护。',10.49,15.45,2)
+    p.link((52,147,542,169),url('speech'))
+    p.link((52,170,542,201),url('chair'))
+    p.link((52,652,542,671),url('li'))
+    p.link((52,672,542,687),url('waico'))
+    p.link((52,688,542,704),url('ratify'))
+    p.link((52,706,542,748),url('speech'))
+    refs(p,('习近平主席主旨讲话','speech'),('大会主席声明','chair'),('李强总理致辞','li'),('协定签署','waico'),('批准决定','ratify'),('联合国目标','ungoals'),('数字公共品标准','dpg2026'))
+def goals():
+    p=main(5,2,'四地开源政策，分别支持什么？','国务院《关于深入实施“人工智能+”行动的意见》提出，健全开源贡献评价和激励机制。怎样识别贡献？哪些投入值得长期支持？本报告沿用开源发展目标（OSDGs）的四个支柱和十个维度，把地方文件中的政策工具放在一起观察。','开源发展目标　／　OSDGs')
+    p.link((52,145,538,181),url('ai'))
+    ds=records('osdi-crosswalk.csv')
+    lens=[
+        ('人才规模与多样性','谁能参与并留下来？','4　优质教育',2,'上海市政府办公厅','鼓励市属国企把开源贡献作为职称评聘、职务晋升和业绩考核的重要参考。','shanghai'),
+        ('技术产出与开放供给','哪些资源可供使用？','9　产业、创新和基础设施',3,'浙江省经信厅','推进模型、数据等开源社区建设，支持服务商使用基础模型、开发工具和高质量数据集。','zhejiang'),
+        ('全球连接与网络效应','谁接着用了这些成果？','17　促进目标实现的伙伴关系',3,'北京市经信局','2026—2028 年，力争培育 10 个具有国际影响力的开源项目，其中起国际引领作用的项目不少于 5 个。','beijing'),
+        ('开源善治与公共价值','谁负责持续运营？','10　减少不平等',2,'武汉市政府','对有开发者影响力的开源社区，按年运营费用的 30% 补助运营单位，最高 300 万元。','wuhan')]
+    for x,t in [(52,'四个支柱及其参照目标'),(226,'十个观察维度'),(343,'地方政策选例')]:p.text(x,220,t,10.3,'jade',True)
+    right(p,540,220,'文件与适用对象',8.1,'muted')
+    p.rule(52,229,542,229,'med',.8)
+    offset=0
+    for i,(head1,q,sdg,count,org,ex,key) in enumerate(lens):
+        y=229+71*i
+        if i%2==0:p.box(52,y,490,71,'mist')
+        p.text(60,y+20,f'X{i+1}',9.9,'bright',True,'Word');p.text(80,y+20,head1,10.35,'deep',True)
+        p.text(60,y+39,q,9.45,'ink')
+        p.text(60,y+56,'SDG '+sdg,8.25,'muted',fit=150)
+        p.rule(217,y+8,217,y+63,'line',.53);p.rule(332,y+8,332,y+63,'line',.53)
+        for j,d in enumerate(ds[offset:offset+count]):
+            yy=y+38.9+(j-(count-1)/2)*16.5
+            p.text(226,yy,d['dimension'],8.82,'jade',True);p.text(249,yy,d['name'],9.25,'ink')
+        offset+=count
+        p.text(343,y+17,org,9.75,'jade',True)
+        right(p,533,y+17,['沪府办〔2025〕33 号','服务商培育行动方案第 13 项','京经信发〔2025〕56 号','武政规〔2024〕13 号'][i],8.05,'muted',fit=111)
+        para(p,343,y+33,190,ex,9.19,13.8,3,'ink','Sans')
+        p.rule(52,y+71,542,y+71,'line',.48)
+        p.link((335,y,543,y+71),url(key))
+    p.link((51,211,331,514),7)
+    p.link((52,520,542,556),url('gosd7'))
+    p.box(52,522,490,32,'deep')
+    for j,label in enumerate(['参与','供给','复用','治理','公共价值']):
+        x=101+j*98;center(p,x,542,label,11.45,'white',True,'Serif')
+        if j<4:diag(p,x+34,538,x+61,538,'softwhite',.82)
+    caption(p,571,'图 1-4','各行由本报告选取一项联合国可持续发展目标（SDG）作参照。培育目标和资助上限均不代表实际结果。','mapping')
+    p.rule(52,583,542,583)
+    note(p,607,1,'支持项目和支持运营，如何分别评价？','武汉将优秀项目入选、优质项目捐赠并获重点开源机构接收、社区日常运营分开支持。前两类一次性奖励分别为 30 万元和 100 万元，第三类按年运营费用补助。同一单位的同一项目就高不重复。评估成效，应分别查入选、接收和持续维护记录。',3,10.35)
+    note(p,690,2,'从发布成果到持续复用，还要补哪份记录？','2026 年 7 月，国务院国资委发布行业高质量数据集，上线 AI 开源“焕新社区”2.0。要判断哪些资源让其他企业少做了重复工作，还需查使用授权、外部采用记录和实际成本。',2,10.38)
+    p.link((52,588,542,668),url('wuhan'));p.link((52,675,542,747),url('sasac'))
+    refs(p,('国务院“人工智能+”意见','ai'),('沪府办〔2025〕33 号','shanghai'),('浙江方案第 13 项','zhejiang'),('北京方案','beijing'),('武政规〔2024〕13 号','wuhan'),('国资委发布','sasac'))
+
+def capsule(p,x,y,w,h,label,col):
+    p.box(x-w/2+h/2,y-h/2,w-h,h,col)
+    for a in (-1,1):p.circle(x+a*(w-h)/2,y,h/2,col)
+    center(p,x,y+3.9,label,11.35,'white',True,'Serif')
+def standards():
+    p=main(6,3,'开源贡献怎样纳入人才评价？','《上海市加强开源体系建设实施方案》鼓励市属国企在人才评价中参考开源贡献。只数谁改了多少行代码，会漏掉指出问题和审查修改方案的人。怎样让这些工作在职称评聘和业绩考核中也有据可查？','开源与标准　／　贡献评价')
+    p.link((51,146,542,199),url('shanghai'))
+    p.box(52,211,490,112,'pale')
+    diag(p,149,276,265,234,'jade',1.05);diag(p,445,276,329,234,'jade',1.05)
+    capsule(p,297,229,87,25,'开放生态','bright');capsule(p,126,288,91,25,'开源项目','jade');capsule(p,468,288,91,25,'开源标准','jade')
+    center(p,148,242,'提供可复用的技术',9.55,'jade',True);center(p,446,242,'提供共同遵循的规则',9.55,'jade',True)
+    center(p,297,259,'技术共建与产业应用',9.5,'muted')
+    center(p,126,315,'社区、代码与测试工具',9.05,'muted');center(p,468,315,'术语、指标与验证方法',9.05,'muted')
+    for i,(a,col)in enumerate([('把实践中有效的做法写进标准','jade'),('按标准复测，把差异反馈给起草组','red')]):
+        y=281+18*i
+        if i==0:p.rule(175,y-3,224,y-3,col,.85);diag(p,370,y-3,419,y-3,col,.85)
+        else:p.rule(376,y-3,419,y-3,col,.85);diag(p,218,y-3,175,y-3,col,.85)
+        center(p,297,y,a,9.35,'ink',True)
+    p.box(52,329,490,106,'paper');graphic(p,'cesi.png',63,351,81)
+    p.text(158,349,'已发布的团体标准　中国电子技术标准化研究院参与起草',10.55,'jade',True)
+    for i,t in enumerate(['社区治理框架','项目评估模型','开源贡献者评估模型']):
+        p.text(158,369+16.7*i,'T/CESA 1270.'+str(i+3)+'—2023',9.9,'ink',True)
+        p.text(277,369+16.7*i,t,9.9,'ink',True)
+    p.text(158,423,'《信息技术 开源治理》系列团体标准由中国电子工业标准化技术协会发布。',8.85,'muted')
+    p.link((52,329,147,435),url('release'))
+    for i,key in enumerate(['std','std4','release']):p.link((155,356+16.7*i,529,373+16.7*i),url(key))
+    p.box(52,441,490,83,'mist');graphic(p,'ieee.png',63,452,81)
+    p.text(158,459,'IEEE 在研项目　开源治理评价',10.55,'jade',True)
+    for i,t in enumerate(['开源项目评价模型','开源贡献者评估模型']):
+        p.text(158,478+16.3*i,'IEEE P'+str(4209+i),9.9,'ink',True);p.text(238,478+16.3*i,t,9.9,'ink',True)
+        p.link((156,465+16.3*i,529,481+16.3*i),url(['ieee1','ieee2'][i]))
+    p.text(158,514,'两项均于 2026 年 9 月 25 日获批立项，仍处于研制阶段（Active PAR）。',8.9,'muted')
+    caption(p,541,'图 1-5','三角图据中国电子技术标准化研究院《开源与标准协同发展研究报告》改绘。立项与正式发布分别列示。')
+    p.rule(52,554,542,554)
+    note(p,580,1,'提交、评审和采纳，分别留下什么证据？','《开源贡献者评估模型》区分提出问题、参加讨论、提出修改、评审和修改获采纳等行为。建议用项目记录核对每个人承担的工作，再由同行说明改动解决了什么问题。一条找出关键错误的评审意见，也能体现专业贡献。',3,10.62)
+    note(p,670,2,'从评价个人到评价项目，统计对象也要变','工业和信息化部介绍，“人工智能+软件”专项行动提出到 2028 年孵化 5 个以上重点开源项目。判断一个项目能否吸引各方长期共建，可用 OpenRank 观察协作关系，再看外部团队是否持续参与维护。第 8 页用一个文档仓库演示怎样比较两年的得分。',3,10.56)
+    p.link((52,558,542,642),url('release'))
+    p.link((78,651,387,677),8)
+    p.link((53,679,541,712),url('miit'))
+    refs(p,('团标发布公告','release'),('第 3 部分附录 C','std'),('项目评估','std4'),('IEEE P4209','ieee1'),('IEEE P4210','ieee2'),('工信部专项行动','miit'))
 
 
-def caption(p, y, lab, content):
-    text(p, 20, y, lab, 8.5, 'jade', True)
-    text(p, 34, y, content, 8.4, 'muted', limit=156)
-
-
-def reading(p, y, num, heading, body, max_bottom):
-    p.dot(22.9, y - 1.55, 2.62, None, 'jade', .76)
-    text(p, 22.9, y-.15, num, 8.4, 'jade', True, 'sans', 'center')
-    text(p, 29, y, heading, 13.0, 'jade', True, 'serif')
-    bottom = paragraph(p, 20, y+9.0, 170, body, 11.05, 5.95)
-    assert bottom - 5.95 < max_bottom, (p.title, heading, bottom)
-
-
-def bar_sources(p, entries):
-    y = 273.7
-    text(p, 20, y, '来源', 8.0, 'muted', True)
-    x = 31.0
-    for i,(key, short) in enumerate(entries):
-        if i:
-            text(p, x, y, '·', 8.7, 'muted', True)
-            x += 3.7
-        text(p, x, y, short, 8.3, 'jade')
-        w = width(short, 8.3, 'sans')
-        links.append((len(pages)-1, (x-.35, y-3.2, x+w+.45, y+1.3), key))
-        x += w+3.0
-    assert x < 194, (p.title, x)
-    rule(p, 279.4)
-    text(p, 20, 286.3, 'CHINA OPEN SOURCE DEVELOPMENT REPORT', 7.9, 'muted')
-    text(p, 190, 286.6, str(len(pages)), 11.2, 'jade', True, 'word', 'right')
-
-
-def block_label(p, x, y, heading, detail):
-    text(p, x, y, heading, 12.7, 'ink', True)
-    paragraph(p, x, y+7, 72, detail, 9.6, 5.1, 'muted', 'sans')
-
-
-def page_ecosystem():
-    p = new_page('1.1', '从中国发起，到共同维护', TITLE,
-                 '《中华人民共和国国民经济和社会发展第十五个五年规划纲要》提出“推进开源体系建设，完善开源运行机制”。在人工智能时代，观察开源体系建设，既要看哪些代码、模型和数据可供使用，也要看哪些团队在此基础上继续开发、由谁承担长期维护。')
-    p.rect(20, 81, 170, 101.5, 'subtle')
-    text(p, 24, 89.2, '人工智能开源创新生态', 12.1, 'jade', True)
-    text(p, 115, 89.2, '本报告的观察对象', 12.1, 'jade', True)
-    p.line(109.5, 86, 109.5, 176.5, 'rule', .75)
-    circles = [(65, 119, 22.1), (45.5, 150.0, 22.1), (84.5, 150.0, 22.1)]
-    for x,y,r in circles:
-        p.dot(x, y, r, None, 'faded', 1.35)
-    for x,y,h,d1,d2 in [
-            (65,111,'开源生态','社区、项目与组织','开发者与开放许可'),
-            (44.3,147.6,'技术生态','数据、算力、算法','从基础设施到应用'),
-            (85.7,147.6,'创新生态','主体、资源、环境','协作与激励机制')]:
-        text(p,x,y,h,13.0,'jade',True,'serif','center')
-        text(p,x,y+7.2,d1,9.0,'ink',anchor='center')
-        text(p,x,y+12,d2,9.0,'ink',anchor='center')
-    p.dot(65,138.9,1.55,'red')
-    block_label(p,115,106.5,'开放成果','代码、模型和数据的具体版本，以及使用这些成果所需的许可和文档。')
-    rule(p,123.8,115,185)
-    block_label(p,115,132,'参与主体','开发者、企业、高校与基金会。分别记录谁发起项目、谁托管、谁负责发布。')
-    rule(p,149.4,115,185)
-    block_label(p,115,157.5,'项目与地区','分别记录项目发起地、开发者所在地和实际使用地，观察协作如何跨越地区。')
-    caption(p,189.0,'图 1-1','人工智能开源创新生态。右侧为 COSD 的观察对象。')
-    rule(p,194.3)
-    reading(p,205.0,'1','从版本记录中辨认原始贡献与后续改进',
-            '代码仓库保存修改和评审记录。模型发布说明可以记载新版本以哪个模型为起点，数据集说明可以交代训练材料的来源。把这三类记录按版本对应起来，就能辨认谁提供了原始成果、谁作了后续改进。实际应用效果还需查阅使用方的记录。',231.5)
-    reading(p,241.0,'2','以开源鸿蒙为例，区分捐赠、治理和使用责任',
-            '华为将智能终端操作系统的基础代码捐赠给开放原子开源基金会。开源鸿蒙社区提供兼容性规范和测试工具，厂商据此适配设备。从捐赠公告、社区记录到产品证书，可以逐项核对各方的工作，判断哪些维护环节仍需支持。',267.7)
-    bar_sources(p, [('plan','“十五五”规划纲要'),('eco','《中国科学院院刊》图 1'),('history','开源鸿蒙项目沿革'),('test','社区测评流程')])
-
-
-def page_device():
-    p = new_page('1.1', '从中国发起，到共同维护', '开源鸿蒙怎样验证设备兼容性',
-                 '开源鸿蒙（OpenHarmony）是开放原子国际开源基金会旗下的开源操作系统项目。厂商把系统适配到自己的设备后，可以按社区公布的规范申请兼容性测评。一份公开证书能把测评结果追溯到具体产品和系统版本。')
-    p.rect(20,80,170,105,'tint')
-    text(p,25,89,'从代码捐赠到设备适配',12.4,'jade',True)
-    p.line(28.3,98,28.3,164.5,'rule',1.05)
-    for y,date,heading,detail,col in [
-        (100,'2020.09','华为捐赠基础代码','开放原子接收智能终端操作系统基础能力相关代码。','jade'),
-        (123,'2022.09','一款模组完成兼容性测评','博安通的 Ai-WB1-12F 对应 OpenHarmony 3.1 Release。','red'),
-        (146,'2025.11','项目通过毕业评审','开源鸿蒙与开源欧拉成为基金会首批毕业项目。','jade'),
-        (168,'2026.11','项目月榜记录当月参与','2026 年 11 月，榜单记录开源鸿蒙有 2,724 个参与账号。','jade')]:
-        p.dot(28.3,y-1.25,1.65,col)
-        text(p,33,y,date,9.3,col,True,'word')
-        text(p,52,y,heading,11.4,'ink',True)
-        paragraph(p,33,y+6.4,82,detail,9.6,4.9,'muted','sans')
-    rule(p,91.8,121,184)
-    text(p,152.5,89,'模组兼容性证书',10.7,'jade',True,anchor='center')
-    placements.append((len(pages)-1, (126,95,179,171.55), 'product-certificate.pdf'))
-    links.append((len(pages)-1,(126,95,179,171.55),'cert'))
-    text(p,152.5,178,'证书编号  OAOH20220900019',8.4,'muted',anchor='center')
-    caption(p,191.0,'图 1-2','开源鸿蒙的项目沿革与产品测评。证书对应一款模组和一个系统版本。参与账号数按 2026 年 11 月项目榜统计。')
-    rule(p,195)
-    reading(p,205,'1','一份证书可以核对到哪款产品、哪个版本',
-            '开源鸿蒙社区提供产品兼容性规范和测试工具。博安通提交测试报告后，其 Ai-WB1-12F 模组通过 OpenHarmony 3.1 Release 版本的兼容性测评。项目群工作委员会于 2022 年 9 月 27 日颁发证书。其他厂商可以按同一套规范核查自己的产品。',231.5)
-    reading(p,241,'2','长期使用效果需要设备运行记录',
-            '基金会如要决定是否继续支持某类设备适配，可请使用单位记录原有设备和替换设备执行同一任务时的适配工时、故障恢复时间与维护费用。再请另一团队依据公开文档复测。比较这些记录，才能判断共同规范是否降低了更换设备的成本。',268)
-    bar_sources(p,[('history','项目沿革'),('graduation','基金会毕业公告'),('cert','兼容性证书原件'),('test','社区测评流程'),('month','11 月项目榜')])
-
-
-def page_policy():
-    p = new_page('1.2', '哪些开源发展目标值得追踪？', '开源开放怎样通向普惠',
-                 '2026 年 7 月，习近平主席在世界人工智能大会暨人工智能全球治理高级别会议开幕式上提出“鼓励开源开放、合作共享”。大会主席声明指出，“开源开放是人工智能普惠发展的重要路径”。普惠成效要看开放成果能否在当地长期使用。')
-    p.rect(20,80,82,77,'subtle')
-    text(p,24,88.5,'中国提出的四大全球倡议',12.0,'jade',True,'serif')
-    for x,y in [(42,109.0),(80,109.0),(42,140.0),(80,140.0)]:
-        p.line(x,y,61,124.5,'faded',1.1)
-    for x,y,name,year,detail in [
-        (42,109,'全球发展倡议','2021','参与机会'),(80,109,'全球安全倡议','2022','安全保障'),
-        (42,140,'全球文明倡议','2023','语言适配'),(80,140,'全球治理倡议','2025','参与规则制定')]:
-        p.dot(x,y,13.45,'white','faded',.95)
-        text(p,x,y-4.8,year,9.5,'red',True,'word','center')
-        text(p,x,y+1.35,name,10.2,'jade',True,'serif','center')
-        text(p,x,y+7.2,detail,8.95,'muted',anchor='center')
-    p.dot(61,124.5,1.55,'red')
-    p.rect(104,80,86,77,'tint')
-    text(p,108,88.5,'01',10.7,'red',True,'word')
-    text(p,115,88.5,'联合国可持续发展目标',11.6,'jade',True,'serif')
-    text(p,108,95.8,'17 项共同目标，涵盖教育、健康与发展机会等。',9.25,'ink')
-    goals = ['无贫穷','零饥饿','良好健康与福祉','优质教育','性别平等','清洁饮水和卫生设施','经济适用的清洁能源','体面工作和经济增长','产业、创新和基础设施','减少不平等','可持续城市和社区','负责任消费和生产','气候行动','水下生物','陆地生物','和平、正义与强大机构','促进目标实现的伙伴关系']
-    for i,name in enumerate(goals):
-        col, row = divmod(i,9)
-        x,y=108+39.2*col,103.1+5.83*row
-        text(p,x,y,f'{i+1:02}',8.35,'muted',True,'word')
-        text(p,x+5.4,y,name,8.5,'ink',limit=33.8)
-    p.rect(20,160,170,34.6,'subtle')
-    text(p,24,168.2,'02',10.7,'red',True,'word')
-    text(p,31,168.2,'数字公共品标准',11.8,'jade',True,'serif')
-    text(p,70,168.15,'9 项要求，用于核查开放成果的设计与使用条件。',9.35,'ink')
-    criteria = [('目标相关性','对应发展需求'),('开放许可','采用获认可的许可'),('权属清晰','确认权利人'),('平台独立性','查关键依赖'),('文档','查部署与使用说明'),('非个人数据与内容','可导入或导出'),('隐私与适用法律','查合规措施'),('标准与最佳实践','查遵循情况'),('设计上避免伤害','查防护措施')]
-    for i,(label,check) in enumerate(criteria):
-        col,row = divmod(i,3)
-        x,y=24+55.5*col,175.6+6.8*row
-        text(p,x,y,f'{i+1:02}',8,'muted',True,'word')
-        text(p,x+5.3,y,label,9.05,'ink',True)
-        text(p,x+5.3+width(label,9.05,'sans',True)+2.3,y,check,8.75,'muted')
-    text(p,20,204.0,'03',10.7,'red',True,'word')
-    text(p,27.3,204.0,'开放资源成为可持续公共能力',12.25,'jade',True,'serif')
-    for i,(state,check) in enumerate([('可获得','材料与许可齐备'),('可复用','当地能适配、费用可承受'),('可维护','有人更新、有人接手'),('有成效','质量和受益范围可核查')]):
-        x=20+42.8*i
-        rule(p,207.4,x,x+40.9,'faded',.7)
-        text(p,x+.2,213.7,state,11,'jade',True)
-        text(p,x+.2,220.1,check,9.2,'ink')
-    caption(p,227.7,'图 1-3','四项倡议下的短语是本报告选取的观察角度。数字公共品联盟标准的中文概述按 CC BY-SA 4.0 许可改写。')
-    links.append((len(pages)-1,(133,224.0,185,229.1),'cc'))
-    rule(p,232.2)
-    reading(p,242,'1','学校怎样检验一项本地语言语音服务的成效',
-            '例如，基金会拟支持学校使用开放的语音模型。师生可先选一组课堂录音，记录原有识别准确率，再用新模型测试同一组录音。学校同时记录每堂课的费用、受益学生人数及维护人员能否独立排除故障。据此可以判断应优先补充本地语料、设备还是维护人员。',268.5)
-    bar_sources(p,[('speech','主旨讲话'),('chair','主席声明'),('four','四大全球倡议'),('ungoals','联合国 17 项目标'),('dpg','数字公共品标准'),('gosd6','GOSD 第 6 页')])
-
-
-def page_goals():
-    p = new_page('1.2','哪些开源发展目标值得追踪？','四个支柱追踪谁参与、谁受益',
-                 '联合国《2030 年可持续发展议程》提出 17 项可持续发展目标（SDGs），联大第 78/311 号决议提出加强人工智能能力建设的国际合作。《全球开源发展报告》（GOSD）借鉴 SDGs 提出开源发展目标（OSDGs）。本报告沿用其四个支柱、十个观察维度。')
-    text(p,20,84.5,'开源发展目标及其参照',10.3,'jade',True)
-    text(p,83,84.5,'十个观察维度',10.3,'jade',True)
-    text(p,139,84.5,'可核查的记录',10.3,'jade',True)
-    pillars = [
-        ('X1','人才规模与多样性','谁能加入，又能留下？','SDG 4　优质教育',['D01 规模与密度','D02 生态多样性'],['新参与者在 90 天内','是否再次作出贡献。']),
-        ('X2','技术产出与开放供给','其他团队能获得哪些材料？','SDG 9　产业、创新和基础设施',['D03 代码产出','D04 模型开放供给','D05 数据开放供给'],['模型权重、训练材料','是否开放，依何种许可。']),
-        ('X3','全球连接与网络效应','谁在现有成果上继续开发？','SDG 17　促进目标实现的伙伴关系',['D06 代码影响力','D07 模型影响力','D08 数据集影响力'],['后续版本是否注明基座，','训练是否引用该数据集。']),
-        ('X4','开源善治与公共价值','谁能维护，谁从中受益？','SDG 10　减少不平等',['D09 治理成熟度','D10 公共福祉'],['接手团队能否独立发布，','使用方能否承担运行费用。']),
-    ]
-    for i,(key,head,q,sdg,dims,proof) in enumerate(pillars):
-        y=88.2+i*19.8
-        p.rect(20,y,170,19.0,'subtle' if i%2==0 else 'tint')
-        text(p,23.2,y+5.6,key,10.8,'red',True,'word')
-        text(p,32.5,y+5.8,head,11.25,'ink',True)
-        text(p,32.5,y+11.5,q,9.1,'ink')
-        text(p,32.5,y+16.6,sdg,8.2,'muted',limit=48.8)
-        for j,dim in enumerate(dims):
-            text(p,83,y+5.55+j*5+(2.5 if len(dims)==2 else 0),dim,9.4,'ink')
-        for j,item in enumerate(proof):
-            text(p,139,y+7.5+j*5.7,item,9.65,'ink')
-    p.rect(20,170.2,170,13.2,'light')
-    text(p,24,178.8,'贯穿全书的观察主线',10.15,'jade',True)
-    for i,state in enumerate(['参与','供给','复用','治理','公共价值']):
-        x=72+i*25.5
-        text(p,x,178.95,state,11.2,'ink',True,'serif','center')
-        if i<4:arrow(p,x+6.7,177.4,x+(15.3 if i==3 else 17.8),177.4,'faded',.8,1.55)
-    caption(p,189,'图 1-4','四支柱与十个观察维度。左栏各选一个联合国目标作为研究参照，右栏举例说明本报告如何核查。')
-    rule(p,194.3)
-    reading(p,205,'1','两项中国模型成果，怎样进入同一个境外项目',
-            '2025 年，Open R1 团队用 DeepSeek-R1 生成数学解题过程，筛选后作为训练材料，再以千问 Qwen2.5-Math-7B-Instruct 为起点继续训练，发布了 OpenR1-Qwen-7B。发布者在模型说明（模型卡）中列出训练起点，在数据说明（数据卡）中交代解题样本来源。',231.5)
-    reading(p,241,'2','国际合作既可核对成果来源，也可检验使用效果',
-            '2026 年 7 月，中国科协联合国咨商开源创新专委会在日内瓦人工智能向善全球峰会边会上发布了 GOSD 预览版。基金会若与境外高校共同评估数学模型，双方可先核对训练版本，再用同一组题复测正确率和每百题的运行费用，作为是否共同维护该版本的依据。',268)
-    bar_sources(p,[('gosd7','GOSD 第 7 页'),('unai','联大第 78/311 号决议'),('mapping','指标对应表'),('model','Open R1 模型卡'),('training','训练数据卡'),('summit','日内瓦边会')])
-
-
-def page_standards():
-    p = new_page('1.3','怎样逐年衡量进展？','开源项目与开源标准共同支撑开放生态',
-                 '开源发展目标（OSDGs）说明希望改善什么，开源发展指标（OSDI）明确对象、单位和算法。本报告提出开源发展指数（OSIDX），用于比较同一指标相对基期的变化。要让不同机构能够复核，还需共同的规范和可以检验的开源实现。')
-    # Upper branches carry the two distinct contributions to the shared ecosystem.
-    # The two opposite base arrows situate the feedback between project and standard.
-    p.rect(20,77.1,170,36.9,'subtle')
-    p.poly([(46,103),(105,82.4),(164,103)],'white')
-    arrow(p,46,103,94.5,85.7,'jade',1.15,2.15)
-    arrow(p,164,103,115.5,85.7,'jade',1.15,2.15)
-    text(p,53.0,88.1,'提供可复用的技术',9.45,'jade',True,anchor='center')
-    text(p,157,88.1,'提供共同遵循的规则',9.45,'jade',True,anchor='center')
-    # Three labelled vertices. Stacked vector primitives keep curved edges sharp in print.
-    for x,y,w,h,label,fill in [(105,82.2,28.8,8.6,'开放生态','red'),
-                               (46,103,30.8,9.2,'开源项目','jade'),
-                               (164,103,30.8,9.2,'开源标准','jade')]:
-        r=h/2
-        p.rect(x-w/2+r,y-r,w-2*r,h,fill)
-        p.dot(x-w/2+r,y,r,fill)
-        p.dot(x+w/2-r,y,r,fill)
-        text(p,x,y+1.55,label,12.8,'white',True,'serif','center')
-    text(p,105,93.5,'技术共建与产业应用',9.15,'muted',anchor='center')
-    for y,label,polarity,tone in [(101.1,'将项目实践提炼为标准',1,'jade'),
-                                  (107.4,'按标准开发、测试并反馈',-1,'rust')]:
-        half=width(label,9.75,'sans',True)/2+2.4
-        west,east=62.3,147.7
-        if polarity==1:
-            p.line(west,y,105-half,y,tone,.83)
-            arrow(p,105+half,y,east,y,tone,.96,1.8)
-        else:
-            p.line(east,y,105+half,y,tone,.83)
-            arrow(p,105-half,y,west,y,tone,.96,1.8)
-        text(p,105,y+1.28,label,9.75,'ink',True,anchor='center')
-    text(p,46,112,'社区、代码与测试工具',9.2,'muted',anchor='center')
-    text(p,164,112,'术语、指标与验证方法',9.2,'muted',anchor='center')
-    p.rect(20,116,170,37,'tint')
-    p.rect(20,155.2,170,28.7,'subtle')
-    for y,name,source in [(122.3,'cesi-mark.png','std'),(158.4,'ieee-mark.png','ieee1')]:
-        rect=(23.5,y,53.0,y+22.3)
-        placements.append((len(pages)-1,rect,name))
-        links.append((len(pages)-1,rect,source))
-    text(p,58,123.2,'已发布的团体标准　中国电子技术标准化研究院参与起草',10.65,'jade',True)
-    text(p,58,130.1,'T/CESA 1270.3—2023　社区治理框架',10.3,'ink',True)
-    text(p,58,136.3,'T/CESA 1270.4—2023　项目评估模型',10.3,'ink',True)
-    text(p,58,142.5,'T/CESA 1270.5—2023　开源贡献者评估模型',10.3,'ink',True)
-    text(p,58,149.2,'《信息技术 开源治理》系列团体标准由中国电子工业标准化技术协会发布。',9.05,'muted')
-    text(p,58,162.1,'IEEE 在研项目　开源治理评价',10.65,'jade',True)
-    text(p,58,169.2,'IEEE P4209　开源项目评价模型',10.3,'ink',True)
-    text(p,58,175.4,'IEEE P4210　开源贡献者评估模型',10.3,'ink',True)
-    text(p,58,181.1,'两项均于 2026 年 9 月 25 日获批立项，处于研制阶段（Active PAR）。',9.05,'muted')
-    caption(p,190,'图 1-5','开源项目与标准协同支持技术共建和产业应用。三角图据中国电子技术标准化研究院《开源与标准协同发展研究报告》改绘。')
-    rule(p,194.3)
-    reading(p,205,'1','开放原子与电子标准院共同成立开源标准工作组',
-            '2026 年 11 月 20 日，开放原子与中国电子技术标准化研究院在第三届开源技术学术论坛上宣布成立工作组，推动“标准带开源、开源验标准”。双方拟从活跃项目中提炼多方已采用的技术做法，推动形成产业认可的标准。基金会可组织社区按同一草案测试，将差异反馈给起草组。',232)
-    reading(p,241,'2','社区治理框架给出了可用公开数据复算的示例',
-            '《社区治理框架》的资料性附录 C 以 OpenDigger 的全域 OpenRank 为例，说明如何用开发者与项目之间的协作关系衡量影响力。社区可以用它观察哪些仓库连接了较多协作力量。要了解某个团队能否长期维护项目，还要核对发布权限与人员交接记录。',268)
-    bar_sources(p,[('release','团标发布公告'),('std','第 3 部分附录 C'),('std4','第 4 部分'),('ieee1','IEEE P4209'),('ieee2','IEEE P4210'),('group','工作组成立记录')])
-
-
-def candidate_rows():
-    catalog=json.loads((INPUT/'gosd-osdi-candidates.json').read_text())
-    rows=[]
-    for pillar in catalog['groups']:
-        for dimension in pillar['dimensions']:
-            for item in dimension['indicators']:
-                rows.append((dimension['id'], dimension['name'], item['name'], item['question'],
-                             item['role'], ','.join(map(str,item['sdg']))))
-    with (TEX/'OSDI_29_candidates.csv').open('w',encoding='utf-8-sig',newline='') as out:
-        writer=csv.writer(out)
-        writer.writerow(['dimension','dimension_name','candidate','question','use','sdg_research_reference'])
-        writer.writerows(rows)
-    return rows
-
-
-def page_indicators(rows):
-    p = new_page('1.3','怎样逐年衡量进展？','OSDI 的 29 项候选指标',
-                 '开源发展指标（OSDI）将四个支柱、十个维度细化为 29 项候选指标。核心指标描述主要结果，诊断指标解释结构差异，驱动指标追踪过程变化。选择指标时，先明确要回答的问题，再核对所需记录能否取得。')
-    x_dim,x_label,x_q,x_use,x_sdg=21.5,58.0,100.0,165.0,182.6
-    for x,label,align in [(x_dim,'观察维度','left'),(x_label,'候选指标','left'),(x_q,'要回答的问题','left'),(x_use,'用途','center'),(x_sdg,'SDG','center')]:
-        text(p,x,77.5,label,9.35,'jade',True,anchor=align)
-    titles={'D01':('X1','人才规模与多样性',5),'D03':('X2','技术产出与开放供给',7),'D06':('X3','全球连接与网络效应',11),'D09':('X4','开源善治与公共价值',6)}
-    previous=None
-    y=79.8
-    for dim,name,label,question,use,sdg in rows:
-        if dim!=previous:
-            if dim in titles:
-                key,title,count=titles[dim]
-                p.rect(20,y,170,5.45,'light')
-                text(p,21.6,y+3.97,key,9.4,'red',True,'word')
-                text(p,28.8,y+3.98,title,9.7,'jade',True)
-                text(p,186.8,y+3.88,f'{count} 项',8.4,'muted',anchor='right')
-                y+=6.75
-            else:
-                rule(p,y-.5,21,189,'rule',.32)
-                y+=.63
-            text(p,x_dim,y+3.05,dim+'  '+name,9.0,'jade',True,limit=35.5)
-        text(p,x_label,y+3.05,label,9.3,'ink',limit=40.5)
-        if label.replace(' ','')=='高质量PR合入量':
-            question='多少修改请求（PR）符合质量要求并获采纳？'
-        text(p,x_q,y+3.05,question,9.05,'ink',limit=59)
-        text(p,x_use,y+3.05,{'核':'核心','诊':'诊断','驱':'驱动'}[use],8.75,'jade' if use=='核' else 'muted',use=='核',anchor='center')
-        text(p,x_sdg,y+3.05,sdg.replace(',',', '),8.7,'muted',anchor='center')
-        previous=dim
-        y+=4.31
-    assert y<237, y
-    text(p,20,239.6,'表 1-1',8.5,'jade',True)
-    text(p,33,239.6,'候选指标目录。“高质量”“高影响力”的判定条件随各专题列明。末列是本报告参照的联合国目标编号。',8.45,'muted')
-    evidence=json.loads((ROOT/'chapters/front-matter/data/observations.json').read_text())['china_findings']['cross_border']
-    with (INPUT/'model-flows-2026-09-13.csv').open(newline='') as f:
-        flows=list(csv.DictReader(f))
-    base=sum(int(flow['weight']) for flow in flows if flow['source']=='CN')
-    total=sum(int(flow['weight']) for flow in flows)
-    assert (base,total)==(evidence['china_base'],evidence['known_both_cross_border'])
-    p.rect(20,243,170,23.7,'tint')
-    text(p,23.5,249.5,'D07 模型影响力',10.35,'jade',True)
-    text(p,23.5,260.6,f'{100*base/total:.1f}%',19.3,'red',True,'word')
-    p.line(59.4,247,59.4,263.3,'rule',.65)
-    text(p,63.2,249.5,'M09　跨国派生关系中，有多少以中国团队的模型为起点？',10,'ink',True)
-    text(p,63.2,256.0,f'2026 年 9 月 13 日，Hugging Face 上可识别的 {total:,} 对跨国关系中，{base:,} 对源自中国基座。',9.4,'ink',limit=122.8)
-    text(p,63.2,262.25,f'一对指一个基座版本及其直接派生版本。全部直接派生关系中，两端地区均可识别的约占 {evidence["all_direct_known_both_pct"]}%。',8.55,'muted',limit=123)
-    bar_sources(p,[('gosd9','GOSD 第 9 页'),('mapping','29 项与国内观察量的对应'),('flows','跨国派生样本'),('schema','COSD 指标词典')])
-
-
-def load_months():
-    rank = json.loads((INPUT/'atomgit-openharmony-docs-openrank.json').read_text(), parse_float=Decimal)
-    months=[f'{year}-{month:02}' for year in (2025,2026) for month in (9,10,11)]
-    rows=[(month,Decimal(rank[month])) for month in months]
-    with (TEX/'OpenHarmony_OSIDX_example.csv').open('w',encoding='utf-8-sig',newline='') as out:
-        writer=csv.writer(out)
-        writer.writerow(['platform','repository','source_month','openrank'])
-        for month,value in rows:
-            writer.writerow(['AtomGit','openharmony/docs',month,f'{value:.2f}'])
-    return rows
-
-
-def page_opendigger(rows):
-    p = new_page('1.3','怎样逐年衡量进展？','用 OpenDigger 观察开源鸿蒙文档仓库',
-                 'OpenDigger 将开发者与代码仓库的公开协作记录整理成网络。OpenRank 依据协作对象和联系强度，衡量仓库在网络中的影响力。下图以开源鸿蒙的文档仓库为例，将这一得分换算为可与上年同期比较的指数。')
-    p.rect(20,79.0,170,27.7,'subtle')
-    for i,(name,line1,line2) in enumerate([('读取公开事件','问题讨论、修改请求','与评审记录'),('识别协作对象','按平台和仓库归集','标明仓库所属项目'),('计算 OpenRank','开发者与仓库构成网络','得分反映网络影响力'),('发布逐月数据','按仓库公开每月得分','保留月份和原始记录')]):
-        x=23.5+i*42.8
-        text(p,x,87.5,name,10.6,'jade',True)
-        text(p,x,96.6,line1,9.1,'ink')
-        text(p,x,102.4,line2,9.1,'ink')
-        if i<3:arrow(p,x+35.3,93.7,x+40.3,93.7,'faded',.8,1.45)
-    old,new=rows[:3],rows[3:]
-    means=[sum(v for _,v in group)/len(group) for group in (old,new)]
-    idx=(means[1]/means[0]*100).quantize(Decimal('.1'),rounding=ROUND_HALF_UP)
-    p.rect(20,110.1,170,55.9,'tint')
-    text(p,24,118.7,'开源鸿蒙文档仓库',12.05,'jade',True,'serif')
-    text(p,60,118.6,'AtomGit · openharmony/docs',9.4,'muted')
-    text(p,24,126.3,'月度 OpenRank（分）',9.1,'muted')
-    for x,yr,c in [(88.3,'2025','jade'),(109.1,'2026','red')]:
-        p.line(x,124.8,x+5.5,124.8,c,1.05,dash=yr=='2025')
-        p.dot(x+2.75,124.8,.88,'tint' if yr=='2025' else c,c,.85)
-        text(p,x+7.0,126.1,yr,8.4,c,True)
-    def line_y(value):
-        return 155.6-(float(value)-500)/500*24.8
-    for tick in (500,750,1000):
-        y=line_y(tick)
-        rule(p,y,35,129,'rule',.5)
-        text(p,33,y+1.0,f'{tick:,}',8.3,'muted',anchor='right')
-    coords=(47.0,82,116)
-    for period,(group,tone) in enumerate([(old,'jade'),(new,'red')]):
-        points=[(x,line_y(v)) for x,(_,v) in zip(coords,group)]
-        for (x,y),(nx,ny) in zip(points,points[1:]):
-            p.line(x,y,nx,ny,tone,1.25,dash=period==0)
-        for (x,y),(_,value) in zip(points,group):
-            p.dot(x,y,1.16,'tint' if period==0 else tone,tone,.95)
-            text(p,x,y+(4.9 if period==0 else -2.4),f'{value:.2f}',9.2,tone,True,anchor='center')
-    for x,label in zip(coords,['9 月','10 月','11 月']):
-        text(p,x,162,label,9.2,'ink',anchor='center')
-    p.line(134,114.4,134,162.2,'rule',.7)
-    text(p,139,119.2,'OSIDX 单仓分项试算',10.8,'jade',True)
-    text(p,139,137.4,str(idx),28.5,'red',True,'word')
-    text(p,139,144.3,'上年同期 = 100',9.4,'muted')
-    for j,(year,avg) in enumerate(zip([2025,2026],means)):
-        y=153.9+j*6.9
-        text(p,139,y,f'{year} 月均',9.15,'muted')
-        text(p,185.6,y,f'{avg:.2f}',10.45,'jade',True,anchor='right')
-    caption(p,172.0,'图 1-6','2025、2026 年均取 9—11 月，各月等权。分项指数＝本期月均得分 ÷ 上年同期月均得分 × 100，按未舍入值计算。')
-    rule(p,176.8)
-    text(p,20,185.5,'中国场景的 18 项观察量分别从哪里取证',13.7,'jade',True,'serif')
-    text(p,20,192,'本报告将 29 项候选指标与 18 项国内观察量对应。下列三类资料分别用于核查协作、复用和使用成效。',9.65,'ink')
-    with (DATA/'osdi-dictionary.csv').open(encoding='utf-8-sig',newline='') as f:
-        entries={row['id']:row['name'] for row in csv.DictReader(f)}
-    groups=[
-        (20,198.7,'平台记录与主体归属资料',['M01','M02','M03','M04','M05','M06','M07','M16','M17','M18']),
-        (107,198.7,'模型和数据集发布记录',['M09','M10','M11','M12']),
-        (107,224.1,'维护团队、使用单位与合作伙伴记录',['M08','M13','M14','M15']),
-    ]
-    assert sorted(code for _,_,_,codes in groups for code in codes)==sorted(entries)
-    for x,top,heading,codes in groups:
-        text(p,x,top,heading,9.85,'jade',True)
-        for row,code in enumerate(codes):
-            y=top+5.25+row*4.32
-            name=entries[code].replace('90天',' 90 天').replace('的OpenRank','的 OpenRank')
-            text(p,x,y,code,8.4,'muted',True)
-            text(p,x+9.2,y,name,9.1,'ink',limit=73)
-    p.line(103,196,103,243.5,'rule',.6)
-    p.rect(20,246,170,20.8,'light')
-    text(p,23.7,253.2,'单仓得分上升后，还需核实维护能否交接',10.4,'jade',True)
-    paragraph(p,23.7,259.5,162,'2026 年 9—11 月，该仓库月均得分比上年同期高 36.6%。基金会可核对由谁承担评审，再请另一团队独立修订并发布文档，以交接记录判断是否需要增配维护人员。',9.65,4.8,'ink','sans')
-    bar_sources(p,[('opendigger','OpenDigger 项目'),('method','OpenRank 算法'),('rawor','仓库原始月表'),('idx','分项指数规则'),('schema','18 项观察量定义')])
-
-
-def page_reading():
-    p = new_page('1.3','怎样逐年衡量进展？','从生态观察到政策建议',
-                 '同一项目可以出现在生态地图、影响力榜和技术全景中。将不同材料对应到同一个项目和统计期，有助于区分参与规模、维护责任与使用效果。主管部门和基金会可以据此确定支持对象，并约定怎样复核成效。')
-    text(p,20,84.3,'后续章节',10.4,'jade',True)
-    text(p,79,84.3,'读者的问题',10.4,'jade',True)
-    text(p,140,84.3,'主要证据',10.4,'jade',True)
-    for i,(code,ch,name,q,ev1,ev2) in enumerate([
-        ('COSO','第二章','中国开源生态地图','哪些地区的开发者参与了协作？','去重后的账号、贡献记录','及可识别的开发者所在地'),
-        ('COSR','第三章','中国开源影响力榜','哪些组织连接了项目和贡献者？','项目归属、协作关系','与同期 OpenRank 得分'),
-        ('COSL','第四章','中国开源技术全景','中国团队维护哪些关键组件？','组件依赖、原项目评审记录','与版本发布权限'),
-        ('COSA','第五章','中国大模型开源与全球协作','谁在中国模型基础上继续开发？','模型版本关系与复用影响力','（ModelRank）、许可及训练材料'),
-    ]):
-        y=89.0+i*16.8
-        p.rect(20,y,170,16.1,'subtle' if i%2==0 else 'tint')
-        text(p,23.5,y+6.1,code,10.8,'jade',True,'word')
-        text(p,37.8,y+6.1,ch,8.5,'muted')
-        text(p,23.5,y+12.7,name,9.65,'ink',True,limit=53.8)
-        text(p,79,y+9.9,q,9.7,'ink',limit=58)
-        text(p,140,y+6.7,ev1,9.1,'ink',limit=47.2)
-        text(p,140,y+12.3,ev2,9.1,'ink',limit=47.2)
-    p.rect(20,159.5,170,22.5,'light')
-    p.rect(20,159.5,1.2,22.5,'red')
-    text(p,25,168.9,'第六章　关键洞察与政策建议',11.9,'jade',True)
-    text(p,25,176.3,'每项建议写明支持对象、执行主体、预期改善和复核时间。',10.0,'ink')
-    caption(p,189,'图 1-7','第二至六章的研究问题与证据。附录 A 说明地区归属和平台覆盖，附录 B 列出监测建议与开放数据集。')
-    rule(p,194.3)
-    reading(p,205,'1','建议将 OSIDX 作为可复核的公共数据服务',
-            '本报告建议按期公开指标定义、统计对象、来源、原值和计算版本，并接受纠错。本稿使用 2026 年 1—11 月可核数据，定日快照单列。待两年同期数据齐备后重算全年指标。缺月或基期为零的分项暂缓计算，全国综合指数的样本和权重仍需验证。',231.5)
-    reading(p,241,'2','在资助设备适配时，预先约定验收和复核条件',
-            '基金会可在立项时与使用单位约定设备版本、任务和费用范围。复核时，由另一维护团队独立构建、发布并恢复旧版本（M08），再由另一使用单位按原任务复测（M13）。最后核算每次达标服务的成本（M14）。这三项记录可作为是否继续资助的依据。',268)
-    bar_sources(p,[('schema','COSD 指标词典'),('appendix','开放数据与复算说明'),('idx','监测方法与分项定义')])
-
-
-def build():
-    from opening_layout import write_reading
-    TEX.mkdir(parents=True,exist_ok=True)
-    page_ecosystem()
-    page_device()
-    page_policy()
-    page_goals()
-    page_standards()
-    page_indicators(candidate_rows())
-    page_opendigger(load_months())
-    page_reading()
-    write_reading(pages, TEX / "reading.json")
-    tex=preamble()+'\\begin{document}\n'+'\n\\newpage\n'.join(page.tex() for page in pages)+'\\end{document}\n'
-    (TEX/'chapter.tex').write_text(tex)
-    (TEX/'sources.json').write_text(json.dumps(SOURCES,ensure_ascii=False,indent=2)+'\n')
-    (TEX/'layout.json').write_text(json.dumps({'ops':[p.ops for p in pages],'links':links,'placements':placements},ensure_ascii=False,indent=1))
-
-
-def finish():
-    doc=fitz.open(TEX/'chapter.pdf')
-    assert len(doc)==len(pages)==8
-    for n,rect,name in placements:
-        box = fitz.Rect([v*MM for v in rect])
-        if name.endswith('.png'):
-            doc[n].insert_image(box, filename=str(HERE / 'figures' / name))
-        else:
-            with fitz.open(TEX/name) as asset:
-                doc[n].show_pdf_page(box,asset,0)
-    for n,rect,key in links:
-        doc[n].insert_link({'kind':fitz.LINK_URI,'uri':SOURCES[key][1],'from':fitz.Rect([v*MM for v in rect])})
-    doc.set_toc([[1,'第一章　'+TITLE,1],
-                 [2,'1.1　从中国发起，到共同维护',1], [3,pages[1].title,2],
-                 [2,'1.2　哪些开源发展目标值得追踪？',3],[3,pages[3].title,4],
-                 [2,'1.3　怎样逐年衡量进展？',5],[3,pages[5].title,6],[3,pages[6].title,7],[3,pages[7].title,8]])
-    doc.set_metadata({'title':'2026 中国开源发展报告 · 第一章　从开放协作到公共价值（评审稿 v0.3）',
-        'author':'开放原子国际开源基金会、奇点智能研究院联合编写组','subject':'开源体系、开源发展目标、指标与分项指数',
-        'keywords':'COSD, OSDGs, OSDI, OSIDX, OpenHarmony, OpenDigger, OpenRank',
-        'creationDate':"D:20261207000000+08'00'",'creator':'COSD · XeLaTeX'})
-    ns={'x':'adobe:ns:meta/','rdf':'http://www.w3.org/1999/02/22-rdf-syntax-ns#','dc':'http://purl.org/dc/elements/1.1/'}
-    for key,uri in ns.items(): ET.register_namespace(key,uri)
-    def tag(k,s): return '{'+ns[k]+'}'+s
-    root=ET.Element(tag('x','xmpmeta')); rdf=ET.SubElement(root,tag('rdf','RDF'))
-    desc=ET.SubElement(rdf,tag('rdf','Description'),{tag('rdf','about'):''})
-    refs=ET.SubElement(ET.SubElement(desc,tag('dc','source')),tag('rdf','Bag'))
-    for name,url in SOURCES.values():ET.SubElement(refs,tag('rdf','li')).text=name+' | '+url
-    ET.SubElement(refs,tag('rdf','li')).text='编写组提供的电子标准院图件《“开源项目”与“开源标准”协同共建开放技术和产业生态》，题注 2023 年 12 月，见图 1-5。'
-    ET.SubElement(refs,tag('rdf','li')).text='图 1-5 沿用编写组提供的 CESI 与 IEEE 项目标识版式；标识对应的标准号及状态已与发布公告及 IEEE SA 项目登记核对。'
-    doc.set_xml_metadata(ET.tostring(root,encoding='unicode'))
-    for path, description in [
-        (TEX/'OSDI_29_candidates.csv', '29 research indicators, the associated questions, purposes and SDG references.'),
-        (DATA/'osdi-dictionary.csv', 'Full definitions and data requirements for the 18 COSD observations.'),
-        (INPUT/'model-flows-2026-09-13.csv', '186 source-to-target flows used in the China model share example, dated 2026-09-13.'),
-        (DATA/'osdi-crosswalk.csv', 'Ten dimensions linking the global candidates and domestic observations.'),
-        (TEX/'OpenHarmony_OSIDX_example.csv', 'Six original monthly OpenRank observations, September to November in 2025 and 2026.'),
-    ]:
-        doc.embfile_add(path.name, path.read_bytes(), filename=path.name, desc=description)
-    dest=WORK/'review/chapter1-v0.3.pdf'
-    dest.parent.mkdir(parents=True,exist_ok=True)
-    doc.save(dest,garbage=4,deflate=True)
-    doc.close()
-
-
-if __name__=='__main__':
-    build()
-    if '--finish' in sys.argv:finish()
+def indicators():
+    p=main(7,3,'OSDI 的 29 项候选指标','想了解有多少人参加，先看第一组。关心谁能参与制定规则，看第四组。再按用途选择指标。“核心”看结果，“诊断”解释差异，“驱动”追踪可能影响结果的过程。','开源发展指标　／　按问题查找')
+    candidates=records('OSDI_29_candidates.csv')
+    groups=defaultdict(list)
+    for row in candidates:groups[row['dimension']].append(row)
+    assert len(candidates)==29 and len(groups)==10
+    uses={'核':'核心','诊':'诊断','驱':'驱动'}
+    prompts=['有多少开发者参与了公开协作？','开发者在哪些地方比较集中？','新加入的开发者人数增长多快？','跨国协作占全部协作的多大比例？','高校与科研机构的贡献占多少？',
+    '多少仓库的活动达到统计要求？','不同开发者各自贡献了多少？','多少修改请求（PR）达标并获采纳？','发布了多少符合开放条件的模型？','哪些类型的机构或个人发布了模型？','发布了多少符合开放条件的数据集？','哪些类型的机构或个人提供了数据？',
+    '这个仓库在协作网络中有多大影响？','有多少地区达到较高的影响力水平？','有多少组织达到这一水平？','有多少项目达到这一水平？','有多少开发者达到这一水平？','哪些公开记录表明有人用了这个模型？','多少人关注、讨论这个模型？','哪些新模型在它的基础上继续开发？','哪些公开记录表明有人用了这些数据？','围绕数据集有多少关注和讨论？','被其他项目继续使用的数据集占多少？',
+    '由基金会托管的项目占多少？','制定规则时，各方参与是否均衡？','许可符合核验要求的项目占多少？','哪些机构和个人在共建数字公共品？','采用高开放度许可的资源占多少？','来源、用途、开放范围和限制清楚吗？']
+    assert len(prompts)==29
+    for x,t in [(57,'观察维度'),(163,'候选指标'),(284,'要回答的问题')]:p.text(x,203,t,9.55,'jade',True)
+    center(p,464,203,'用途',9.55,'jade',True);center(p,518,203,'SDG',9.55,'jade',True)
+    y=211;rh=12.95;bh=16.95;i=0
+    GEO['dimensions']={};GEO['pillars']={}
+    xgroups=[('人才规模与多样性',[1,2]),('技术产出与开放供给',[3,4,5]),('全球连接与网络效应',[6,7,8]),('开源善治与公共价值',[9,10])]
+    for k,(xtitle,ds) in enumerate(xgroups,1):
+        tot=sum(len(groups['D%02d'%g]) for g in ds)
+        p.box(52,y,490,bh,'ash')
+        yy=y+bh/2+3.4
+        p.text(57,yy,f'X{k}',9.55,'bright',True,'Word');p.text(79,yy,xtitle,9.65,'jade',True)
+        right(p,536,yy,f'{tot} 项',9.1,'jade',True)
+        GEO['pillars'][f'X{k}']=[y,y+bh]
+        y+=bh
+        for d0 in ds:
+            d='D%02d'%d0;gg=groups[d];h=len(gg)*rh
+            GEO['dimensions'][d]=[y,y+h]
+            p.box(52,y,103,h,'off')
+            p.rule(155,y+1.2,155,y+h-1.2,'line',.38)
+            p.text(57,y+h/2+3.26,d+' '+gg[0]['dimension_name'],9.35,'jade',True,fit=97)
+            for j,row in enumerate(gg):
+                ry=y+(j+.5)*rh+3.18
+                p.text(163,ry,row['candidate'],9.25,'ink',fit=118)
+                p.text(284,ry,prompts[i],9.02,'ink',fit=162)
+                core=row['use']=='核'
+                center(p,464,ry,uses[row['use']],9.1,'jade' if core else 'muted',core)
+                center(p,518,ry,row['sdg_research_reference'].replace(',',', '),8.75,'muted',fit=47)
+                MAPPING[i+1]=dict(row,print_question=prompts[i])
+                i+=1
+            y+=h
+            if d0!=ds[-1]:p.rule(55,y,539,y,'line',.51)
+    p.rule(52,y,542,y,'rule',.55)
+    caption(p,y+14.3,'表 1-1','末列是研究中参照的联合国目标编号。“高质量”和“高影响力”的具体门槛见相应专题。','gosd9')
+    p.link((53,187,271,y),url('mapping'))
+    flows=records('model-flows-2026-09-13.csv')
+    total=sum(int(z['weight']) for z in flows if z['source']!=z['target'])
+    cn=sum(int(z['weight']) for z in flows if z['source']=='CN' and z['target']!='CN')
+    assert (cn,total)==(5888,10943)
+    CHECK['M09']=dict(numerator=cn,denominator=total,share=cn/total,observed='2026-09-13',coverage_both_ends_all_pairs_pct=2.59)
+    p.box(52,677,490,70,'paper')
+    center(p,98,698,'D07 → M09',8.65,'jade',True)
+    center(p,98,729,f'{cn/total:.1%}',20.8,'red',True)
+    p.rule(145,688,145,737,'rule',.65)
+    p.text(157,696,'能查清来源的跨国模型复用中，有多少以中国模型为起点？',10.65,'jade',True,'Serif',fit=380)
+    para(p,157,712,376,'把一个模型版本和直接借用它开发的版本记为一对。2026 年 9 月 13 日，Hugging Face 上可识别的 10,943 对跨国关系中，5,888 对源自中国模型。全部直接派生关系中，仅约 2.59% 能同时识别两端的发布地。',9.1,13.55,3,'ink','Sans')
+    p.link((52,677,542,747),url('flows'))
+    refs(p,('GOSD 第 9 页','gosd9'),('指标与国内观察量的对应','mapping'),('跨国派生样本','flows'),('COSD 指标词典','schema'))
+def measure():
+    p=main(8,3,'协作影响力提高了，谁能接手维护？','开源鸿蒙把使用说明、安装指南和历次修改保存在一个文档仓库里。OpenDigger 整理公开的讨论、修改和审核记录。OpenRank 看哪些人一起参与了这个仓库的工作、他们还参与哪些项目、联系有多紧密，据此衡量仓库的协作影响力。','开源鸿蒙　／　同一仓库的同期比较')
+    steps=[('记录一次修改','有人发现说明有误，','提出修改建议。'),('找到协作双方','查谁提出、谁审核，','改的是哪个仓库。'),('计算影响力','把人和仓库连成网，','按协作关系评分。'),('逐月比较','取相同的三个月，','比较两年的月均分。')]
+    p.box(52,211,490,65,'pale')
+    for j,(h,a,b) in enumerate(steps):
+        x=113.25+j*122.5
+        center(p,x,231,h,10.55,'jade',True)
+        center(p,x,249,a,8.85,'ink')
+        center(p,x,262,b,8.85,'ink')
+        if j<3:diag(p,x+50.5,243,x+71,243,'med',.92)
+    raw=records('OpenHarmony_OSIDX_example.csv');assert len(raw)==6
+    series=[[Decimal(d['openrank'])for d in raw if d['source_month'].startswith(str(year))]for year in (2025,2026)]
+    avg=[sum(z)/3 for z in series];ix=avg[1]/avg[0]*100;growth=ix-100
+    assert [f'{v:.2f}' for v in avg]==['654.66','894.21'] and f'{ix:.1f}'=='136.6'
+    CHECK['OSIDX']=dict(AtomGit='openharmony/docs',source=raw,means=[str(x) for x in avg],base=100,index=str(ix),growth_pct=str(growth))
+    p.text(52,298,'开源鸿蒙文档仓库',11.3,'jade',True)
+    p.text(153,298,'AtomGit  /  openharmony/docs',9.1,'muted')
+    p.text(52,317,'月度 OpenRank（分）',8.75,'muted')
+    for j,col in enumerate(['med','bright']):
+        x=252+64*j
+        p.rule(x,313,x+19,313,col,1.5)
+        if j:p.circle(x+9.5,313,2.65,col)
+        else:p.box(x+7,310.5,5,5,col)
+        p.text(x+23,316.5,str(2025+j),8.9,'ink',True)
+    def yy(v):return 417-(float(v)-500)*.157
+    for v in [500,750,1000]:
+        y=yy(v);right(p,80,y+3.1,f'{v:,}',8.8,'muted');p.rule(89,y,369,y,'line',.53)
+    xx=[125,229,333]
+    for j,vals in enumerate(series):
+        col=['twig','bright'][j]
+        for a in range(2):p.rule(xx[a],yy(vals[a]),xx[a+1],yy(vals[a+1]),col,1.72)
+        for x,v in zip(xx,vals):
+            y=yy(v)
+            if j:p.circle(x,y,3.1,col)
+            else:p.box(x-2.85,y-2.85,5.7,5.7,col)
+            center(p,x,y+(-8 if j else 14.25),f'{v:.2f}',9.1,col,True)
+    for i,x in enumerate(xx):center(p,x,436,str(i+9)+' 月',9.25,'muted')
+    p.box(386,286,156,154,'paper')
+    center(p,464,306,'OSIDX 分项试算',10.6,'jade',True)
+    center(p,464,343,f'{ix:.1f}',27.75,'red',True)
+    center(p,464,361,'上年同期为 100',9.05,'muted')
+    p.rule(400,373,528,373,'line',.56)
+    for i,value in enumerate(avg):
+        p.text(400,394+i*21,str(i+2025)+' 年月均',9.2,'muted')
+        right(p,528,394+i*21,f'{value:.2f} 分',9.8,'jade',True)
+    p.link((386,286,542,440),url('idx'))
+    caption(p,456,'图 1-6','两年各取 9—11 月，三个月等权。分项指数＝本期月均分 ÷ 上年同期月均分 × 100，用未舍入值计算。','rawor')
+    h2(p,482,'中国场景的 18 项观察量，分别去哪里查？','定义见全书附录 B 第 112—114 页')
+    p.rule(52,491,542,491,'med',.67);p.rule(295,500,295,652,'line',.6)
+    dic={int(v['id'][1:]):v['name']for v in records('osdi-dictionary.csv')};assert len(dic)==18
+    groups=[(52,508,'平台记录和参与者资料',[1,2,3,4,5,6,7,16,17,18]),(307,508,'模型和数据集发布说明',[9,10,11,12]),(307,589,'维护团队和使用单位的验收记录',[8,13,14,15])]
+    for x,y,lab,ids in groups:
+        p.text(x,y,lab,10.0,'jade',True)
+        for k,n in enumerate(ids):
+            yy1=y+16.2+k*13.55;highlight=n in [8,13,14]
+            p.text(x,yy1,f'M{n:02}',8.69,'bright' if highlight else 'jade',True)
+            s=dic[n].replace('90天',' 90 天').replace('的OpenRank','的 OpenRank')
+            p.text(x+29,yy1,s,8.98,'ink',fit=202)
+            p.link((x,yy1-10,x+232,yy1+2),9 if n in [8,13,14] else url('schema'))
+    p.box(52,666,490,82,'pale');p.box(52,666,2.8,82,'jade')
+    p.text(65,688,f'月均分提高了 {growth:.1f}%，能据此决定是否继续资助吗？',12.3,'jade',True,'Serif')
+    para(p,65,706.8,463,'这组分数衡量文档仓库的协作影响力。要判断投入能否保障系统持续运行，还要看另一支团队能否依据现有资料独立发布版本，必要时恢复到上一版。如果授权不够或说明缺失，补齐这些条件比增加文档修改次数更有助于交接。第 9 页列出三项核验办法。',10.1,15.1,3)
+    p.link((52,666,542,748),9)
+    refs(p,('OpenDigger 项目','opendigger'),('OpenRank 算法','method'),('仓库原始月表','rawor'),('分项指数规则','idx'),('18 项观察量定义','schema'))
+def handover():
+    p=Page(9);head(p);foot(p)
+    p.title='下一年度的经费，依据什么安排？'
+    p.text(52,93,'第一章回望　／　第二章预告',10.65,'red',True)
+    right(p,542,93,'1.3　怎样逐年衡量进展？',8.8,'jade',True)
+    p.text(52,133,p.title,24.4,'ink',True,'Serif',fit=490)
+    para(p,52,162,490,'国务院办公厅印发的《国家政务信息化项目建设管理办法》明确了评价结果的用途。对国家统一电子政务网络平台、国家重点业务信息系统等适用项目，评价结果是安排下一年度政府投资和运行维护经费的重要依据。',10.85,16.8,3,'ink','Sans')
+    p.link((50,146,544,201),url('budget'))
+    h2(p,221,'图 1-7　国家政务信息化项目的评价安排','国办发〔2019〕57 号')
+    p.box(52,234,490,99,'pale')
+    times=[('第二十条','建设期内每年年底前','建设单位评价绩效目标执行情况，向项目审批部门提交报告。'),('第二十七条','验收投运后 12 至 24 个月内','建设单位开展自评，将报告报送项目审批部门和财政部门。'),('第三十二条','安排下一年度经费时','审批部门和主管部门提出整改意见，把评价结果作为安排经费的重要依据。')]
+    for j,(ref,period,txt)in enumerate(times):
+        x=64+j*163
+        p.text(x,253,ref,8.83,'red',True)
+        if j<2:diag(p,x+57,249,x+147,249,'med',.83)
+        p.text(x,273,period,10.25,'deep',True,fit=148)
+        para(p,x,291,144,txt,9.35,14.2,3,'ink','Sans')
+    p.link((52,206,542,333),url('budget'))
+    h2(p,361,'涉及开源复用的项目，建议补查三项记录','本报告建议　／　全书附录 B')
+    p.rule(52,371,542,371,'med',.8)
+    checks=[
+      ('M08','换一支团队，能接手吗？','由第二支团队独立制作、发布新版，再恢复到上一版。','独立完成全部步骤的版本数 ÷ 事先登记要交接的版本数。'),
+      ('M13','换一家单位，还能用吗？','由第二家单位按约定条件独立安装、复测。','独立复测通过的案例数 ÷ 事先登记应测的案例数。'),
+      ('M14','同等质量下，花费降低了吗？','统一服务内容、质量要求和核算周期。','部署、适配和运维的总费用 ÷ 质量达标的服务量。')]
+    for j,(ident,t,b,a)in enumerate(checks):
+        y=371+j*45.5
+        p.text(52,y+26.6,ident,9.6,'red',True)
+        p.text(90,y+26.6,t,10.55,'jade',True,fit=150)
+        p.text(250,y+17.7,b,9.8,'ink',False,'Serif',fit=291)
+        p.text(250,y+33.5,a,9.25,'muted',fit=291)
+        p.rule(52,y+45.5,542,y+45.5,'line',.52)
+        p.link((52,y,542,y+45.5),url('schema'))
+    para(p,52,528,489,'以上三项是本报告建议的观察量。比较成本时，未达标部分的支出也要计入总费用。没有同等服务质量、相同统计范围的对照数据，就不能断言复用节省了经费。',10.15,15.3,2)
+    h2(p,574,'回到全书，四个视角分别回答什么？','下列页码对应全书版')
+    rows=[('COSO','中国开源生态地图','哪些地方有持续参与的开发者？',10),('COSR','中国开源影响力榜','哪些企业、高校和社区在共同开发？',27),('COSL','中国开源技术与产业全景','哪些项目已获行业采用，由谁维护？',50),('COSA','中国大模型开源与全球协作','哪些中国模型被其他团队继续开发？',68)]
+    for j,(code,t,q,n) in enumerate(rows):
+        y=584+j*23.8
+        p.rule(52,y,542,y,'rule',.5)
+        p.text(52,y+15.4,code,9.7,'red',True)
+        p.text(105,y+15.4,t,10.18,'jade',True)
+        p.text(277,y+15.4,q,9.46,'ink',False,'Serif')
+        right(p,540,y+15.4,str(n),9.5,'jade',True)
+    p.rule(52,679.2,542,679.2)
+    p.box(52,690,490,55,'pale')
+    p.text(64,711,'第二章　先看协作发生在哪里',12.35,'jade',True,'Serif')
+    right(p,529,710,'第 10 页  →',10.1,'red',True)
+    p.text(64,732,'一个地区发起的项目，常有外地团队参与。怎样区分开发者所在地、贡献来源和项目归属？',9.85,'ink')
+    refs(p,('《办法》第二、二十、二十七、三十二条','budget'),('指标词典','schema'),('监测建议','idx'),('协作分值',8),('三种分布','f7'))
+    p.link((503,798,544,824),1)
+def layout():
+    preface();contents();executive();global_pages();china_pages();methods();public_value()
+    chapter_gate();actors();certificate();policy();goals();standards();indicators();measure();handover()
+    keys=['f'+str(k) for k in (1,2,3,4,5,6,8,9,10,11,14,15)]+list(range(1,10))
+    export([PAGES[i] for i in keys],'opening_review')
+    for fname,what in [('geometry',GEO),('indicator-questions',MAPPING),('reproduction',CHECK),('page-sources',SOURCES)]:
+        (HERE/(fname+'.json')).write_text(json.dumps(what,ensure_ascii=False,indent=2))
+    if '--tex-only' not in sys.argv:compilepdf('opening_review')
+if __name__=='__main__':layout()

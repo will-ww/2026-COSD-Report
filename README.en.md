@@ -1,18 +1,15 @@
 # China Open Source Development Report 2026
 
-[中文](README.md)
+[中文](README.md) · [Editorial charter](docs/report-constitution.md) · [Review record](docs/review-record.md)
 
-The OpenAtom International Foundation and the Singularity Intelligence Research Institute jointly convene the report. It follows contributions originating in China through reuse, shared governance and long-term maintenance by independent teams.
+The two compiling institutions, 开放原子国际开源基金会 and 奇点智能研究院, examine who contributes to open projects, who provides reusable resources and how other teams maintain them. The report connects these observations to governance and public value.
 
-Editorial baseline **v0.4** archives the [front matter v0.13](chapters/front-matter/README.md) (cover and i–xv) and [Chapter 1 v0.3](chapters/01/README.md) (pages 1–8) as working review editions. The calendar year covers 1 January–31 December 2026. The December working edition uses observations available through November, with historical comparisons and snapshot dates shown separately.
+Editorial baseline **v0.5** records review edition **v0.9.4** of December 9, 2026. The 26-page extract includes the cover, preliminary pages i–xvi and Chapter 1, pages 1–9. The table of contents covers all six chapters. Institutional sign-off and final calendar-year figures remain open.
 
-| Perspective | Question |
-| --- | --- |
-| COSO · China Open Source Observatory | Where do developers participate, contribute and sustain collaboration? |
-| COSR · China Open Source Rankings | Which organizations connect projects and contributors? |
-| COSL · China Open Source Landscapes | Which components do teams in China maintain, and who can review and release them? |
-| COSA · China Open Source Adoption and Global Collaboration | Who builds on open models released by Chinese teams, and what can others reuse? |
+- [Front matter and chapter plan](chapters/front-matter/README.md)
+- [Chapter 1 and evidence](chapters/01/README.md)
+- [Policy and institutional sources by page](chapters/01/policy-index.csv)
+- [Research claims](docs/claims-map.md) and [review criteria](docs/review-checklist.md)
+- [Rebuild the Chinese print edition](report/README.md) and [verify review fingerprints](report/opening-baseline.json)
 
-Chapter 6 brings together key insights and policy recommendations. OSDGs articulate the development goals, OSDI defines the observations, and OSIDX is the editors’ proposal for public indices and reproducible data services. Chapter 1 uses OpenHarmony as its lead case. Its index example compares the same three calendar months for a single AtomGit documentation repository. National coverage and composite weights remain under study.
-
-[Constitution](docs/report-constitution.md) · [Review record](docs/review-record.md) · [Evidence](docs/claims-map.md) · [Indicator dictionary](data/osdi-dictionary.csv) · [Build the two review editions](report/README.md)
+Domestic observations currently cover January–November 2026. The main international comparison spans July 2025 through June 2026. Estimates, platform years and dated snapshots carry their own labels. Print PDFs are circulated separately.

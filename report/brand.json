@@ -1,0 +1,40 @@
+{
+  "logo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"576\" height=\"156\" viewBox=\"0 0 96 26\" role=\"img\" aria-labelledby=\"title desc\">\n<title id=\"title\">COSD 开卷中英组合</title><desc id=\"desc\">不对称墨色书叶及一方朱记，右侧为 COSD、中国开源发展报告及英文名称。</desc>\n<polygon points=\"1,8.95 4.5833,10.3833 8.4533,21.85 5.3717,20.7033\" fill=\"#38564E\"/>\n<polygon points=\"5.1567,5.0083 9.17,6.7283 11.75,22.1367 9.0267,23.4267\" fill=\"#38564E\"/>\n<polygon points=\"10.46,5.51 17.4833,3.5033 16.5517,18.5533 12.825,22.065\" fill=\"#38564E\"/>\n<polygon points=\"18.7017,2.5 22.5,2.5 22.5,6.2983 18.7017,6.2983\" fill=\"#963D32\"/>\n</svg>",
+  "authorColors": [
+    "#BF0002",
+    "#003A44"
+  ],
+  "palette": {
+    "ink": "1F2C2A",
+    "deep": "173C37",
+    "jade": "38564E",
+    "red": "BF0002",
+    "paper": "F7F5EC",
+    "white": "FFFFFF",
+    "light": "E8EFE9",
+    "muted": "4D605B",
+    "rule": "CBD4CA",
+    "pale": "D6E5D9",
+    "rose": "F6E8E1",
+    "soft": "67685F",
+    "pink": "F0A99A",
+    "mono": "252825",
+    "accentGreen": "003A44",
+    "accentRed": "BF0002",
+    "subtle": "F2F5F1",
+    "faded": "84978F",
+    "rust": "87372D",
+    "tint": "F8F7F2",
+    "num": "27463E",
+    "silk": "F7F0E3",
+    "paleJade": "EFF3ED",
+    "guideRed": "963D32"
+  },
+  "commit": "93091ddf54a17cb401e72c2e9f77fc3ec5a7ebe8",
+  "gosd": "8a3679057e20a2e5bfe2a737d71e6a622f9d9064",
+  "marks": [
+    "brand/partners/openatom.svg",
+    "brand/partners/singularity.svg",
+    "brand/cosd/v0.3/assets/lockup-light.svg"
+  ]
+}

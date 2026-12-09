@@ -1,0 +1,57 @@
+{
+  "M09": {
+    "numerator": 5888,
+    "denominator": 10943,
+    "share": 0.5380608608242712,
+    "observed": "2026-09-13",
+    "coverage_both_ends_all_pairs_pct": 2.59
+  },
+  "OSIDX": {
+    "AtomGit": "openharmony/docs",
+    "source": [
+      {
+        "platform": "AtomGit",
+        "repository": "openharmony/docs",
+        "source_month": "2025-09",
+        "openrank": "633.43"
+      },
+      {
+        "platform": "AtomGit",
+        "repository": "openharmony/docs",
+        "source_month": "2025-10",
+        "openrank": "609.14"
+      },
+      {
+        "platform": "AtomGit",
+        "repository": "openharmony/docs",
+        "source_month": "2025-11",
+        "openrank": "721.41"
+      },
+      {
+        "platform": "AtomGit",
+        "repository": "openharmony/docs",
+        "source_month": "2026-09",
+        "openrank": "840.80"
+      },
+      {
+        "platform": "AtomGit",
+        "repository": "openharmony/docs",
+        "source_month": "2026-10",
+        "openrank": "917.23"
+      },
+      {
+        "platform": "AtomGit",
+        "repository": "openharmony/docs",
+        "source_month": "2026-11",
+        "openrank": "924.59"
+      }
+    ],
+    "means": [
+      "654.66",
+      "894.2066666666666666666666667"
+    ],
+    "base": 100,
+    "index": "136.5910039817106080509984827",
+    "growth_pct": "36.5910039817106080509984827"
+  }
+}

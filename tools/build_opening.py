@@ -90,50 +90,43 @@ def compile_tex(out, name):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--gosd-pdf", type=Path, help="Optional original GOSD v1.12 for the reading-guide inset")
-    parser.add_argument("--certificate-pdf", type=Path, help="Optional original OAOH20220900019 certificate")
+    parser.add_argument("--certificate-pdf", type=Path, help="Review inset or the original certificate")
+    parser.add_argument("--full-pdf", type=Path, help="Optional COSD full review for the live 2-3 illustration")
     args = parser.parse_args()
-    check_original(args.gosd_pdf, "gosd_print")
-    check_original(args.certificate_pdf, "certificate")
-    front, chapter = WORK / "front", WORK / "chapter1"
-    for directory in (front, chapter):
-        directory.mkdir(exist_ok=True, parents=True)
-    fontsetup(front)
-    for family in ("Sans", "Serif"):
-        for style in ("Regular", "Bold"):
-            filename = f"{family}{style}.otf"
-            target = chapter / filename
-            if not target.exists():
-                shutil.copyfile(front / filename, target)
-
-    for logo in ("openatom", "singularity"):
-        subprocess.run(["inkscape", str(ROOT / "brand/partners" / f"{logo}.svg"),
-                        "--export-type=pdf", "--export-area-page", "-o", str(front / f"{logo}.pdf")],
-                       check=True, stdout=subprocess.DEVNULL)
-    maps(front)
-    if args.gosd_pdf:
-        index = MANIFEST["reference_inputs"]["gosd_print"]["page_index"]
-        with fitz.open(args.gosd_pdf) as source, fitz.open() as pdf:
-            pdf.insert_pdf(source, from_page=index, to_page=index, links=False, annots=False)
-            pdf.save(front / "reading-original.pdf", garbage=4, deflate=True)
-    else:
-        inset(front / "reading-original.pdf", FRONT / "figures/gosd-figure-2-1.png", 595.28, 841.89)
+    src,front=WORK/"src",WORK/"front"
+    for q in (src/"tables",front):q.mkdir(exist_ok=True,parents=True)
+    for path in [ROOT/"report"/n for n in ("book.py","leaf.py","brand.json","compile.py")]+[
+        CHAPTER/"chapter.py",CHAPTER/"sources.json",FRONT/"opening.py",FRONT/"front.py",
+        FRONT/"foreword.json",FRONT/"data/annual-source.json",FRONT/"data/observations.json"]:
+        shutil.copyfile(path,src/path.name)
+    for name in ("cesi","ieee"):
+        shutil.copyfile(CHAPTER/f"figures/{name}-mark.png",src/f"{name}.png")
+    for path in [CHAPTER/"data"/n for n in ("OSDI_29_candidates.csv","OpenHarmony_OSIDX_example.csv","model-flows-2026-09-13.csv")]+[
+        ROOT/"data/osdi-crosswalk.csv",ROOT/"data/osdi-dictionary.csv"]:
+        shutil.copyfile(path,src/"tables"/path.name)
     if args.certificate_pdf:
-        shutil.copyfile(args.certificate_pdf, chapter / "product-certificate.pdf")
+        expected=MANIFEST["reference_inputs"]["certificate"]
+        if hashlib.sha256(args.certificate_pdf.read_bytes()).hexdigest() not in {expected["sha256"],expected["inset_sha256"]}:
+            raise ValueError("Certificate does not match OAOH20220900019")
+        shutil.copyfile(args.certificate_pdf,src/"certificate.pdf")
     else:
-        inset(chapter / "product-certificate.pdf", CHAPTER / "figures/OAOH20220900019.jpg", 540, 780)
+        inset(src/"certificate.pdf",CHAPTER/"figures/OAOH20220900019.jpg",540,780)
+    subprocess.run([sys.executable,str(src/"chapter.py")],cwd=src,check=True)
+    fontsetup(front)
+    def make_svg(source,target):
+        subprocess.run(["inkscape",str(source),"--export-type=pdf","--export-area-page",
+                      "-o",str(front/(target+".pdf"))],check=True,stdout=subprocess.DEVNULL)
+    for name in ("openatom","singularity"):make_svg(ROOT/"brand/partners"/(name+".svg"),name)
+    maps(front)
+    if args.full_pdf:
+        check_original(args.full_pdf,"reading_guide")
+        ix=MANIFEST["reference_inputs"]["reading_guide"]["page_index"]
+        with fitz.open(args.full_pdf) as original,fitz.open() as inset_doc:
+            inset_doc.insert_pdf(original,from_page=ix,to_page=ix,links=False,annots=False)
+            inset_doc.save(front/"reading-original.pdf",garbage=4,deflate=True)
+    else:make_svg(FRONT/"figures/cosd-figure-2-3.svg","reading-original")
+    subprocess.run([sys.executable,str(FRONT/"plates.py")],check=True)
+    compile_tex(front,"front")
+    subprocess.run([sys.executable,str(FRONT/"finalize.py")],check=True)
 
-    subprocess.run([sys.executable, str(FRONT / "front.py")], check=True)
-    compile_tex(front, "front")
-    subprocess.run([sys.executable, str(FRONT / "finalize.py")], check=True)
-    subprocess.run([sys.executable, str(CHAPTER / "chapter.py")], check=True)
-    compile_tex(chapter, "chapter")
-    subprocess.run([sys.executable, str(CHAPTER / "chapter.py"), "--finish"], check=True)
-    for source in ("OSDI_29_candidates.csv", "OpenHarmony_OSIDX_example.csv"):
-        if (chapter / source).read_bytes() != (CHAPTER / "data" / source).read_bytes():
-            raise ValueError(f"Embedded data differ from the frozen table: {source}")
-    print(WORK / "review")
-
-
-if __name__ == "__main__":
-    main()
+if __name__=="__main__":main()
