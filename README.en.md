@@ -13,4 +13,4 @@
 
 The main international comparison covers July 2025 through June 2026. Regular domestic observations extend through November 2026. Some annual estimates include a projection for December. Individual snapshots use the dates shown on the page. Institutional sign-off, the editorial board and final calendar-year results remain pending.
 
-The two review PDFs circulate separately. See [file fingerprints](report/v1.0/manifest.json), [data checksums](data/editions/v1.0/SHA256SUMS.txt) and the [earlier 26-page baseline](report/opening-baseline.json).
+The two review PDFs circulate separately. See [rebuild instructions](report/README.md), [file fingerprints](report/v1.0/manifest.json), [data checksums](data/editions/v1.0/SHA256SUMS.txt) and the [earlier 26-page baseline](report/opening-baseline.json).

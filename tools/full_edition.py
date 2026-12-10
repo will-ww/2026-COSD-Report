@@ -66,3 +66,7 @@ def compact(s):
 
 def glyphs(n):
     return compact("".join(t.text or "" for t in text_nodes(n)))
+
+
+def supplement():
+    return json.loads((EDITION / "opengauge/index.json").read_text(encoding="utf-8"))

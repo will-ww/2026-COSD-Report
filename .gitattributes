@@ -7,3 +7,6 @@ data/osdi-dictionary.csv -text
 
 # Preserve the frozen review tables and their SHA-256 checksums byte for byte.
 data/editions/v1.0/** -text -whitespace
+
+# Page hashes are computed from the UTF-8 SVG sources with LF line endings.
+report/v1.0/**/*.svg text eol=lf

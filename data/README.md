@@ -1,6 +1,8 @@
 # COSD 开放数据与自然年换数
 
-[当前版本指针](current.json)记录报告年度、实际观测截止日、提取日期和冻结目录。该指针记录早期 Doris 样表的 1—11 月窗口。现行第一章的 [OpenHarmony 文档仓六个月原值](../chapters/01/data/OpenHarmony_OSIDX_example.csv) 采用两个年份各自的 9—11 月，其实际窗口独立标注。2026 年 12 月仍在进行中。
+精要版评审稿 v1.0 的 [204 个随稿文件](editions/v1.0/说明.md)与[逐页来源](editions/v1.0/tables/全书逐页来源.csv)按 12 月 9 日送审件归档。[复核步骤](../report/README.md)包括第五章的模型样本和附录 B 的同窗指数。下文介绍早期监测样表与换数方法。
+
+[监测样表指针](current.json)记录报告年度、实际观测截止日、提取日期和冻结目录。该指针记录早期 Doris 样表的 1—11 月窗口。现行第一章的 [OpenHarmony 文档仓六个月原值](../chapters/01/data/OpenHarmony_OSIDX_example.csv) 采用两个年份各自的 9—11 月，其实际窗口独立标注。2026 年 12 月仍在进行中。
 
 | 文件 | 含义 |
 | --- | --- |

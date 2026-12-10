@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>distilbert/distilbert-base-uncased — facebook/ShapeR</title>
+<text x="42 50.3912 60.8632 69.3496" y="41.809" fill="#38564e" font-size="13.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="91.999 96.883 101.767 106.651 113.5062 122.3062 131.1062 139.9062 148.7062 157.5062 166.3062 175.1062 183.9062 192.7062 201.5062 210.3062 216.8358 222.2918 227.167 232.535 238.5982 243.5526 248.8942 253.7342 260.5718 269.3718 278.1718 286.9718" y="39.8" fill="#53645f" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告　／　OpenGauge分级索引</text>
+<text x="481.194 490.294 499.394 508.494 517.594 526.694 535.794 544.894" y="41.19" fill="#38564e" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">返回查阅指南　↑</text>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width=".65" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M-30 17.676H482"/>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width="1.55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M-30 17.226H6"/>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width="1.55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#a53229" d="M7.999 17.226H13.999"/>
+<text x="42 58.5 75 91.5" y="84.498" fill="#173c37" font-size="16.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">美国团队</text>
+<text x="392.985 398.091 403.197 408.303 413.409 415.9665 421.0725 426.1785 428.7361 433.8421 438.9481 448.1481 457.3481 466.5481 475.7481 484.9481 494.1481 503.3481 512.5482 521.7482 530.9482 538.1058 543.773 548.879" y="83.352" fill="#53645f" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026.11.11　／　严格口径　　　2/11</text>
+<text x="42 51 60 69 78 87 96 105 114 123 132 141 150 159 168 177 186 195 204 213 222 231 240 249 258 267 276 285 294 303 312 321 330 339 348 357 366" y="110.198" fill="#53645f" font-size="9" font-family="Noto Sans CJK SC" xml:space="preserve">点击模型名称查看原版说明。红色等级表示许可与材料同时达到本报告的较高等级。</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-80.998H482V-55.998H-30Z" fill="#173c37"/>
+<text x="49.999 59.149 68.299 77.449 88.676 94.2941 103.4441 112.5941 121.7441" y="143.342" fill="#ffffff" font-size="9.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">发布账号/模型版本</text>
+<text x="312.346 321.446 330.546" y="144.17" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">发布地</text>
+<text x="379.896 388.996" y="144.152" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">分级</text>
+<text x="427.895 436.995" y="144.17" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">代码</text>
+<text x="472.894 481.994" y="144.143" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">数据</text>
+<text x="519.894 528.994" y="144.152" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">环境</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-103.598H482V-80.998H-30Z" fill="#f3f6f1"/>
+<text x="49.999 55.5356 57.9914 61.9831 65.3497 67.8054 70.3415 75.8603 80.8075 84.2723 87.7283 90.9252 96.4618 98.9175 102.9003 106.2669 108.7227 111.2588 116.7775 121.7248 125.1896 128.2972 131.396 136.7718 141.7994 145.9786 151.0152 154.1139 159.5344 164.9817 169.4467 174.4743 178.6535 183.6007" y="166.3" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">distilbert/distilbert-base-uncased</text>
+<text x="317.246 325.996" y="167.198" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="167.769" fill="#a53229" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O3</text>
+<text x="428.345 436.995" y="167.197" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="167.197" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="167.197" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 55.2588 59.438 63.6172 68.5645 74.0118 77.3784 79.8341 84.8617 87.3978 92.8273 95.4438 98.9443 102.4092 107.8565 110.3122 113.4109 118.3671 121.4658 123.9215 129.3688 133.3605 136.7272 140.192 145.6125 150.0686" y="188.337" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">EssentialAI/rnj-1-instruct</text>
+<text x="317.246 325.996" y="189.798" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="190.368" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="189.797" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="189.78" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="189.797" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-148.797H482V-126.197H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 97.1762 102.2038 105.6686 108.7763 111.875 114.4111 119.4387 122.8053 127.7079 132.7444 135.8431 144.1123 149.5596 152.0957" y="210.865" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/bart-large-mnli</text>
+<text x="317.246 325.996" y="212.398" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="212.968" fill="#a53229" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O3</text>
+<text x="428.345 436.995" y="212.397" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="212.397" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="212.397" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 97.3191 99.8552" y="234.099" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/blt</text>
+<text x="317.246 325.996" y="234.997" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="235.568" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O1</text>
+<text x="428.345 436.995" y="234.997" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="234.997" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="234.997" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-193.997H482V-171.39699H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.4878 96.0957 103.2575" y="256.699" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/cwm</text>
+<text x="317.246 325.996" y="257.597" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="258.168" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="257.579" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="257.596" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="257.596" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.4878 97.0244 99.4801 104.9274 110.3033 114.9558 119.912 122.9392 127.5918 130.0475 133.4141 138.3703 143.889 148.8452 153.8013 156.9 162.4366 165.8032 170.6522 174.0188 177.2426 182.2702 184.7259 190.1732 193.2719 195.808 200.4248 205.9615 210.9176 215.8738 220.8299 225.786" y="278.852" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/dinov3-vit7b16-pretrain-lvd1689m</text>
+<text x="317.246 325.996" y="280.197" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="280.767" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O1</text>
+<text x="428.345 436.995" y="280.196" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="280.196" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="280.196" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-239.196H482V-216.596H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.4878 97.0244 99.4801 104.9274 110.3033 114.9558 119.912 122.9392 127.5918 130.0475 133.4141 138.9329 143.889 148.8452 151.9439 157.4805 160.8471 165.6961 169.0627 172.2864 177.314 179.7698 185.2171 188.3158 190.8519 195.4687 201.0053 205.9614 210.9176 215.8737 220.8299" y="301.452" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/dinov3-vitb16-pretrain-lvd1689m</text>
+<text x="317.246 325.996" y="302.797" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="303.367" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O1</text>
+<text x="428.345 436.995" y="302.796" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="302.796" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="302.796" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.4878 97.0244 99.4801 104.9274 110.3033 114.9558 119.912 122.9392 127.5918 130.0475 133.4141 135.9503 140.9064 145.8625 148.9613 154.4979 157.8645 162.7135 166.0801 169.3038 174.3314 176.7871 182.2344 185.3331 187.8693 192.4861 198.0227 202.9788 207.935 212.8911 217.8473" y="324.051" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/dinov3-vitl16-pretrain-lvd1689m</text>
+<text x="317.246 325.996" y="325.396" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="325.967" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O1</text>
+<text x="428.345 436.995" y="325.396" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="325.396" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="325.396" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-284.396H482V-261.796H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.4878 97.0244 99.4801 104.9274 110.3033 114.9558 119.912 122.9392 127.5918 130.0475 133.3159 137.4951 142.4513 147.4074 150.5061 156.0428 159.4094 164.2584 167.625 170.8487 175.8763 178.332 183.7793 186.878 189.4142 194.031 199.5676 204.5237 209.4799 214.436 219.3921" y="346.651" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/dinov3-vits16-pretrain-lvd1689m</text>
+<text x="317.246 325.996" y="347.996" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="348.566" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O1</text>
+<text x="428.345 436.995" y="347.995" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="347.995" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="347.995" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 100.0695 105.0971 110.6873 113.786 118.8136 124.2609 128.9134 132.28 137.7005 140.1563 145.6036" y="369.063" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/map-anything</text>
+<text x="317.246 325.996" y="370.596" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="371.166" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O1</text>
+<text x="428.345 436.995" y="370.595" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="370.595" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="370.595" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-329.595H482V-306.995H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 100.0695 108.3387 112.6072 115.7059 120.6621 125.6182 130.5744" y="392.297" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/mms-300m</text>
+<text x="317.246 325.996" y="393.195" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="393.766" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="393.178" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="393.178" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="393.178" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 99.0515 104.4631 109.9818 112.4376 114.9737 119.9209 124.7699 129.6189 136.87 139.9688 145.6214 148.9881" y="414.897" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/MobileLLM-Pro</text>
+<text x="317.246 325.996" y="415.795" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="416.366" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="415.777" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="415.795" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="415.795" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-374.795H482V-352.195H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 99.0515 104.4631 109.9818 112.4376 114.9737 119.9209 124.7699 129.6189 136.87 139.9688 145.6393 150.5955 153.6942 158.6503 163.6065 168.5626" y="437.496" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/MobileLLM-R1-950M</text>
+<text x="317.246 325.996" y="438.395" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="438.965" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O1</text>
+<text x="428.345 436.995" y="438.394" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="438.394" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="438.394" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 97.2476 99.7837 102.3199 107.8922 110.9909 115.9471 120.9032 125.8594 128.9581 134.4947 136.9504 140.9421 144.3087 146.7645 149.3006 151.8367 156.7839 162.3205 165.4192 170.3754 172.8579 177.8141" y="460.096" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/nllb-200-distilled-1.3B</text>
+<text x="317.246 325.996" y="460.995" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="461.565" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="460.977" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="460.994" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="460.977" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-419.994H482V-397.39399H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.7021 98.3282 104.3738 109.705 115.4023 120.3585" y="482.696" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/ODAC25</text>
+<text x="317.246 325.996" y="483.594" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="484.165" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L1O1</text>
+<text x="428.345 436.995" y="483.602" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="473.344 481.994" y="483.602" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="520.344 528.994" y="483.602" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.7021 98.3282 105.5793 110.9909 113.527 118.4832" y="505.296" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/OMol25</text>
+<text x="317.246 325.996" y="506.194" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="506.765" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L1O1</text>
+<text x="428.345 436.995" y="506.202" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="473.344 481.994" y="506.202" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="520.344 528.994" y="506.202" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-465.194H482V-442.594H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 97.3369 102.3735 105.4722 110.4998 115.0898 118.1885 120.7246 125.7522 129.1188 134.0214" y="527.261" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/pe-av-large</text>
+<text x="317.246 325.996" y="528.794" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="529.364" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="528.793" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="528.793" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="528.793" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 97.2119 102.1591 105.5257 109.8657 114.8129 120.1799 123.5465 126.0022 131.4138 136.8611 139.9598 144.8088 152.06 155.1587 160.1148" y="550.049" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/Perception-LM-8B</text>
+<text x="317.246 325.996" y="551.394" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="551.964" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O1</text>
+<text x="428.345 436.995" y="551.393" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="551.393" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="551.393" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-510.393H482V-487.793H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 95.9796 101.0072 109.2763 112.3751 117.3312 122.8678 125.9665 131.4853 136.8968 142.4334 147.086 150.1847 155.7213 158.177 163.6243 169.0002 173.6527" y="572.604" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/sam-3d-body-dinov3</text>
+<text x="317.246 325.996" y="573.993" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="574.564" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="573.975" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="573.993" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="573.993" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 95.9796 101.0072 109.2763 112.3751 117.3312 122.8678 125.9665 131.3781 136.8968 139.3526 144.2998 148.7559 152.0243" y="595.132" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/sam-3d-objects</text>
+<text x="317.246 325.996" y="596.593" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="597.164" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="596.592" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="596.592" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="596.592" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-555.593H482V-532.99307H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 95.9796 101.0072 109.2763 112.3751 117.4026 122.8232 128.3598 130.8155 136.2807 139.3794 141.9155 146.9431 150.3186 155.2212" y="617.66" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/sam-audio-large</text>
+<text x="317.246 325.996" y="619.193" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="619.763" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="619.192" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="619.175" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="619.192" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 95.9796 101.0072 109.2763 112.3751 117.4026 122.8232 128.3598 130.8155 136.2807 139.3794 143.5586 151.8278 156.8554 159.3915" y="640.894" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/sam-audio-small</text>
+<text x="317.246 325.996" y="641.793" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="642.363" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L1O1</text>
+<text x="428.345 436.995" y="641.801" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="473.344 481.994" y="641.801" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="520.344 528.994" y="641.801" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-600.792H482V-578.192H-30Z" fill="#f3f6f1"/>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 95.9796 101.0072 109.2763" y="663.494" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/sam3</text>
+<text x="317.246 325.996" y="664.392" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="664.963" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="664.392" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="664.374" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="664.392" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 52.7137 57.7413 62.0813 67.0285 72.5473 77.9588 83.3704 88.2998 91.8003 97.1226 102.5431 107.5707 113.1073 118.0545" y="685.647" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">facebook/ShapeR</text>
+<text x="317.246 325.996" y="686.992" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">美国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="687.563" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="686.991" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="686.974" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="686.991" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width=".5" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M-30-623.642H482"/>
+<text x="42 48.5493 57.0993 65.6493 74.1993 82.7493 91.2993 99.8493 108.3993 116.6586 125.2086 133.7586 142.3086 150.8586 159.4086 167.9586 176.5086 185.0586 193.6086 202.1586 210.7086 219.2586 227.8086 236.3586 244.9086 253.4586 262.0086 270.5586 279.1087 287.6586 296.2087 304.7586 313.3087 321.8587 330.4087 338.9587 347.5086 356.0586 364.6086 373.1586 381.7086 390.2586" y="764.076" fill="#53645f" font-size="8.55" font-family="Noto Sans CJK SC" xml:space="preserve">L为材料完整性，O为许可开放性。末三列为训练材料的公开情况，缺项表示在快照中未查到。</text>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width=".65" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M-30-715.316H482"/>
+<text x="42 47.2137 53.7202 58.993 66.936 71.9215 76.907 81.8925 86.878 95.328 103.778 112.228 120.678 129.128 137.578 146.028 154.478 162.928 171.3779 179.8279 188.2779 196.7279 205.1779 213.6279 218.4951 223.4806 226.2269 231.2124 233.9586 238.9441" y="807.146" fill="#38564e" font-size="8.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">COSD2026　　模型版本分级索引　　・　　v0.9.11</text>
+<text x="541.427 547.7105" y="807.842" fill="#173c37" font-size="10.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">19</text>
+</svg>

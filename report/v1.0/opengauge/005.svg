@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>deepseek-ai/DeepSeek-V3.2-Exp — HiDream-ai/HiDream-E1-1</title>
+<text x="42 50.3912 60.8632 69.3496" y="41.809" fill="#38564e" font-size="13.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="91.999 96.883 101.767 106.651 113.5062 122.3062 131.1062 139.9062 148.7062 157.5062 166.3062 175.1062 183.9062 192.7062 201.5062 210.3062 216.8358 222.2918 227.167 232.535 238.5982 243.5526 248.8942 253.7342 260.5718 269.3718 278.1718 286.9718" y="39.8" fill="#53645f" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告　／　OpenGauge分级索引</text>
+<text x="481.194 490.294 499.394 508.494 517.594 526.694 535.794 544.894" y="41.19" fill="#38564e" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">返回查阅指南　↑</text>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width=".65" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M-30 17.676H482"/>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width="1.55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M-30 17.226H6"/>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width="1.55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#a53229" d="M7.999 17.226H13.999"/>
+<text x="42 58.5 75 91.5" y="84.498" fill="#173c37" font-size="16.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国团队</text>
+<text x="392.985 398.091 403.197 408.303 413.409 415.9665 421.0725 426.1785 428.7361 433.8421 438.9481 448.1481 457.3481 466.5481 475.7481 484.9481 494.1481 503.3481 512.5482 521.7482 530.9482 538.1058 543.773 548.879" y="83.352" fill="#53645f" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026.11.11　／　严格口径　　　4/16</text>
+<text x="42 51 60 69 78 87 96 105 114 123 132 141 150 159 168 177 186 195 204 213 222 231 240 249 258 267 276 285 294 303 312 321 330 339 348 357 366" y="110.198" fill="#53645f" font-size="9" font-family="Noto Sans CJK SC" xml:space="preserve">点击模型名称查看原版说明。红色等级表示许可与材料同时达到本报告的较高等级。</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-80.998H482V-55.998H-30Z" fill="#173c37"/>
+<text x="49.999 59.149 68.299 77.449 88.676 94.2941 103.4441 112.5941 121.7441" y="143.342" fill="#ffffff" font-size="9.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">发布账号/模型版本</text>
+<text x="312.346 321.446 330.546" y="144.17" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">发布地</text>
+<text x="379.896 388.996" y="144.152" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">分级</text>
+<text x="427.895 436.995" y="144.17" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">代码</text>
+<text x="472.894 481.994" y="144.143" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">数据</text>
+<text x="519.894 528.994" y="144.152" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">环境</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-103.598H482V-80.998H-30Z" fill="#f3f6f1"/>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.6237 109.7675 114.7147 119.6619 125.1985 130.5208 135.468 140.4153 144.907 147.8182 152.953 157.9091 160.3917 165.3478 168.4465 173.4027 177.8498" y="165.853" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/DeepSeek-V3.2-Exp</text>
+<text x="317.246 325.996" y="167.198" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="167.769" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="167.18" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="167.18" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="167.197" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.6237 109.7675 114.7147 119.6619 125.1985 130.5208 135.468 140.4153 144.907 147.8182 152.953 157.9091 160.3917 165.3478 168.2768 173.5991 179.1357 184.0829 188.6372 191.093 196.1206 198.6567" y="188.453" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/DeepSeek-V3.2-Speciale</text>
+<text x="317.246 325.996" y="189.798" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="190.368" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="189.78" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="189.78" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="189.797" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-148.797H482V-126.197H-30Z" fill="#f3f6f1"/>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.6237 109.7675 114.7147 119.6619 125.1985 130.5208 135.468 140.4153 144.907 147.8182 152.953 157.9091 161.0078 165.9372 168.4733 173.5009 177.6801 183.1006 186.1993 191.1555 196.1116 201.0678" y="211.053" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/DeepSeek-V4-Flash-0731</text>
+<text x="317.246 325.996" y="212.398" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="212.968" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="212.38" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="212.38" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="212.38" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.6237 109.7675 114.7147 119.6619 125.1985 130.5208 135.468 140.4153 144.907 147.8182 152.953 157.9091 161.0078 165.9372 168.4733 173.5009 177.6801 183.1006 186.1993 192.0664 197.094 201.2732" y="233.652" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/DeepSeek-V4-Flash-Base</text>
+<text x="317.246 325.996" y="234.997" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="235.568" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="235.005" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="473.344 481.994" y="234.979" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="234.979" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-193.997H482V-171.39699H-30Z" fill="#f3f6f1"/>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.6237 109.7675 114.7147 119.6619 125.1985 130.5208 135.468 140.4153 144.907 147.8182 152.953 157.9091 161.0078 165.9372 168.4733 173.5009 177.6801 183.1006 186.0118 191.1466 193.6023 197.7816 200.2373 205.6489 211.0962 214.1949 219.151 223.5982" y="256.252" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/DeepSeek-V4-Flash-Vision-Exp</text>
+<text x="317.246 325.996" y="257.597" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="258.168" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="257.605" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="473.344 481.994" y="257.579" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="257.579" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.6237 109.7675 114.7147 119.6619 125.1985 130.5208 135.468 140.4153 144.907 147.8182 152.953 157.9091 161.0078 166.6605 170.0271 175.4923 178.591 183.5471 188.5033 193.4594" y="278.852" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/DeepSeek-V4-Pro-0813</text>
+<text x="317.246 325.996" y="280.197" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="280.767" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="280.179" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="280.179" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="280.179" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-239.196H482V-216.596H-30Z" fill="#f3f6f1"/>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.6237 109.7675 114.7147 119.6619 125.1985 130.5208 135.468 140.4153 144.907 147.8182 152.953 157.9091 161.0078 166.6605 170.0271 175.4923 178.591 184.458 189.4856 193.6648" y="301.452" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/DeepSeek-V4-Pro-Base</text>
+<text x="317.246 325.996" y="302.797" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="303.367" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="302.805" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="473.344 481.994" y="302.779" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="302.779" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.6237 109.7675 114.7147 119.6619 125.1985 130.5208 135.468 140.4153 144.907 147.8182 152.953 157.9091 160.3917 165.3478 168.4465 173.3759 175.912 180.9396 185.1188" y="324.051" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/DeepSeek-V4.1-Flash</text>
+<text x="317.246 325.996" y="325.396" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="325.967" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="325.404" fill="#973b2d" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">缺项</text>
+<text x="473.344 481.994" y="325.378" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="325.378" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-284.396H482V-261.796H-30Z" fill="#f3f6f1"/>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 103.3111 108.8477 113.7949 118.7421 124.2787 128.458 133.4052 138.3524 142.8442 145.8715 150.524 153.0601" y="346.651" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/deepseek-vl2</text>
+<text x="317.246 325.996" y="347.996" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="348.566" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="347.978" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="347.978" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="347.995" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 55.5356 60.4828 65.43 70.9666 75.1459 80.0931 85.0403 89.541 92.6398 97.6673 100.1231 102.8289 107.6064 112.634 118.0813 123.5018 127.7704 130.8691 136.5218 139.8973 145.3625 148.4612 153.4173" y="369.251" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">deepseek-ai/Janus-Pro-7B</text>
+<text x="317.246 325.996" y="370.596" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="371.166" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="370.578" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="370.578" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="370.595" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-329.595H482V-306.995H-30Z" fill="#f3f6f1"/>
+<text x="49.999 55.5356 60.4828 65.8587 69.2253 74.6458 77.7445 82.7721 88.2194 92.8719 96.2385 101.6591 104.1148 109.5621 115.063 118.5635 124.6181 130.0475 135.0037 141.4601 146.7198 151.8457 157.1947 162.4545 168.5983 171.697 177.8498 180.4663 185.8958 192.3521 196.9779 200.0766 204.9434 210.3729 216.0434 222.1962" y="391.663" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">depth-anything/DA3NESTED-GIANT-LARGE</text>
+<text x="317.246 325.996" y="393.195" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="393.766" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="393.195" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="393.178" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="393.195" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 56.1428 58.5986 61.5008 64.4031 69.7254 74.3779 79.8252 83.1918 88.6123 91.5503 96.6315 99.9981 105.4186 110.9552 113.4109 118.8225 122.2248 128.8509 135.977 140.9243 146.3716 149.4703 152.0868 160.356 165.3835 170.2861 175.3226 178.4213 180.8771 185.8332" y="414.263" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">DiffSynth-Studio/Qwen-Image-i2L</text>
+<text x="317.246 325.996" y="415.795" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="416.366" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="415.795" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="415.777" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="415.795" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-374.795H482V-352.195H-30Z" fill="#f3f6f1"/>
+<text x="49.999 56.1428 59.5184 64.3227 69.3503 77.6195 80.7182 86.1298 89.4964 94.9973 98.4978 104.6417 108.0172 112.8216 117.8491 126.1183 129.1456 133.7981 138.7543 141.853 144.4695 149.9168 153.8996 157.2662 160.731 166.1515 170.6076 173.7152 176.8139 181.7701" y="436.862" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">Dream-org/Dream-v0-Instruct-7B</text>
+<text x="317.246 325.996" y="438.395" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="438.965" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="438.377" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="438.377" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="438.394" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 54.9284 57.3841 60.7597 65.7069 71.2792 76.2264 81.763 86.4513 91.2556 96.2832 104.5524 108.0529 112.9823 115.438 118.8047 123.7519 129.3242 134.2714 139.808 142.9067 145.5232 153.7924 158.82 163.7226 168.7591 171.8578 177.0283 182.5649 185.0206 188.1282 191.227 196.1831 198.6656" y="459.462" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">FireRedTeam/FireRed-Image-Edit-1.0</text>
+<text x="317.246 325.996" y="460.995" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="461.565" fill="#a53229" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O3</text>
+<text x="428.345 436.995" y="460.994" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="460.994" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="460.994" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-419.994H482V-397.39399H-30Z" fill="#f3f6f1"/>
+<text x="49.999 54.9284 57.3841 60.7597 65.7069 71.2792 76.2264 81.763 86.4513 91.2556 96.2832 104.5524 108.0529 112.9823 115.438 118.8047 123.7519 129.3242 134.2714 139.808 142.9067 145.5232 153.7924 158.82 163.7226 168.7591 171.8578 177.0283 182.5649 185.0206 188.1282 191.227 196.1831 198.6656" y="482.062" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">FireRedTeam/FireRed-Image-Edit-1.1</text>
+<text x="317.246 325.996" y="483.594" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="484.165" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="483.594" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="483.594" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="483.594" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 54.9284 57.3841 60.7597 65.7069 71.2792 76.2264 81.763 86.4513 91.2556 96.2832 104.5524 108.0529 112.9823 115.438 118.8047 123.7519 129.3242 134.2714 139.808 145.1571 150.1132 155.4355" y="505.296" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">FireRedTeam/FireRedTTS2</text>
+<text x="317.246 325.996" y="506.194" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="506.765" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O2</text>
+<text x="428.345 436.995" y="506.194" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="506.176" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="506.194" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-465.194H482V-442.594H-30Z" fill="#f3f6f1"/>
+<text x="49.999 54.8033 60.2149 65.6354 71.0827 76.6193 81.513 84.8796 87.3353 92.7469 98.096 103.2307 105.6865 109.8657 112.3215 117.7331 123.1804 126.6809 129.2974 134.7447 137.647 140.1027 145.55 148.0058 151.3724 156.0249 161.1061 164.2584 169.2859" y="527.404" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">FoundationVision/InfinityStar</text>
+<text x="317.246 325.996" y="528.794" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="529.364" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="528.776" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="528.776" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="528.776" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="49.999 54.7766 60.1971 65.6444 71.0113 76.4318 81.9684 84.4242 89.8357 94.6847 99.5337 106.7849 110.2854 115.0541 120.4746 125.9219 129.0206 134.45 139.7723 145.1303 148.229 154.6854 159.713 165.1603 170.6254 173.7242 178.6803 183.6364 188.5926" y="550.495" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">FunAudioLLM/Fun-ASR-Nano-2512</text>
+<text x="317.246 325.996" y="551.394" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="551.964" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="551.393" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="551.393" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="551.393" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-510.393H482V-487.793H-30Z" fill="#f3f6f1"/>
+<text x="49.999 54.7766 60.1971 65.6444 71.0113 76.4318 81.9684 84.4242 89.8357 94.6847 99.5337 106.7849 110.2854 115.0541 120.4746 125.9219 129.0206 134.3875 139.808 145.3446 147.8004 153.2655 156.3642 162.0616 167.4821 172.3846 175.4923 178.591 183.5471" y="573.095" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">FunAudioLLM/Fun-Audio-Chat-8B</text>
+<text x="317.246 325.996" y="573.993" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="574.564" fill="#a53229" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O3</text>
+<text x="428.345 436.995" y="573.993" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="573.993" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="573.993" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 54.7766 60.1971 65.6444 71.0113 76.4318 81.9684 84.4242 89.8357 94.6847 99.5337 106.7849 110.2854 115.0541 120.4746 125.9219 129.0206 134.7179 140.1295 144.3087 148.9255 153.9085 159.3201 161.7758 166.1158 171.063 176.0192 179.1179 184.074 186.5566 191.5127 197.3797 200.4784 205.4346 210.3907 215.3469" y="595.203" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">FunAudioLLM/Fun-CosyVoice3-0.5B-2512</text>
+<text x="317.246 325.996" y="596.593" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="597.164" fill="#a53229" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3O3</text>
+<text x="428.345 436.995" y="596.592" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="596.592" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="596.592" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-555.593H482V-532.99307H-30Z" fill="#f3f6f1"/>
+<text x="49.999 54.7766 60.1971 65.6444 71.0113 76.4318 81.9684 84.4242 89.8357 94.6847 99.5337 106.7849 110.2854 115.6345 121.055 123.5108 128.9581 133.8874 139.2097 144.6213 150.0418 155.4891" y="618.294" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">FunAudioLLM/ThinkSound</text>
+<text x="317.246 325.996" y="619.193" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="619.763" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O1</text>
+<text x="428.345 436.995" y="619.192" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="619.192" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="520.344 528.994" y="619.192" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 56.1518 61.099 66.5463 69.002 74.4226 78.7 81.638 86.9603 92.3719 96.9262 99.3819 104.2309 107.5975 112.1072 115.2952 119.8495 125.27 130.1636 133.432 138.4685 141.0046 149.2738 154.2657 159.2219" y="640.26" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">Genius-Society/chatglm_6b</text>
+<text x="317.246 325.996" y="641.793" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="642.363" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="641.792" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="641.775" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="641.792" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-600.792H482V-578.192H-30Z" fill="#f3f6f1"/>
+<text x="49.999 56.1518 61.099 66.5463 69.002 74.4226 78.7 81.638 86.9603 92.3719 96.9262 99.3819 104.2309 107.5975 112.1072 115.6077 120.7425 123.1982" y="663.003" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">Genius-Society/ViT</text>
+<text x="317.246 325.996" y="664.392" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="664.963" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="664.374" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="473.344 481.994" y="664.374" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="664.374" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="49.999 56.1518 61.4741 66.9035 69.52 72.6187 79.8699 84.7188 88.2194 93.0684 97.9174 102.945 108.9995 114.429 117.5277 122.4838 128.3508 131.4495 137.3165 142.3441 146.5234" y="686.094" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">GSAI-ML/LLaDA-8B-Base</text>
+<text x="317.246 325.996" y="686.992" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="687.563" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="686.991" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="686.974" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="686.991" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" d="M-30-645.992H482V-623.392H-30Z" fill="#f3f6f1"/>
+<text x="49.999 56.1518 61.4741 66.9035 69.52 72.6187 79.8699 84.7188 88.2194 93.0684 97.9174 102.945 108.9995 114.429 117.5277 122.4838 128.3508 131.4495 134.066 139.5133 143.4961 146.8627 150.3276 155.7481 160.2041" y="708.693" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">GSAI-ML/LLaDA-8B-Instruct</text>
+<text x="317.246 325.996" y="709.592" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="710.162" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="709.591" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="709.574" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="709.591" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="49.999 56.5 58.9558 65.0996 68.4752 73.2795 78.3071 86.5763 89.675 94.7026 97.1583 100.6589 107.1599 109.6157 115.7595 119.1261 123.9305 128.9581 137.2272 140.326 145.5857 150.5419 153.6406" y="731.293" fill="#193c47" font-size="8.93" font-family="Noto Sans CJK SC" xml:space="preserve">HiDream-ai/HiDream-E1-1</text>
+<text x="317.246 325.996" y="732.192" fill="#1f2c2a" font-size="8.75" font-family="Noto Sans CJK SC" xml:space="preserve">中国</text>
+<text x="377.304 382.6505 388.108 395.2305" y="732.762" fill="#38564e" font-size="9.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2O3</text>
+<text x="428.345 436.995" y="732.191" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<text x="473.344 481.994" y="732.174" fill="#8b632f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">部分</text>
+<text x="520.344 528.994" y="732.191" fill="#38564e" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">完整</text>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width=".5" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M-30-668.841H482"/>
+<text x="42 48.5493 57.0993 65.6493 74.1993 82.7493 91.2993 99.8493 108.3993 116.6586 125.2086 133.7586 142.3086 150.8586 159.4086 167.9586 176.5086 185.0586 193.6086 202.1586 210.7086 219.2586 227.8086 236.3586 244.9086 253.4586 262.0086 270.5586 279.1087 287.6586 296.2087 304.7586 313.3087 321.8587 330.4087 338.9587 347.5086 356.0586 364.6086 373.1586 381.7086 390.2586" y="764.076" fill="#53645f" font-size="8.55" font-family="Noto Sans CJK SC" xml:space="preserve">L为材料完整性，O为许可开放性。末三列为训练材料的公开情况，缺项表示在快照中未查到。</text>
+<path transform="matrix(1,0,0,-1,72,72)" stroke-width=".65" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M-30-715.316H482"/>
+<text x="42 47.2137 53.7202 58.993 66.936 71.9215 76.907 81.8925 86.878 95.328 103.778 112.228 120.678 129.128 137.578 146.028 154.478 162.928 171.3779 179.8279 188.2779 196.7279 205.1779 213.6279 218.4951 223.4806 226.2269 231.2124 233.9586 238.9441" y="807.146" fill="#38564e" font-size="8.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">COSD2026　　模型版本分级索引　　・　　v0.9.11</text>
+<text x="547.71" y="807.842" fill="#173c37" font-size="10.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">5</text>
+</svg>

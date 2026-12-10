@@ -8,8 +8,10 @@
     "奇点智能研究院"
   ],
   "cover": "print-v0.9.4/cover.svg",
-  "approval": "基础标识 v0.3 不变。印刷版沿用原配色，版式、联合署名与机构分工以 v0.9.4 为准。",
-  "print_version": "0.9.4",
+  "approval": "基础标识 v0.3 不变。保留 v0.9.4 的封面设计母版。全书版式与署名以精要版评审稿 v1.0 为参照，签发另行登记。",
+  "print_version": "1.0",
   "cover_preview": "print-v0.9.4/cover-preview.png",
-  "print_palette": "print-v0.13/palette.json"
+  "print_palette": "print-v0.13/palette.json",
+  "review_cover": "../../report/v1.0/pages/001.svg",
+  "review_manifest": "../../report/v1.0/manifest.json"
 }

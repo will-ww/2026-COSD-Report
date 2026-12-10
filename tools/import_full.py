@@ -16,7 +16,7 @@ from xml.sax.saxutils import escape
 
 import fitz
 
-from full_edition import (DATA, EDITION, PARTS, bookmarks, compact, glyphs,
+from full_edition import (DATA, EDITION, PARTS, SVG, bookmarks, compact, glyphs,
                           page_path, require, rows, sha256)
 
 ORIGINALS = {
@@ -72,6 +72,30 @@ def get_links(page):
     return result
 
 
+def recover_index(electronic):
+    """Recover the standalone 37-page OpenGauge supplement without renumbering the book."""
+    raw = electronic.embfile_get("OpenGauge-889.pdf")
+    doc = fitz.open(stream=raw, filetype="pdf")
+    require(len(doc) == 37, "OpenGauge supplement")
+    folder = EDITION / "opengauge"
+    folder.mkdir(exist_ok=True)
+    titles = {n: t for _, t, n in doc.get_toc()}
+    pages = []
+    for n, p in enumerate(doc, 1):
+        path = folder / f"{n:03}.svg"
+        path.write_text(drawing(p, titles[n]), encoding="utf-8")
+        text = compact("".join(t.text or "" for t in ET.parse(path).iter(SVG + "text")))
+        require(text == compact(p.get_text()), f"OpenGauge {n}")
+        pages.append({"page": n, "title": titles[n], "svg_sha256": sha256(path),
+                      "text_sha256": hashlib.sha256(text.encode()).hexdigest()})
+    info = {"title": doc.metadata["title"], "author": doc.metadata["author"],
+            "original_sha256": hashlib.sha256(raw).hexdigest(),
+            "bookmarks": doc.get_toc(), "pages": pages,
+            "links": {str(n): get_links(p) for n, p in enumerate(doc, 1)}}
+    (folder / "index.json").write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n",
+                                       encoding="utf-8")
+
+
 def import_copies(paths):
     for key, p in paths.items():
         require(sha256(p) == ORIGINALS[key], f"Unrecognized {key} copy")
@@ -80,6 +104,7 @@ def import_copies(paths):
     electronic = fitz.open(paths["electronic"])
     require(clean.get_toc() == electronic.get_toc() == bookmarks(), "bookmark table")
     require(len(clean) == len(electronic) == 152 and not clean.embfile_names(), "page count")
+    recover_index(electronic)
     attachments = {}
     for name in electronic.embfile_names():
         raw = electronic.embfile_get(name)
@@ -94,13 +119,16 @@ def import_copies(paths):
                 attachments[name]["files"] = len(files)
     titles = {n: title for _, title, n in bookmarks()}
     labels = {int(r["PDF页序"]): r["印刷页码"] for r in rows("tables/页码与书签.csv")}
-    links, pages = {}, []
+    links, pages, spacing = {}, [], {}
     counts = Counter()
     for n, p in enumerate(clean, 1):
         other = electronic[n - 1]
         require(p.get_text() == other.get_text() and not p.get_links(), f"originals {n}")
         page_path(n).write_text(drawing(p, labels[n] + "　" + titles[n]), encoding="utf-8")
         text = compact(p.get_text())
+        # PDF words can be separated by horizontal advances instead of space characters.
+        spacing[str(n)] = [i for i, m in enumerate(re.finditer(r"(\s*)\S", p.get_text()))
+                           if m[1] == " "]
         require(text == glyphs(n), f"lost letters on PDF page {n}")
         links[str(n)] = get_links(other)
         counts.update("internal" if isinstance(t, int) else "external" for _, t in links[str(n)])
@@ -125,9 +153,11 @@ def import_copies(paths):
         "text_hash": "SHA-256 of UTF-8 text in drawing order, excluding whitespace",
         "pages": pages,
     }
-    (EDITION / "manifest.json").write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n")
+    (EDITION / "manifest.json").write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (EDITION / "navigation.json").write_text("{\n" + ",\n".join(
-        f'  "{k}": ' + json.dumps(v, ensure_ascii=False) for k, v in links.items()) + "\n}\n")
+        f'  "{k}": ' + json.dumps(v, ensure_ascii=False) for k, v in links.items()) + "\n}\n", encoding="utf-8")
+    (EDITION / "word-spaces.json").write_text(
+        json.dumps(spacing, ensure_ascii=False) + "\n", encoding="utf-8")
     print(len(pages), "pages.", counts, "Attachments", attachments)
 
 

@@ -1,12 +1,12 @@
 # 2026 中国开源发展报告 · COSD
 
-[English](README.en.md)　·　[全书目录](report/v1.0/README.md)　·　[逐页来源](data/editions/v1.0/tables/全书逐页来源.csv)　·　[复算数据](data/editions/v1.0/说明.md)　·　[评审记录](docs/review-record.md)
+[English](README.en.md)　·　[全书目录](report/v1.0/README.md)　·　[逐页来源](report/v1.0/reading/sources.md)　·　[复算数据](data/editions/v1.0/说明.md)　·　[评审记录](docs/review-record.md)
 
 **精要版・评审稿 v1.0　｜　2026 年 12 月 9 日　｜　全书 152 页**
 
 开放原子国际开源基金会与奇点智能研究院联合编制。中国的开发者、企业和社区向世界贡献了什么？这些成果由谁接着改进，能否让公众长期受益？本报告从一次修改的提交与采纳，追踪到一个项目的共同维护、一款模型的跨国复用和一项公共投入的实际成效。
 
-初读可从[执行摘要](report/v1.0/pages/007.svg)、[十二项关键洞察](report/v1.0/pages/116.svg)和[正文结语](report/v1.0/pages/129.svg)开始。核对某个数字时，可在[逐页目录](report/v1.0/README.md)按印刷页码找到原图，再到[附录 A](report/v1.0/README.md#part-a)查看口径。
+初读可从[执行摘要](report/v1.0/reading/front.md#p-vi)、[十二项关键洞察](report/v1.0/reading/06.md#p-99)和[正文结语](report/v1.0/reading/06.md#p-112)开始。核对某个数字时，可在[逐页目录](report/v1.0/README.md)按印刷页码找到原图，再到[附录 A](report/v1.0/README.md#part-a)查看口径。
 
 | 篇目 | 印刷页 | 主要内容 |
 |---|---|---|
@@ -24,8 +24,8 @@
 
 国内常规实测截至 2026 年 11 月 30 日，部分全年测算含 12 月估计。全球地区比较主期为 2025 年 7 月至 2026 年 6 月。月榜、历史资料和定日快照按图表标注的时间解读。编委会名单、机构签发和全年实绩尚待核定。
 
-- [分章数据](data/editions/v1.0/chapters/) · [复算表](data/editions/v1.0/tables/) · [补充证据](data/editions/v1.0/evidence/) · [889 个模型版本分级索引](data/editions/v1.0/chapters/05/OpenGauge-889-逐版索引.csv)
+- [分章数据](data/editions/v1.0/chapters/) · [复算表](data/editions/v1.0/tables/) · [补充证据](data/editions/v1.0/evidence/) · [889 个模型版本分级索引](report/v1.0/README.md#opengauge)
 - [第六章 32 项依据](data/editions/v1.0/tables/COSD-Chapter06-32.csv) · [数据复核](data/editions/v1.0/tables/COSD-Chapter06-Checks.csv) · [后续跟踪](data/editions/v1.0/tables/COSD-Chapter06-Followup.csv)
-- [送审件指纹](report/v1.0/manifest.json) · [编制宪法](docs/report-constitution.md) · [材料清单](docs/material-inventory.md) · [修订入口](AGENTS.md)
+- [离线重建与核验](report/README.md) · [送审件指纹](report/v1.0/manifest.json) · [编制宪法](docs/report-constitution.md) · [材料清单](docs/material-inventory.md) · [修订入口](AGENTS.md)
 
 本仓库保留可编辑的逐页图文和核验资料。两份 PDF 单独送审。[卷首与第一章 v0.9.4](report/opening-baseline.json)保留供历史对照。

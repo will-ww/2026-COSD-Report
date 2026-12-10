@@ -1,8 +1,8 @@
 # COSD 视觉与印刷基线
 
-基础标识采用 v0.3“开卷”，卷首及第一章印刷参照 v0.9.4。三枚书叶与一方朱记构成报告独立标识。开放原子国际开源基金会和奇点智能研究院按联合署名顺序使用官方中英文组合标。[现行指针](cosd/current.json)
+基础标识采用 v0.3“开卷”，全书封面参照[精要版评审稿 v1.0](../report/v1.0/pages/001.svg)。三枚书叶与一方朱记构成报告独立标识。开放原子国际开源基金会和奇点智能研究院按联合署名顺序使用官方中英文组合标。[现行指针](cosd/current.json)
 
-[![现行联合署名封面](cosd/print-v0.9.4/cover-preview.png)](cosd/print-v0.9.4/cover.svg)
+[![联合署名封面母版](cosd/print-v0.9.4/cover-preview.png)](cosd/print-v0.9.4/cover.svg)
 
 | 元素 | 排版依据 |
 | --- | --- |

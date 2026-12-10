@@ -1,6 +1,6 @@
 # 执行摘要　·　卷首 vi
 
-[印刷正文](../chapters/front-matter/manuscript.md#p-vi) · [四个观察视角](../evidence/lenses.json) · [卷首证据索引](../chapters/front-matter/data/卷首证据索引.csv)
+[评审稿正文](../report/v1.0/reading/front.md#p-vi) · [版面](../report/v1.0/pages/007.svg) · [四个观察视角](../evidence/lenses.json) · [卷首证据索引](../chapters/front-matter/data/卷首证据索引.csv)
 
 开放之后，谁能接着开发，谁能长期受益？从“十五五”规划纲要和中国团队提供的操作系统、模型出发，围绕参与、供给、复用、治理与公共价值组织证据。以联合国可持续发展目标与《全球数字契约》为国际参照，交代 OSDGs 和 OSDI 在报告中的用途。
 
@@ -11,4 +11,4 @@
 | COSL | 哪些项目支撑了行业应用？ | 项目、产品、采用与维护记录。 |
 | COSA | 谁在中国模型上继续开发？ | 版本关系、许可、材料和两端可识别比例。 |
 
-卷首 viii–xi 提供不同层面的观察。跨章洞察、条件预测与政策行动分别留给 6.1、6.2、6.3。
+卷首 viii–xi 提供不同层面的观察。[第六章](../report/v1.0/reading/06.md)分别讨论跨章洞察、条件预测与政策行动。

@@ -1,6 +1,6 @@
 # 来源与版本
 
-S01–S72 保留历次资料及其观察期。S73–S98 对应本版[26 条政策及国际材料](../chapters/01/policy-index.csv)。另见[卷首证据索引](../chapters/front-matter/data/卷首证据索引.csv)和[第一章来源](../chapters/01/sources.json)。
+全书 v1.0 见[逐页来源](../report/v1.0/reading/sources.md)与[全书来源表](../data/editions/v1.0/tables/全书逐页来源.csv)。以下 S01–S72 保留历次资料及其观察期。S73–S98 对应编制基线的[26 条政策及国际材料](../chapters/01/policy-index.csv)。另见[卷首证据索引](../chapters/front-matter/data/卷首证据索引.csv)和[第一章来源](../chapters/01/sources.json)。
 
 GOSD 已批宪法参照 `fff392e957bab9fb6d89d49dea712af47484efaa`，v0.2 底稿核对的 GOSD 工作仓库提交为 `8a3679057e20a2e5bfe2a737d71e6a622f9d9064`。COSD 执行本仓库自然年口径。
 
