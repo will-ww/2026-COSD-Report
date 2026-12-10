@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>119　如何核对 ModelRank 的月度排名？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="436.783 444.983 455.0198 460.0054 468.2054 476.4054 484.6054 492.8054 501.0054 509.2054 517.4054 525.6054 533.8054" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">附录A　指标体系与数据来源</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="522.57 529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">119</text>
+<text x="52.001 62.301 74.9391 81.5414 91.8414 102.1414 112.4414 122.7414 133.0414 143.3414" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">附录A　／　模型复用</text>
+<text x="490.111 495.244 498.0715 503.2045 511.9045 518.4208 521.4571 526.8424 529.4872 534.5071" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">5.2　N-View</text>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501 124.601 136.701 148.801 160.901 173.001" y="207.003" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">从后续版本追溯复用影响</text>
+<text x="461.006 469.106 477.206 485.306 493.406 501.506 509.606 517.706 525.806 533.906" y="207.003" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">箭头表示信号回传方向</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-201.08477V-265.0856H198.00254V-201.08477ZM198.00254-265.0856" fill="#eff4ef"/>
+<text x="101.001 113.001 125.001 137.001" y="250.003" fill="#173c37" font-size="12" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">基座版本</text>
+<text x="97.401 106.601 115.801 125.001 134.201 143.401" y="271.003" fill="#53645f" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">提供初始权重</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M224.00289-201.08477V-265.0856H370.00477V-201.08477ZM370.00477-265.0856" fill="#f7f2e6"/>
+<text x="273.004 285.004 297.004 309.004" y="250.003" fill="#173c37" font-size="12" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">微调版本</text>
+<text x="260.203 269.403 278.603 287.803 297.003 306.203 315.403 324.603" y="271.003" fill="#53645f" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">在基座上继续训练</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M219.0028-233.08518H203.00261"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M207.00266-230.08515 203.00261-233.08518"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M207.00266-236.08522 203.00261-233.08518"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M396.00508-201.08477V-265.0856H542.00698V-201.08477ZM542.00698-265.0856" fill="#eff4ef"/>
+<text x="445.006 457.006 469.006 481.006" y="250.003" fill="#173c37" font-size="12" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">后续版本</text>
+<text x="432.206 441.406 450.606 459.806 469.006 478.206 487.406 496.606" y="271.003" fill="#53645f" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">沿用微调后的权重</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M391.00505-233.08518H375.00483"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M379.00489-230.08515 375.00483-233.08518"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M379.00489-236.08522 375.00483-233.08518"/>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501 124.601 136.701 148.801 160.901 173.001 185.101 197.201" y="328.004" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同一条复用路径上的三个版本</text>
+<text x="424.985 429.4805 433.976 438.4715 444.7814 454.6958 461.0057 469.1057 477.2057 485.3057 493.4057 501.5057 509.6057 517.7057 525.8057 533.9057" y="328.004" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026年6月冻结月榜　・　全球</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-321.08634V-350.0867H542.00698V-321.08634ZM542.00698-350.0867" fill="#24463e"/>
+<text x="59.001 68.101 77.201 86.301 97.4667 100.4697" y="360.781" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">模型版本ID</text>
+<text x="294.604 303.704 312.804 321.904" y="360.781" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">全球名次</text>
+<text x="384.505 393.605 402.705 411.805 420.905" y="360.781" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">月表衍生数</text>
+<text x="472.526 480.2883 485.9849 491.8453 497.1324 499.9989 506.1414 511.5195 517.3526 524.9056" y="360.781" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">ModelRank分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-350.0867V-380.08708H542.00698V-350.0867ZM542.00698-380.08708" fill="#f3f6f1"/>
+<text x="59.001 66.47 74.7732 80.4089 86.6266 90.2641 97.7331 106.0266 111.6623 117.88 123.603 126.7555 132.4785 136.0675 141.7905" y="390.497" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">Qwen/Qwen2.5-7B</text>
+<text x="325.621" y="390.497" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">3</text>
+<text x="405.775 411.1585 413.8551 419.2386 424.6221" y="390.497" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">1,805</text>
+<text x="490.929 496.3125 501.696 504.3926 509.7761 515.1596 520.5431 523.2397 528.6232" y="390.497" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">13,908.83</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-380.08708V-410.08747H542.00698V-380.08708ZM542.00698-410.08747" fill="#ffffff"/>
+<text x="59.001 66.47 74.7732 80.4089 86.6266 90.2641 97.7331 106.0266 111.6623 117.88 123.603 126.7555 132.4785 136.0675 141.7905 148.3962 151.9852 155.1862 161.4039 165.9823 170.066 174.2952 180.4741 185.4696" y="420.497" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">Qwen/Qwen2.5-7B-Instruct</text>
+<text x="325.621" y="420.497" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">6</text>
+<text x="405.775 411.1585 413.8551 419.2386 424.6221" y="420.497" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">6,553</text>
+<text x="490.929 496.3125 501.696 504.3926 509.7761 515.1596 520.5431 523.2397 528.6232" y="420.497" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">12,230.34</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-410.08747V-440.08787H542.00698V-410.08747ZM542.00698-440.08787" fill="#f3f6f1"/>
+<text x="59.001 65.1799 71.3976 76.1991 79.2546 85.0649 89.1486 95.3566 98.9941 106.4631 114.7566 120.3923 126.61 132.333 135.4855 141.2085 144.7975 150.5205 157.1262 160.7152 163.9162 170.1339 174.7123 178.796 183.0252 189.2041 194.1996" y="450.498" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">unsloth/Qwen2.5-7B-Instruct</text>
+<text x="320.237 325.6205" y="450.498" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">10</text>
+<text x="405.775 411.1585 413.8551 419.2386 424.6221" y="450.498" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">3,849</text>
+<text x="496.312 501.6955 504.3921 509.7756 515.1591 520.5426 523.2392 528.6227" y="450.498" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">7,912.53</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-440.08787H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-458.08808H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-476.7883C67.65085-472.8394 64.44969-469.63825 60.50076-469.63825 56.55183-469.63825 53.35068-472.8394 53.35068-476.7883 53.35068-480.73725 56.55183-483.9384 60.50076-483.9384 64.44969-483.9384 67.65085-480.73725 67.65085-476.7883ZM60.50076-476.7883"/>
+<text x="57.993" y="501.756" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951" y="503.006" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">基础版排在指令版之前</text>
+<text x="76.001 86.151 96.301 106.451 119.1994 124.7819 128.101 133.6835 139.266 147.4469 157.5969 167.7469 177.8969 188.0469 198.1969 208.3469 218.4969 228.6469 238.7969 248.9469 259.0969 269.2469 279.3969 292.1453 297.7278 301.0468 306.6293 312.2118 320.3927 330.5427 340.6927 350.8427 360.9927 371.1427 381.2927 394.0411 401.8667 408.5759 413.2754 416.6655 422.6438 426.3689 435.6866 445.8366 455.9866 466.1366 476.2866 486.4366 496.5865 506.7365 516.8865 527.0365" y="523.8071" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">基础版有1,805个直接衍生版本，少于指令版的6,553个。指令版又被Unsloth等团队沿用。后续版本</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651 197.801 207.951 218.101 228.251 238.401 248.551" y="539.807" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">的影响会逐级传回，基础版也因此受益。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-547.7563H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-566.4565C67.65085-562.50759 64.44969-559.3064 60.50076-559.3064 56.55183-559.3064 53.35068-562.50759 53.35068-566.4565 53.35068-570.4054 56.55183-573.60659 60.50076-573.60659 64.44969-573.60659 67.65085-570.4054 67.65085-566.4565ZM60.50076-566.4565"/>
+<text x="57.993" y="591.425" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501 203.051" y="592.675" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">必须按完整名称区分发布者</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651 197.801 207.951 218.101 228.251 238.401 248.551 258.701 268.851 279.001 289.151 299.301 309.451 319.601 329.751 339.901 350.051 360.201 370.351 380.501 390.6509 400.8009 410.951 421.101 431.2509 441.4009 451.5509 461.7009 471.8509 482.0009 492.1509 502.3009 512.4509 522.6009" y="613.475" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">后两行斜线右侧的名字相同，前面的发布账号不同。只按短名称归并，就会把两次发布算成一次，也会</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651" y="629.475" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">丢掉它们之间的复用关系。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-637.4234H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-656.12368C67.65085-652.1747 64.44969-648.9736 60.50076-648.9736 56.55183-648.9736 53.35068-652.1747 53.35068-656.12368 53.35068-660.0726 56.55183-663.27377 60.50076-663.27377 64.44969-663.27377 67.65085-660.0726 67.65085-656.12368ZM60.50076-656.12368"/>
+<text x="57.993" y="681.092" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501 203.051 214.601 226.151 237.701 249.251 260.801" y="682.342" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">同一个版本，每个月的名次都可能变化</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 180.0994 185.6819 195.8319 205.9819 216.1319 226.2819 239.0303 244.6128 254.7628 264.9128 275.0628 285.2128 295.3628 305.5128 315.6628 325.8128 335.9628 346.1128 356.2628 366.4128 376.5627 386.7128 396.8627 407.0128 417.1627 427.3128 437.4627 447.6127 457.7627 467.9127 478.0627 488.2127 498.3627 508.5127 518.6627" y="703.142" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">千问基础版在六月排第3，八月排第4。复核名次需查当月保存的榜表。未在模型卡上声明的复用可能</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651 197.801 207.951 218.101 228.251 238.401 248.551 258.701 268.851" y="719.142" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">遗漏，模型的答题能力则要另做同条件评测。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="52.001 75.601 99.201 122.801 152.301 175.2402 190.0138 205.5426 218.7114 227.0894 244.7186 258.5246 274.6906 295.9306 319.5306 343.1306 366.7306 390.3306 413.9306" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">如何核对ModelRank的月度排名？</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601 400.151 410.701 421.251 431.801 442.351 452.901 463.451 474.0009 484.5509 495.1009 505.6509 516.2009 526.7509" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">同一模型的基础版和指令版，谁的影响更大？月榜既考虑直接衍生的版本，也沿着模型卡声明的关系，把</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801" y="179.402" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">后续开发的部分影响计回较早的版本。</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 88.7 93.6995 98.8145 103.385 105.728 110.942 115.5867 120.6192 127.013 135.263 143.513 151.763 160.013 168.263 176.513 184.763 193.013 201.263 211.361 215.9398 220.5185 225.0973 231.524 241.622 248.0487 256.2987 264.5487 272.7987 281.0487" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">ModelRank研究论文、评分方法与2026年6月冻结榜表</text>
+<text x="511.205 519.955 525.1175 532.2662" y="502.506" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第90页</text>
+<text x="511.205 519.955 525.1175 532.2662" y="592.208" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第88页</text>
+<text x="511.205 519.955 525.1175 532.2662" y="681.809" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第89页</text>
+</g>
+</g>
+</svg>

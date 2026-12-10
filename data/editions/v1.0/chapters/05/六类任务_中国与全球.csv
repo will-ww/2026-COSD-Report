@@ -1,0 +1,7 @@
+﻿key,n,china,globalDL,cnDL,main,globalMain,chinaMax,globalMax,median
+文本处理与生成,19,11,74658582,52963319,Qwen/Qwen3-8B,Qwen/Qwen3-8B,16001721,16001721,1198831
+检索与特征提取,16,6,323459192,73096493,BAAI/bge-m3,sentence-transformers/all-MiniLM-L6-v2,32213391,244738593,1531719.0
+图文与多模态,16,7,56375389,33095978,Qwen/Qwen3.5-9B,google/gemma-4-31B-it,8837513,11248247,2434708.5
+图像与视频,16,4,10445252,182730,MCG-NJU/videomae-base,google/vit-base-patch16-224,178531,5612726,83085.0
+语音与音频,16,2,27022196,1370892,Qwen/Qwen3-ASR-1.7B,openai/whisper-large-v3-turbo,1370892,6897141,328825.0
+机器人,11,0,146901,0,,lerobot/smolvla_base,0,48237,4435

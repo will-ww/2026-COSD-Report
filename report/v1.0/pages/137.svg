@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>120　模型能用到哪一步，许可允许做什么？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="436.783 444.983 455.0198 460.0054 468.2054 476.4054 484.6054 492.8054 501.0054 509.2054 517.4054 525.6054 533.8054" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">附录A　指标体系与数据来源</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="522.57 529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">120</text>
+<text x="52.001 62.301 74.9391 81.5414 91.8414 102.1414 112.4414 122.7414 133.0414 143.3414" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">附录A　／　开放模型</text>
+<text x="489.928 495.061 497.8885 503.0215 511.7215 518.4205 521.4568 526.8421 529.4869 534.5068" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">5.3　O-View</text>
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401 406.001 429.601" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">模型能用到哪一步，许可允许做什么？</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601 400.151 410.701 421.251 431.801 442.351 452.901 463.451 474.0009 484.5509 495.1009 505.6509 516.2009 526.7509" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">先确定发布主体、版本标识和修订号，再核对两件事。手头材料能支持哪一步工作？许可允许怎样使用和</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 254.8142 260.5429 266.3981 274.2262 282.4447 292.9947 303.5447 314.0947 324.6447 335.1947" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">再分发？分别记下两条轴的等级，就能得到L2O3这样的组合。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-189.08461V-220.085H291.00376V-189.08461ZM291.00376-220.085" fill="#24463e"/>
+<text x="63.001 73.301 83.601 93.901 104.201 114.501 124.801 130.7544 136.8314 142.4346 148.388" y="231.003" fill="#ffffff" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">材料完整性　L1–L5</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-220.085V-265.0856H291.00376V-220.085ZM291.00376-265.0856" fill="#f3f6f1"/>
+<text x="62.001 68.359" y="261.003" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L1</text>
+<text x="92.001 102.101 112.201 122.301" y="260.003" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开放部署</text>
+<text x="92.001 100.651 109.301 117.951 126.601 135.251 143.901 152.551 161.201 169.851 178.501 187.151" y="277.003" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">权重、配置与本地推理说明</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-266.0856V-311.0862H291.00376V-266.0856ZM291.00376-311.0862" fill="#fcfbf7"/>
+<text x="62.001 68.359" y="307.004" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2</text>
+<text x="92.001 102.101 112.201 122.301" y="306.004" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">模型理解</text>
+<text x="92.001 100.651 109.301 117.951 126.601 135.251 143.901 152.551 161.201 169.851 178.501 187.151" y="323.004" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">结构、训练方法与能力说明</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-312.0862V-357.0868H291.00376V-312.0862ZM291.00376-357.0868" fill="#f3f6f1"/>
+<text x="62.001 68.359" y="353.004" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3</text>
+<text x="92.001 102.101 112.201 122.301" y="352.004" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">训练公开</text>
+<text x="92.001 100.651 109.301 117.951 126.601 135.251 143.901 152.551 161.201 169.851 178.501 187.151 195.801 204.451" y="369.005" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">能运行的训练代码、数据与环境</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-358.0868V-403.0874H291.00376V-358.0868ZM291.00376-403.0874" fill="#fcfbf7"/>
+<text x="62.001 68.359" y="399.005" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L4</text>
+<text x="92.001 102.101 112.201 122.301" y="398.005" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">模型验证</text>
+<text x="92.001 100.651 109.301 117.951 126.601 135.251 143.901 152.551 161.201 169.851 178.501 187.151 195.801 204.451" y="415.005" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">可核验的测试数据、代码与配置</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-404.0874V-449.08799H291.00376V-404.0874ZM291.00376-449.08799" fill="#f3f6f1"/>
+<text x="62.001 68.359" y="445.006" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L5</text>
+<text x="92.001 102.101 112.201 122.301" y="444.006" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">全链开源</text>
+<text x="92.001 100.651 109.301 117.951 126.601 135.251 143.901 152.551 161.201 169.851 178.501 187.151 195.801 204.451 213.101 221.751" y="461.006" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">数据来源、预处理及端到端复现指引</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-189.08461V-220.085H542.00698V-189.08461ZM542.00698-220.085" fill="#355b6d"/>
+<text x="314.004 324.304 334.604 344.904 355.204 365.504 375.804 383.735 389.812 395.4152 403.3462" y="231.003" fill="#ffffff" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">许可开放性　O1–O4</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-220.085V-265.0856H542.00698V-220.085ZM542.00698-265.0856" fill="#f3f6f1"/>
+<text x="313.004 321.474" y="261.003" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O1</text>
+<text x="343.004 353.104 363.204 373.304 383.404" y="260.003" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">有限制开放</text>
+<text x="343.004 351.654 360.304 368.954 377.604 386.254 394.904 403.554 412.204 420.854 429.504 438.154 446.804 455.454 464.104 472.754" y="277.003" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">对用途、用户或再分发存在实质限制</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-266.0856V-311.0862H542.00698V-266.0856ZM542.00698-311.0862" fill="#fcfbf7"/>
+<text x="313.004 321.474" y="307.004" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O2</text>
+<text x="343.004 353.104 363.204 373.304" y="306.004" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">互惠开放</text>
+<text x="343.004 351.654 360.304 368.954 377.604 386.254 394.904 403.554 412.204 420.854 429.504 438.154 446.804 455.454" y="323.004" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">衍生或再分发时须遵守互惠条款</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-312.0862V-357.0868H542.00698V-312.0862ZM542.00698-357.0868" fill="#f3f6f1"/>
+<text x="313.004 321.474" y="353.004" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O3</text>
+<text x="343.004 353.104 363.204 373.304" y="352.004" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">宽松开放</text>
+<text x="343.004 351.654 360.304 368.954 377.604 386.254 394.904 403.554 412.204 420.854 429.504 438.154 446.804 455.454 464.104" y="369.005" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">允许广泛复用，须履行声明等义务</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-358.0868V-403.0874H542.00698V-358.0868ZM542.00698-403.0874" fill="#fcfbf7"/>
+<text x="313.004 321.474" y="399.005" fill="#a53229" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O4</text>
+<text x="343.004 353.104 363.204 373.304 383.404" y="398.005" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">零义务开放</text>
+<text x="343.004 351.654 360.304 368.954 377.604 386.254 394.904 403.554 412.204 420.854 429.504 438.154 446.804 455.454 464.104 472.754" y="415.005" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">合同不附加使用、修改或再分发义务</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-404.0874V-449.08799H542.00698V-404.0874ZM542.00698-449.08799" fill="#f3f6f1"/>
+<text x="343.004 353.104 363.204 373.304 383.404 393.504 399.3418 405.3008 413.0778" y="444.006" fill="#173c37" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">记录示例　L2O3</text>
+<text x="343.004 351.654 360.304 368.954 377.604 386.254 394.904 403.554 412.204 420.854 429.504 438.154 446.804 455.454 464.104 472.754 481.404" y="461.006" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">材料达到模型理解级，许可为宽松开放</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-459.0881H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-477.78834C67.65085-473.83943 64.44969-470.63829 60.50076-470.63829 56.55183-470.63829 53.35068-473.83943 53.35068-477.78834 53.35068-481.73728 56.55183-484.93843 60.50076-484.93843 64.44969-484.93843 67.65085-481.73728 67.65085-477.78834ZM60.50076-477.78834"/>
+<text x="57.993" y="502.756" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301" y="504.006" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">先锁定具体版本</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651 197.801 207.951 218.101 228.251 238.401 248.551 258.701 268.851 279.001 289.151 299.301 309.451 319.601 329.751 339.901 350.051 360.201 370.351 380.501 390.6509 400.8009 410.951 421.101 431.2509 441.4009 451.5509 461.7009 471.8509 482.0009 492.1509 502.3009 512.4509" y="524.8071" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">同一系列可以有多个版本。记录发布账号、版本名称和修订号，逐项查验权重、配置、训练和测试材</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651 197.801 207.951 218.101 228.251 238.401 248.551 258.701 268.851 279.001 289.151 299.301 309.451 319.601" y="540.807" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">料。只有在线服务时，通常拿不到本地部署所需的权重。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-548.42227H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-567.1225C67.65085-563.1736 64.44969-559.9724 60.50076-559.9724 56.55183-559.9724 53.35068-563.1736 53.35068-567.1225 53.35068-571.0714 56.55183-574.2726 60.50076-574.2726 64.44969-574.2726 67.65085-571.0714 67.65085-567.1225ZM60.50076-567.1225"/>
+<text x="57.993" y="592.091" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="76.001 87.551 99.101 113.5385 122.6514 129.258 135.7838 143.4992 150.3945 157.0011 163.4345 170.5377 174.8113 183.4853 193.1642 204.7142" y="593.341" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">以原版DeepSeek-R1为例</text>
+<text x="76.001 81.5835 89.7644 99.9144 110.0644 120.2144 130.3644 140.5144 150.6644 160.8144 173.5628 179.9065 185.4891 193.2741 198.8566 209.0066 219.1566 229.3066 239.4566 249.6066 259.7566 269.9066 280.0566 290.2066 300.3566 310.5066 320.6566 330.8066 340.9566 351.1066 361.2566 371.4066 381.5565 391.7065 401.8565 412.0065 422.1565 432.3065 442.4565 452.6065 462.7565 472.9065 483.0565 493.2065 503.3565 513.5065" y="614.141" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">11月快照将原版列为L2O3。团队可以查阅模型结构和训练说明。要重做训练，仍需另外核实训练代</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651 197.801 207.951 218.101 228.251 238.401 248.551 258.701 268.851 279.001 289.151 299.301" y="630.141" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">码、数据和环境。其他衍生版各有自己的发布条件。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-637.7574H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-656.45767C67.65085-652.5087 64.44969-649.30758 60.50076-649.30758 56.55183-649.30758 53.35068-652.5087 53.35068-656.45767 53.35068-660.40658 56.55183-663.6077 60.50076-663.6077 64.44969-663.6077 67.65085-660.40658 67.65085-656.45767ZM60.50076-656.45767"/>
+<text x="57.993" y="681.426" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951" y="682.676" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">分级之后还要独立验证</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651 197.801 207.951 218.101 228.251 238.401 248.551 258.701 268.851 279.001 289.151 299.301 309.451 319.601 329.751 339.901 350.051 360.201 370.351 380.501 390.6509 400.8009 410.951 421.101 431.2509 441.4009 451.5509 461.7009 471.8509 482.0009 492.1509 502.3009 512.4509 522.6009" y="703.476" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">准备在另一套设备上使用模型时，先核对权重、代码和所需数据的许可，再由使用方按同一任务复测，</text>
+<text x="76.001 86.151 96.301 106.451 116.601 126.751 136.901 147.051 157.201 167.351 177.501 187.651 197.801 207.951 218.101 228.251 238.401 248.551 258.701 268.851 279.001 289.151 299.301 309.451 319.601" y="719.476" fill="#1f2c2a" font-size="10.15" font-family="Noto Serif CJK SC" xml:space="preserve">记录效果和成本。完整材料能帮助复测，结果仍需实测。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 86.8025 91.2163 94.4503 101.2317 105.8105 110.3893 114.968 119.5468 124.1255 131.501 136.0797 140.6585 145.2373 149.816 158.066 166.316 174.566 182.816 191.066 199.316 207.566 217.664 223.34 227.9105 232.481 237.596 242.513 247.0835 251.654 255.812 258.6748 263.9135 270.332 278.582 286.832 295.082 303.332" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">SJ/T12304—2026、分级评估要件与DeepSeek-R1原版模型卡</text>
+<text x="511.205 519.955 525.1175 532.2662" y="503.506" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第93页</text>
+<text x="511.205 519.955 525.1175 532.2662" y="592.808" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第96页</text>
+<text x="511.205 519.955 525.1175 532.2662" y="682.209" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第80页</text>
+</g>
+</g>
+</svg>

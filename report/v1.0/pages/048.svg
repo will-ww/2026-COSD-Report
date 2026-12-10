@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>31　地方支持开源，怎样判断哪里需要投入？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1.01548,0,0,-1.01548,52,565.61959)" d="M0 0H482.53V363H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1.01548,0,0,-1.01548,52,565.61959)" d="M0 0H482.53V363H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,837.6565)" d="M56.38 267.89H538.91V630.89H56.38Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,837.6565)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_5">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,837.6565)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,837.6565)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_7">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_8">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-37.61021H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M56.69363-36.61806H85.04045V-38.65903H56.69363Z" fill="#38564e"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M87.02472-36.61806H93.82799V-38.65903H87.02472Z" fill="#bf0002"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M56.69363-191.81691H294.80696V-390.81166H56.69363Z" fill="#f2f5f1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M76.9616-210.29906C76.9616-206.93309 74.233-204.2045 70.86703-204.2045 67.50108-204.2045 64.77249-206.93309 64.77249-210.29906 64.77249-213.66501 67.50108-216.3936 70.86703-216.3936 74.233-216.3936 76.9616-213.66501 76.9616-210.29906ZM70.86703-210.29906" fill="#38564e"/>
+<text x="64.6803" y="221.3089" fill="#ffffff" font-size="8.1238" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">1</text>
+<text x="78.5132 89.3281 100.1429 110.9578 121.7726 132.5875 143.4024 154.2172 165.0321 175.847 186.6618 197.4767" y="221.6551" fill="#173c37" font-size="10.8149" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">省级总分由哪些城市支撑？</text>
+<text x="60.9545 69.0783 77.2022 85.326 93.4499 101.5737 109.6975 117.8214 125.9452 134.0691 142.1929 150.3167 158.4406 166.5644 174.6883 182.8121 190.9359 199.0598 207.1836 215.3075 223.4313" y="239.7896" fill="#4d605b" font-size="8.1238" font-family="Noto Sans CJK SC" xml:space="preserve">每省列最多两座上榜城市，色条为其省内占比。</text>
+<text x="61.8177 69.4846" y="255.0461" fill="#4d605b" font-size="7.6669" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">省份</text>
+<text x="95.4971 103.164" y="255.0461" fill="#4d605b" font-size="7.6669" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">总分</text>
+<text x="135.7964 143.4633 151.1302 158.797" y="255.0461" fill="#4d605b" font-size="7.6669" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">榜内城市</text>
+<text x="253.3748 261.0417 268.7085 276.3754" y="255.0461" fill="#4d605b" font-size="7.6669" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">占省总分</text>
+<text x="61.8177 71.1093" y="272.8932" fill="#173c37" font-size="9.2916" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">广东</text>
+<text x="98.0013 103.3335 106.2708 111.6031 116.9354" y="272.8932" fill="#1f2c2a" font-size="9.0378" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1,460</text>
+<text x="135.7964 144.1234 152.4503 160.7772 169.1042" y="272.8932" fill="#1f2c2a" font-size="8.3269" font-family="Noto Sans CJK SC" xml:space="preserve">深圳、广州</text>
+<text x="257.1818 262.3643 267.5468 270.4016 275.5841" y="272.8932" fill="#38564e" font-size="8.7839" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">92.2%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M138.89942-268.4951H284.88557V-273.45579H138.89942Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M138.89942-268.4951H235.28147V-273.45579H138.89942Z" fill="#38564e"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M235.28147-268.4951H273.4822V-273.45579H235.28147Z" fill="#86a094"/>
+<text x="61.8177 71.1093" y="302.5422" fill="#173c37" font-size="9.2916" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">浙江</text>
+<text x="98.0013 103.3335 106.2708 111.6031 116.9354" y="302.5422" fill="#1f2c2a" font-size="9.0378" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1,742</text>
+<text x="135.7964 144.1234" y="302.5422" fill="#1f2c2a" font-size="8.3269" font-family="Noto Sans CJK SC" xml:space="preserve">杭州</text>
+<text x="257.1818 262.3643 267.5468 270.4016 275.5841" y="302.5422" fill="#38564e" font-size="8.7839" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">91.6%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M138.89942-297.6923H284.88557V-302.653H138.89942Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M138.89942-297.6923H272.65647V-302.653H138.89942Z" fill="#38564e"/>
+<text x="61.8177 71.1093" y="332.1911" fill="#173c37" font-size="9.2916" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">江苏</text>
+<text x="106.2703 111.6026 116.9349" y="332.1911" fill="#1f2c2a" font-size="9.0378" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">312</text>
+<text x="135.7964 144.1234 152.4503 160.7772 169.1042" y="332.1911" fill="#1f2c2a" font-size="8.3269" font-family="Noto Sans CJK SC" xml:space="preserve">南京、苏州</text>
+<text x="257.1818 262.3643 267.5468 270.4016 275.5841" y="332.1911" fill="#38564e" font-size="8.7839" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">81.2%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M138.89942-326.88954H284.88557V-331.85023H138.89942Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M138.89942-326.88954H238.84238V-331.85023H138.89942Z" fill="#38564e"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M238.84238-326.88954H257.42457V-331.85023H238.84238Z" fill="#86a094"/>
+<text x="61.8177 71.1093" y="361.8411" fill="#173c37" font-size="9.2916" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">四川</text>
+<text x="106.2703 111.6026 116.9349" y="361.8411" fill="#1f2c2a" font-size="9.0378" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">701</text>
+<text x="135.7964 144.1234" y="361.8411" fill="#1f2c2a" font-size="8.3269" font-family="Noto Sans CJK SC" xml:space="preserve">成都</text>
+<text x="257.1818 262.3643 267.5468 270.4016 275.5841" y="361.8411" fill="#38564e" font-size="8.7839" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">94.7%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M138.89942-356.0868H284.88557V-361.0475H138.89942Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M138.89942-356.0868H277.12504V-361.0475H138.89942Z" fill="#38564e"/>
+<text x="60.9545 69.0783 77.2022 85.326 93.4499 101.5737 109.6975 117.8214 125.9452 134.0691 142.1929 150.3167 158.4406 166.5644 174.6883 182.8121 190.9359 199.0598 207.1836 215.3075 223.4313 231.5551 239.679 247.8028" y="388.6112" fill="#4d605b" font-size="8.1238" font-family="Noto Sans CJK SC" xml:space="preserve">右端为所列城市合计占比。其余含仅定位到省的账号。</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M303.31098-191.81691H538.5896V-390.81166H303.31098Z" fill="#f8f7f2"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M323.57893-210.29906C323.57893-206.93309 320.85035-204.2045 317.48439-204.2045 314.1184-204.2045 311.38984-206.93309 311.38984-210.29906 311.38984-213.66501 314.1184-216.3936 317.48439-216.3936 320.85035-216.3936 323.57893-213.66501 323.57893-210.29906ZM317.48439-210.29906" fill="#38564e"/>
+<text x="315.115" y="221.3089" fill="#ffffff" font-size="8.1238" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">2</text>
+<text x="328.9489 339.7637 350.5786 361.3935 372.2083 383.0232 393.838 404.6529 415.4678 426.2826 437.0975" y="221.6551" fill="#173c37" font-size="10.8149" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">哪些城市同比进步较大？</text>
+<text x="311.3892 319.513 327.6369 335.7607 343.8845 352.0084 361.952 366.4607 372.7892 380.913 389.0368 397.1607 405.2845 413.4084 423.3519 427.8607 434.1891 442.313 450.4368 458.5606 466.6845 474.8083 482.9322 491.056 499.1798" y="239.7896" fill="#4d605b" font-size="8.1238" font-family="Noto Sans CJK SC" xml:space="preserve">两年均有至少20个样本账号的14城，按增分列前三。</text>
+<text x="311.3892 319.4115" y="261.9544" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">城市</text>
+<text x="366.0911 370.8242 375.5574 380.2905 386.8447" y="261.9544" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2025年</text>
+<text x="412.1481 416.8813 421.6144 426.3476 432.9018" y="261.9544" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2026年</text>
+<text x="467.1943 475.2166" y="261.9544" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">增分</text>
+<text x="516.1302 524.1525" y="261.9544" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">增幅</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M311.81504-258.71546H528.6682"/>
+<text x="311.3892 321.0362" y="287.8614" fill="#1f2c2a" font-size="9.6471" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">重庆</text>
+<text x="379.4811 384.6098 389.7385" y="287.8614" fill="#4d605b" font-size="9.2409" font-family="Noto Sans CJK SC" xml:space="preserve">108</text>
+<text x="425.5383 430.667 435.7956" y="287.8614" fill="#1f2c2a" font-size="9.2409" font-family="Noto Sans CJK SC" xml:space="preserve">191</text>
+<text x="466.8825 472.3347 477.7868" y="287.8614" fill="#ab3e33" font-size="9.2409" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+83</text>
+<text x="498.4639 503.9161 509.3682 514.8203 517.8236 523.2757" y="287.8614" fill="#ab3e33" font-size="9.2409" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+77.4%</text>
+<text x="311.3892 321.0362" y="311.1778" fill="#1f2c2a" font-size="9.6471" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">广州</text>
+<text x="379.4811 384.6098 389.7385" y="311.1778" fill="#4d605b" font-size="9.2409" font-family="Noto Sans CJK SC" xml:space="preserve">336</text>
+<text x="425.5383 430.667 435.7956" y="311.1778" fill="#1f2c2a" font-size="9.2409" font-family="Noto Sans CJK SC" xml:space="preserve">382</text>
+<text x="466.8825 472.3347 477.7868" y="311.1778" fill="#ab3e33" font-size="9.2409" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+46</text>
+<text x="498.4639 503.9161 509.3682 514.8203 517.8236 523.2757" y="311.1778" fill="#ab3e33" font-size="9.2409" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+13.7%</text>
+<text x="311.3892 321.0362" y="334.4943" fill="#1f2c2a" font-size="9.6471" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">台北</text>
+<text x="379.4811 384.6098 389.7385" y="334.4943" fill="#4d605b" font-size="9.2409" font-family="Noto Sans CJK SC" xml:space="preserve">468</text>
+<text x="425.5383 430.667 435.7956" y="334.4943" fill="#1f2c2a" font-size="9.2409" font-family="Noto Sans CJK SC" xml:space="preserve">510</text>
+<text x="466.8825 472.3347 477.7868" y="334.4943" fill="#ab3e33" font-size="9.2409" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+42</text>
+<text x="503.916 509.3682 514.8203 517.8235 523.2757" y="334.4943" fill="#ab3e33" font-size="9.2409" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+9.0%</text>
+<text x="311.3892 319.513 329.4566 333.9653 341.228 345.7368 352.0652 360.1891 368.3129 376.4368 384.5606 392.6844 400.8083 408.9321 417.056 425.1798 429.6885 436.017 444.1408" y="364.1432" fill="#4d605b" font-size="8.1238" font-family="Noto Sans CJK SC" xml:space="preserve">仅比1—11月，重庆也同比增加67分。</text>
+<text x="311.3892 319.513 327.6369 337.5804 342.0892 348.4176 356.5415 364.6653 372.7891 382.7327 389.0612 397.185 405.3089 413.4327 421.5566 429.6804 437.8042 445.9281 454.0519 462.1758 470.2996 478.4234" y="385.7323" fill="#4d605b" font-size="8.1238" font-family="Noto Sans CJK SC" xml:space="preserve">台北前11月同比少5分，全年增幅待年终核定。</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M68.45753-411.5615C68.45753-408.19554 65.72896-405.46696 62.36299-405.46696 58.99702-405.46696 56.26845-408.19554 56.26845-411.5615 56.26845-414.92747 58.99702-417.65605 62.36299-417.65605 65.72896-417.65605 68.45753-414.92747 68.45753-411.5615ZM62.36299-411.5615" fill="#38564e"/>
+<text x="56.0447" y="425.6874" fill="#ffffff" font-size="8.1238" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">3</text>
+<text x="69.8775 81.3017 92.7258 104.15 115.5741 126.9983 138.4224 149.8466 161.2707 172.6949 184.119 195.5432 206.9673 218.3915 229.8156 241.2398 252.6639" y="426.0327" fill="#173c37" font-size="11.4241" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">五个区域，谁贡献了更多新增参与者？</text>
+<text x="419.6414 427.8668 436.0921 444.3175 452.5429 460.7683 468.9937 479.0616 483.6267 485.9133 492.3209 500.5463 508.7717 516.9971 525.2224 533.4478" y="425.4569" fill="#4d605b" font-size="8.2254" font-family="Noto Sans CJK SC" xml:space="preserve">活跃账号沿用第2.1节，单位为万</text>
+<text x="55.1967 63.4221" y="446.4702" fill="#4d605b" font-size="8.2254" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">区域</text>
+<text x="126.126 134.3006 142.4752 150.6498" y="446.4702" fill="#4d605b" font-size="8.1746" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">全年活跃</text>
+<text x="203.8478 212.0224 220.197 228.3716" y="446.4702" fill="#4d605b" font-size="8.1746" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同比净增</text>
+<text x="281.5686 289.7432 297.9178 306.0924" y="446.4702" fill="#4d605b" font-size="8.1746" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同比增速</text>
+<text x="353.9936 362.1683 370.3429 378.5175 386.6921" y="446.4702" fill="#4d605b" font-size="8.1746" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">占全国规模</text>
+<text x="497.0585 505.2332 513.4078 521.5824 529.757" y="446.4702" fill="#4d605b" font-size="8.1746" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">占全国净增</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-440.41859H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M56.69363-443.96195H538.5896V-464.37165H56.69363Z" fill="#f2f5f1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M59.24483-449.3478H62.0795V-457.56837H59.24483Z" fill="#385e55"/>
+<text x="62.6809 71.8202" y="468.635" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">东部</text>
+<text x="135.9955 141.0678 146.1401 151.2124 153.7532" y="468.635" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" xml:space="preserve">192.0</text>
+<text x="206.615 212.0072 217.3994 222.7916 225.7619 231.1541" y="468.635" fill="#38564e" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+23.22</text>
+<text x="288.6739 293.6335 298.5931 301.0774 306.037" y="468.635" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">13.8%</text>
+<text x="369.2735 374.2331 379.1927 381.677 386.6366" y="468.635" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">71.9%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-450.19825H479.6282V-455.5841H413.8636Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-450.19825H460.92213V-455.5841H413.8636Z" fill="#385e55"/>
+<text x="509.4078 514.8 520.1922 523.1625 528.5547" y="468.635" fill="#385e55" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">71.6%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M59.24483-469.7575H62.0795V-477.97813H59.24483Z" fill="#a77833"/>
+<text x="62.6809 71.8202" y="489.361" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中部</text>
+<text x="141.0677 146.1401 151.2124 153.7531" y="489.361" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" xml:space="preserve">20.1</text>
+<text x="212.0072 217.3994 222.7916 225.7619 231.1541" y="489.361" fill="#38564e" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+2.14</text>
+<text x="288.6739 293.6335 298.5931 301.0774 306.037" y="489.361" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">11.9%</text>
+<text x="374.2332 379.1928 381.6771 386.6367" y="489.361" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">7.5%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-470.60795H479.6282V-475.9938H413.8636Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-470.60795H418.20039V-475.9938H413.8636Z" fill="#a77833"/>
+<text x="514.8 520.1922 523.1625 528.5547" y="489.361" fill="#a77833" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">6.6%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M56.69363-484.78135H538.5896V-505.19105H56.69363Z" fill="#f2f5f1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M59.24483-490.1672H62.0795V-498.38783H59.24483Z" fill="#748a70"/>
+<text x="62.6809 71.8202" y="510.0869" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">西部</text>
+<text x="141.0677 146.1401 151.2124 153.7531" y="510.0869" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" xml:space="preserve">23.9</text>
+<text x="212.0072 217.3994 222.7916 225.7619 231.1541" y="510.0869" fill="#38564e" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+2.38</text>
+<text x="288.6739 293.6335 298.5931 301.0774 306.037" y="510.0869" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">11.0%</text>
+<text x="374.2332 379.1928 381.6771 386.6367" y="510.0869" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">9.0%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-491.0176H479.6282V-496.40357H413.8636Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-491.0176H418.6854V-496.40357H413.8636Z" fill="#748a70"/>
+<text x="514.8 520.1922 523.1625 528.5547" y="510.0869" fill="#748a70" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">7.3%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M59.24483-510.57698H62.0795V-518.79757H59.24483Z" fill="#697d91"/>
+<text x="62.6809 71.8202" y="530.8119" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">东北</text>
+<text x="146.1401 151.2124 153.7532" y="530.8119" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" xml:space="preserve">4.9</text>
+<text x="212.0072 217.3994 222.7916 225.7619 231.1541" y="530.8119" fill="#38564e" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+0.52</text>
+<text x="288.6739 293.6335 298.5931 301.0774 306.037" y="530.8119" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">11.9%</text>
+<text x="374.2332 379.1928 381.6771 386.6367" y="530.8119" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">1.8%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-511.42735H479.6282V-516.81326H413.8636Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-511.42735H414.91865V-516.81326H413.8636Z" fill="#697d91"/>
+<text x="514.8 520.1922 523.1625 528.5547" y="530.8119" fill="#697d91" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1.6%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M56.69363-525.60079H538.5896V-546.0105H56.69363Z" fill="#f2f5f1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M59.24483-530.9867H62.0795V-539.2072H59.24483Z" fill="#a44538"/>
+<text x="62.6809 71.8202 80.9595" y="551.5379" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">港澳台</text>
+<text x="141.0677 146.1401 151.2124 153.7531" y="551.5379" fill="#1f2c2a" font-size="9.1393" font-family="Noto Sans CJK SC" xml:space="preserve">26.2</text>
+<text x="212.0072 217.3994 222.7916 225.7619 231.1541" y="551.5379" fill="#38564e" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+4.19</text>
+<text x="288.6739 293.6335 298.5931 301.0774 306.037" y="551.5379" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">19.0%</text>
+<text x="374.2332 379.1928 381.6771 386.6367" y="551.5379" fill="#1f2c2a" font-size="8.9362" font-family="Noto Sans CJK SC" xml:space="preserve">9.8%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-531.8371H479.6282V-537.22299H413.8636Z" fill="#e5eae3"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" d="M413.8636-531.8371H422.35575V-537.22299H413.8636Z" fill="#a44538"/>
+<text x="509.4078 514.8 520.1922 523.1625 528.5547" y="551.5379" fill="#a44538" font-size="9.1393" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">12.9%</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-547.2861H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-576.7668H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-699.50857H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-742.87918H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,4.991272)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-770.0921H538.5896"/>
+<g clip-path="url(#clip_5)">
+<g clip-path="url(#clip_6)">
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="443.606 451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第三章　中国开源影响力榜</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">31</text>
+<text x="52.001 58.078 61.4255 67.5025 77.8025 88.1025 98.4025 108.7025 119.0025 129.3025 139.6025 149.9025" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3.1　行政区划影响力榜</text>
+<text x="376.105 381.7426 384.9616 390.8254 395.9671 401.5438 406.7986 409.4434 415.0201 420.214 428.914 437.614 446.314 455.014 463.714 472.414 481.114 489.814 498.514 507.214 515.914 524.614 533.314" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">R‑Ranking　／　省市观察　・　全年测算</text>
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401 406.001 429.601 453.2011" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">地方支持开源，怎样判断哪里需要投入？</text>
+<text x="52.001 62.551 73.101 86.0142 91.8695 100.0879 110.6379 121.1879 131.7379 142.2879 152.8379 163.3879 173.9379 184.4879 195.0379 205.5879 216.1379 226.6879 237.2379 247.7879 258.3379 268.8879 279.4379 289.9879 300.5379 311.0879 321.6379 332.1879 342.7379 353.2879 363.8379 374.388 384.938 395.4879 406.0379 416.5879 427.1379 437.6879 448.2379 458.7879 469.3379 479.8878 490.4378 500.9878 511.5378 522.0878" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">重庆在14座可连续比较的城市中增分最多。广东的影响分则集中在深圳、广州两地。前一个结果提示要</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">追踪新参与者能否留下，后一个结果提示可以了解两地团队怎样分工。</text>
+<text x="52.001 62.2214 66.8556 69.7531 74.3873 82.7374 91.0874 99.4374 107.7874 116.1374 124.4874 132.8374 141.1874 149.5374 157.8874 166.2373 174.5874 182.9373 191.2874 199.6373 207.9873 216.3373 224.6873 233.0373 241.3873 249.7373 258.0873 266.4373 276.6578 281.292 287.7967 296.1467 304.4967 312.8467 321.1967 329.5467 337.8967 346.2467 354.5967 362.9467 371.2967 379.6467 387.9967 396.3467 404.6967 413.0468 421.3968 429.7468 438.0968 446.4468 454.7968 463.1468 471.4968 479.8468 488.1968 496.5468 504.8968 513.2468 521.5968 529.9468" y="582.007" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">图3‑3　图➀➁按开发者所在地汇总个人影响分。图➂沿用第13页的活跃账号数。东部、中部、西部和东北按国家统计局划分，港澳</text>
+<text x="52.001 60.351 68.701 77.051" y="594.058" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">台合列。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-580.08969H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-594.28988C67.15083-590.3409 63.94968-587.1398 60.00076-587.1398 56.05183-587.1398 52.85068-590.3409 52.85068-594.28988 52.85068-598.2388 56.05183-601.43997 60.00076-601.43997 63.94968-601.43997 67.15083-598.2388 67.15083-594.28988ZM60.00076-594.28988"/>
+<text x="57.493" y="619.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="78.001 89.451 100.901 112.351 123.801 135.251 146.701 158.151 169.601 181.051 192.501 203.951 215.401" y="620.008" fill="#38564e" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">评价城市进步，先看同期实绩</text>
+<text x="78.001 88.401 98.801 111.8634 117.5834 125.9658 136.3658 146.7658 157.1658 167.5658 177.9658 188.3658 198.7658 211.8282 217.5482 225.9306 236.3306 246.7306 257.1306 267.5306 277.9306 288.3306 298.7306 311.793 317.513 325.8954 336.2954 346.6954 357.0954 367.4954 380.5578 386.2778 394.6602 405.0602 415.4602 428.5226 436.905 447.305 457.705 468.105 478.505 488.905 499.305 509.705 520.105" y="640.008" fill="#1f2c2a" font-size="10.4" font-family="Noto Serif CJK SC" xml:space="preserve">重庆前11个月比上年同期多67分，全年测算增加83分。台北前11个月少5分，全年测算却增加</text>
+<text x="78.001 83.721 92.1034 102.5034 112.9034 123.3034 133.7034 144.1034 154.5034 164.9034 175.3034 185.7034 196.1034 206.5034 216.9034 227.3034 237.7034 248.1034 258.5034 268.9034 279.3034 289.7034 300.1034 310.5034 320.9034 331.3034 341.7034 352.1034 362.5034 372.9034 383.3034 393.7034 404.1033" y="655.608" fill="#1f2c2a" font-size="10.4" font-family="Noto Serif CJK SC" xml:space="preserve">42分。年末新增数据会影响判断，尤其要复核增减方向发生变化的城市。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-661.7907C67.15083-657.8418 63.94968-654.6406 60.00076-654.6406 56.05183-654.6406 52.85068-657.8418 52.85068-661.7907 52.85068-665.7396 56.05183-668.9408 60.00076-668.9408 63.94968-668.9408 67.15083-665.7396 67.15083-661.7907ZM60.00076-661.7907"/>
+<text x="57.493" y="686.759" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3</text>
+<text x="78.001 88.401 98.801 109.201 119.601 130.001 140.401 150.801 161.201 171.601 182.001 192.401 202.801 215.8634 221.5834 224.9842 233.3666 243.7666 254.1666 264.5666 274.9666 285.3666 295.7666 306.1666 316.5666 326.9666 337.3666 347.7666 358.1666 368.5666 378.9666 389.3666 399.7665 410.1666 420.5666 430.9666 441.3665 451.7665 462.1665 472.5665 482.9665 493.3665 503.7665 514.1665 524.5665" y="707.509" fill="#1f2c2a" font-size="10.4" font-family="Noto Serif CJK SC" xml:space="preserve">东北地区全年活跃账号估计有4.9万个，本期没有城市达到入榜的样本门槛。地方安排人才培养时，</text>
+<text x="78.001 88.401 98.801 109.201 119.601 130.001 140.401 150.801 161.201 171.601 182.001 192.401 202.801 213.201 223.601 234.001 244.401 254.801 265.201 275.601 286.001 296.401 306.801 317.201 327.601 338.001 348.401 358.801 369.201 379.601 390.001 400.4009 410.801 421.201" y="723.109" fill="#1f2c2a" font-size="10.4" font-family="Noto Serif CJK SC" xml:space="preserve">可以查一批参与者在半年后是否仍有修改获采纳，是否开始评审他人的工作。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+<g clip-path="url(#clip_7)">
+<g clip-path="url(#clip_8)">
+<text x="78.001 89.451 100.901 112.351 123.801 135.251 146.701 158.151 169.601 181.051 192.501 203.951 215.401" y="687.509" fill="#38564e" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">未上榜地区也有活跃的开发者</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 90.251 98.501 106.751 115.001 123.251 131.501 139.751 148.001 156.251 164.501 172.751 181.001 189.251 197.501 205.751 214.001 222.251 230.501 238.751 247.001 255.251 263.501 271.751 280.001" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">国家统计局地区划分　・　个人影响分与区域活跃账号表</text>
+</g>
+</g>
+</svg>

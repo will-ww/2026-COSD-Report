@@ -1,0 +1,78 @@
+{
+ "strata": [
+  {
+   "platform": "GitHub",
+   "stratum": "名录前一万中的 GitHub",
+   "frame": 9705,
+   "sample": 9705,
+   "cn26": 222,
+   "weight": 1.0,
+   "weighted26": 19599.63172727273,
+   "variance": 0.0
+  },
+  {
+   "platform": "AtomGit",
+   "stratum": "公开名录内 AtomGit 全查",
+   "frame": 1953,
+   "sample": 1953,
+   "cn26": 35,
+   "weight": 1.0,
+   "weighted26": 2187.2064545454546,
+   "variance": 0.0
+  },
+  {
+   "platform": "GitHub",
+   "stratum": "02",
+   "frame": 19465,
+   "sample": 900,
+   "cn26": 10,
+   "weight": 21.627777777777776,
+   "weighted26": 8939.32189469697,
+   "variance": 11165813.287055017
+  },
+  {
+   "platform": "GitHub",
+   "stratum": "03",
+   "frame": 49242,
+   "sample": 900,
+   "cn26": 9,
+   "weight": 54.71333333333333,
+   "weighted26": 8536.080804242423,
+   "variance": 10015975.885453876
+  },
+  {
+   "platform": "GitHub",
+   "stratum": "04",
+   "frame": 79701,
+   "sample": 900,
+   "cn26": 23,
+   "weight": 88.55666666666667,
+   "weighted26": 15746.631227878788,
+   "variance": 17842368.23685062
+  },
+  {
+   "platform": "GitHub",
+   "stratum": "05",
+   "frame": 121936,
+   "sample": 900,
+   "cn26": 22,
+   "weight": 135.48444444444445,
+   "weighted26": 7305.087225858586,
+   "variance": 9069895.276842976
+  }
+ ],
+ "github_expanded": 60126.7528799495,
+ "github_sampling_se": 6934.987576499506,
+ "atomgit_direct": 2187.2064545454546,
+ "atomgit_share_registered_china": 3.5099783064734407,
+ "atomgit_directory_coverage": {
+  "directory": 1953,
+  "scored26": 1932,
+  "all_score26": 102559.33559090909,
+  "china_public26": 2187.2064545454546,
+  "no_location26": 99695.33540909091,
+  "no_location_pct": 97.20747003155114,
+  "all_nonconfirmed26": 100372.12913636364,
+  "china_public_pct": 2.132625413321544
+ }
+}

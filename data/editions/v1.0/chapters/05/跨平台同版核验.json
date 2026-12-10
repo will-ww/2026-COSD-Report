@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-08",
+  "repo": "Qwen/Qwen3-8B",
+  "hf_rev": "b968826d9c46dd6066d109eabc6255188de91218",
+  "ms_rev": "8188480f040c5f1606a1bb3556abf14b31975155",
+  "hf_tree": "https://huggingface.co/api/models/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218?recursive=true&expand=false",
+  "ms_files_url": "https://modelscope.cn/api/v1/models/Qwen/Qwen3-8B/repo/files?Revision=master&Recursive=false",
+  "small_files_verified_bytes": [
+    {
+      "file": "config.json",
+      "bytes": 728,
+      "sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+      "hf": "https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/config.json",
+      "ms": "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/8188480f040c5f1606a1bb3556abf14b31975155/config.json"
+    },
+    {
+      "file": "model.safetensors.index.json",
+      "bytes": 32878,
+      "sha256": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+      "hf": "https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/model.safetensors.index.json",
+      "ms": "https://modelscope.cn/models/Qwen/Qwen3-8B/resolve/8188480f040c5f1606a1bb3556abf14b31975155/model.safetensors.index.json"
+    }
+  ],
+  "weights_metadata_equal": [
+    {
+      "file": "model-00001-of-00005.safetensors",
+      "bytes": 3996250744,
+      "sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+      "ms_last_file_revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+    },
+    {
+      "file": "model-00002-of-00005.safetensors",
+      "bytes": 3993160032,
+      "sha256": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+      "ms_last_file_revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+    },
+    {
+      "file": "model-00003-of-00005.safetensors",
+      "bytes": 3959604768,
+      "sha256": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+      "ms_last_file_revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+    },
+    {
+      "file": "model-00004-of-00005.safetensors",
+      "bytes": 3187841392,
+      "sha256": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+      "ms_last_file_revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+    },
+    {
+      "file": "model-00005-of-00005.safetensors",
+      "bytes": 1244659840,
+      "sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+      "ms_last_file_revision": "7c9709d23bd2136dac1d6ea1fe30f4107d681cd6"
+    }
+  ],
+  "total_shard_bytes": 16381516776,
+  "n_tensors": 399,
+  "note": "5 个权重分片比较两站登记的文件名、大小与 SHA-256，配置和权重索引则实际下载两端的固定版本并逐字节核对。权重文件未重复下载。"
+}

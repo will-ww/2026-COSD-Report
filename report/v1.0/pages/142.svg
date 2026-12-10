@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>125　怎样核对统计期、测算值和快照？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="436.783 444.983 455.0198 460.0054 468.2054 476.4054 484.6054 492.8054 501.0054 509.2054 517.4054 525.6054 533.8054" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">附录A　指标体系与数据来源</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="522.57 529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">125</text>
+<text x="52.001 62.301 74.9391 81.5414 91.8414 102.1414 112.4414 122.7414 133.0414 143.3414" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">附录A　／　来源索引</text>
+<text x="420.205 428.905 437.605 446.305 455.005 463.705 472.405 481.105 489.805 498.505 507.205 515.905 524.605 533.305" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">全书　・　统计时间与适用范围</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 159.8642 165.7194 175.1512 181.0064 189.2249 199.7749 210.3249 220.8749 233.7881 239.6433 247.8618 258.4117 268.9618 279.5118 290.0618 300.6118 311.1618 321.7118 332.2618 342.8118 355.725 361.5802 367.4355 373.2908 381.5092 394.4224 402.6408 415.554 423.7725 434.3225 447.2356 453.0909 458.9461 464.8014 473.0198 485.933 494.1515 507.0646 512.9199" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">国内年度测算通常合并1—11月实绩与12月估计。全球参照期为2025年7月1日至2026年6月30</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">日。注明月份或日期的榜表只反映对应时期，不能直接当作全年结果。</text>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501 124.601 136.701 148.801" y="213.003" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">常用资料与回查入口</text>
+<text x="469.106 477.206 485.306 493.406 501.506 509.606 517.706 525.806 533.906" y="213.003" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">各章原表与统计窗口</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-206.08484V-235.0852H542.00698V-206.08484ZM542.00698-235.0852" fill="#24463e"/>
+<text x="59.001 68.101" y="245.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">对象</text>
+<text x="155.002 164.102 173.202 182.302 191.402" y="245.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">时间或批次</text>
+<text x="287.004 296.104 305.204 314.304 323.404" y="245.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">数据与范围</text>
+<text x="506.7071 515.8071 524.9071" y="245.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">正文页</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-235.0852V-259.4855H542.00698V-235.0852ZM542.00698-259.4855" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601 95.801 105.001" y="272.515" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开发者与项目</text>
+<text x="155.002 160.108 165.214 170.32 177.4868 186.6868 195.8868 205.0868" y="272.515" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026年度估算</text>
+<text x="287.004 293.8304 299.5344 304.6312 310.2432 315.7264 321.3108 326.4904 329.968 337.1164 346.3164 355.5164 364.7164 373.9164 380.7428 386.4468 391.5436 397.1556 403.4852 406.0152 411.204 416.264 421.3608 426.982 436.182" y="272.515" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">OpenShare地区表、OpenDigger月表</text>
+<text x="508.651 513.757 518.863 523.7942 528.9002" y="272.515" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">12–25</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-259.4855V-283.88584H542.00698V-259.4855ZM542.00698-283.88584" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601 95.801 105.001" y="296.916" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">企业和基金会</text>
+<text x="155.002 160.108 168.3328 173.4388 180.6056 189.8056 199.0056 208.2056 217.4056 226.6056 235.8056 245.0056" y="296.916" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1—11月实绩及全年测算</text>
+<text x="287.004 296.204 305.404 314.604 323.804 333.004 342.204 351.404 356.51 363.6768 372.8768 382.0768 391.2768 400.4768" y="296.916" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">各榜主体标签，12月另列预测</text>
+<text x="508.651 513.757 518.863 523.7942 528.9002" y="296.916" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">32–37</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-283.88584V-308.28617H542.00698V-283.88584ZM542.00698-308.28617" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601" y="321.316" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">高校追踪</text>
+<text x="155.002 160.108 165.214 170.32 175.426 183.6508 188.7568 193.8628 198.9688 206.1356" y="321.316" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2023—2025届</text>
+<text x="287.004 296.204 305.404 314.604 323.804 333.004 342.204 351.404 360.604 369.804 381.0648 386.1708 391.2768 396.3828 401.4888 404.0464 409.1524 414.2584 416.816 421.922" y="321.316" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">三届公示，合入追踪至2026.11.30</text>
+<text x="508.651 513.757 518.863 523.7942 528.9002" y="321.316" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">46–48</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-308.28617V-332.6865H542.00698V-308.28617ZM542.00698-332.6865" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601 95.801" y="345.716" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">技术与治理</text>
+<text x="155.002 160.108 165.214 170.32 175.426 177.9836 183.0896 188.1956 190.7532 195.8592" y="345.716" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026.12.07</text>
+<text x="287.004 296.204 305.404 314.604 323.804 333.004 342.204 351.404 360.604 369.804 379.004 388.204 397.404 406.604 415.804" y="345.716" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">开放原子名录，项目活动按月回看</text>
+<text x="508.651 513.757 518.863 523.7942 528.9002" y="345.716" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">51–67</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-332.6865V-357.0868H542.00698V-332.6865ZM542.00698-357.0868" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601 95.801" y="370.117" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">企业与城市</text>
+<text x="155.002 164.202 173.402 182.602 191.802 201.002 210.202 219.402" y="370.117" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">分项标明观察时间</text>
+<text x="287.004 296.204 305.404 314.604 323.804 333.004 342.204 351.404 360.604 369.804 379.004 388.204 397.404 406.604" y="370.117" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">五家企业的项目与杭州产业样本</text>
+<text x="508.651 513.757 518.863 523.7942 528.9002" y="370.117" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">68–80</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-357.0868V-381.4871H542.00698V-357.0868ZM542.00698-381.4871" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601" y="394.517" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">模型能力</text>
+<text x="155.002 160.108 165.214 170.32 175.426 177.9836 183.0896 188.1956 196.4204 201.5264 206.6324 211.7384 216.8444 219.402 224.508" y="394.517" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2024.01—2026.11</text>
+<text x="287.004 292.4228 298.1268 303.702 308.394 316.0392 321.6328 326.3892 335.5892 344.7892 353.9892 363.1892 372.3892 377.4952 384.662 395.9228 403.0896 412.2896 421.4896" y="394.517" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">EpochAI能力指数，12月9日取数</text>
+<text x="523.795 528.901" y="394.517" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">83</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-381.4871V-405.88743H542.00698V-381.4871ZM542.00698-405.88743" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601" y="418.917" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">模型供给</text>
+<text x="155.002 160.108 168.3328 173.4388 180.6056 189.8056 201.0664 206.1724 213.3392 222.5392 231.7392" y="418.917" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1—11月与12月测算</text>
+<text x="287.004 292.11 297.216 304.3828 313.5828 322.7828 331.9828 341.1828 350.3828 359.5828 368.7828 377.9828 387.1828 396.3828 405.5828" y="418.917" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">147个中国组织账号的同批回溯</text>
+<text x="508.651 513.757 518.863 523.7942 528.9002" y="418.917" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">84–87</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-405.88743V-430.28773H542.00698V-405.88743ZM542.00698-430.28773" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601" y="443.318" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">模型月榜</text>
+<text x="155.002 160.108 165.214 170.32 175.426 177.9836 183.0896 188.1956 197.3956 202.5016" y="443.318" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026.06、08</text>
+<text x="287.004 294.4744 300.0496 305.7536 310.8504 313.4632 319.2776 324.4572 330.0692 337.1992 346.3992 355.5992 364.7992 373.9992 383.1992 392.3992 401.5992 410.7992 419.9992" y="443.318" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">ModelRank月度冻结表，逐版核对</text>
+<text x="508.651 513.757 518.863 523.7942 528.9002" y="443.318" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">88–89</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-430.28773V-454.68806H542.00698V-430.28773ZM542.00698-454.68806" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601" y="467.718" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">跨国派生</text>
+<text x="155.002 160.108 165.214 170.32 175.426 177.9836 183.0896 188.1956 190.7532 195.8592" y="467.718" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026.09.13</text>
+<text x="287.004 296.204 305.404 314.604 323.804 333.004 342.204 351.404 360.604 371.8648 376.9708 382.0768 384.6344 389.7404 394.8464 402.0132 411.2132 420.4132" y="467.718" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">两端可定位且跨国的10,943对关系</text>
+<text x="523.795 528.901" y="467.718" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">91</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-454.68806V-479.08836H542.00698V-454.68806ZM542.00698-479.08836" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601" y="492.118" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">关系网络</text>
+<text x="155.002 160.108 165.214 170.32 175.426 177.9836 183.0896 188.1956 190.7532 195.8592" y="492.118" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026.10.16</text>
+<text x="287.004 292.11 294.6676 299.7736 304.8796 312.0464 321.2464 330.4464 339.6464 348.8464 353.9524 356.51 361.616 366.722 373.8888 383.0888 392.2888 401.4888 410.6888" y="492.118" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">5,777个版本、5,111条声明关系</text>
+<text x="523.795 528.901" y="492.118" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">90</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-479.08836V-503.48866H542.00698V-479.08836ZM542.00698-503.48866" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601 95.801 105.001" y="516.519" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开源开放分级</text>
+<text x="155.002 160.108 165.214 170.32 175.426 177.9836 183.0896 188.1956 190.7532 195.8592" y="516.519" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026.11.11</text>
+<text x="287.004 293.8304 299.5344 304.6312 310.2432 316.582 321.7616 327.346 332.406 339.5544 348.7544 357.9544 367.1544 376.3544 385.5544 390.6604 395.7664 402.9332 412.1332 421.3332" y="516.519" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">OpenGauge严格口径，889个版本</text>
+<text x="508.651 513.757 518.863 523.7942 528.9002" y="516.519" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">93–96</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-503.48866V-527.889H542.00698V-503.48866ZM542.00698-527.889" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601 95.801" y="540.919" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">洞察与展望</text>
+<text x="155.002 164.202 173.402 182.602 191.802 203.0628 208.1688 213.2748 218.3808 225.5476" y="540.919" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">分期复核至2030年</text>
+<text x="287.004 296.204 305.404 314.604 323.804 333.004 342.204 351.404 360.604 369.804 379.004 388.204 397.404 406.604 415.804" y="540.919" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">十二项洞察、十大预测与十大建议</text>
+<text x="503.5451 508.6511 513.7571 518.6883 523.7943 528.9003" y="540.919" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">98–112</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-527.889H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-544.0892H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-562.7894C67.65085-558.8405 64.44969-555.63937 60.50076-555.63937 56.55183-555.63937 53.35068-558.8405 53.35068-562.7894 53.35068-566.73837 56.55183-569.9395 60.50076-569.9395 64.44969-569.9395 67.65085-566.73837 67.65085-562.7894ZM60.50076-562.7894"/>
+<text x="57.993" y="587.757" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501 203.051 214.601 226.151" y="589.008" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">两次模型关系快照不能互作分母</text>
+<text x="76.001 84.3995 94.8195 105.2395 115.6595 126.0795 139.167 144.898 148.3054 154.0364 159.7674 172.0526 182.4726 192.8926 203.3126 213.7326 224.1526 234.5726 244.9925 255.4125 265.8325 276.2525 286.6725 297.0925 307.5125 317.9325 328.3525 338.7725 349.1925 359.6125 370.0325 380.4525 390.8725 401.2925 411.7125 422.1325 435.2201 440.9511 446.682 450.0894 455.8204 461.5514 469.9499 480.3699 490.7899 501.2099" y="609.808" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">9月样本中约2.59%的关系能确认双方发布地。再扣除同地关系，跨国关系有10,943对，其中</text>
+<text x="76.001 81.732 85.1393 90.8703 96.6013 104.9999 115.4199 125.8399 136.2599 146.6799 157.0999 167.5199 177.9399 188.3599 198.7799 209.1999 214.9309 223.3294 233.7494 244.1694 254.5894 265.0094 275.4294 288.5169 294.2479 299.9789 303.3862 309.1172 314.8483 323.2468 333.6668 344.0868 354.5068 364.9268 375.3468 385.7668 396.1868" y="625.808" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">5,888对以中国模型为起点。10月的网络另从12,000条检索记录构建。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-635.5904H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-654.2906C67.65085-650.3417 64.44969-647.1405 60.50076-647.1405 56.55183-647.1405 53.35068-650.3417 53.35068-654.2906 53.35068-658.2395 56.55183-661.4407 60.50076-661.4407 64.44969-661.4407 67.65085-658.2395 67.65085-654.2906ZM60.50076-654.2906"/>
+<text x="57.993" y="679.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951" y="680.509" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">年度测算怎样转为实绩</text>
+<text x="76.001 81.732 90.1305 100.5505 110.9705 121.3905 131.8105 142.2305 152.6505 163.0705 173.4905 183.9105 194.3305 204.7505 215.1705 225.5905 236.0105 246.4305 256.8505 267.2705 277.6905 288.1105 298.5305 308.9505 319.3705 329.7905 340.2105 350.6305 361.0505 371.4705 381.8905 392.3105 402.7305 413.1505 423.5705 433.9905 444.4106 454.8306 465.2506 475.6706 486.0906 496.5106 506.9306 517.3506 527.7707" y="701.309" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">12月数据齐备后，保留初值，用同一范围的实绩替换估计。若同期发生平台迁移或补录，同时列明新</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 148.941 159.361 169.781 180.201 190.621 201.041 211.461 221.881 232.301 242.721 253.141 263.561 273.981 284.401 294.821 305.241" y="717.309" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">旧样本差异。比较年份时，先按相同覆盖范围重算。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">怎样核对统计期、测算值和快照？</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 90.251 98.501 106.751 115.001 123.251 131.501 139.751 148.001 156.251 164.501 172.751 181.001 189.251 197.501 205.751 214.001 218.8603 223.9753 228.9748 233.1823 240.038 245.054 249.3193 257.5693 265.8193 274.0693 284.1673 289.175 296.2783 301.5831 307.8035 312.3823 314.6758 321.1026 329.3526" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">各章统计表、快照与监测说明　・　EpochAI数据采用CCBY4.0许可</text>
+<text x="511.205 519.955 525.1175 532.2662" y="588.507" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第91页</text>
+<text x="506.043 514.793 519.9555 525.118 532.2667" y="680.009" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第106页</text>
+</g>
+</g>
+</svg>

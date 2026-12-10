@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>103　从部署规模到使用成效，还缺什么证据？</title>
+<defs>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="394.405 402.605 410.805 419.005 427.205 435.405 443.605 451.805 460.005 468.205 476.405 484.605 492.805 501.005 509.205 517.405 525.605 533.805" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第六章　关键洞察、前瞻预测与政策建议</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="522.57 529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">103</text>
+<text x="52.001 58.078 61.4255 67.5025 77.8025 88.1025 98.4025 108.7025 119.0025 129.3025 139.6025" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">6.1　十二项关键洞察</text>
+<text x="426.574 435.274 443.974 452.674 461.374 470.074 478.774 487.474 496.174 504.874 513.574 518.707 523.84 531.7396 536.8726" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">产业与公共价值　／　10—12</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601 400.151 410.701 421.251 431.801 442.351 452.901 463.451 474.0009 484.5509 495.1009 505.6509 516.2009 526.7509" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">杭州的模型与数据清单能帮助企业找到不同的合作伙伴。进入生产现场，还要知道谁在维护共同使用的软</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">件、设备上装了哪个版本，以及下一次升级究竟要花多少钱。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M68.20085-184.18457C68.20085-179.65573 64.52959-175.98447 60.00076-175.98447 55.47192-175.98447 51.80066-179.65573 51.80066-184.18457 51.80066-188.7134 55.47192-192.38466 60.00076-192.38466 64.52959-192.38466 68.20085-188.7134 68.20085-184.18457ZM60.00076-184.18457" fill="#38564e"/>
+<text x="55.251 60.0005" y="209.033" fill="#ffffff" font-size="8.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">10</text>
+<text x="75.001 85.701 96.401 107.101 117.801 128.501 139.201 149.901 160.601 171.301 182.001 192.701 203.401" y="210.003" fill="#173c37" font-size="10.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">杭州的模型与数据由谁提供？</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M322.20414-184.18457C322.20414-179.65573 318.53288-175.98447 314.00404-175.98447 309.4752-175.98447 305.80393-179.65573 305.80393-184.18457 305.80393-188.7134 309.4752-192.38466 314.00404-192.38466 318.53288-192.38466 322.20414-188.7134 322.20414-184.18457ZM314.00404-184.18457" fill="#38564e"/>
+<text x="309.254 314.0035" y="209.033" fill="#ffffff" font-size="8.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">11</text>
+<text x="329.004 339.704 350.404 361.104 371.804 382.504 393.204 403.904 414.604 425.304 436.004 446.704 457.404 468.104 478.804 489.504" y="210.003" fill="#173c37" font-size="10.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">迁移后，开源欧拉的协作有何变化？</text>
+<text x="52.001 56.8295 63.6068 72.3068 81.0068 89.7068 98.4068 107.1068 115.8068 120.6353 125.4638 130.2923 135.1208 137.5394 142.3679 147.1964 149.615 154.4435" y="232.003" fill="#53645f" font-size="8.7" font-family="Noto Sans CJK SC" xml:space="preserve">12家机构　／　2026.07.17</text>
+<text x="306.004 314.704 323.404 332.104 342.7528 347.5813 355.3591 360.1876 366.9649 375.6649 384.3649 393.0649 401.7649 408.2203 413.6143 418.4341 423.7411 429.2395 434.1376 439.4446 446.1871" y="232.003" fill="#53645f" font-size="8.7" font-family="Noto Sans CJK SC" xml:space="preserve">同取两年1—11月　／　OpenRank分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M293.00376-178.08449V-328.0864"/>
+<text x="52.001 61.201 70.401 79.601 88.801 98.001 107.201 116.401 125.601 134.801 144.001 153.201 162.401 171.601" y="256.003" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">阿里巴巴与深度求索　／　模型</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-245.08533V-253.08545H152.00194V-245.08533ZM152.00194-253.08545" fill="#eff1ed"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-245.08533V-253.08545H127.96063V-245.08533ZM127.96063-253.08545" fill="#38564e"/>
+<text x="176.062 181.0015 183.4757 188.4152 193.3547 200.2878 205.7702 210.7097 213.1839 218.1234 223.0629" y="275.003" fill="#1f2c2a" font-size="8.9" font-family="Noto Sans CJK SC" xml:space="preserve">1,267/1,668</text>
+<text x="250.423 256.323 262.223 265.473 271.373" y="275.003" fill="#38564e" font-size="10" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">76.0%</text>
+<text x="52.001 61.201 70.401 79.601 88.801 98.001 107.201 116.401 125.601 134.801 144.001 153.201 162.401 171.601 180.801 190.001 199.201 208.401" y="306.004" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">宇树科技与浙大、西湖大学　／　数据集</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-295.08598V-303.0861H152.00194V-295.08598ZM152.00194-303.0861" fill="#eff1ed"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-295.08598V-303.0861H109.52638V-295.08598ZM109.52638-303.0861" fill="#8b632f"/>
+<text x="190.89 195.8295 200.769 207.7021 213.1845 218.124 223.0635" y="325.004" fill="#1f2c2a" font-size="8.9" font-family="Noto Sans CJK SC" xml:space="preserve">172/299</text>
+<text x="250.423 256.323 262.223 265.473 271.373" y="325.004" fill="#8b632f" font-size="10" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">57.5%</text>
+<text x="306.004 311.432 316.86 322.288" y="263.003" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2025</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M342.0044-232.08518V-241.08528H472.00608V-232.08518ZM472.00608-241.08528" fill="#eff1ed"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M342.0044-232.08518V-241.08528H436.11564V-232.08518ZM436.11564-241.08528" fill="#709587"/>
+<text x="495.64 501.363 507.086 510.2385 515.9615 521.6845 527.4075 530.56 536.283" y="263.003" fill="#709587" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">14,478.41</text>
+<text x="306.004 311.432 316.86 322.288" y="297.004" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2026</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M342.0044-266.0856V-275.08573H472.00608V-266.0856ZM472.00608-275.08573" fill="#eff1ed"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M342.0044-266.0856V-275.08573H463.16697V-266.0856ZM463.16697-275.08573" fill="#38564e"/>
+<text x="495.64 501.363 507.086 510.2385 515.9615 521.6845 527.4075 530.56 536.283" y="297.004" fill="#38564e" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">18,640.18</text>
+<text x="306.004 314.704 325.3528 330.1813 335.0098 339.8383 346.6156 357.2644 362.0929 368.8702 377.5702 386.2702 394.9702 403.6702 412.3702 421.0702 429.7702 438.4702 447.1702" y="328.004" fill="#53645f" font-size="8.7" font-family="Noto Sans CJK SC" xml:space="preserve">绕开2025年12月的历史议题迁移高峰</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-327.0864H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M68.20085-344.1866C68.20085-339.65779 64.52959-335.9865 60.00076-335.9865 55.47192-335.9865 51.80066-339.65779 51.80066-344.1866 51.80066-348.71546 55.47192-352.38673 60.00076-352.38673 64.52959-352.38673 68.20085-348.71546 68.20085-344.1866ZM60.00076-344.1866" fill="#38564e"/>
+<text x="55.251 60.0005" y="369.035" fill="#ffffff" font-size="8.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">12</text>
+<text x="75.001 85.701 96.401 107.101 117.801 128.501 139.201 149.901 160.601 171.301 182.001 192.701 203.401 214.101 224.801 235.501 246.201 256.901" y="370.005" fill="#173c37" font-size="10.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">行业采用的两个规模，分别能查到哪里？</text>
+<text x="423.565 428.116 432.667 437.218 443.6058 451.8058 460.0058 468.2058 476.4058 484.6058 492.8058 501.0058 509.2058 517.4058 525.6058 533.8058" y="370.005" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026年披露　／　两组单位不同</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-361.08686V-437.0878H291.00376V-361.08686ZM291.00376-437.0878" fill="#eff4ef"/>
+<text x="62.001 71.851 81.701 91.551 101.401 111.251" y="403.005" fill="#173c37" font-size="9.85" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">电鸿系列产品</text>
+<text x="62.001 70.7771 83.2782 98.1782 113.0782" y="429.005" fill="#38564e" font-size="14.9" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">14万余套</text>
+<text x="62.001 70.801 79.601 88.401 97.201 106.001 114.801 123.601 132.401" y="448.006" fill="#53645f" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">南方电网累计应用量</text>
+<g transform="matrix(.19413755,0,0,.1941221,224.00299,414.31736)">
+<image id="image_1" width="273" height="38" xlink:href="data:image/png;base64,
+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
+AElFTkSuQmCC"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-361.08686V-437.0878H542.00698V-361.08686ZM542.00698-437.0878" fill="#f7f2e6"/>
+<text x="313.004 320.5885 326.9319 332.6548 338.6731 344.0118 349.7346 356.0485 362.7564 368.5777 373.4535 381.4024 391.2524 401.1024 410.9524 420.8024" y="403.005" fill="#173c37" font-size="9.85" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">OpenTenBase商业衍生版</text>
+<text x="313.004 331.629 340.4051 352.9062 367.8062 382.7062 397.6062" y="429.005" fill="#8b632f" font-size="14.9" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">超50万个节点</text>
+<text x="313.004 321.804 330.604 339.404 348.204 357.004 365.804 374.604 383.404 392.204" y="448.006" fill="#53645f" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">数据库部署的计算单元</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M493.00633-394.08729V-401.08735H502.00645V-394.08729ZM502.00645-401.08735" fill="#b4a072"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M493.00633-404.0874V-411.0875H502.00645V-404.0874ZM502.00645-411.0875" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M493.00633-414.08753V-421.0876H502.00645V-414.08753ZM502.00645-421.0876" fill="#b8c7bc"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M505.00648-388.08717V-395.08729H514.0066V-388.08717ZM514.0066-395.08729" fill="#b4a072"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M505.00648-398.0873V-405.0874H514.0066V-398.0873ZM514.0066-405.0874" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M505.00648-408.08744V-415.08757H514.0066V-408.08744ZM514.0066-415.08757" fill="#b8c7bc"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M517.00668-394.08729V-401.08735H526.0068V-394.08729ZM526.0068-401.08735" fill="#b4a072"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M517.00668-404.0874V-411.0875H526.0068V-404.0874ZM526.0068-411.0875" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M517.00668-414.08753V-421.0876H526.0068V-414.08753ZM526.0068-421.0876" fill="#b8c7bc"/>
+<text x="52.001 62.1847 66.8023 69.6893 74.3069 82.6269 90.9469 99.2669 107.5869 115.9069 124.2269 132.5469 140.8669 149.1869 157.5069 165.8269 174.1469 182.4669 190.7869 199.1069 207.4269 215.7469 224.0669 234.2506 238.8682 243.4858 251.8058 256.4234 261.041 269.361 275.8423 284.1623 292.4823 300.8023 309.1223 317.4423 325.7623 334.0823 342.4023 350.7223 359.0423 367.3623 375.6823 384.0023 392.3224 400.6424 408.9624 417.2824 425.6024 433.9224 442.2424 450.5624 458.8824 467.2024 475.5224 483.8424 492.1625 500.4825 508.8025 517.1225 525.4425" y="480.006" fill="#53645f" font-size="8.32" font-family="Noto Sans CJK SC" xml:space="preserve">图6-4　杭州按发布机构合并账号，三家合计提供98＋65＋9个数据集。开源欧拉按六个组织汇总。电鸿取南网数字上半年披露，数</text>
+<text x="52.001 60.321 68.641 78.8247 83.4423 89.9236 98.2436 106.5636 114.8836 123.2036 131.5236 139.8436 148.1636 156.4836 164.8036 173.1236 181.4436 189.7636 198.0836 206.4036 214.7236 223.0436" y="492.206" fill="#53645f" font-size="8.32" font-family="Noto Sans CJK SC" xml:space="preserve">据库取11月社区论坛披露，均不折算用户人数。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M52.00066-488.08848H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M68.10086-502.18867C68.10086-497.71504 64.47437-494.08857 60.00076-494.08857 55.52715-494.08857 51.90065-497.71504 51.90065-502.18867 51.90065-506.66227 55.52715-510.28877 60.00076-510.28877 64.47437-510.28877 68.10086-506.66227 68.10086-502.18867ZM60.00076-502.18867"/>
+<text x="55.251 60.0005" y="527.037" fill="#38564e" font-size="8.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">10</text>
+<text x="76.001 86.201 96.401 106.601 116.801 127.001 137.201 147.401 157.601 167.801 178.001 188.201 201.0122 209.2334 219.4334 229.6334 239.8334 250.0334 260.2334 270.4334 280.6334 293.4446 299.0546 307.2758 317.4758 327.6758 337.8758 348.0758 358.2758 368.4758 378.6758 388.8758 399.0758 409.2758 419.4758 429.6758 439.8758 450.0758 460.2758 470.4759 480.6759 490.8759 501.0759 511.2759 521.4759" y="547.107" fill="#1f2c2a" font-size="10.2" font-family="Noto Serif CJK SC" xml:space="preserve">宇树科技只发布了样本中的5个模型，却提供了98个数据集。另一位开发者在模型说明中列出了宇树</text>
+<text x="76.001 86.201 96.401 106.601 116.801 127.001 137.201 147.401 157.601 167.801 178.001 188.201 198.401 208.601 218.801 229.001 239.201 249.401 259.601 269.801 280.001 290.201 300.401 310.601 320.801 331.001 341.201 351.401 361.601 371.801 382.001 394.8122 403.0334 413.2334 423.4334 433.6334 443.8334" y="562.707" fill="#1f2c2a" font-size="10.2" font-family="Noto Serif CJK SC" xml:space="preserve">的叠衣数据。这个公开实例可用于追踪复用，尚未核实该数据是否计入7月的样本。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M52.00066-567.9895H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M68.10086-582.08969C68.10086-577.6161 64.47437-573.9896 60.00076-573.9896 55.52715-573.9896 51.90065-577.6161 51.90065-582.08969 51.90065-586.5633 55.52715-590.1898 60.00076-590.1898 64.47437-590.1898 68.10086-586.5633 68.10086-582.08969ZM60.00076-582.08969"/>
+<text x="55.251 60.0005" y="606.938" fill="#38564e" font-size="8.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">11</text>
+<text x="76.001 86.201 96.401 109.2122 116.3318 120.0752 126.1544 136.0586 143.6168 147.0032 153.3476 163.5476 173.7476 183.9476 194.1476 204.3476 214.5476 224.7476 234.9476 245.1476 255.3476 265.5476 275.7476 285.9476 296.1476 306.3476 316.5476 326.7476 336.9476 349.7588 355.3688 364.4468 370.0568 378.278 388.478 398.678 408.878 419.078 429.278 439.478 449.678 459.8781 472.6893 478.2993 483.9092 487.2446 492.8546 502.2692 512.4692 522.6693" y="627.008" fill="#1f2c2a" font-size="10.2" font-family="Noto Serif CJK SC" xml:space="preserve">欧拉在AtomGit集中补入历史议题。避开迁移月，同取两年1—11月，协作影响分增长28.7%。今年</text>
+<text x="76.001 88.8122 94.4222 102.6434 112.8434 123.0434 135.8546 141.4646 144.8 150.41 156.02 164.2412 174.4412 184.6412 194.8412 205.0412 215.2412 225.4412 235.6412 245.8412 256.0412 266.2412 276.4412 286.6412 296.8412 307.0412 317.2412 327.4412 337.6412 347.8412 358.0412 368.2412 378.4412 388.6412 398.8411 409.0412 419.2412 429.4412 439.6412 449.8412" y="642.608" fill="#1f2c2a" font-size="10.2" font-family="Noto Serif CJK SC" xml:space="preserve">前11个月有2,143个作者账号的修改获采纳，能够进一步追查谁维护了具体软件包。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M52.00066-647.8905H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".75" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M68.10086-661.9907C68.10086-657.5171 64.47437-653.8906 60.00076-653.8906 55.52715-653.8906 51.90065-657.5171 51.90065-661.9907 51.90065-666.4643 55.52715-670.0908 60.00076-670.0908 64.47437-670.0908 68.10086-666.4643 68.10086-661.9907ZM60.00076-661.9907"/>
+<text x="55.251 60.0005" y="686.839" fill="#38564e" font-size="8.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">12</text>
+<text x="76.001 86.201 96.401 106.601 116.801 127.001 137.201 147.401 157.601 167.801 178.001 188.201 198.401 208.601 218.801 229.001 239.201 249.401 259.601 269.801 280.001 290.201 300.401 310.601 320.801 331.001 341.201 351.401 361.601 371.801 382.001 392.201 402.4009 412.601 422.801 433.001 443.201 453.401 463.601 473.801 484.001 494.2011 504.4011 514.6011 524.8011" y="706.909" fill="#1f2c2a" font-size="10.2" font-family="Noto Serif CJK SC" xml:space="preserve">电鸿按套计，数据库按节点计。要知道推广后是否节约投入，使用单位可选同一批任务，比较两版的服</text>
+<text x="76.001 86.201 96.401 106.601 116.801 127.001 137.201 147.401 157.601 167.801 178.001 188.201 198.401 208.601 218.801 229.001 239.201 249.401 259.601 269.801 280.001 290.201 300.401 310.601 320.801 331.001 341.201 351.401 361.601 371.801 382.001 392.201 402.4009 412.601 422.801 433.001 443.201 453.401" y="722.509" fill="#1f2c2a" font-size="10.2" font-family="Noto Serif CJK SC" xml:space="preserve">务质量、改造工时和运维费用。把失败尝试也计入，才知道每次合格服务的真实成本。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401 406.001 429.601 453.2011" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">从部署规模到使用成效，还缺什么证据？</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501 203.051 214.601 226.151 237.701 249.251 260.801 272.351 283.901" y="528.007" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">选择产业伙伴，也要看谁有任务所需的数据</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501 203.051 214.601 226.151 237.701 249.251 260.801 272.351" y="607.908" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">平台迁移带来的旧记录应与新增工作分开</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501 203.051 214.601 226.151 237.701 249.251 260.801 272.351 283.901" y="687.809" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">设备部署规模不能直接说明节省了多少费用</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 90.251 98.501 106.751 115.001 123.251 131.501 139.751 148.001 156.251 164.501 172.751 181.001 189.251 197.501 205.751 214.001 222.251 230.501 238.751 247.001 255.251 263.501 271.751 280.001 288.251 296.501 304.751 313.001 321.251 331.349 337.4705 342.5855 347.156 351.974 356.3053 360.8758 365.9083 371.3285 375.9733 379.8343 386.2445 394.4945 402.7445 410.9945" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">杭州报告预览版、宇树数据卡、开源欧拉迁移记录、南网数字披露及OpenTenBase社区论坛</text>
+<text x="531.869 536.943" y="528.007" fill="#38564e" font-size="8.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">79</text>
+<text x="531.869 536.943" y="607.908" fill="#38564e" font-size="8.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">58</text>
+<text x="531.869 536.943" y="687.809" fill="#38564e" font-size="8.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">80</text>
+</g>
+</g>
+</svg>

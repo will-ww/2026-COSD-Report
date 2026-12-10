@@ -1,0 +1,583 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>58　迁移平台后，谁在维护开源欧拉？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(.99451,0,0,-.99451,52.5,576.85299)" d="M0 0H491.7V391H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(.99451,0,0,-.99451,52.5,576.85299)" d="M0 0H491.7V391H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,866.146)" d="M51.6 290.89H543.3V681.89H51.6Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,866.146)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,866.146)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_7">
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,866.146)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_8">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_9">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".47998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69334-49.56523H538.5868"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M56.69334-48.62978V-50.41563H85.04001V-48.62978ZM85.04001-50.41563" fill="#38564e"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M87.02426-48.62978V-50.41563H93.82748V-48.62978ZM93.82748-50.41563" fill="#bf0002"/>
+<g transform="matrix(.15341486,0,0,.15341483,468.1137,134.12657)">
+<image id="image_5" width="475" height="117" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAdsAAAB1CAIAAACJedxJAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAA+OklEQVR4nO1dCXgURfavxMDKJZEjQAhXQlCRIyGQA5J1dVVk1/Va
+lVV3EZU/rDcouooXKqAiNyJ37jmScCchhBu5r3AFwh2OcIYrJIHc/X/VL1N0umd6
+eiYzkwTq980336TTXV3Hq1+9evXqFRE4ODg4OGoHSE1ngIODg4OjErWCkSsqhPLy
+Cvx98MilH37ZEPK3BfUC9e4B+g4RCYM/WL581eGi4lLTzRU1l1MODg4OJ6LmGZlx
+8YVLN3+atNnDI8rDI4Y8YqjfK8GjVwLpafTwiPfwmPu3N5K37T7LHuG0zMHBcfeh
+JhlZ5GLKrAWFxYaF+4m3npAo377GtqFGjwCjW089fNx76j2DDF0iEkjzOEIiP/tu
+7clTVyWPc3BwcNw9qBlGrhAhiHy8YXN2xIuLCZnv2UvfsZ+RmIjYTfIhPQzN+xj8
+w42ExBASNzt65/UbtzGp8vLyGikCBwcHh8PhakYGHi4zcWjWscsf/m8VcDHpqPOP
+SKgfaADmlXGxjJd9wozeIQZQltv/OTFt9ZGSUppUeUU515c5ODjuAriUkRlvXr5S
+MHXWNlHhjekSkeDZ2woXMwsGaNDuAfrOoCw/ogcqf31oasb+86bEuXWZg4OjbsNF
+jMy4+HZR6aKUQ6SnkZCoDmHGNqFG4GJ1IjbDyz0MjXuJxmUPalwe/csfZ87fkL2I
+g4ODo87B6YwMeitjyW27zjzzxjLQbe/roevUL8FN1HltomOZEcMr2Ej1ZRJFPHRx
+xj03C4rwRZyXOTg46iKcyMgVEmY8eera56PXgj5LWsV3+XNCA2smY5t4uUNfY8ve
+1IgR9PeFa/44Xia+lC0ecnBwcNQVOIuRmQvEtRu3Z0fvJCSWkBj/CGPzPg7jYqlx
+uX6A3j8igfjpgJff+XjFwaxLLBuclzk4OOoKHM/IIgdSOi4pLUtdeaRNeCKwpE8I
+dZOw1WRsq3G5KXouU/aP/nXa5ouX801Z4h5yHBwcdQCOZGSpyThj//l/DU2hnm1d
+9b7hCe49qaOxA1VjFSNG6xBjx74Galz2NSQuPlB4qwSzxI3LHBwctRwOY2Smh549
+d2P0+D8oIdaLA421cS8Hmyk08XJPutmkYSA1Lj/xypKN206xTHIjBgcHR62FAxiZ
+6Z4384tjDHsIiSckunO40SvY6Houlhox6gca/COMpB3kZ/7wUauPncg1ZZjzMgcH
+R21EtRiZ+TOUlVes3nC85zMLCIls1Zs6PzjPZGwrLzfrjcZluhvlt7k7rlwtxMxz
+IwYHB0dtg52MLJqMK80UmYcvvvPxCmoy9tf5RSR4BLjIZGyDEaOHoW2osX0o3X5N
+ehuXLs8qKi4Tqhq+OTg4OGoc9jCyNH7m+KmbCYkmJBb00CZBNWAy1krK4rdveALp
+Tj3knhuUvCMjhxWHGzE4ODhqA2xjZMbFhbeKjYsOkA7UpaFjX2PrEENtMFOof9CI
+0ZBuvzaS5vGgL3/547pTZ66ZilbOaZmDg6NmoZWRmZkCWGvjtuzHX6bxMx8IvBM/
+s6583E2xPTuHo3E5bl7crut5PLYnBwdHzcM6I4tHLlXy1JETuR9/uZpaY9vF+0cY
+6zluM7TrPxjbs00wNS77/SUpbfWxUjG2J99+zcHBUVOwwsjMTJF7tXD6nO2iUhmr
+PX5mbf6YYnsaqbL8MPVc/s+7y/dmXmAF57zMwcHhYlhkZMrFIiUVF5ctSc0igQk0
+TnwYPXKp9puMbeNljO35ZyhgHCFRYydsPHc+704lcHBwcLgKZhhZ6hO2I+Psc/9J
+Bv3RrbvBr9rxM2vtx90U29Ovn5G6jjTVxSfuu1nAt19zcHC4FFUYWeplnH362hc/
+rKMm4+bxXSIcGT+zNn8wtmfzIAMMQn2eXbR24wlkY25c5uDgcAHuMHIFtVJQ0rl2
+4/acmF0YQa1zuLF5H1dvhiY1p4mjsuwRYKSxPX2p5/KwT9MPHWWxPTkpc3BwOBGV
+jMwUwPS1R9v+ORFUY+9g58bPVCqnwIPNetOXgpbasa+xfRgNpow7AGuEl8XYnkaM
+7Dxh+pZr4unXtYeUcUKD39xp715AhatQ0wW1UtKazp1zwXRkWtBJM7cRMpt0o766
+romfidzXJMjgG57QsreBeMaLOwCjqLUEvu+PaxNsaO/CgUE5TrQOQeNyZNenFuSI
+K341TsoVEuOSFJyX72K4konuetarzbhjtUhYdMDNbXbAE4mu3AwNL6J7TDrrRQqO
+f/nt5HET/5g+b+fv83eNn7r5X0NTRf+HaOo1XHMOHvDqro/T7SRPDVyK0ZZrUGIZ
+7V69ejU1NXXSpEnz5s3bu3cv+y/vTncfsE2zs7N/+umnKVOmTBYBTT/ZFuD9kySQ
+3TB16tQxY8bs2LFDqCFSxpfevn175syZEyZMkJYRfkDBx48fHxMTU1pa6vq8uQyV
+jHzuQh7pqAct1SPA6Eqm6xBG92EHDliwYFnm2XM3ikvKpJkrKS07lXP912mbCYn1
+CbFoznY3fZyUT6rIdzd0ezyRkHmQT6GG1GTGtiUlJSkpKV5eXkSCkSNHHj9+XHYn
+x90BHIaTkpKI8zF27FihRhn5+vXrKtnr0KFDYWFhTeXQBahk5MQlmaCKunJLNLzI
+O4TS8fQ52/NNZ0gLJt872QaNMRM3gopKXYZ7UGUZl/7wR/1AavD1DKLfDQINbs5Z
+FQRSbtbbQLyoFl9S6mrjgNRMkZGR8corr6B0dunSpV27dp06dercuTNeAeUCdGe8
+kxsx7hpgUy5btgyauGfPntDo7Z2A7t27Q/rTpk0TapSRb9y40adPnxYtWvj6+kqz
+h0L+wgsv3Lp1q6Zy6AJUMvJ349YTEucV7CIFGUiTWodJ1JyYXZgBS3vkysqoLB49
+ngv6KfGN7xxOvSA69aMf+OHb19gkUE866UlbHWmvA00WrsC4AjTtcF6GNOm7Ohsu
+XKLH97lMIBixnjlz5ttvv0Xm9ff3b9CggVR3aNu2rY+PD/x48MEHU1NTQY8WLFuc
+OeoWsBGXLl0K7Qs85UiVuKr6Cd9TpkwRapqRH3nkEciJTMKbNm0K33/729/uCUYe
+9ukq0jLes7eLbLUNexnIQ3r/vybdzC8WrBkBMCbb5u2ne/99objuN180OkeKP6JI
+R8Ofn1/49GtLn3p5sVtQAi4M/ilA3yrYCATtQFNG/QBjy956QnSnz94QXCIQjEzz
+8vKioqJQLv38/EB9gB9ubm5MWNlv1l1fffXV3bt3s3TuVvG9R3BvMnLDhg3vXUYe
+OnIVaeE6RqYWgIZx/xqaUlTVcMyAztEyX5fCWyV7My+kpB+KS9gLn+S0rN37zp2/
+eLOwsOh2Uent2yW5VwszD12cG7MLNFniHtfKoeuBwMgtINv3687k5AlOFghW8rKy
+spUrV6KAenl5wXRVpUchL4Nm0aVLF7zy9ddfnzp154xB52WYw6ngjEw4IzvvA3or
+PYLvvrj/+zhNVqloQVbmEi6i+UIjzl24+co7ycSN2mGI4u1uzAzdwwbjhqgjG0g9
+YGQn6shSO8OBAwcGDx6M4giqsbu7O6mqGpsF3gB6NDyCV0C/BinHNDkv10VwRib3
+GiP/n/MZWXSHMOJOkIAnEwmZtTjlkGAyWYjx4u9U8a2ikitXb124VHAjr6jMxNHI
+17IPapOmTwXj7pzzeaSTvkkgtf+6mVgYvpsG0ROeOval9mj4dOxn9AmjO1PcrW1F
+cQEjM7o8f/78uHHjUBD9/f0bN25MNHCxEqBTt27dGn48/PDDq1atQrchblyuc+CM
+TDgjV/9DTOEu64ufhr0MkH7n8IR29Ly7Ob/+thXrVGqbOJF91bhw/8dfrn7m1SUP
+9k0kDxt7PL3g7Q/TdEn7cq/Y4PKCLP/5d2sIifEOoVQLw0CHvsYOYUbSQSfGFI0S
+zdBoko4mXvFtQ6lndH3LvOxURmYUmZ+fr9frUQQ7derUqlUrYhcXs6fgmynLb775
+5v79+9kb71aZvvugkZHbt28P/+1kL3r27MkZucbhFEZGBmwfZvQNT/AJoUTWIshA
+HjUQrziRBOMSl2Tie5mNYv+hiyO+Wi1uWY6k3z468qi+ISTVRS9uEokk3nq4R9DQ
+Evj/0rLyV4ckk6bxnkE0qFvrPgaRhaP/8s/F341bPzNy1+LkzOS0zLmxu8dO2Pj8
+oGUiTUe26E1vNuv47CRGZgMSfG/YsCE0NBSFDxUWjbRr9YZGjRox4/LYsWNzctgZ
+g1xZrgOwysj2jdlmMWnSJKGGBIMzsuBwRmZnJnlRBoyupFeiI0303n0TXhy8bG7M
+LmQ0qFJGx/PjM/DO9qEG33Bjq2AjOhfXC6SRi1v2MYhWjshPvlkrWJMVUPzKxBs2
+bD4JFNwuVAzo3AA4PW7qrG1ZRy7hpjsZiopLj5+8MjNyJyHxxDOePqLw03AGI7Oy
+HD58+L333kPJ69y583333aexmwHV1qtXz+rN+F8vLy9QhfCKTqcrKCjAt5stS4Up
+bob0B/tt9v4KU5ANJVzcfyzlxJWBESxViB0ZUGdkFABPT8/Vq1dnZGTsELGzKnYo
+sNMctm3bduXKFcEkEioNalNBNKbjAkZW5kR6pZqy4ZDqcjAjY5Rh0jIeqO2nKZu2
+7Dh9IvvK6bPXT+XcuHr9FtuSV1Fe2d7wvWDZQUJmdftLAuVBMQU3yQY8thkPeJk8
+ZMg+e10QBVRCERVsUwk7u3Tb7rNAnZCU6PUc++LglBPZV6UVJ92HIq2pk6eu9X8d
+5D6udYg8mIbDGRlTuHz5MmglKHP+/v4PPPCARnpt0qQJ0itIKkxXrXI3A9zcrFkz
++AH6OGjlrO/ZkXlBQtxanqq+0FvNVbkG5c6mPNsBLYnblAF1Rka/3datW7MhtprQ
+LhKOrUPnMbJNayf2yUZ1qkvKQg5mZNCOQcd8cuCS4yevmn03Ky1+X7t+i/RK8Oyl
+B13YzfJOaIKM3DT+6YFLj53IVSnzxcv5s6iqGwNKLqX4JnHPD0rOq/R6tljVeJYg
+LglevlLY+5mFxE8HerrzGBkf37p1K2PJNm3aaORiqWkY91kR0egs21etkgLo4Gyb
+36effpqfX2XPC/4Asp44ceKsWbN+l2DmzJkwfmRnZ5vq846U3759+8yZM9u3b09N
+TY2Kipo7d+68efMSEhLWr1+fmZnJdhIKzllalDVtXl7eyZMnt2zZsmnTppSUlLS0
+NPgBCuCpU6du3rzpvJxIUysqKjp37hworX+YAHk4dOgQKKHSqtYiSOqMfP/99xNx
+AoTqbRnIcTUg7Z5ZWVnQ4tHR0VFVESkC21Q9//hf4FCDwTB//nxZOpAypM8iaTiD
+kWVNDFW0b9++FStWQGZmzJjx22+/wTf8hitwPTc319amkRYTuoDRaASxl1YUfsfE
+xKDgWVVlHMnIHtRjVw/a8fGTVDKUmqz0xWiy2LTtFCGRncMTzBpAZMYQqn03B+07
+bvzUzaB9n8m5fim3AAgUWBhoeuW6Yz9O2Eh89dRYEUIXEkUFOXrPAXp0nkbnOTz8
+NG31EULmdw6voiY7kJFRRIAdUNQYvWpBu3btvL294UfHjh1BjEAtAh4cM2YM/rdL
+ly5aHDPwv6CP42LODz/8oMzkm2++aenxZcuWsRooKSkBUQbJ/vvf/67yRtDKR4wY
+kZycfPHiRVYJDtGwpF0OJhxQJ19++WW3bt0s5aRXr15ff/31ypUr4WaWgkNmPJgI
+ZObgwYMwkr3wwgtmM+Du7v7ee+8tXrz4/Pnz+KzVqtDCyK1atdJCkRqBb5wwYYJK
+m8IIJ1izImJmoKQq6QwbNkxwDiOzvF2/fj09PX3kyJFWLYEffvghiLetUor3nD17
+ViVlGN5YgtJKgxEUisze6EhGpjN9EvP5d9atvYKJkRenZhEyJ+jpJIxwxKJVwJ+g
+NTcT19ngG35juB/QlCktVobrjCM9EkhQIvE3iOtydAtfw0B9x740KXiEdNF367/g
+xs0iQXO0NszV8ZO5kCCo2E7SkfHZ6dOnE5FDiTYCbdGiBVNs58yZA0ImTRNo8Y03
+3sD/anRexv9iBlDtlQ7gn332GVzv2rVrBwkCAwPhIrCeQA9gLF6zZs3AgQNZgugE
+DehoAmju/v7+MqMKaNmnT582VXi1VFT2OHSGadOmSd8Cs3jICbwdswQ/gMvQd4Xh
+119/PXHiRPVzwp7duXPnkCFDWPpAIlgDCGg+2R4fmIWAHo3PqkiU6xkZE4FxhYiR
+NDpWRUBAAFzftWuXoI2RgW7g/oceeggyL5WNRx99FK6PGjVKcDQjS1OLi4vDAAMI
+eDU0BHwzqWZXpK+bPHky6DrS+rdaTGhKLCYUTVrMHj16wPWjR48KVOerDFwHGdu8
+eTMI7eDBg+Ht0A3xuiMZGUNV/DJ9q9X6YjdcvlLQJiJRdHLQd+pHj4X2j0iAb+9g
+yqekKdWISbN48gjl2Q59je49je4B9EWdxXjK9wF9dzc0DND7hBj9w6klmrqviZ4S
+9BiqR/UP9k24et2GOQ6q0lt3noEs+VWNu+Rwq8V///tfaKeWLVuq8KZyGx6IL7Kn
+IBlvmboKXIkad5s2bdQ3+DHg/TCnFqpK3ieffEJEXpPejHSwevVqyMNLL73ELoJY
+Q4fBYcAs/vSnPwFlgOQ1adIEr8BUEbuW3VSIDxYVFcXHx2Oa9evXh1dA2aEzm61V
+uNioUSOYZMBtcDNehBGCLWfZ0ayYDWDD0aNHY4LYIT09PXGFVlkVXl5ekIHmzZvj
+lSVLlkiTsvQK1zPy77//Tkx+ylIgeWln5AsXLhBx7VEmIWip+9///ie9ufqMzLK0
+YcMGGAjxcfgBwgyVr2wRBhAJbBqcaAIiIyMx1JyWYiIjQzFlsoc98fDhw3gzTM5A
++FmPBnh4eISFheF/HcnI1G5Lor/7eYN6fcmKcfFy/g8T/hC93KJMASuo/hvQf8HL
+/5cydET6S2+n+v0lCQNWtAmmMd5wux31dA400A/q11UX4oBMO4mR5ldvoDEqS0ut
+zz6QjuGmd0euJCS2VbBz7cjvv/8+Ec1/6pos64HAgKCC4ePKyZR0ggbtjY+AbCmD
+YMiAjLxu3TpBAyNj52d6MagDuEio/grpDUBS0J/R8PL0008fO3ZMsIuU8RHQtV9+
++WUi8hHwIEi21cywf8HNwDVMf9+0aRNrGluzceTIEdTCoJsxa77VPAA9QZ6xgWCg
+VRmfahsj45KyrYz84IMPSocoqARnMDLm5/bt2+PHj8cHgYvViVjZNCilKPxPPvkk
+qrcqFStlZGUxsQJPnjwJ9yxevJj9C7oniB8IDIhiaGgoJuUwRga1tI3IyF+PXa+S
++4qKKgYEdtul3Pxde3PSVh9LST+yYUv2iewrN/OLi4rLSsvK4ftG3q19hy5OmrGV
++tL562hYDA0BK2g8o0dBiTZmHbtsaq0KiWn7zjY/aqxAI2CFMHXWdigF6OPO9rVA
+dzezjIxXQARxdIWuu2zZsuLiYlMpzPcBqX3q1KlTX331lbT/WAJaQjQyMjGt7EPe
+tCxFWpJ4YrKWAGDuplIos8Cbd+zYgSnAwMDWPO3ICeM4UIhYTWrPRkZGhrQmbc0A
+9EacvL/++ut5eXlmq8KmlT356o0tkMqSUAcZGTMD9QCVCTdDOjgns1tKQbTwx/r1
+6rRmkZGh8+JkaOvWrT///DOWC9QgbDUiOi+CDISEhGBSjmFkNPL2eCKRkDnLVx0V
+JFs/7lCeogzlJh847ex24ODFFmEJoFA3CbKeVaBUyt2ddKSVfsnyrILCYpWUIQeH
+j14a9kk6aOIdwsxsEnElIzP5I2K8WuxpgjbakvIy9JkXX3yRiLYRS8JnKyNj3tAH
+1qpAW+oJeB06JIgvEc0gGkvHboMeQkQ6Q+XU7i0SzJXw4YcfJqJlmVWjlmyAdozp
+2Dc+sUeQg4YMGYLjrtkJkLr3G+jIUjeSaqIuMjLm5PLly8HBwUSMHGBrW5htmtYi
+4EdqaqrZ9wqqjIyAmRCmBgo7msukczVHMrK7ifu60XOPIgd9kHbH6biiChFXUNNB
+2c2CksJbxVK+lt4sj1ZhelD0Tqskmp17cqgOG2bUEmkTMgaFahSgJ2R+2HOL5sXu
+2pFxNuc8dY7OLyi6nld06XJ+1pFLy9Ky3v98lbg8GEvD9ptTwF3JyDiwh4WF4fqs
+YLtngtS4PG/ePEgNDQVK2MHI6gCyhvxD/3nggQeALNRJCm5r27Yt/Ni+fbuggZTx
+hm3bthGRBNFm4qgda6irTp061Wr1yrjDUt1qBOYf3252E7M6I+OUHBQxkBbgo/Pn
+z1+wC/Agm4fVOUbGP2FMeuaZZ4hIfMSaYID2ClQIWbIqP40bN0bj3saNG80WWZ2R
+Wfpmh22H6cjEtFvaJ8wontk8/4XByWwZjXFu3s3bQIJRuozho1b/651lES8tenrg
+krc/Svt93o5jJ65YFf0qxcaUKyrgcRpfv4+m+Pr0nJEAPV2m89WZDlTVeYUnhr+w
+qOtTC4ifwRRzObZdqKGV5bOjXMnI2PwGg0EQnWPsfhc8K4g2NfSRaNSokVLaHMXI
+UApcMUO1lwH6M5AIW9BTwtPTE+2/uLSt0sPxXydOnCDioCV7kSwzwFCdxNNVMGgD
+VCn8hhxaMiliK3Tt2hW+Fy9erJ4TbBGMBqVurMBsMEcLtmRk9u2o1ikHJ3VGdiDY
+Am+dY2S8MnLkSGLNfwlGcRAGqEZQBaB1QMKhgNg6bLFXCZA3nGji2WmyUlvVkYlp
+a6USqCNHRERgUjYzMgYPatbb0EEMn2baLR01YcZW3KDMlNmCwuK4hL1dn0oyLdbF
+ksbxNNCPj64yVAWJSliciQVSaVRlyb/7eT28VOadZsWoIp54DfovULNnkIF01ZOO
+OtJF39DkudHK2vkprmfkhQsXKtveDgAjo+0CuE8pENVkZMw8TJmlrh2g3ffv3/+J
+J57ALoeAPmBWUgFoefj3v//Njj5RlqLCtNcAlSDUrM0CaFclKgh0DMiJbObIADnE
+tb4jR45Yqny8uG/fPmJBF8M/obfLHKpYPbAVSBlQ5X/yySdlpKORkXFqYgdgNoND
+0Zo1a4Q6yMiYh0WLFhHTmGqpRdTXVGC0hhssUTnOhKArFRUVyTKghZGV+QFRBGGD
+zo7ygEnZwMiisknjWLYLxZ0aomvEfbpRP647kHXJVDWV2nH26WsRLy2mRzE9ou8c
+buzUj0araNGb0mLTIOpWDFdEzXr2jj05gsTubBWlZeVvDEshDeKa97HNxuJu8ncG
+vb5BIM1Jw14GDPamZZ3Q9Yy8YMECoXqMXGHaSvSPf/yDOIeRiWSHy6hRozZs2JCT
+k1NQUFAo4tq1awcPHoyJiQkKCsLCKu0MUvUQOpWlImNZ0I0E11uU9QaSzQjrjTfe
+gJvT09N37NixZ8+etWvXJiUlQQ7xv6CrYtGUiSBN/Oc//1E/83jEiBHsZikwQebC
+8frrr8+bNy85ORn07vHjx6NpAjqt2bYgJv1u5cqV0nrQyMgwDb/PLsCDOLQwMahD
+jFwh2Z0BmgHIgFlKZaPjwIEDdTrd7t27Qds9ffr0yZMns7KyoMLHjh2LN4B+gO+y
+JKWJiYmygtvKyFirbK0I8sx2aWllZOAsnzBjc9AuqW4b89LgZZNmbF2x5ujZczdY
+nkRrL81l9tnrpB3cGffIXxKpw4MpMLy76RuVVr8IanqOMewRtDEyeqft2psDgwFu
+A6nOx9YDn+qijoyZhCH9ueeeI85hZCSIQYMGMXdLs8jPzzcajfiI0poGv9mEURrp
+hkG6yxG0Y2AQs8Z39Dz77LPPDh06ZIlPL1++zHKCzKJMChl/1apVyvrHP48ePUok
+tCstCDF1/gEDBsBIgIYjhry8PGhWvJk5DkqBznBQn9IHXWC1QDGAcUuom4yMbgxm
+JyXEVGnQItu3b8d5mCXZmDt3Lj6iDISLUorrqLjhU5YHq4yMqYE2wPI5YcIEGBuk
+u72sM7JIpnReTxe+PHTT52w/ejy3uPiOuLDFfczeraLSv/87mZBYX3hE9aQ7ehQe
+ifn0mzWCNYKD/yIdX7l2K+S5RaQ9dYCrJiPb+uGMrJQt7JkzZsyQxsKXOVRhtARM
+E4gSGcdsspgTvV6vLDUWZPLkyeylMoCUYzdYvnw5e6pcAdZqZ86cwSO9laQMv7Gi
++vfvD9MLwdwEOS4ujlggR7TevP/++yzuj/LtmZmZeLOMdPDtmILUXskZmVhgZPzO
+zs4m4lDtJkL6ClZjoALjg7IWYSLKWgftUUTsm5YqKjY2Vlp2LYzM4i/inxMnTmTb
+6KWwwshEPIO5fRhVjUf9uC7HpBGbul9FVWGlvxOXgLTNf+QvVuhY1FKNrUPoBmgM
+fCwGSLnjCydxFjbtlM25MeD1ZVAbdCuK4w7Q44xM7NKRMZMwJcf7rfZMVPpYNA82
+ZWPyiqtejz32GO6SkikgoJUQ0fcW9BRZjUEHQH1TZQeNMifwFtzxLN1iK6uWrVu3
+KosGj7/11ltE4tLEgIuNUAR0RJMpyNK3o7uI2X2V+Grp6iJnZGKBkfHtaMsyWzOY
+VVBFWdup9FymPZw8eRIfl61IMykNDg6WxufSqCMzGxcu3goSJYblwQojewQY2wTT
+OBJJS+/EmC8vN1MmvFR4q7jv84uIn65JL03nQD8AHNdR1+WvSYePq0V0u5lfvDjl
+EGmnJ/fH+YQ5+JBpzsjEdkbGhbVPP/0Ub9aYSSQjmMsTC2SEnQpP0ZZZUVeuXElM
+K2kyYK9D7Ri7nDoEU3iBa9euoWVQNjwQE01///33gmJsyM3NxXuUS/OYf+RxJR0z
+YIkwPpRyPMAraFiU8g5nZFKVkdkyyYABA4i5RkTLw+DBg9kcTruUwuhOLEgpdk8M
+WWcyD1hnZGakYvtUzeZHjZFBD+3Yl4aqWL7qsEmSVIYX+q9DRy+Bzttem7Owmym8
+PWlPvS+mzN6+7+CF3KuFBYXFxSVlefnFFy/n7953bk70zp7PLAAl/U8BoqHDgnca
+Z2QlnMTIHh4eqClglBybcog3Y5QlZVfHKzNnzhQUU8LvvvuOmHOxwBxitBo7sGXL
+FqKwP0KLoLkQOiTa+KTMiEZkZU6wep955hmlrcNsJeDsWGn6RMPOm2++yUzhGhkZ
+CMjb27uNXcBoOHVrZU/aHNBSsqAZLP1Dh+h5nlCZSiuWJSApf/vtt8ScszlWyG+/
+/SZo1pHr1auH4oGZURmtLTIy6anvINLx1FnbxVdaCxgo/vfIMVAfors+lqCMMiFd
+3GMRfNxNmzhaVEZ0iyIBCU+9smTgO8uC/7GIdDZUes7563zDE+oH2nB0NGdkwWmM
+jCQyZ84cO7KHWcLwjJAfqZMmOhGTqn4OeH9BQUFYWBgR7cWyzGCMf+Cv8ePHg145
+xhaMGzcO95qbXaDHYh44cIAVs1yyP0XJjKhP/fzzz4I18cD/Xr16FVlG5iKNZezT
+pw+LqOsCHRnBfDzqECOnpaURc17h2KCgmb799tugJr9lC0CchgwZ8uSTTxLTJnVp
+siilb7zxhkxKVRgZWy0lJUVQpWNBhZFp7LRuhnp9jFeu2RI7rbzinY9XEDK/518T
+QVMGlZae8BRMz9zzj0jw60fd4Pz60ehurUKM7mKEIORoPJmUquTdDdRhuXE88dWB
+Ugz3d+xHI3PWlGrMGVn5CKqHdgcJUtF5mR2ABc3Bm9H6jDFZlPlR2X6iBZZc97Fm
+0BgiZeQ//viDmKMAZPC5c+cK2hgZhhns8zioMKB67uPjw9RzdUZmzq0ffvghsNtn
+duHLL78EDjp48KBQdxgZ758xYwax4GVR/c2cMjrGNPFio0aNZCEDLTEyri48//zz
+ZrfIy2CRkX3EcO9jJm6ymoSs9i9fKXz7oxXiLrhouhOkiRhRs3JfXKTkE9suFCj7
+DtUS00Ji0yCqMjdGZ2HRc65muZgzshTYMQYMGGB1bm4J+Jb09HRijtdwkojRtthK
+C07wzXrv4xUgNaCwtjYCHpFFTJYCmQg6PCsmZmbDhg3EnEUbeQqXOrUwcmFh4VNP
+PUUUjIwdHi5eu3ZN0MDILPabLGR2dVAnGBmf+uKLL4g5x3AGUJNbtmzZwkbAI0o6
+Rri7u6OUnhTDuVllZOzOOp3OanUJKozcqR91Fo7Sa3UWltZpaVn55h2nx0/f8t7I
+9FeHpAwdvuLXaZuXLs/asvP0wUPnNm47lbD4wEdfrhbjSMRRRw66UlfFv7g2UHCN
+M3Lt3CGCWu0333xjdyXgW9ADDHq7rPhY9j17UPDKpWqpUyfsSiitENLMOISRzerI
+SATQsW1l5OpH45StYdZ+Roa3v/vuu8SCpxp7kX1QkQ2sk/379wuSKYUlRsYmk64E
+qsAiI4vBjmO+GbdeqOwYd5qZ7gS5c+pqhUwCpH/Cz6LiMnOuGRRHjl1+493l8Baf
+sBrwZqv9jIz+T+pWJy0AHdmBu6hxW8TEiRMFeysBnzp+/Dimb1ahkDFySkoKsfH4
+q+oDyw71wIp51zOyLIe1n5FBttGv3Ox2G+dBFnhIhZGhmNhl2LRPveYtMrJHgFGM
+WRG3a+85Le0nkwMZU1dUDe3G+L2ouPTdkTB7jfUOMdbgql1tY2SpRVKwV02uMLm+
+gojj8r3ZWVidYGQkI0uMjK4RDgfOBj766COZHx5n5DrByNitQAuBt7R2KKCq8SBH
+POVAIyOrREqRQs37ja6nPawn3rqkpZkXL+fjqaDw7vyCkhPZV3dlnNm1+/Te/efh
+X5iIWeOGinTgNjwgOHK/rnlQ5VEgtfbjSkb28PDA9ffU1FTm8GjTG1nDnz9/Hk/M
+s2Qwtc9q8e2339pdCfiWAwcOEHHskRUfGWfv3r2ChJFXrVpFLDBy9VdvLAFjfY0e
+PZqVlDOytKS1gZHh7Xg6mlmrBa6ROg/79u0TXMnIpAddXvuTGFyYdND/e1jyB5+v
+HDo8je5jrgzeJi7f+em/Hrc+53yeYLs0VIgk/vn36wiJATW5xmm3ljAyEZfO0b9y
+0KBBaK4SVLeiMbAmLygoMBgMmJrK+pWtjIz08fTTT9t0SLsyh5aclsyu7O3evZtY
+djPAw1baOxSQYPfu3UlVhuWMjLD1nD08+VR28KCjVvbgcWJuZQ/p+LXXXhs5cuTw
+4cNHOBTQO6D/Xrp0SbC2sudIRnYzxXvr1M/YJFBPPOJoRE3gYl9d6z6GzuE02EUn
+GtxSPCKvqe74KSoQlqzGZoH5izVAf4uEBGuz4cLFjEzEzcGMsMaOHcsOLbbUqEwy
+4HvDhg39+vVD+UCt1tJbbDpnD4FLXhrtYmbzCd/oCGzW+w2mCIxcMH08qsPHx0e6
+CwBKhNaYt9566/r16zecAEiWBXEX7j1GRscySzqylqWqiqrOi7Lmc6r3G/Yd6AiO
+qhOrxXQFIzNe9gignsWtgo1ewYYmveA2Ix4/iieQdn08EZTlYZ+kizmzmZF/m7Md
+w7mZZWQi+dw1jAyPW2VkFpqExdaJj4/H3fRC1aatkJzklJWVhavPKJQoHCpTezsY
+GaVftrPOphbH2InNmjWT+hcz33uYFsh874FrsH8C+0jLUk8E/MjNVduF7yjca4w8
+Z84cYo7sUGa0nMWF/8V980rnRZwPwdgsSBjWUTtEMPHqOAXZWl2uY2T8uJs+iuvU
+2kA15YcMaFO2pfwVJaXl/xqaSu6vEu8YfZCbBhnahBp9wxNQHwfKhvGgpnbuOVxH
+/uCDD4horNRiCYVGRU+J4OBgYE+mC7N5PQDmUJMmTcL7gS+wn1tNHEV5y5Ytgi27
+qLF75OTkCDaSMt6MUdwsTYdnz54tSxZ+Dxs2jJgzFyJDxcTECNqCWkhRJoluZQnK
+zN8LjIxvTE5OJubM90gx0IiCNkZOSkoym45007zdjIzzJ5i3yUSd6eC4lckmnyXm
+Rqbx/pphZHW2ahioJ36GsxduCpplokzM3P5DF9m5ee4mO0nl/r0OOnFrSaRpd0kU
+IbFNeumBnZu4fBefAxm50lYTGwvthPEE1IGiBjM+pgj897//ZUfwCeLJGizqLki5
+pVjsSjRq1AjFhVnEWJrqkYZQARk+fLi0RNZbXOwVu3btIubomJjoJiMjQ5om/tDr
+9UTBR1BGkH5ktNOnTwuaO560pNr73r3GyHjat/KNbGslTk1UzGiC6A4BNEpMW9ek
+QI4G3hckrWCr1YIdK6OMNITSO2TIEJQKjVIqUwW01GetZOQAPfE3XLioVUdGx4zS
+svI3319OSBweqgQk2y4U4+ID+UY/8dLiUT+ui4zbaVy437Bg37RZ2/5v+AoaAQ4I
++iEx7IYLSdmBjIzPQn9DXuvatSuGMlDnUDfTqcmMC6ZMmQK8DASBsa9g/m4pYrdZ
+gFqBFB8fH68skdVonNhRMd6KYI0KGa2waJwyGoLS4WboJ554wuyZRqDpEAs8juuW
+L7/8MoYktnoyIWYVvg8ePIg7DwVbVk3vBUbGRFj4EVkQH2JSk1mUSyXRsGzj8rLZ
+3T0orrKt246NxokXp02bhrlSl1KWh8zMzK1bt0ojPWlp0FrEyKDYtqe7rmOyjl0W
+NOzxYzdMnrUNyLeT6fhnMS5+NKkfP2nmtgNZl/DgPtmDFy7eXJRyyP+vMA+K9g13
+3dYSh9uRBTFu+uuvv44tB/qCUu6VcDOdWC5bEwNuRYuqFtW4RYsWTN3GCPHKEmmJ
+WI86DgwM7Hw8pRFAalc5cOAAow9lmpgl5ZE5LHtoeTf7LDL1oEGD8HAHQTLxlOUE
+iwkZnjhxIhF5PC0tLS8vj71Fpc/UZkb28vLCMAtoirEb0pxDUu+88w4xhaMzW+dS
++VEmsmbNGiLOqJQmBTyHNywsjAUatoOR8TtbjFjv4+Mj22vnJolY/8svv0hHX5ZP
+ZZ7XrVuHjw8cODA9PR3jPanLRq1jZDdToLiZkaJDTJmFIYUe+1S5PQRumUrpWHSx
+EM++60A5PfLz0evOKuLiVwZllqR5Pe/2D79Cx4jy6+ciTdnhdmRsGxiHodXxGKE2
+bdqYjcdqCXBzJxE4H9SiYjdo0ABPcgN88cUXoLGyepZlT+OpTkjKr732GqgVKoW9
+fv06WmlYmrKeg/7XzZo1YzSkrCtQW4i5Q/bwNxIEcMf69etVTu4BgFKGAyGekok/
+YKJw8eJFdo/Z9q2djIxuXlCr7NSSakKqfi5evJhYPm8bQzmPGzdOeRwGZB4XBkHF
+Nnv+NyrIGDak3OR0L9h7qhOeC25pjohS+uyzz+7cuVNFNqA74Gl7kGfWTQICAmDU
+kcqGpRqrXYzsDoQl7vHbnnEW05Rt0pMqztmnr/3fiBXAp51NSm57umk7Sr9gv/RZ
+86xeUVFmKtXUWdslKrZz3ZkdzsiCpHlACtkBXyD9ZlWS6oN15hdffBFdlwTLIqL9
+5FPmCgKPrF69+vTp01AcYAdQLnJzc/ft2wdFw1fDkIPrk0o+xcjxy5YtU8kSU5OV
+Ud4xETZveOWVVxYuXJiVlQVqY54IIIgTJ07A4Dd8+HBptqH/SOlm8uTJ6NVntolr
+JyPj3Aju37hxIww2++zF/v37MzIyZFH3MDw/kL7VE0W///77RYsWgQBAPn/99VfM
+FbSUMrSedASV+lBWh5HRewcETJlPN8nhh4BXX301JiYG5P/w4cNAwceOHYOyJycn
+Y8QibEfMM+gHUtmAuSCIkEqD1i5Ghg895LS7jpD4pCWZ+QVFypeVlpYfPXll2uzt
+4gaTWLQ50CNQ+1HtOGnpQSycFgM88jt8Dft0JSTV2vm7S5zByELVqRDIB3rpEvFM
+YtR9HLInDaaNTPsG1mM+tipVrZGRMXstW7aUHgMKcgxcExoaKr1TJU4QPvv222+r
+nPWAWYUuQcTJgTIsJ+YEurHsRd26dQM1R7rsA4/jfjw2yYWqhqdYVM+PPvpIGqhe
+lofaxsjEQUKCAN5hJcXv6OhoYjok2yygPpVxq4lljZX9S3pOimAvI7N8LliwgJjm
+PWZJGRjW7CGNDF5eXtJJqlSi2LgSFxenbN9aysjArUDKnuJ51YEDFoACm5J+ZPee
+M/BJXXl0dtSO14alivHeorz6GIBDK7XjyrCfGwXJyKwFVU4tCTW610EdmUHKy7t2
+7frnP/+JzQmiYHdnwwdBPhh3wAwRTY2CBsnQriMztGrVSqngQx+A7qcyukA/weug
+5qhnDP+1ZMkSuPnRRx81myDre1B1srOiQYGC7Jk1Q7N0goKCiHhaldkloFrLyAjQ
+On2rARi3iImRpVZamGFgGAf0FjdbdTBAwgQF0/Hz8wNeQ0uF2RavX78+JiXznrSb
+kVluP/74Y2IaPCx1HKhYaCnMJMgJSAXmGX6YfYRJFOrL6EtXNxjZzbSXhJoROutE
+f4n5kk8kqRfnHWLo0JfGqkePY6A5ukvbz3DxUr6gYUlQibLyisEfUG+Nln3qMCMj
+2PIC6LAwjUKZBrlRHiCkDpQhkHvGGjBVR0mSvkUddjAyeztwCrAM6E2WgsETiaCj
+w4mWLbkMeBS8JVKWXoQMNBRh1pQpux+tjf3790eDbF2xWjgKSBxSRmZFRodFKLKl
+Mz01AusZ1di0tDRZi9vNyNJnH3vsMWIyfFvVZrSspRPRSRRlQ+m2L317bWRkN9NB
+TY17Ueb1DU9gn459jdI9IPgRFeSoKTO3C3bRMVbEb3N3qGz5q0OMjGBtBvrsb7/9
+hu0KnQGjW2lUmUEtxY791FNPbd68mVWX9myrMLKltRrtwFL4+PhgJnGrqxY6xvyX
+lpZ+/vnnRLRIVCcb0swgw8L4h4tUZjNzdzMyGnZljCxUtQnAKGj2GBftwCbDt5it
+FvsYmeXz0qVLvXv3JqYV4OpAZpGTniZjNue1lJFlKnPlZmuz/+1Bg2OA7rxt1xnB
+LkbGRxYtOwA6uH+E/HC/OsrIQlUjBui2MInG1gUWUJkMIoBDmf0OehGKr2D7dmdL
+jIz9BL5t1dylAJHFpTyiOZI3A95ZUlKC50JBx7NprJKCTSZQawsNDVU/y/XeZGQG
+NCiDtsis8BpTdjOd84JUO2bMGKlVRFYtdjMya6DLly/jnhFoVkzEbtMfa+VVq1ap
+NGudYWSrH+9g6p5xLFsMUWSvjjwneifQOj305K7QkaWlY2+B6RIKGdCHcsGEhUBj
+yy8TJ07EbXiCXcGABAuMjOZg5kMNbIidUzsg/8BcuBn6hRdeyM7OtiOH7P6oqChM
+Fgpuh9oO6h4QHPoOfvzxx7iaZ9WQfQ8yMvtz0aJFeDM0vYwxVVCvXj3mtDBz5kyz
+dCw4gpFZG+Xn53/99ddE7BrwarbJUCPc3d1htoQdDRoaT79VadO7hJHdA4ziEdS6
+U2fEnmAXx8EzH/xvFSGxuOvvbmJkBGvC27dv48yRiEYJafhBEDgm8UOHDmUbrDWa
+jM3CLCOjNW3NmjVnz55lvIw+0Rg2yKwyAvINVO7t7Q3CLV2zRo99+wYMVi5QsXGW
+Cm+B9GGEsDqthg6De2SYA8aSJUukTriWIGVkSyef2sHIspNbcWjx9PSsPYwsvbJv
+377w8HB8BCoc5FAW/gkBV0AscbEXB3L0z5OlpnxFNRlZ2ogrVqzAZ1E2IKtQtyqB
+vUA4QVeQLv9OnjzZ6jgtVGVk2RZHSBb9N+oAI5MeBl+6ryR6/6GLgu06Mt6fcz6P
+NNABszs74H1NMbKpsHfCCU2YMAEbG9eIQYBQqwoJCVm3bh1z7axmDs0yMtIQrsmU
+lJRAB3vrrbfYf9HDAbIkXcHHRW1pItOnT8dFdsFeOkawMoJCFB8fz9KHnu8nAnQT
+yL+XCPgBf+J1qc/AtGnTLly4wBJUf6OUkWEYgHFIWtLAwEC4HhkZaTUpxsjPPvss
+sADom9J0gDuA3OGi7CzqZcuWETEQio+PTzsnAC280Doq+cecFBQUJCYmSsckYHNp
+u8Nv2VkEc+bMkXk6W6oWYGSQ5LZt28K8x08CNHO9+OKLWgJzs/9euXKFefojIGMy
+EcUMQ2tKI9z/+OOPzDPdqpTi63DTOQqetGJxCdq2U52G1ggj99T7ieerJizaryWv
+MuD9M+iyXqSzl/VqnJGFqsZl0IJxrwSDTqczG6jTbqjoyKB6CKYawOgQIPR4uI4l
+wINffPFFeno6C5tZHf1dCulCaEpKCkwRVLLBMHjw4IULF7KNWBprDG/DncGWgIE+
+tKhUwGvqmZTpyGyG5FSMHTtW0KaBAnWuWrXq888/VzkH+oMPPkhOTpZubbdaLTAO
+qWQPRn0YydRzqMwqyAaoESNHjpRNR5QA+YF6PnPmDMuSlhdVSHapWMKhQ4es1oBw
+R0f+dBVpGed6O3LTIANpr/vzS4sxhIX2LoonQu05AINSTFvnOyMjI1Mby/3AyPac
+luIoMBGBpgVeXr9+/datW6tpMjYLq4yM0QDY/cXFxaD5ZmRkAO3C8BAdHR0bGwus
+t3nz5sOHD0PvVRbBUZCOVfADJo9btmyBPMBkYvjw4cNEjBgxYuLEiXAR8gP5ZO7G
+NmWGqUKzZs2KioqKrAoo8owZM7DjaezGwFazZ8+WJQV/wggHVScLEn3ixInvvvvu
+p59+Gucc/Pzzz1999dX27dut5r+i6jYuGDlgVN60aRPk2Wg0JiUlgVgeOHAAeFDq
+RaexnmHutXbt2tTU1LSqAKmDERfeYpOQy7IKenpmZubq1avj4uJYbYOggtDu27cP
++pHUOVr7i9gQO2XKFFCulW0EVzTGgapk5A/+t5p4xjVzOSOTHga6Ikei5sftNtWC
+lRyzmso+fY30SiAP6T2DXJHtSh3ZTXf6bM3oyFIoZcVRKieDFkZmr9auYzqv3ix1
+IUuca19mtGtMjkXNyptZaOQspza6RthErzUrGJWM/Ou0La7Ziyz7uN+JGxe1OPUQ
+qxFlnVRUhhyqrFaqHfc0kvbxrYINLgj/BvlsEEj3iDcLS7h6zc7z5RyOchOckRnt
+jIxA4iu3AFdWF8uG0mHAIZlRKaatiauko2SQClfBURVidz3bVC0OyapDBEOw1kZa
+Uqhk5HUbTxASTYNhuiq4ZRW+C9B7h9CYyJN/33btxm1lCaVXcq8Wzo7aRYN2Pqxv
+FeK6uPVtaCyk2OGj1lSzzeoKbGVkDg6O6qOSkQtuFfcfuJS0jG8b6tIw8BIl1Cj6
+XUR59UuMMew5ejz3Zn4x84crKS27dv3W3swLM+btoJYKEtku1Eht0K7KKijyPZ5I
+JGT+9t0Ye6HmFWRngzMyB4frQdgv4Ds3t0i37jq/COdutbDIej0M1GWiq3hECIkJ
+HLDwvZHpo35cO+r7NYPeS32wb4IYKCOSdNd17Oe6U6shVy2CDd0eh7fPnjJzm1A7
+7BUuAGdkDg7Xo5KRUenbtuss6agXY0Tcic3msg8GxGgYaOjUzwgqMOkMOYkVY8XF
+0OidXfWgRHfoa8STT52tGrubQtl1iTCSZnEwSEybvaOsHPca1WSDuQyckTk4XI87
+OjKqfpdyC8ZP3yqeNxrbJSLBlZYB2QfYsFWwsW2o0TuExsJ38RHU1IoSnkC66YCL
+X347efe+c9JauhfAGZmDw/Ug0j+YefTgkUvvjkyn1gNfnX+EsX6A66wENf6BEQiG
+gbahNMpz/eCElPTDxSXUd9WuVeg6DM7IHByuB5H9Tb1DKsTjAyqE9ZtOBv9jIfBy
+iyAaWvPuJmU0UzTrbaAx5KidJPb3+TvR0U24N5byZOCMzMHhesgZGcEIKL+gKC5h
+L7kfJu/Rfv2MrYJdbVx2ERf31NcPFLm4TTyMQCO/XXv8JDtr495SjRk4I3NwuB7m
+GRnBeDnnfN4PEzaKrg5xXSISGveqMeOykz6d+olHmZD5T7+2dMuO06z49ygZi/js
+s8+IGHSxrQne3t49evSAi+np6QJnZA4OJ0CNkQXRr4Dx8t7MC/95dzkh88jD8Z3D
+E9zrvnEZxpXWIcaOoh80ecSYtPTgrduVJ4ffg2YKKWAokgZ1k0H9xGgODg67YYWR
+EUxbLC0rT19ztPPjSYREegcbfMLqpBEDTcZNgwxdqMk4lpDoSTO2XsqtDJxWds8T
+DbY10O4nn3wyevTob0z49ttv4U+4iPGX7+UJBAeHk6CJkRFMbbx+4/bcmF3UR5hu
+vKan59UhIwYRYwZRk7Ev9Wx7d2T6oaMscBonGa3gNcXB4QzYwMiCeGAHUyFPnbk2
+6sd1dBNds3hQNmkgnlrPy0DHHfoamwcZgIv7/GPR+k0nkVgcEmTkLoOlCrEvGA0H
+B4cW2MbIiApJzMwdGTnPD04GgnPrruvUz9Wh42zg4h4Gr2A8siSKNNPFJ+69WVCE
+RbjHTcYcHBy1B/YwMoIZl4uKy5amZZFAGgCofagBYxXVOAXjB03GjXuhyTgO6HjM
+xI3nLuSZinCvm4w5ODhqFexnZARTMHOvFk6dsx0jUfhHJHj2rnkjBhEPV6UhRh+m
+XsaD3lu+N/MCyzafenNwcNQ2VJeRhaoecsdO5A7/ajU1LvvogJddHIxCZqbwCTO2
+Caabof0eT1qx5mhpmWOOBOXg4OBwEhzAyIgKcf81/t647dRfX10CammTQH3Hfi6N
+7YlmiuZ9DJ3DjWK8pLj5cbtv5HGTMQcHRx2AwxgZIVpmxZPPb5UkLMokfgYxtqfR
+BbE9kYsbBIomY894UI2/GrPu9NnrmLGy8nKuGXNwcNRyOJiREUwVvXAp/5dpm8Xt
+1zS2ZxMnx/b0Bb1YjJ/5wuDknXtyWGa4mYKDg6NOwCmMLIjGZea5fOjwxaEjVtDY
+np3pASUejt5+jfEzaZB7Ekl6G5emZRUVlwraTrbm4ODgqD1wFiMj2DIa6Klr/jge
+OIDG9mzZW4ztWW0jBpopPCXxM2fM3XHlaiG+mnMxBwdHnYNzGRnByPFmfnGscS+5
+rzK2p1ew/aes3omf6QOpRQ4ftVoSP5ObjDk4OOokXMHICLYd4+y5Gz/88gc1LrvT
+2J4NbY/tCXTcsZ+xoRg/84lXl2zcdsr0Cm4y5uDgqMNwHSMLVQ27ew6cf21YCjUu
+d9X7hidoZGTg7lYsfqafPmlJZuEtHj+Tg4PjLoFLGRlRbjIul5SWp6482iY8EXjZ
+O8TQzvL2a0n8TCPGz5wwfcvFy5XxMzkXc3Bw3B2oAUZGME+Mazduz4neXbn9Ojyh
+mbj9Wmaj8Agw+pniZw4ZviLz8EWWCDdTcHBw3DWoMUYWKrdfV/Jy9umrn49e6+YW
+SRrG+4YbH+xjcA8wwqdhL+qYUT9A7+Y2v9ffFq7540SZqBGLOwQ5F3NwcNxVqElG
+Rshie/7z7WRqI24SD5qyByjIftQxg3Q16JL25lfGz+RexhwcHHcnap6REcxN4nZR
+6cp1xz7+aq1//8VNIxa98E7avLjdOecr42dyMwUHB8ddjNrCyBwcHBwcnJE5ODg4
+agv+H5ZtAIPxwKtMAAAAAElFTkSuQmCC"/>
+</g>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M52.49811-151.55689V-170.87519H542.78347V-151.55689ZM542.78347-170.87519" fill="#eef4ef"/>
+<text x="58.6928 66.2833 73.8737 81.4641 89.0545 98.3452 101.3207 108.9111 116.5015 124.092 131.6824 139.2728 146.8633 156.1539 160.6627 163.4104 168.0102 175.0389 180.2687 182.3561 186.9104 192.8233 200.4137 208.0042 213.234 215.3213 218.0767 222.2818 228.1795 234.0925 241.6829 249.2733 256.8638 264.4542 272.0446 279.6351 287.2255 294.8159 302.4064 309.9968 317.5872 325.1777 334.4684 339.2883 341.5123 346.0362 350.6663 353.1408 359.198 366.7884 374.3788" y="198.8399" fill="#255849" font-size="7.5904" font-family="Noto Sans CJK SC" xml:space="preserve">毕业项目　/　项目标签覆盖AtomGit4个、Gitee2个组织，包括软件包、测试和RISC-V仓库。</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M63.36967-186.46308C63.36967-183.47566 60.94795-181.05394 57.96053-181.05394 54.97311-181.05394 52.55139-183.47566 52.55139-186.46308 52.55139-189.4505 54.97311-191.87223 57.96053-191.87223 60.94795-191.87223 63.36967-189.4505 63.36967-186.46308ZM57.96053-186.46308" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".78705" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M63.36967-186.46308C63.36967-183.47566 60.94795-181.05394 57.96053-181.05394 54.97311-181.05394 52.55139-183.47566 52.55139-186.46308 52.55139-189.4505 54.97311-191.87223 57.96053-191.87223 60.94795-191.87223 63.36967-189.4505 63.36967-186.46308ZM57.96053-186.46308"/>
+<text x="56.5228" y="227.0393" fill="#255849" font-size="7.8047" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="73.0028 82.3629 91.723 101.0831 110.4432 119.8032 129.1633 138.5234 147.8835" y="224.732" fill="#255849" font-size="9.3601" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">社区协作的月度变化</text>
+<text x="343.1495 350.4141 357.6786 366.5704 370.6022 376.2613 383.5259 390.7904 398.0549 405.3195 412.584 419.8486 427.1131 436.0049 440.0367 444.0686 448.1004 453.7595 462.6513 466.6831 473.1776 477.2094 482.8685 490.133 497.3976 504.6621 511.9267 519.1912 526.4557 533.7203" y="225.0861" fill="#4d655e" font-size="7.2645" font-family="Noto Sans CJK SC" xml:space="preserve">数字为11月实测，折线显示2026年1—11月，各纵轴从零起</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M52.49811-201.11835V-307.96855H171.33904V-201.11835ZM171.33904-307.96855" fill="#f1f6f1"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M52.49811-201.11835V-202.90363H171.33904V-201.11835ZM171.33904-202.90363" fill="#255849"/>
+<text x="58.6928 64.6092 69.5575 74.0217 78.9469 84.1333 88.6744 93.5996 99.977 107.6606 115.3443 123.0279 130.7115 138.3952" y="249.7808" fill="#255849" font-size="7.6836" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">OpenRank影响力（分）</text>
+<text x="58.6928 66.6196 71.128 79.0547 86.9814 94.9082 99.4166 107.3433" y="267.3298" fill="#203b33" font-size="13.4579" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">2,222.99</text>
+<text x="58.6928 67.4706 71.4507 77.0371 85.8149 89.7949 93.775 97.7551 99.7488 103.7289" y="287.5244" fill="#4d655e" font-size="7.1713" font-family="Noto Sans CJK SC" xml:space="preserve">较10月+15.6%</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".4782" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1dcd5" d="M59.6925-298.10957H163.87816"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".3487" stroke-linecap="butt" stroke-dasharray="2.98883,2.98883" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#e3eae3" d="M59.6925-282.52168H163.87816"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M61.07811-285.93504C61.07811-285.16978 60.45776-284.54945 59.6925-284.54945 58.92726-284.54945 58.3069-285.16978 58.3069-285.93504 58.3069-286.7003 58.92726-287.32063 59.6925-287.32063 60.45776-287.32063 61.07811-286.7003 61.07811-285.93504ZM59.6925-285.93504" fill="#255849"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M59.6925-285.93504 70.11105-285.141"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M70.11105-285.141 80.52965-280.60856"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M80.52965-280.60856 90.94818-277.9306"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M90.94818-277.9306 101.36676-276.585"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M101.36676-276.585 111.78532-271.20249"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M111.78532-271.20249 122.20389-267.7998"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M122.20389-267.7998 132.62248-267.35218"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M132.62248-267.35218 143.041-267.1656"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M143.041-267.1656 153.45957-271.1359"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M153.45957-271.1359 163.87816-266.9338"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M166.75592-266.9338C166.75592-265.34446 165.46752-264.05607 163.87816-264.05607 162.2888-264.05607 161.0004-265.34446 161.0004-266.9338 161.0004-268.52317 162.2888-269.81159 163.87816-269.81159 165.46752-269.81159 166.75592-268.52317 166.75592-266.9338ZM163.87816-266.9338" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".54794" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M166.75592-266.9338C166.75592-265.34446 165.46752-264.05607 163.87816-264.05607 162.2888-264.05607 161.0004-265.34446 161.0004-266.9338 161.0004-268.52317 162.2888-269.81159 163.87816-269.81159 165.46752-269.81159 166.75592-268.52317 166.75592-266.9338ZM163.87816-266.9338"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M165.58348-266.9338C165.58348-265.992 164.81998-265.2285 163.87816-265.2285 162.93633-265.2285 162.17282-265.992 162.17282-266.9338 162.17282-267.87565 162.93633-268.63914 163.87816-268.63914 164.81998-268.63914 165.58348-267.87565 165.58348-266.9338ZM163.87816-266.9338" fill="#255849"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M176.2685-201.11835V-307.96855H295.1094V-201.11835ZM295.1094-307.96855" fill="#f0f6f4"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M176.2685-201.11835V-202.90363H295.1094V-201.11835ZM295.1094-202.90363" fill="#227478"/>
+<text x="181.7843 189.468 197.1516 204.8352 212.5189 220.2025 227.8861 235.5698" y="249.7808" fill="#227478" font-size="7.6836" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">协作活跃度（分）</text>
+<text x="181.7843 189.7111 197.6378 202.1462 210.0729 217.9997 225.9264 230.4348 238.3616" y="267.3298" fill="#203b33" font-size="13.4579" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">26,470.41</text>
+<text x="181.7843 190.5621 194.5422 200.1286 208.9064 212.8864 216.8665 220.8466 222.8403 226.8204" y="287.5244" fill="#4d655e" font-size="7.1713" font-family="Noto Sans CJK SC" xml:space="preserve">较10月+47.5%</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".4782" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1dcd5" d="M183.46288-298.10957H287.64854"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".3487" stroke-linecap="butt" stroke-dasharray="2.98883,2.98883" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#e3eae3" d="M183.46288-282.52168H287.64854"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M184.84848-284.16044C184.84848-283.39518 184.22814-282.77485 183.46288-282.77485 182.69763-282.77485 182.07729-283.39518 182.07729-284.16044 182.07729-284.92567 182.69763-285.54603 183.46288-285.54603 184.22814-285.54603 184.84848-284.92567 184.84848-284.16044ZM183.46288-284.16044" fill="#227478"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M183.46288-284.16044 193.88147-289.1725"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M193.88147-289.1725 204.30005-284.5494"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M204.30005-284.5494 214.7186-283.44367"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M214.7186-283.44367 225.13715-281.94084"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M225.13715-281.94084 235.55573-278.6047"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M235.55573-278.6047 245.97428-270.3445"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M245.97428-270.3445 256.39289-269.01753"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M256.39289-269.01753 266.8114-273.4994"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M266.8114-273.4994 277.22999-276.97935"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M277.22999-276.97935 287.64854-266.9338"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M290.5263-266.9338C290.5263-265.34446 289.2379-264.05607 287.64854-264.05607 286.0592-264.05607 284.77079-265.34446 284.77079-266.9338 284.77079-268.52317 286.0592-269.81159 287.64854-269.81159 289.2379-269.81159 290.5263-268.52317 290.5263-266.9338ZM287.64854-266.9338" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".54794" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M290.5263-266.9338C290.5263-265.34446 289.2379-264.05607 287.64854-264.05607 286.0592-264.05607 284.77079-265.34446 284.77079-266.9338 284.77079-268.52317 286.0592-269.81159 287.64854-269.81159 289.2379-269.81159 290.5263-268.52317 290.5263-266.9338ZM287.64854-266.9338"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M289.35389-266.9338C289.35389-265.992 288.59037-265.2285 287.64854-265.2285 286.70674-265.2285 285.9432-265.992 285.9432-266.9338 285.9432-267.87565 286.70674-268.63914 287.64854-268.63914 288.59037-268.63914 289.35389-267.87565 289.35389-266.9338ZM287.64854-266.9338" fill="#227478"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M300.03889-201.11835V-307.96855H418.8798V-201.11835ZM418.8798-307.96855" fill="#f2f6f4"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M300.03889-201.11835V-202.90363H418.8798V-201.11835ZM418.8798-202.90363" fill="#407677"/>
+<text x="304.8749 312.5585 320.2421 327.9258 335.6094 343.293 350.9767" y="249.7966" fill="#407677" font-size="7.6836" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">参与账号（个）</text>
+<text x="304.8749 312.8016 317.31 325.2367 333.1635" y="267.3298" fill="#203b33" font-size="13.4579" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">1,274</text>
+<text x="304.8749 313.6526 317.6327 323.2192 331.9969 335.977 339.9571 343.9372 345.9308 349.9109" y="287.5244" fill="#4d655e" font-size="7.1713" font-family="Noto Sans CJK SC" xml:space="preserve">较10月+35.2%</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".4782" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1dcd5" d="M307.2333-298.10957H411.4189"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".3487" stroke-linecap="butt" stroke-dasharray="2.98883,2.98883" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#e3eae3" d="M307.2333-282.52168H411.4189"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M308.61894-277.14457C308.61894-276.3793 307.99858-275.75898 307.2333-275.75898 306.46809-275.75898 305.84773-276.3793 305.84773-277.14457 305.84773-277.9098 306.46809-278.53016 307.2333-278.53016 307.99858-278.53016 308.61894-277.9098 308.61894-277.14457ZM307.2333-277.14457" fill="#407677"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M307.2333-277.14457 317.65187-280.11824"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M317.65187-280.11824 328.07044-273.21693"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M328.07044-273.21693 338.489-273.14497"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M338.489-273.14497 348.9076-273.6699"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M348.9076-273.6699 359.3261-270.66957"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M359.3261-270.66957 369.7447-266.9338"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M369.7447-266.9338 380.16325-268.62318"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M380.16325-268.62318 390.58183-269.05216"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M390.58183-269.05216 401.00038-275.69236"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M401.00038-275.69236 411.4189-267.7918"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M414.2967-267.7918C414.2967-266.20246 413.0083-264.91404 411.4189-264.91404 409.82957-264.91404 408.54118-266.20246 408.54118-267.7918 408.54118-269.38117 409.82957-270.66957 411.4189-270.66957 413.0083-270.66957 414.2967-269.38117 414.2967-267.7918ZM411.4189-267.7918" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".54794" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#407677" d="M414.2967-267.7918C414.2967-266.20246 413.0083-264.91404 411.4189-264.91404 409.82957-264.91404 408.54118-266.20246 408.54118-267.7918 408.54118-269.38117 409.82957-270.66957 411.4189-270.66957 413.0083-270.66957 414.2967-269.38117 414.2967-267.7918ZM411.4189-267.7918"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M413.12425-267.7918C413.12425-266.84999 412.36076-266.08647 411.4189-266.08647 410.4771-266.08647 409.71363-266.84999 409.71363-267.7918 409.71363-268.7336 410.4771-269.49714 411.4189-269.49714 412.36076-269.49714 413.12425-268.7336 413.12425-267.7918ZM411.4189-267.7918" fill="#407677"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M423.80934-201.11835V-307.96855H542.6502V-201.11835ZM542.6502-307.96855" fill="#faf5ec"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M423.80934-201.11835V-202.90363H542.6502V-201.11835ZM542.6502-202.90363" fill="#8d5d26"/>
+<text x="427.9664 435.65 443.3336 451.0172 458.7009 468.1287 473.2537 478.4939 486.1776 493.8612" y="249.7808" fill="#8d5d26" font-size="7.6836" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">活跃议题及PR（项）</text>
+<text x="427.9664 435.8931 443.8198 448.3282 456.255 464.1817" y="267.3298" fill="#203b33" font-size="13.4579" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">39,965</text>
+<text x="427.9664 436.7441 440.7242 446.3106 455.0884 459.0685 463.0485 467.0286 469.0223 473.0024" y="287.5244" fill="#4d655e" font-size="7.1713" font-family="Noto Sans CJK SC" xml:space="preserve">较10月+52.7%</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".4782" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d1dcd5" d="M431.00373-298.10957H535.18936"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".3487" stroke-linecap="butt" stroke-dasharray="2.98883,2.98883" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#e3eae3" d="M431.00373-282.52168H535.18936"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M432.3893-289.18586C432.3893-288.4206 431.76899-287.80027 431.00373-287.80027 430.23847-287.80027 429.61814-288.4206 429.61814-289.18586 429.61814-289.9511 430.23847-290.57145 431.00373-290.57145 431.76899-290.57145 432.3893-289.9511 432.3893-289.18586ZM431.00373-289.18586" fill="#8d5d26"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M431.00373-289.18586 441.4223-291.0404"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M441.4223-291.0404 451.84083-287.3153"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M451.84083-287.3153 462.2594-286.61985"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M462.2594-286.61985 472.67796-282.67356"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M472.67796-282.67356 483.09654-279.02043"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M483.09654-279.02043 493.51509-273.32087"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M493.51509-273.32087 503.93367-277.51493"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M503.93367-277.51493 514.35226-278.52214"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M514.35226-278.52214 524.7708-277.6908"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width="1.1756" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M524.7708-277.6908 535.18936-266.9338"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M538.0671-266.9338C538.0671-265.34446 536.7787-264.05607 535.18936-264.05607 533.6-264.05607 532.3115-265.34446 532.3115-266.9338 532.3115-268.52317 533.6-269.81159 535.18936-269.81159 536.7787-269.81159 538.0671-268.52317 538.0671-266.9338ZM535.18936-266.9338" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".54794" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M538.0671-266.9338C538.0671-265.34446 536.7787-264.05607 535.18936-264.05607 533.6-264.05607 532.3115-265.34446 532.3115-266.9338 532.3115-268.52317 533.6-269.81159 535.18936-269.81159 536.7787-269.81159 538.0671-268.52317 538.0671-266.9338ZM535.18936-266.9338"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M536.89468-266.9338C536.89468-265.992 536.13119-265.2285 535.18936-265.2285 534.2475-265.2285 533.484-265.992 533.484-266.9338 533.484-267.87565 534.2475-268.63914 535.18936-268.63914 536.13119-268.63914 536.89468-267.87565 536.89468-266.9338ZM535.18936-266.9338" fill="#8d5d26"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M52.49811-314.09715V-364.45796H542.78347V-314.09715ZM542.78347-364.45796" fill="#eef4ef"/>
+<text x="60.0185 71.4461 76.941 84.5501 93.8635" y="365.7287" fill="#255849" font-size="9.3134" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">前11个月</text>
+<text x="60.0185 67.3762 76.3819 81.8413 86.4031 90.4792 94.9674 99.6174 103.7598 108.2479 112.3094 119.667 127.0247" y="383.0291" fill="#4d655e" font-size="7.3577" font-family="Noto Sans CJK SC" xml:space="preserve">同期OpenRank（分）</text>
+<text x="192.2515 196.2833 200.3152 204.347 210.0061 217.2706 224.5351" y="362.59" fill="#4d655e" font-size="7.2645" font-family="Noto Sans CJK SC" xml:space="preserve">2025年同期</text>
+<text x="192.2515 198.6257 204.9998 208.511 214.8852 221.2593 227.6335 231.1447 237.5188" y="378.7836" fill="#255849" font-size="10.8037" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">14,478.41</text>
+<text x="313.6196 317.6514 321.6832 325.715 331.3741 338.6386 345.9032" y="362.59" fill="#4d655e" font-size="7.2645" font-family="Noto Sans CJK SC" xml:space="preserve">2026年同期</text>
+<text x="313.6196 319.9937 326.3679 329.8791 336.2532 342.6274 349.0015 352.5127 358.8869" y="378.7836" fill="#255849" font-size="10.8037" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">18,640.18</text>
+<text x="433.6629 440.9274" y="362.5612" fill="#4d655e" font-size="7.2645" font-family="Noto Sans CJK SC" xml:space="preserve">同比</text>
+<text x="433.6629 440.037 446.4112 452.7853 456.2965 462.6707" y="378.7836" fill="#255849" font-size="10.8037" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">+28.7%</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M63.36967-385.50828C63.36967-382.52088 60.94795-380.09916 57.96053-380.09916 54.97311-380.09916 52.55139-382.52088 52.55139-385.50828 52.55139-388.49568 54.97311-390.9174 57.96053-390.9174 60.94795-390.9174 63.36967-388.49568 63.36967-385.50828ZM57.96053-385.50828" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".78705" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M63.36967-385.50828C63.36967-382.52088 60.94795-380.09916 57.96053-380.09916 54.97311-380.09916 52.55139-382.52088 52.55139-385.50828 52.55139-388.49568 54.97311-390.9174 57.96053-390.9174 60.94795-390.9174 63.36967-388.49568 63.36967-385.50828ZM57.96053-385.50828"/>
+<text x="56.5228" y="425.0462" fill="#227478" font-size="7.8047" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="73.0028 82.3629 91.723 101.0831 110.4432 119.8032 129.1633 138.5234 147.8835 157.2436" y="422.6196" fill="#227478" font-size="9.3601" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">公开仓库中的代码协作</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M324.4999-385.50828C324.4999-382.52088 322.07817-380.09916 319.09074-380.09916 316.10334-380.09916 313.6816-382.52088 313.6816-385.50828 313.6816-388.49568 316.10334-390.9174 319.09074-390.9174 322.07817-390.9174 324.4999-388.49568 324.4999-385.50828ZM319.09074-385.50828" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".78705" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M324.4999-385.50828C324.4999-382.52088 322.07817-380.09916 319.09074-380.09916 316.10334-380.09916 313.6816-382.52088 313.6816-385.50828 313.6816-388.49568 316.10334-390.9174 319.09074-390.9174 322.07817-390.9174 324.4999-388.49568 324.4999-385.50828ZM319.09074-385.50828"/>
+<text x="316.2202" y="424.9915" fill="#8d5d26" font-size="7.8047" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3</text>
+<text x="332.6993 342.0593 351.4194 360.7795 370.1396 379.4997 388.8597" y="422.6942" fill="#8d5d26" font-size="9.3601" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">交付与实际使用</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M52.49811-399.36415V-419.61509H301.10475V-399.36415ZM301.10475-419.61509" fill="#f6f8f4"/>
+<text x="58.1628 65.3155" y="445.2179" fill="#4d655e" font-size="7.1527" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">事项</text>
+<text x="169.9994 174.2195 180.0633" y="445.1463" fill="#4d655e" font-size="7.1527" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">10月</text>
+<text x="217.169 221.3891 227.2329" y="445.1463" fill="#4d655e" font-size="7.1527" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">11月</text>
+<text x="267.9328 272.1529 278.6476 282.8677 288.7115" y="445.1463" fill="#4d655e" font-size="7.1527" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1—11月</text>
+<text x="58.1628 66.1258 75.8726 80.9132" y="465.8659" fill="#203b33" font-size="7.9631" font-family="Noto Sans CJK SC" xml:space="preserve">发起PR</text>
+<text x="162.4789 166.9759 171.4729 173.7255 178.2225 182.7195" y="465.5536" fill="#203b33" font-size="8.1027" font-family="Noto Sans CJK SC" xml:space="preserve">18,636</text>
+<text x="207.8495 212.6301 217.4107 220.0441 224.8247 229.6053" y="465.5536" fill="#227478" font-size="8.1027" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">31,011</text>
+<text x="266.63 271.127 275.624 280.121 282.3736 286.8706 291.3676" y="465.5536" fill="#203b33" font-size="8.1027" font-family="Noto Sans CJK SC" xml:space="preserve">160,434</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".41843" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#dae4dc" d="M52.49811-441.3315H301.10475"/>
+<text x="58.1628 66.1258 75.8726 80.9132" y="487.9848" fill="#203b33" font-size="7.9631" font-family="Noto Sans CJK SC" xml:space="preserve">合并PR</text>
+<text x="162.4789 166.9759 171.4729 173.7255 178.2225 182.7195" y="487.6815" fill="#203b33" font-size="8.1027" font-family="Noto Sans CJK SC" xml:space="preserve">12,764</text>
+<text x="207.8495 212.6301 217.4107 220.0441 224.8247 229.6053" y="487.6815" fill="#227478" font-size="8.1027" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">23,700</text>
+<text x="266.63 271.127 275.624 280.121 282.3736 286.8706 291.3676" y="487.6815" fill="#203b33" font-size="8.1027" font-family="Noto Sans CJK SC" xml:space="preserve">122,382</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".41843" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#dae4dc" d="M52.49811-463.58088H301.10475"/>
+<text x="58.1628 66.1258 74.0889 82.0519" y="510.0888" fill="#203b33" font-size="7.9631" font-family="Noto Sans CJK SC" xml:space="preserve">关闭议题</text>
+<text x="166.9761 171.4731 173.7257 178.2227 182.7197" y="509.8083" fill="#203b33" font-size="8.1027" font-family="Noto Sans CJK SC" xml:space="preserve">2,732</text>
+<text x="212.6301 217.4107 220.044 224.8246 229.6053" y="509.8083" fill="#227478" font-size="8.1027" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2,910</text>
+<text x="271.1272 275.6242 280.1212 282.3737 286.8707 291.3678" y="509.8083" fill="#203b33" font-size="8.1027" font-family="Noto Sans CJK SC" xml:space="preserve">24,072</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".41843" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#dae4dc" d="M52.49811-485.83024H301.10475"/>
+<text x="58.1628 66.1258 74.0889 82.0519 90.015" y="532.2395" fill="#203b33" font-size="7.9631" font-family="Noto Sans CJK SC" xml:space="preserve">获合并作者</text>
+<text x="173.7248 178.2218 182.7188" y="531.9352" fill="#203b33" font-size="8.1027" font-family="Noto Sans CJK SC" xml:space="preserve">601</text>
+<text x="220.0441 224.8247 229.6053" y="531.9352" fill="#227478" font-size="8.1027" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">887</text>
+<text x="275.6243 280.1213 282.3739 286.8709 291.3679" y="531.9352" fill="#203b33" font-size="8.1027" font-family="Noto Sans CJK SC" xml:space="preserve">2,143</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".41843" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#dae4dc" d="M52.49811-508.0796H301.10475"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M313.62834-399.36415V-450.7908H542.78347V-399.36415ZM542.78347-450.7908" fill="#faf6ef"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M313.62834-399.36415V-450.7908H315.1738V-399.36415ZM315.1738-450.7908" fill="#8d5d26"/>
+<text x="321.0396 327.194 333.3483 336.7384 342.8928 351.415 356.036 362.2112 371.0777 377.5867 384.5443" y="448.6947" fill="#8d5d26" font-size="10.4311" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">24.03LTSSP5</text>
+<text x="321.0396 328.63 336.2205 343.8109 351.4013 358.9917 366.5822 374.1726 381.763 389.3534 396.9439 404.5343 412.1247 419.7152 427.3056 434.896 442.4864 450.0769 457.6673 465.2577 472.8482" y="464.6615" fill="#203b33" font-size="7.5904" font-family="Noto Serif CJK SC" xml:space="preserve">长期支持版本更新，改进超节点通信与故障隔离</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M313.62834-455.05415V-506.4808H542.78347V-455.05415ZM542.78347-506.4808" fill="#f2f6f2"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M313.62834-455.05415V-506.4808H315.1738V-455.05415ZM315.1738-506.4808" fill="#227478"/>
+<text x="321.0396 331.4707 341.9018 352.333 362.7641 373.1952 383.6263 396.4253 402.5797 408.7341" y="504.2878" fill="#255849" font-size="10.4311" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">训练效率提升逾10%</text>
+<text x="321.0396 328.63 336.2205 343.8109 351.4013 358.9917 366.5822 374.1726 381.763 389.3534 396.9439 404.5343 412.1247 419.7152 427.3056 434.896" y="520.001" fill="#203b33" font-size="7.5904" font-family="Noto Serif CJK SC" xml:space="preserve">峰会披露的一家银行的特定训练任务</text>
+<text x="56.5735 60.7888 66.509 73.1681 79.8273 86.4864 93.1455 99.8047 106.4638 113.123 119.7821 126.4412 133.1004 139.7595 146.4187 153.0778 159.7369" y="551.8234" fill="#4d655e" font-size="6.6591" font-family="Noto Sans CJK SC" xml:space="preserve">PR为代码改动请求。账号按期去重。</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".44832" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddbd0" d="M52.49811-525.6659H542.78347"/>
+<text x="54.4532 58.5884 64.3926 71.8433 79.2941 86.7449 94.1956 101.6464 109.0971 116.5479 123.9987 127.5378 132.0604 136.2552 140.8001 145.0024 148.7129 150.7618 154.9566 159.3376 163.0481 168.5915 172.7267 176.8618 178.9332 183.0683 190.5191 193.4398 200.8906 203.3121 207.8347 212.3796 216.9991 221.1939 227.0949 231.2897 235.8346 241.6984 245.8336 249.9687 252.04" y="571.9851" fill="#4d655e" font-size="7.4508" font-family="Noto Sans CJK SC" xml:space="preserve">11月贡献榜前两位　zhangxiaoxv61.1　/　fundawang52.4</text>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".44832" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddbd0" d="M52.49811-565.76809H542.78347"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M63.76935-578.8246C63.76935-575.83718 61.34763-573.41549 58.3602-573.41549 55.37279-573.41549 52.95107-575.83718 52.95107-578.8246 52.95107-581.812 55.37279-584.2337 58.3602-584.2337 61.34763-584.2337 63.76935-581.812 63.76935-578.8246ZM58.3602-578.8246" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".78705" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#255849" d="M63.76935-578.8246C63.76935-575.83718 61.34763-573.41549 58.3602-573.41549 55.37279-573.41549 52.95107-575.83718 52.95107-578.8246 52.95107-581.812 55.37279-584.2337 58.3602-584.2337 61.34763-584.2337 63.76935-581.812 63.76935-578.8246ZM58.3602-578.8246"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".44832" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddbd0" d="M52.49811-617.80758H542.78347"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M63.76935-630.8641C63.76935-627.8767 61.34763-625.45498 58.3602-625.45498 55.37279-625.45498 52.95107-627.8767 52.95107-630.8641 52.95107-633.8515 55.37279-636.27328 58.3602-636.27328 61.34763-636.27328 63.76935-633.8515 63.76935-630.8641ZM58.3602-630.8641" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".78705" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#227478" d="M63.76935-630.8641C63.76935-627.8767 61.34763-625.45498 58.3602-625.45498 55.37279-625.45498 52.95107-627.8767 52.95107-630.8641 52.95107-633.8515 55.37279-636.27328 58.3602-636.27328 61.34763-636.27328 63.76935-633.8515 63.76935-630.8641ZM58.3602-630.8641"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".44832" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddbd0" d="M52.49811-669.8471H542.78347"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M63.76935-682.9036C63.76935-679.9162 61.34763-677.4945 58.3602-677.4945 55.37279-677.4945 52.95107-679.9162 52.95107-682.9036 52.95107-685.89108 55.37279-688.31277 58.3602-688.31277 61.34763-688.31277 63.76935-685.89108 63.76935-682.9036ZM58.3602-682.9036" fill="#ffffff"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".78705" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8d5d26" d="M63.76935-682.9036C63.76935-679.9162 61.34763-677.4945 58.3602-677.4945 55.37279-677.4945 52.95107-679.9162 52.95107-682.9036 52.95107-685.89108 55.37279-688.31277 58.3602-688.31277 61.34763-688.31277 63.76935-685.89108 63.76935-682.9036ZM58.3602-682.9036"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M52.49811-725.37728V-750.42446H542.78347V-725.37728ZM542.78347-750.42446" fill="#eef4ef"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" d="M52.49811-725.37728V-750.42446H54.49655V-725.37728ZM54.49655-750.42446" fill="#255849"/>
+<path transform="matrix(.99451,0,0,-.99451,1.1833038,38.786256)" stroke-width=".47998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69334-782.0432H538.5868"/>
+<g clip-path="url(#clip_6)">
+<g clip-path="url(#clip_7)">
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="419.005 427.205 435.405 443.605 451.805 460.005 468.205 476.405 484.605 492.805 501.005 509.205 517.405 525.605 533.805" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第四章　中国开源技术与产业全景</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">58</text>
+<text x="52.001 58.078 61.4255 67.5025 77.8025 88.1025 98.4025 108.7025 119.0025 129.3025 139.6025 149.9025 160.2025 170.5025 180.8025" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">4.3　服务器、桌面与应用分发</text>
+<text x="413.95 422.65 431.35 440.05 448.75 457.45 466.15 474.85 479.983 485.116 490.249 497.3569 508.0318 513.1648 521.0644 526.1974 533.3053" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">社区画像　／　2026年1—11月</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601 400.151 410.701 421.251 431.801 442.351 452.901 463.451 474.0009 484.5509 495.1009 505.6509 516.2009 526.7509" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">服务器升级后，处理器、存储和网络都要照常工作。开源欧拉的维护团队把改进拆成软件包、测试和硬件</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">适配等任务。平台迁移后，可以先查哪些账号的修改获得采纳。</text>
+<g transform="matrix(.1641998,0,0,.16421505,464.00904,113.894878)">
+<use xlink:href="#image_5" x="0" y="0" width="475" height="117"/>
+</g>
+<text x="52.001 62.2214 66.8556 69.7531 74.3873 82.7374 91.0874 99.4374 107.7874 116.1374 124.4874 132.8374 141.1874 149.5374 157.8874 166.2373 174.5874 182.9373 187.5716 192.2058 196.8401 203.3447 213.5651 218.1994 224.704 233.054 241.404 249.754 258.104 266.454 274.804 283.154 291.5041 299.8541 310.0745 314.7087 321.2134 329.5634 337.9134 346.2634 354.6134 362.9634 371.3134 379.6634 388.0134 396.3634 404.7134 413.0634" y="594.008" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">图4‑8　欧拉的记录覆盖六个组织。2025年12月的迁移峰值单列在第53页，未计入两年同期比较。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-587.0897H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-603.29C67.15083-599.341 63.94968-596.1399 60.00076-596.1399 56.05183-596.1399 52.85068-599.341 52.85068-603.29 52.85068-607.2389 56.05183-610.44009 60.00076-610.44009 63.94968-610.44009 67.15083-607.2389 67.15083-603.29ZM60.00076-603.29"/>
+<text x="57.493" y="628.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="78.001 88.601 99.201 109.801 120.401 131.001 141.601 152.201" y="629.008" fill="#38564e" font-size="10.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">迁移怎样影响读数</text>
+<text x="78.001 86.351 94.701 103.051 111.401 119.751 128.101 138.3464 143.2729 148.1994 150.9132 155.8397" y="643.008" fill="#8b632f" font-size="8.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同期影响分增长28.7%</text>
+<text x="190.002 195.172 200.342 205.512 213.0884 224.8948 230.0648 237.6412 247.0412 258.8476 264.0176 267.0914 272.2614 277.4314 285.0078 294.4078 303.8078 313.2078 322.6078 332.0078 341.4078 350.8078 360.2078 369.6078 379.0078 388.4078 397.8078 407.2078 416.6078 426.0078 435.4078 444.8078 454.2078 463.6078 473.0078 482.4078 491.8077 501.2077 510.6077 520.0077 529.4077" y="628.008" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">2025年12月有6,113个账号参与，集中重建历史议题推高了当月记录。对比两年各</text>
+<text x="190.002 199.402 208.802 220.6084 225.7784 233.3548 242.7548 252.1548 261.5548 266.7248 271.8948 277.0648 284.6412 294.0412 303.4412 312.8412 322.2412 331.6412 341.0412 350.4412 362.2476 367.4176 372.5876 375.6614 380.8314 389.5076" y="642.008" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">自的前11个月，2026年项目影响分增长28.7%。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-629.4233H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-645.6235C67.15083-641.67459 63.94968-638.47348 60.00076-638.47348 56.05183-638.47348 52.85068-641.67459 52.85068-645.6235 52.85068-649.57247 56.05183-652.77359 60.00076-652.77359 63.94968-652.77359 67.15083-649.57247 67.15083-645.6235ZM60.00076-645.6235"/>
+<text x="57.493" y="670.592" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="78.001 82.9275 87.854 94.6759 103.0259 111.3759 119.7259 128.0759" y="685.342" fill="#8b632f" font-size="8.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">887个作者账号</text>
+<text x="190.002 195.172 202.7484 212.1484 223.9548 229.1248 234.2948 241.8712 251.2712 260.6712 270.0712 279.4712 288.8712 298.2712 307.6712 317.0712 326.4712 335.8712 345.2712 354.6712 364.0712 373.4712 382.8712 394.6776 399.8476 405.0176 412.594 421.994 431.394 440.794 450.194 459.594 471.4004 476.5704 481.7404 484.8142 489.9842 495.1542 502.7306 512.1306" y="670.342" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">11月有887个作者账号的修改获采纳，比上月多286个。同期合入23,700项改</text>
+<text x="190.002 199.402 208.802 218.202 227.602 237.002 246.402 255.802 265.202 274.602 284.002 293.402 302.802 312.202 321.602 331.002 340.402 349.802 359.202 368.602 378.002 387.402 396.802 406.202 415.602 425.002 434.402" y="684.342" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">动。要找到维护某个软件包的人，还需查这个包的发布名单。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-671.7578H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-687.95809C67.15083-684.0091 63.94968-680.808 60.00076-680.808 56.05183-680.808 52.85068-684.0091 52.85068-687.95809 52.85068-691.907 56.05183-695.1081 60.00076-695.1081 63.94968-695.1081 67.15083-691.907 67.15083-687.95809ZM60.00076-687.95809"/>
+<text x="57.493" y="712.926" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+<g clip-path="url(#clip_8)">
+<g clip-path="url(#clip_9)">
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">迁移平台后，谁在维护开源欧拉？</text>
+<text x="78.001 88.601 99.201 109.801 120.401 131.001 141.601 152.201" y="671.309" fill="#38564e" font-size="10.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">哪些修改获采纳？</text>
+<text x="78.001 88.601 99.201 109.801 120.401 131.001 141.601 152.201 162.801" y="713.709" fill="#38564e" font-size="10.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">更新能节省时间吗？</text>
+<text x="78.001 86.351 94.701 103.051 111.401 119.751" y="727.709" fill="#38564e" font-size="8.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">银行训练案例</text>
+<text x="190.002 199.402 208.802 218.202 227.602 237.002 246.402 255.802 265.202 274.602 284.002 293.402 302.802 312.202 321.602 331.002 340.402 349.802 359.202 368.602 378.002 387.402 396.802 406.202 415.602 425.002 434.402 443.802 453.202 462.602 472.002 481.402 490.802 500.202 509.6019 519.002 528.4019" y="712.709" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">长期支持版改善了多台计算设备之间的通信。银行另有训练效率的实测结果。要判断</text>
+<text x="190.002 199.402 208.802 218.202 227.602 237.002 246.402 255.802 265.202 274.602 284.002 293.402 302.802 312.202 321.602 331.002 340.402 349.802 359.202 368.602 378.002 387.402 396.802 406.202 415.602" y="726.709" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">这项更新贡献了多少，还需在同一任务下比较升级前后。</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 90.251 98.501 106.751 115.001 123.251 131.501 139.751 148.001 156.251 164.501 172.751 181.001 189.251 197.501 205.751 214.001 222.251 230.501 238.751 247.001 255.251 263.501" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">开源欧拉迁移公告、项目月表、合入记录与作者清单</text>
+</g>
+</g>
+</svg>

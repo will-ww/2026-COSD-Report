@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>42　中国新建开源仓库三十强</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1.01548,0,0,-1.01548,52,533.13967)" d="M0 0H482.53V332H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1.01548,0,0,-1.01548,52,533.13967)" d="M0 0H482.53V332H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,839.70297)" d="M56.38 301.89H538.91V633.89H56.38Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,839.70297)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_5">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,839.70297)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,839.70297)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_7">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_8">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-37.61021H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-36.61806H85.04045V-38.65903H56.69363Z" fill="#38564e"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M87.02472-36.61806H93.82799V-38.65903H87.02472Z" fill="#bf0002"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M68.45753-197.54299C68.45753-194.17702 65.72896-191.44844 62.36299-191.44844 58.99702-191.44844 56.26845-194.17702 56.26845-197.54299 56.26845-200.90895 58.99702-203.63753 62.36299-203.63753 65.72896-203.63753 68.45753-200.90895 68.45753-197.54299ZM62.36299-197.54299" fill="#38564e"/>
+<text x="56.0447" y="210.4019" fill="#ffffff" font-size="8.1238" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">1</text>
+<text x="69.8775 81.1494 92.4212 103.693 114.9648 126.2367 137.5085 148.7803 160.0522 171.324 182.5958 193.8676 205.1395" y="210.7471" fill="#173c37" font-size="11.2718" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国新仓库按协作影响力排序</text>
+<text x="371.0141 379.1379 387.2618 395.3856 403.5095 411.6333 419.7572 427.881 436.0048 444.1287 452.2525 460.3764 468.5002 476.624 484.7479 494.6915 499.2002 506.4629 510.9716 517.3001 525.4239 533.5478" y="210.7471" fill="#4d605b" font-size="8.1238" font-family="Noto Sans CJK SC" xml:space="preserve">分值为全年测算　・　参与账号取1—11月实绩</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-211.09276H293.8148V-227.53394H56.69363Z" fill="#36584c"/>
+<text x="55.1967 62.8128 70.4289 79.7739 87.39 96.735 101.4112 109.0273 116.6434 124.2595" y="232.7688" fill="#ffffff" font-size="7.6161" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">名次　仓库/所属组织</text>
+<text x="196.4196 201.9954 206.6544 210.8175 215.4014 220.1506 224.3812 228.9651 234.7889" y="232.7688" fill="#ffffff" font-size="7.5146" font-family="Noto Sans CJK SC" xml:space="preserve">OpenRank分</text>
+<text x="259.5976 267.1122 274.6267 282.1413" y="232.7688" fill="#ffffff" font-size="7.5146" font-family="Noto Sans CJK SC" xml:space="preserve">参与账号</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-229.09302H293.8148V-248.08538H56.69363Z" fill="#f5f7f4"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-230.51036H58.25272V-246.66805H56.69363Z" fill="#ac3127"/>
+<text x="59.2597 63.9928" y="252.2853" fill="#ac3127" font-size="8.0223" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">01</text>
+<text x="75.6353 78.3077 80.9625 86.5255 94.0011 99.075 104.673 108.9959 116.4278 121.589 125.3967" y="248.1686" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">jiuwenswarm</text>
+<text x="75.6353 79.8199 84.1012 87.9267 92.1389 95.8332 97.7322 101.9237 107.441 111.2665" y="255.6821" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">openJiuwen</text>
+<text x="211.9604 216.9332 219.6725 224.6453 229.6181 234.5909 237.3302" y="252.4864" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2,741.3</text>
+<text x="275.8758 280.4691 285.0623" y="252.4864" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">738</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-249.50272H58.25272V-265.6604H56.69363Z" fill="#ac3127"/>
+<text x="59.2597 63.9928" y="271.5713" fill="#ac3127" font-size="8.0223" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">02</text>
+<text x="75.6353 80.1416 85.3029 90.9008 96.4988 99.73 105.197 110.76 114.4366 118.1395 123.0911 128.2524 132.8548" y="267.4555" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">cann-outreach</text>
+<text x="75.6353 79.088 82.9756 87.1878" y="274.9681" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="211.9604 216.9332 219.6725 224.6453 229.6181 234.5909 237.3302" y="271.7734" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2,452.5</text>
+<text x="268.9817 273.575 275.8757 280.469 285.0623" y="271.7734" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">4,153</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-267.07774H293.8148V-286.0701H56.69363Z" fill="#f5f7f4"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-268.4951H58.25272V-284.65278H56.69363Z" fill="#ac3127"/>
+<text x="59.2597 63.9928" y="290.8583" fill="#ac3127" font-size="8.0223" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">03</text>
+<text x="75.6353 82.3598 87.984 93.0579 98.5598 103.9656 106.6205 111.8953 114.5501 120.1481" y="286.7416" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">OpenViking</text>
+<text x="75.6353 79.2122 83.3968 85.3579 88.7139 92.5394 96.7516 100.6462 102.5451 106.7573" y="294.2551" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">volcengine</text>
+<text x="211.9604 216.9332 219.6725 224.6453 229.6181 234.5909 237.3302" y="291.0594" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1,562.4</text>
+<text x="268.9817 273.575 275.8757 280.469 285.0623" y="291.0594" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">1,323</text>
+<text x="59.8212 64.2736" y="310.1443" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">04</text>
+<text x="75.6353 81.0324 86.3334 88.735 91.2152 96.6298 101.5116 103.9132 109.2404 114.1222 119.4232 124.34 127.7284 135.8153 141.1076 146.4348 150.9586 156.2508" y="306.0276" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">build_in_harmonyos</text>
+<text x="75.6353 80.759 85.0403 88.8658 93.078 98.105 101.9927 104.672 111.0662 115.2508 119.463 123.0607 127.4317 131.8373 136.5881 140.4481 144.0251 147.8506 149.8117 153.9963 158.2775 162.103" y="313.5411" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">OpenHarmonyPCDeveloper</text>
+<text x="214.228 218.9058 221.249 225.9268 230.6046 235.2824 237.6255" y="310.3454" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">1,219.6</text>
+<text x="275.8758 280.4691 285.0623" y="310.3454" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">323</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-305.0625H293.8148V-324.05488H56.69363Z" fill="#f5f7f4"/>
+<text x="59.8212 64.2736" y="329.4303" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">05</text>
+<text x="75.6353 80.0019 84.9186 90.2458 95.5731 98.6034 103.8957 109.3103 113.4847 116.5151 120.7681 126.0604 134.1473 139.5618 144.3039 147.5963 149.9979 153.2903 155.6919 160.9842 166.3114" y="325.3145" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">cann-ops-competitions</text>
+<text x="75.6353 79.088 82.9756 87.1878" y="332.8271" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="214.228 218.9058 221.249 225.9268 230.6046 235.2824 237.6255" y="329.6324" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">1,165.7</text>
+<text x="268.9817 273.575 275.8757 280.469 285.0623" y="329.6324" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">1,606</text>
+<text x="59.8212 64.2736" y="348.7173" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">06</text>
+<text x="75.6353 80.0892 82.5694" y="344.6006" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">cli</text>
+<text x="75.6353 77.5964 81.4841 84.1633 87.975 91.2067 95.3982 97.2971 99.8037" y="352.1141" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">larksuite</text>
+<text x="214.228 218.9058 221.249 225.9268 230.6046 235.2824 237.6255" y="348.9184" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">1,139.1</text>
+<text x="268.9817 273.575 275.8757 280.469 285.0623" y="348.9184" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">1,009</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-343.04725H293.8148V-362.0396H56.69363Z" fill="#f5f7f4"/>
+<text x="59.8212 64.2736" y="368.0033" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">07</text>
+<text x="75.6353 82.1153 89.0931 93.9312 99.2584 104.3673 109.2841" y="363.8876" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">QwenPaw</text>
+<text x="75.6353 79.523 83.3209 87.1464 91.3586 93.8859 97.1176 100.4735 104.6581 108.9394 112.834 115.2301 119.1178" y="371.4001" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">agentscope-ai</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="368.2054" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">769.9</text>
+<text x="268.9817 273.575 275.8757 280.469 285.0623" y="368.2054" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">1,275</text>
+<text x="59.8212 64.2736" y="387.2903" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">08</text>
+<text x="75.6353 80.0019 84.9186 90.2458 95.5731 100.9701 106.0965 109.1356 112.166 116.2531 121.0738 123.4754 125.9556 128.4358" y="383.1736" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">cannbot-skills</text>
+<text x="75.6353 79.088 82.9756 87.1878" y="390.6861" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="387.4914" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">747.1</text>
+<text x="275.8758 280.4691 285.0623" y="387.4914" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">606</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-381.03196H293.8148V-400.02439H56.69363Z" fill="#f5f7f4"/>
+<text x="59.8212 64.2736" y="406.5763" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">09</text>
+<text x="75.6353 80.0019 84.9186 90.2458 95.5731 98.6034 101.0837 105.7821 110.6988 114.0873 119.4145 121.8161 127.1433 132.0688 135.0992 140.4002 145.7012" y="402.4596" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">cann-learning-hub</text>
+<text x="75.6353 79.088 82.9756 87.1878" y="409.9731" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="406.7774" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">738.2</text>
+<text x="268.9817 273.575 275.8757 280.469 285.0623" y="406.7774" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">1,621</text>
+<text x="59.8212 64.2736" y="425.8623" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">10</text>
+<text x="75.6353 80.4298 83.5912 88.8835 96.9704 101.2147 106.5069 111.9215" y="421.7466" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">atomcode</text>
+<text x="75.6353 79.4263 81.926 86.1106 92.5049 96.3995 98.2984 100.9017 104.7617 108.5458 111.0455 115.2301 121.6244 124.9803 129.1649 133.4462" y="429.2591" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">atomgit_atomcode</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="426.0644" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">648.2</text>
+<text x="275.8758 280.4691 285.0623" y="426.0644" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">652</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-419.01673H293.8148V-438.0091H56.69363Z" fill="#f5f7f4"/>
+<text x="59.8212 64.2736" y="445.1494" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">11</text>
+<text x="75.6353 80.9625 85.8793 91.2065 96.4988 101.8958 107.0309" y="441.0326" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">nanobot</text>
+<text x="75.6353 80.6624 85.0265 90.0052 94.756" y="448.5461" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">HKUDS</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="445.3504" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">633.8</text>
+<text x="268.9817 273.575 275.8757 280.469 285.0623" y="445.3504" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">1,206</text>
+<text x="59.8212 64.2736" y="464.4353" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">12</text>
+<text x="75.6353 82.7266 85.1282 90.4554 95.87 98.4288 103.5726 106.603 113.6943 118.8294 121.9908 127.283" y="460.3186" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">MindIE-Motor</text>
+<text x="75.6353 80.0133 83.2449 86.6078 90.4333 94.6455" y="467.8321" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">Ascend</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="464.6364" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">615.0</text>
+<text x="275.8758 280.4691 285.0623" y="464.6364" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">220</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-457.00144H293.8148V-475.9938H56.69363Z" fill="#f5f7f4"/>
+<text x="59.8212 64.2736" y="483.7213" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">13</text>
+<text x="75.6353 78.8054 84.0977 87.3901 91.844 97.145 100.4374 102.839 105.9218 110.8386 116.1658 119.1962 124.5234 129.9379" y="479.6056" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">torchtitan-npu</text>
+<text x="75.6353 79.088 82.9756 87.1878" y="487.1181" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="483.9234" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">545.9</text>
+<text x="275.8758 280.4691 285.0623" y="483.9234" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">153</text>
+<text x="59.8212 64.2736" y="503.0083" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">14</text>
+<text x="75.6353 80.9276 86.3421 90.5253 93.5557 98.9528 101.433 106.3497" y="498.8916" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">ops-blas</text>
+<text x="75.6353 79.088 82.9756 87.1878" y="506.4051" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="503.2094" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">505.8</text>
+<text x="275.8758 280.4691 285.0623" y="503.2094" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">401</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M56.69363-494.9862H293.8148V-513.9786H56.69363Z" fill="#f5f7f4"/>
+<text x="59.8212 64.2736" y="522.2943" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">15</text>
+<text x="75.6353 81.0499 85.9317 90.4554 95.2936 99.5379 104.8826 107.913 112.166 117.4583 122.8728" y="518.1786" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">deveco-code</text>
+<text x="75.6353 79.8199 84.1012 87.9267 92.1389 96.3304 100.2181 102.8973 109.2916 113.4762 117.6884 121.286 123.6822 126.9138 128.8128" y="525.6911" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">openharmony-sig</text>
+<text x="221.2491 225.9269 230.6047 235.2825 237.6256" y="522.4964" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">496.3</text>
+<text x="275.8758 280.4691 285.0623" y="522.4964" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">237</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-211.09276H538.5896V-227.53394H301.46846Z" fill="#36584c"/>
+<text x="303.7609 311.377 318.9931 328.3381 335.9542 345.2991 349.9754 357.5915 365.2076 372.8237" y="232.7688" fill="#ffffff" font-size="7.6161" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">名次　仓库/所属组织</text>
+<text x="444.9836 450.5594 455.2185 459.3815 463.9654 468.7146 472.9453 477.5292 483.3529" y="232.7688" fill="#ffffff" font-size="7.5146" font-family="Noto Sans CJK SC" xml:space="preserve">OpenRank分</text>
+<text x="508.1618 515.6764 523.1909 530.7055" y="232.7688" fill="#ffffff" font-size="7.5146" font-family="Noto Sans CJK SC" xml:space="preserve">参与账号</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-229.09302H538.5896V-248.08538H301.46846Z" fill="#f5f7f4"/>
+<text x="308.3854 312.8378" y="252.2853" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">16</text>
+<text x="324.1984 332.2853 337.5776 342.9921 347.8303 350.3105 353.3409 358.2576 363.0609 367.899 373.2262" y="248.1686" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">model-agent</text>
+<text x="324.1984 328.5764 331.8081 335.1709 338.9964 343.2086" y="255.6821" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">Ascend</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="252.4864" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">441.2</text>
+<text x="524.4399 529.0332 533.6264" y="252.4864" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">363</text>
+<text x="308.3854 312.8378" y="271.5713" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">17</text>
+<text x="324.1984 329.0191 331.4207 339.5076 341.9092 344.9396 349.1927 354.4849 359.8995" y="267.4555" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">kimi-code</text>
+<text x="324.1984 329.8055 333.9901 338.1747 342.3869 345.6186 349.8101 353.8704 356.4736 360.672" y="274.9681" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">MoonshotAI</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="271.7734" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">397.1</text>
+<text x="524.4399 529.0332 533.6264" y="271.7734" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">751</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-267.07774H538.5896V-286.0701H301.46846Z" fill="#f5f7f4"/>
+<text x="308.3854 312.8378" y="290.8583" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">18</text>
+<text x="324.1984 329.447 333.9621 338.8002 342.1887 347.5159 352.258" y="286.7416" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">Avernet</text>
+<text x="324.1984 326.0974 330.3096 333.8313 335.7924 339.9839 343.2155 345.1145 349.2991 353.5113 357.7097" y="294.2551" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">inclusionAI</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="291.0594" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">394.9</text>
+<text x="524.4399 529.0332 533.6264" y="291.0594" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">113</text>
+<text x="308.3854 312.8378" y="310.1443" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">19</text>
+<text x="324.1984 329.1152 333.9184 338.7566 344.0838 347.1229 350.1533 354.2404 359.5327 362.0129 367.3139 370.6063 373.0079 378.3002" y="306.0276" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">agent-solution</text>
+<text x="324.1984 328.383 332.6643 336.4898 340.702 344.3963 346.2953 350.4868 356.0041 359.8296" y="313.5411" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">openJiuwen</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="310.3454" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">342.8</text>
+<text x="524.4399 529.0332 533.6264" y="310.3454" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">160</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-305.0625H538.5896V-324.05488H301.46846Z" fill="#f5f7f4"/>
+<text x="308.3854 312.8378" y="329.4303" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">20</text>
+<text x="324.1984 329.613 332.0146 336.2676 341.5599 346.0138 348.494 353.4108" y="325.3145" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">picoclaw</text>
+<text x="324.1984 327.4301 329.3291 333.6103 337.4358 341.2614" y="332.8271" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">sipeed</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="329.6324" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">341.5</text>
+<text x="524.4399 529.0332 533.6264" y="329.6324" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">614</text>
+<text x="308.3854 312.8378" y="348.7173" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">21</text>
+<text x="324.1984 327.4996 332.7918 336.8789" y="344.6006" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">ros2</text>
+<text x="324.1984 329.3221 333.6034 337.4289 341.6411 346.6682 351.6469 355.7831" y="352.1141" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">OpenHUTB</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="348.9184" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">337.4</text>
+<text x="524.4399 529.0332 533.6264" y="348.9184" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">156</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-343.04725H538.5896V-362.0396H301.46846Z" fill="#f5f7f4"/>
+<text x="308.3854 312.8378" y="368.0033" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">22</text>
+<text x="324.1984 329.5868 334.1367 339.3853 342.5467 347.8914 350.9218 355.9958 360.5457" y="363.8876" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">pypto-gym</text>
+<text x="324.1984 327.6511 331.5387 335.7509" y="371.4001" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="368.2054" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">326.4</text>
+<text x="524.4399 529.0332 533.6264" y="368.2054" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">144</text>
+<text x="308.3854 312.8378" y="387.2903" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">23</text>
+<text x="324.1984 330.6784 335.045 338.2064 343.4987" y="383.1736" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">Octop</text>
+<text x="324.1984 327.8306 331.6561 335.8683 339.2243 343.0498 347.262 349.8653 354.2709 356.232 360.4165 364.608" y="390.6861" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">TencentCloud</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="387.4914" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">290.8</text>
+<text x="524.4399 529.0332 533.6264" y="387.4914" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">597</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-381.03196H538.5896V-400.02439H301.46846Z" fill="#f5f7f4"/>
+<text x="308.3854 312.8378" y="406.5763" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">24</text>
+<text x="324.1984 328.565 333.4818 338.809 344.1362 347.1666 349.6468 354.5635 359.8645 365.1917 369.6456 374.9467 377.977 382.3349 387.2516 395.3385" y="402.4596" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">cann-launch-camp</text>
+<text x="324.1984 327.6511 331.5387 335.7509" y="409.9731" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="406.7774" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">276.3</text>
+<text x="524.4399 529.0332 533.6264" y="406.7774" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">711</text>
+<text x="308.3854 312.8378" y="425.8623" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">25</text>
+<text x="324.1984 329.4907 334.9053 339.0884 341.8743 345.0357 349.8738 355.201 359.2881 364.5804" y="421.7466" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">ops-tensor</text>
+<text x="324.1984 327.6511 331.5387 335.7509" y="429.2591" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">cann</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="426.0644" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">273.5</text>
+<text x="524.4399 529.0332 533.6264" y="426.0644" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">151</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-419.01673H538.5896V-438.0091H301.46846Z" fill="#f5f7f4"/>
+<text x="308.3854 312.8378" y="445.1494" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">26</text>
+<text x="324.1984 329.613 334.4948 339.0186 343.8567 348.101 353.4457 356.4761 360.93 363.4102" y="441.0326" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">deveco-cli</text>
+<text x="324.1984 328.383 332.6643 336.4898 340.702 344.8935 348.7812 351.4604 357.8547 362.0393 366.2515 369.8491 372.2453 375.4769 377.3759" y="448.5461" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">openharmony-sig</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="445.3504" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">258.1</text>
+<text x="524.4399 529.0332 533.6264" y="445.3504" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">120</text>
+<text x="308.3854 312.8378" y="464.4353" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">27</text>
+<text x="324.1984 329.6828 334.9839 340.3809 345.027 350.2319 355.1486 360.4759 365.8904 371.2875 376.4138" y="460.3186" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">CubeSandbox</text>
+<text x="324.1984 327.8306 331.6561 335.8683 339.2243 343.0498 347.262 349.8653 354.2709 356.232 360.4165 364.608" y="467.8321" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">TencentCloud</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="464.6364" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">257.8</text>
+<text x="524.4399 529.0332 533.6264" y="464.6364" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">245</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-457.00144H538.5896V-475.9938H301.46846Z" fill="#f5f7f4"/>
+<text x="308.3854 312.8378" y="483.7213" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">28</text>
+<text x="324.1984 328.9842 332.3726 334.7743 337.9356 343.2279 348.5551 351.5855 357.0001 359.4017 363.2966 366.589 369.9775 372.3791 377.7762 383.0772 386.2386 391.0767 396.4913 399.5217 404.4384 408.5255 412.7698 417.608 422.9352" y="479.6056" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">Triton-distributed-ascend</text>
+<text x="324.1984 328.5764 331.8081 335.1709 338.9964 343.2086" y="487.1181" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">Ascend</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="483.9234" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">252.3</text>
+<text x="529.0329 533.6262" y="483.9234" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">80</text>
+<text x="308.3854 312.8378" y="503.0083" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">29</text>
+<text x="324.1984 327.0367 332.4338 337.237 342.0752 350.162 358.2489 361.2793 366.1961 370.2832 374.5275 379.3656 384.6928" y="498.8916" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">fbgemm-ascend</text>
+<text x="324.1984 328.5764 331.8081 335.1709 338.9964 343.2086" y="506.4051" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">Ascend</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="503.2094" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">237.5</text>
+<text x="529.0329 533.6262" y="503.2094" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">76</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M301.46846-494.9862H538.5896V-513.9786H301.46846Z" fill="#f5f7f4"/>
+<text x="308.3854 312.8378" y="522.2943" fill="#4d605b" font-size="8.0223" font-family="Noto Sans CJK SC" xml:space="preserve">30</text>
+<text x="324.1984 326.9494 331.7875 336.6257 342.0402 347.2976 352.2143 356.6682" y="518.1786" fill="#173c37" font-size="8.7331" font-family="Noto Sans CJK SC" xml:space="preserve">feedback</text>
+<text x="324.1984 327.3058 331.1935 333.0924 335.4885 339.6731 342.2764" y="525.6911" fill="#62746b" font-size="6.9053" font-family="Noto Sans CJK SC" xml:space="preserve">zai-org</text>
+<text x="469.8132 474.491 479.1688 483.8466 486.1897" y="522.4964" fill="#173c37" font-size="8.4285" font-family="Noto Sans CJK SC" xml:space="preserve">225.4</text>
+<text x="517.5458 522.1391 524.4398 529.0331 533.6264" y="522.4964" fill="#1f2c2a" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">1,117</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-539.349H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M68.45753-562.3666C68.45753-559.0006 65.72896-556.27206 62.36299-556.27206 58.99702-556.27206 56.26845-559.0006 56.26845-562.3666 56.26845-565.73257 58.99702-568.4611 62.36299-568.4611 65.72896-568.4611 68.45753-565.73257 68.45753-562.3666ZM62.36299-562.3666" fill="#38564e"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width="1.05" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d8dfd5" d="M74.83557-614.4681H511.37663"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M74.83557-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M106.01709-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M137.1986-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M168.38008-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M199.5616-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M230.7431-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M261.9246-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M293.1061-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M324.2876-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M355.46913-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M386.65065-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M417.83213-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M449.01365-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M480.19514-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#adbcb1" d="M511.37663-611.63339V-617.30276"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M79.22932-614.4681C79.22932-612.0414 77.2622-610.0743 74.83557-610.0743 72.40895-610.0743 70.44182-612.0414 70.44182-614.4681 70.44182-616.89468 72.40895-618.8618 74.83557-618.8618 77.2622-618.8618 79.22932-616.89468 79.22932-614.4681ZM74.83557-614.4681" fill="#36584c"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".49998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#36584c" d="M74.83557-608.7987V-602.8458"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M172.77384-614.4681C172.77384-612.0414 170.80672-610.0743 168.38008-610.0743 165.95346-610.0743 163.98633-612.0414 163.98633-614.4681 163.98633-616.89468 165.95346-618.8618 168.38008-618.8618 170.80672-618.8618 172.77384-616.89468 172.77384-614.4681ZM168.38008-614.4681" fill="#ac3127"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".49998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ac3127" d="M168.38008-620.1374V-626.0903"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M235.13686-614.4681C235.13686-612.0414 233.16973-610.0743 230.7431-610.0743 228.31647-610.0743 226.34935-612.0414 226.34935-614.4681 226.34935-616.89468 228.31647-618.8618 230.7431-618.8618 233.16973-618.8618 235.13686-616.89468 235.13686-614.4681ZM230.7431-614.4681" fill="#ac3127"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".49998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ac3127" d="M230.7431-608.7987V-602.8458"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" d="M484.58888-614.4681C484.58888-612.0414 482.62178-610.0743 480.19514-610.0743 477.7685-610.0743 475.8014-612.0414 475.8014-614.4681 475.8014-616.89468 477.7685-618.8618 480.19514-618.8618 482.62178-618.8618 484.58888-616.89468 484.58888-614.4681ZM480.19514-614.4681" fill="#ac3127"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".49998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ac3127" d="M480.19514-620.1374V-626.0903"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-656.1379H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-742.87918H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0377199)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-770.0921H538.5896"/>
+<g clip-path="url(#clip_5)">
+<g clip-path="url(#clip_6)">
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="443.606 451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第三章　中国开源影响力榜</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">42</text>
+<text x="52.001 58.078 61.4255 67.5025 77.8025 88.1025 98.4025 108.7025 119.0025 129.3025 139.6025 149.9025" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3.5　新势力仓库与项目</text>
+<text x="385.083 390.4335 393.6525 399.525 404.6667 410.2434 415.4982 418.143 423.7197 428.9136 437.6136 446.3136 455.0136 463.7136 472.4136 481.1136 489.8136 498.5136 507.2136 515.9136 524.6136 533.3136" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">E‑Ranking　／　新仓库　・　全年测算</text>
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">中国新建开源仓库三十强</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 173.9062 182.1247 192.6747 203.2247 213.7747 224.3247 237.2379 243.5046 247.3237 253.717 263.4863 270.7553 273.6565 277.6339 288.1839 298.7339 311.6365 318.3674 324.7818 332.4095 340.0371 350.5871 357.2758 362.2132 367.3511 373.1958 379.6313 386.1723 396.7223 407.2722 417.8222 428.3722 438.9222 449.4722 460.0222 470.5722 481.1222 491.6721" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">在本期测算的三十强中，19个仓库建在AtomGit，分属CANN、Ascend、开源鸿蒙、开源九问和</text>
+<text x="52.001 58.2677 62.0868 68.4695 78.2388 84.9697 91.363 97.904 103.7487 114.2987 124.8487 135.3987 145.9487 156.4987 167.0487 177.5987 188.1487 198.6988 209.2488 219.7987 230.3488 240.8988 251.4488 261.9988 272.5488 283.0988 293.6488 304.1988 314.7488 325.2988 335.8488 346.3988 356.9488 367.4988 378.0488 388.5988 399.1488 409.6988 420.2487 430.7987 441.3487 451.8987 462.4487 472.9987 483.5487" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">AtomCode。它们有的收集社区作品，有的开发新工具，还有的负责让软件在不同设备上运行。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M66.00082-560.3394C66.00082-556.4733 62.86682-553.3393 59.00075-553.3393 55.13466-553.3393 52.00066-556.4733 52.00066-560.3394 52.00066-564.20547 55.13466-567.3395 59.00075-567.3395 62.86682-567.3395 66.00082-564.20547 66.00082-560.3394ZM59.00075-560.3394" fill="#38564e"/>
+<text x="56.552" y="585.207" fill="#ffffff" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="72.001 85.5593 92.4435 96.8856 103.8029 114.4551 122.378 125.7372 132.8865 146.4449 152.9644 161.9922 173.0422 184.0922 195.1422 206.1922 217.2422 228.2922 239.3422 250.3922 261.4422 272.4922 283.5422 294.5922 305.6422" y="586.007" fill="#173c37" font-size="11.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">从AtomGit的19个新仓库，看五个项目怎样分工</text>
+<text x="459.981 468.181 476.381 484.581 494.6178 501.0056 509.2056 517.4056 525.6056 533.8056" y="586.007" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">每格代表1个入榜仓库</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-576.0896V-633.09036H146.00186V-576.0896ZM146.00186-633.09036" fill="#eff4ef"/>
+<text x="82.476 88.4784 94.3436 101.1969 110.1273" y="618.008" fill="#38564e" font-size="9.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CANN9</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M58.95074-610.09V-618.09017H65.75082V-610.09ZM65.75082-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M67.85086-610.09V-618.09017H74.65094V-610.09ZM74.65094-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M76.75098-610.09V-618.09017H83.55107V-610.09ZM83.55107-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M85.6511-610.09V-618.09017H92.45117V-610.09ZM92.45117-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M94.55121-610.09V-618.09017H101.35129V-610.09ZM101.35129-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M103.45131-610.09V-618.09017H110.25142V-610.09ZM110.25142-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M112.35144-610.09V-618.09017H119.15152V-610.09ZM119.15152-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M121.25156-610.09V-618.09017H128.05164V-610.09ZM128.05164-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M130.15166-610.09V-618.09017H136.95174V-610.09ZM136.95174-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M151.00193-576.0896V-633.09036H245.00315V-576.0896ZM245.00315-633.09036" fill="#eff4ef"/>
+<text x="178.17 184.209 188.7383 193.295 198.6111 204.4763 212.4368" y="618.008" fill="#38564e" font-size="9.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">Ascend4</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M180.2023-610.09V-618.09017H187.0024V-610.09ZM187.0024-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M189.10243-610.09V-618.09017H195.90251V-610.09ZM195.90251-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M198.00254-610.09V-618.09017H204.80263V-610.09ZM204.80263-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M206.90265-610.09V-618.09017H213.70273V-610.09ZM213.70273-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M250.00322-576.0896V-633.09036H344.00444V-576.0896ZM344.00444-633.09036" fill="#eff4ef"/>
+<text x="274.966 284.116 293.266 302.416 313.6431" y="618.008" fill="#38564e" font-size="9.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开源鸿蒙3</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M283.65364-610.09V-618.09017H290.4537V-610.09ZM290.4537-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M292.55378-610.09V-618.09017H299.35386V-610.09ZM299.35386-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M301.45387-610.09V-618.09017H308.25395V-610.09ZM308.25395-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M349.0045-576.0896V-633.09036H443.00569V-576.0896ZM443.00569-633.09036" fill="#eff4ef"/>
+<text x="373.967 383.117 392.267 401.417 412.6441" y="618.008" fill="#38564e" font-size="9.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开源九问2</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M387.10499-610.09V-618.09017H393.90504V-610.09ZM393.90504-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M396.00508-610.09V-618.09017H402.80519V-610.09ZM402.80519-618.09017" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M448.00578-576.0896V-633.09036H542.00698V-576.0896ZM542.00698-633.09036" fill="#f6e8e3"/>
+<text x="467.84 473.5404 477.2187 482.9466 491.7672 497.7696 503.4975 509.3901 516.7742" y="618.008" fill="#a53229" font-size="9.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">AtomCode1</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M490.5563-610.09V-618.09017H497.3564V-610.09ZM497.3564-618.09017" fill="#a53229"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-644.09048H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M297.0038-659.0907V-721.0915"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M66.15082-658.29067C66.15082-654.34176 62.94966-651.14059 59.00075-651.14059 55.05182-651.14059 51.85066-654.34176 51.85066-658.29067 51.85066-662.23959 55.05182-665.44076 59.00075-665.44076 62.94966-665.44076 66.15082-662.23959 66.15082-658.29067ZM59.00075-658.29067"/>
+<text x="56.493" y="683.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.151 98.301 109.451 120.601 131.751 142.901 154.051 165.201 176.351 187.501 198.651 209.801 220.951 232.101" y="684.009" fill="#38564e" font-size="11.15" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">同一批新仓库，怎样看国际位置？</text>
+<text x="52.001 61.301 70.601 79.901 89.201 98.501 107.801 117.101 126.401 135.701 145.001 154.301 163.601 172.901 182.201 191.501 200.801 210.101 219.401 228.701 238.001 247.301 256.601 265.901" y="704.009" fill="#1f2c2a" font-size="9.3" font-family="Noto Serif CJK SC" xml:space="preserve">沿用同一年份和建仓条件，中国前三名在全球新仓库榜</text>
+<text x="52.001 61.301 70.601 79.901 91.5818 96.6968 105.9968 111.1118 120.4118 125.5268 133.0226 142.3226 151.6226 160.9226 170.2226 179.5226 188.8226 198.1226 207.4226 216.7226 226.0226 235.3226 244.6226 253.9226 263.2226 272.5226" y="719.309" fill="#1f2c2a" font-size="9.3" font-family="Noto Serif CJK SC" xml:space="preserve">上分列第4、6、14位。这些名次反映新仓库里的协作，</text>
+<text x="52.001 61.301 70.601 79.901 89.201 98.501 107.801 117.101 126.401 135.701 145.001 154.301 163.601 172.901 182.201" y="734.609" fill="#1f2c2a" font-size="9.3" font-family="Noto Serif CJK SC" xml:space="preserve">项目全貌还要把原有仓库算进去。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M321.1541-658.29067C321.1541-654.34176 317.95298-651.14059 314.00404-651.14059 310.0551-651.14059 306.85395-654.34176 306.85395-658.29067 306.85395-662.23959 310.0551-665.44076 314.00404-665.44076 317.95298-665.44076 321.1541-662.23959 321.1541-658.29067ZM314.00404-658.29067"/>
+<text x="311.497" y="683.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="331.004 342.154 353.304 364.454 375.604 386.754 397.904 409.054 420.204 431.354 442.504 453.654" y="684.009" fill="#38564e" font-size="11.15" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">开发工具本身也由社区改进</text>
+<text x="307.004 318.6848 323.7998 331.2956 340.5956 349.8956 359.1956 370.8764 377.3678 380.7809 386.3237 395.354 401.7803 407.3231 413.1728 420.6314 432.3122 439.808 451.4888 456.6038 464.0996 473.3996 482.6996 491.9996 501.2996 512.9804 518.0954 525.5912" y="704.009" fill="#1f2c2a" font-size="9.3" font-family="Noto Serif CJK SC" xml:space="preserve">第17页提到的AtomCode于4月18日建仓，前11个</text>
+<text x="307.004 316.304 327.9848 333.0998 338.2148 345.7106 355.0106 364.3106 373.6106 382.9106 392.2106 401.5106 410.8106 420.1106 429.4106 438.7106 448.0106 459.6914 464.8064 469.9214 479.2214 488.5214 497.8214 507.1214 516.4214 525.7214" y="719.309" fill="#1f2c2a" font-size="9.3" font-family="Noto Serif CJK SC" xml:space="preserve">月有652个账号参与，全年测算居第10。进入仓库，可</text>
+<text x="307.004 316.304 325.604 334.904 344.204 353.504 362.804 372.104 381.404 390.704 400.004 409.304 418.604 427.904 437.204 446.504" y="734.609" fill="#1f2c2a" font-size="9.3" font-family="Noto Serif CJK SC" xml:space="preserve">以直接查看使用者提出了哪些改进。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+<g clip-path="url(#clip_7)">
+<g clip-path="url(#clip_8)">
+<text x="52.001 62.2214 66.8556 69.7531 74.3873 79.0216 87.3716 95.7216 104.0716 112.4216 120.7716 129.1216 137.4716 147.692 152.3263 156.9605 161.5948 168.0994 176.4494 184.7994 193.1494 201.4994 209.8494 218.1994 226.5494 234.8994 243.2494 251.5994 259.9494 268.2994 276.6494 284.9994 293.3494 301.6994 310.0494 318.3994 326.7495 335.0995 343.4495 351.7995 360.1495 368.4995 376.8495 385.1995 393.5495 401.8995 410.2495 418.5995 426.9495 435.2995 443.6495" y="549.007" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">图3-14　按各平台登记的2026年建仓日期筛选，在同一平台按仓库编号去重。迁移或重建也会生成新仓库。</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 88.1225 93.2375 97.808 102.8405 108.5165 110.7853 115.4383 119.9757 124.5462 129.587 137.837 146.087 154.337 162.587 170.837 179.087 187.337 195.587 203.837 212.087 220.337 228.587 236.837 245.087 253.337 258.6005 263.6165 269.5813 275.546 283.796 289.9175 295.0325 299.603 304.553 309.2968 311.5655 316.1195 318.3883 323.4208 329.9135 340.0115 344.912 347.8985 352.898 360.5375 365.801 370.8005 375.9155 382.3258 390.5758 398.8258 407.0758" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">OpenDigger新建仓库年度表　・　开源九问、CANN、OpenViking与AtomCode项目记录</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+{
+  "osdgs.svg": {
+    "sha256": "7de88d97f2153818823302676d3318a9b504dd9f719ef0961810a01cd3d5977f",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/assets/osdgs-symbol-compact.svg"
+  },
+  "nodes.csv.gz": {
+    "sha256": "3bc228bef02ae97723ec0be87535be61e1c360766de9b8b8bbcd8e529ff167e5",
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/lineage-live-full-nodes.csv.gz"
+  },
+  "edges.csv.gz": {
+    "sha256": "3aa6fc072ff6e4cd11ba771e0cf06c12cde3def2121c6b331c823ee0f86ff67f",
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/lineage-live-full-edges.csv.gz"
+  },
+  "network_source.json": {
+    "sha256": "388ba7f0b2c20c25da478a5852142735a7a236c33863a417446ebf460a7cde74",
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/lineage-live-provenance.json"
+  },
+  "flows.csv": {
+    "sha256": "d60ab0efcc1f24297b690330b5b3eb216b09be63ab04c70348948ab6db32dc59",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/52/data/fig-5-2-2_cross_country_derivation_flows.csv"
+  },
+  "derivation.csv": {
+    "sha256": "05b2c068a044a14d55b9da06a8cd41594dc3d935dcc4c7edd6731ea2c50049fb",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/52/data/fig-5-2-1_hf_cumulative_derivation.csv"
+  },
+  "influence_methods.md": {
+    "sha256": "b963f7a1a473897ae180fb67ef591b6d37c102c1009198c40c522f82c06c7176",
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/influence-methods.md"
+  },
+  "modelrank.csv": {
+    "sha256": "05dc64b88c4035519d6e04d3484dce52e1e969b32d2e8934241c2e42332b5b19",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/52/data/fig-5-2-3_modelrank_country_head_trend.csv"
+  },
+  "modelrank_top100.json": {
+    "sha256": "cb55838de24913fb87315c217eaad0b6c6ad6e0f25d3a51347611857041e045b",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/modelrank/modelrank-2026-06-top100.raw.json"
+  },
+  "influence-provenance.json": {
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/52/data/influence-provenance.json",
+    "sha256": "9d4eb4427767f6f2e65acec9aa323fc73718cfb5ab2b6ceba53bbaaa1453c087"
+  },
+  "hf_fall_derivatives.json": {
+    "source": "https://cdn-uploads.huggingface.co/production/uploads/63a369d98c0c89dcae3b8329/CiWUJH_CU0RF3LK2Akfsc.png",
+    "sha256": "1a10433bbdc4ea6c791de309eb20f37010d416a1c50a133eff4618d0f2fcf948",
+    "article": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+  },
+  "case_sources.json": {
+    "source": "https://huggingface.co/nvidia/OpenMath-Nemotron-7B/blob/ae96272a10a973161ce1e9940d10b920ced87da1/README.md",
+    "sha256": "08b014fbd4a87652acb01e62e115a5aac3af6a686c7a5abdd42b96209d1c4278"
+  },
+  "method_reference.json": {
+    "source": "https://github.com/zhingoll/ModelRank/blob/96fae4d097354939720e206c5470294a03c33641/scoring.py",
+    "sha256": "a7790a52ae88a71c7b4c1e5ed8b2d4b1512ea9f85a88f11261a0fcf72996e5a7"
+  }
+}

@@ -1,0 +1,1217 @@
+{
+  "edition": "1.0",
+  "date": "2026-12-09",
+  "archived_on": "2026-12-10",
+  "title": "2026 中国开源发展报告　·　精要版　·　评审稿 v1.0",
+  "author": "开放原子国际开源基金会、奇点智能研究院",
+  "status": "精要版・评审稿。编委会、机构签发和年末实绩另行核定。",
+  "repository_base": "cc5c62b371f0dd64f8f214650f06deaaf355a488",
+  "global_main": [
+    "2025-07-01",
+    "2026-06-30"
+  ],
+  "china_target": [
+    "2026-01-01",
+    "2026-12-31"
+  ],
+  "china_regular_through": "2026-11-30",
+  "originals": {
+    "clean": {
+      "filename": "COSD_2026_中国开源发展报告_精要版_送审清洁版_v1.0.pdf",
+      "bytes": 14473853,
+      "sha256": "4a33f8b23e6e2b5859839135189e1f8f5cdccf61203325dbdc0108da7b401ec8"
+    },
+    "electronic": {
+      "filename": "COSD_2026_中国开源发展报告_精要版_电子查阅版_v1.0.pdf",
+      "bytes": 16850236,
+      "sha256": "5be30f2b06a63afaf7770468d7899564d01b122bf58a7690bd8b1f9c7e968c75"
+    }
+  },
+  "electronic_attachments": {
+    "COSD-Data-v1.0.zip": {
+      "bytes": 1814366,
+      "sha256": "620d0b657134cf935e7eaf2a1d9199fc0ea55c30a538980dfe07039356a5c93d",
+      "files": 204
+    },
+    "OpenGauge-889.pdf": {
+      "bytes": 407965,
+      "sha256": "197e4cb4c5bb3be0f519f3ec1bd6ccd19216c161537cd80b70b0f0c199aaeeb6"
+    }
+  },
+  "page_count": 152,
+  "bookmarks": 183,
+  "electronic_links": {
+    "internal": 1067,
+    "external": 1045
+  },
+  "parts": [
+    {
+      "id": "front",
+      "title": "封面与卷首",
+      "start": 1,
+      "end": 17,
+      "folios": "封面、i–xvi"
+    },
+    {
+      "id": "01",
+      "title": "第一章　从开放协作到公共价值",
+      "start": 18,
+      "end": 26,
+      "folios": "1–9"
+    },
+    {
+      "id": "02",
+      "title": "第二章　中国开源生态地图",
+      "start": 27,
+      "end": 43,
+      "folios": "10–26"
+    },
+    {
+      "id": "03",
+      "title": "第三章　中国开源影响力榜",
+      "start": 44,
+      "end": 66,
+      "folios": "27–49"
+    },
+    {
+      "id": "04",
+      "title": "第四章　中国开源技术与产业全景",
+      "start": 67,
+      "end": 98,
+      "folios": "50–81"
+    },
+    {
+      "id": "05",
+      "title": "第五章　中国大模型开源与全球协作",
+      "start": 99,
+      "end": 114,
+      "folios": "82–97"
+    },
+    {
+      "id": "06",
+      "title": "第六章　关键洞察、前瞻预测与政策建议",
+      "start": 115,
+      "end": 129,
+      "folios": "98–112"
+    },
+    {
+      "id": "guide",
+      "title": "附录查阅指南",
+      "start": 130,
+      "end": 130,
+      "folios": "113"
+    },
+    {
+      "id": "a",
+      "title": "附录 A　指标体系与数据来源",
+      "start": 131,
+      "end": 142,
+      "folios": "114–125"
+    },
+    {
+      "id": "b",
+      "title": "附录 B　开源发展监测指标建议与开放数据集",
+      "start": 143,
+      "end": 148,
+      "folios": "126–131"
+    },
+    {
+      "id": "end",
+      "title": "致谢、后记、版本与引用说明、封底",
+      "start": 149,
+      "end": 152,
+      "folios": "132–134、封底"
+    }
+  ],
+  "page_labels": [
+    {
+      "startpage": 0,
+      "prefix": "",
+      "firstpagenum": 1
+    },
+    {
+      "startpage": 1,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "r"
+    },
+    {
+      "startpage": 17,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "D"
+    },
+    {
+      "startpage": 151,
+      "prefix": "",
+      "firstpagenum": 1
+    }
+  ],
+  "text_hash": "SHA-256 of UTF-8 text in drawing order, excluding whitespace",
+  "pages": [
+    {
+      "page": 1,
+      "label": "封面",
+      "title": "封面",
+      "text_sha256": "817e24c1a669e21676c6d3089db25d0ace640c376948a001d87214d762abf612",
+      "svg_sha256": "1b7be679bb6c8456f1bdf0aebcaced23e31ef58ba297ca1e2ed1747c67fec28c"
+    },
+    {
+      "page": 2,
+      "label": "i",
+      "title": "序言",
+      "text_sha256": "687382a8c9112f1b19eeae81088fa7a7c86c9ebc2099062606cf7d0c700c2c33",
+      "svg_sha256": "cc32e21460ff643fab9a81132f8253624987f0770e88aa44fd4d2ea14501f784"
+    },
+    {
+      "page": 3,
+      "label": "ii",
+      "title": "编委会",
+      "text_sha256": "8252df5178479fc95b6ffa1f51257bfa649792f6a2ae03694b40c8f222b13b98",
+      "svg_sha256": "b7055da25092d4b277f001d8df8ef12d25661e0373b3222996301cd0406f52f5"
+    },
+    {
+      "page": 4,
+      "label": "iii",
+      "title": "卷首及第一、二章",
+      "text_sha256": "6080c664bd1b6266d72f4fb5220c062d67b39cc161708c170c3c678e291fdde0",
+      "svg_sha256": "109332b9413fff5b7037822bc0ff9c157f6ed72892846fb7ff3ae2257fd8c64c"
+    },
+    {
+      "page": 5,
+      "label": "iv",
+      "title": "第三、四章",
+      "text_sha256": "b2aa61e59531ac5b1d2a32c8864cd0411de5f3019aaa936e0beab2c27849fcee",
+      "svg_sha256": "6deba8a899a7bd2d83cceb4b5a45bce3552ad07dd32a4d5f4405a98241a9975e"
+    },
+    {
+      "page": 6,
+      "label": "v",
+      "title": "第五、六章与附录",
+      "text_sha256": "e0f163fc7382116393bf2f05378a96e02568189c8dd8b12cd86c995944acae89",
+      "svg_sha256": "7d7c8344473a576594af2f92c0582686882ac1034cdb58b0042172f9723b1d9f"
+    },
+    {
+      "page": 7,
+      "label": "vi",
+      "title": "执行摘要",
+      "text_sha256": "726e6289afb98f7cb8576812d3d71b2c76c737bef97a5da25d828a8930349c1a",
+      "svg_sha256": "03ff8f6bcce26b984d8086bfbd06a656970287f31bee2f2edebb31f3501d3aa2"
+    },
+    {
+      "page": 8,
+      "label": "vii",
+      "title": "三种观察，三种分布",
+      "text_sha256": "9012307bd94d3e9db214874cd0e6a78d66fd37160e01c4ab8a861880a1df9aef",
+      "svg_sha256": "33e236f39ce186d6f71ee48c5d3e6eac4b33f8fac783478dad6745fcb08cca4e"
+    },
+    {
+      "page": 9,
+      "label": "viii",
+      "title": "全球开源的八大变化 01—04｜开发活动、资源供给与参与",
+      "text_sha256": "3f00d695305e783262c3c73a1a038ceb2d727a18895ddaa98ddc20499fe5dac7",
+      "svg_sha256": "27cb79f1aa36337cedac89e3e25ff54589180aa4029c42a69118ebf7a9249e8f"
+    },
+    {
+      "page": 10,
+      "label": "ix",
+      "title": "全球开源的八大变化 05—08｜模型、企业、基金会与工具",
+      "text_sha256": "fa0dcad42a9c7c9d62236925d6a6cbd6d84780a489bd4efa0b2ca823459558da",
+      "svg_sha256": "14de894d5ba011b70fce20ea3f52db6d53e9c9fbc541543e790dfb1dcdff154d"
+    },
+    {
+      "page": 11,
+      "label": "x",
+      "title": "中国开源的八个切面 01—04｜城市、发布机构与社区",
+      "text_sha256": "7842441cff251373e68d8c975dcb38267051e1ada7d89135c98391f307159f06",
+      "svg_sha256": "829aa92bc5108fac6819d798965c94e72ceb7340ab55e78cff596c10888025a4"
+    },
+    {
+      "page": 12,
+      "label": "xi",
+      "title": "中国开源的八个切面 05—08｜算力软件、训练材料与跨国复用",
+      "text_sha256": "b6581dc528dcd6bb681136db413ffea7fba4c8e69c0ad5d38fe92e719e49d9ba",
+      "svg_sha256": "c5d012e73dd5d8582fecf2123593a118ef8687629678a2903aa1bffbd7584fab"
+    },
+    {
+      "page": 13,
+      "label": "xii",
+      "title": "开源评价的标准化基础",
+      "text_sha256": "6bb75bcd875fb6602002f680d3fde49c5da6d47429d73b965e1f46e4f674476b",
+      "svg_sha256": "e514fc89e769993ea8b786051129e002fedef799c5aa298040a0c0e6589ef368"
+    },
+    {
+      "page": 14,
+      "label": "xiii",
+      "title": "中国牵头的标准研制与国际合作",
+      "text_sha256": "c4af1a40da9a1d7711c3d34b4fd12df716d4c11756b0ff74d8abb75f47a7d568",
+      "svg_sha256": "58037c3da93e99298220535169661cfd8d7a1932fd7662dd65db5748a9f7e560"
+    },
+    {
+      "page": 15,
+      "label": "xiv",
+      "title": "一套共同的观察语言",
+      "text_sha256": "96d170c587ede2975f24536b262d7d01902177011d42bb3e600c8e218480c142",
+      "svg_sha256": "2106bc02d1f318622cba55357513d09b16f90bdd5133fc658b76e5b4976d74a5"
+    },
+    {
+      "page": 16,
+      "label": "xv",
+      "title": "公共投入形成的成果，怎样开放？",
+      "text_sha256": "daffb6ab132c009b24fdb41d6442d14f5296d7150b96c309b87c0d6707223913",
+      "svg_sha256": "f44a40d43f21377bd6497c460e0694599d248a9925e689c8a794f1ac0c172fb3"
+    },
+    {
+      "page": 17,
+      "label": "xvi",
+      "title": "如何读懂一页综合图",
+      "text_sha256": "d560e93cfb1b2d01344740b7dceffb4a378295092538775c93a239f9db15636e",
+      "svg_sha256": "b631393e912c1c32e5f06dc0dd2d185965ae58f5d75a41fbd7a5c9bcffbab9c1"
+    },
+    {
+      "page": 18,
+      "label": "1",
+      "title": "第一章　从开放协作到公共价值",
+      "text_sha256": "738f3296bad917a0cc3e6a3dd06b4f9c86d0338bd5bf76bfc9c08a5200fe3c83",
+      "svg_sha256": "6cfdc0dbe6b82e519d13b6e91cd8fc5106397b68a9aed71b65badb886428ea80"
+    },
+    {
+      "page": 19,
+      "label": "2",
+      "title": "政府部门能共享的数据，企业能用于训练吗？",
+      "text_sha256": "f48266d9d962fee7cec431d1100d16e534396a48f88e5814b000235a14db82a9",
+      "svg_sha256": "9d35f596677c39613223337e5f85fb917382c5ced3e828027f9e4aead527e196"
+    },
+    {
+      "page": 20,
+      "label": "3",
+      "title": "一张兼容性证书能证明什么？",
+      "text_sha256": "2bb2bc410bb75af0e2cd7d9f3ab2420ad303949519811c7ad3bf627c9c606469",
+      "svg_sha256": "d78ce03f042cd8dddcdac9e2ba350dcbff89de15bd754461e4c87018d05ea06d"
+    },
+    {
+      "page": 21,
+      "label": "4",
+      "title": "开源开放怎样让人工智能惠及更多人？",
+      "text_sha256": "ec630d14bb7ca10869d9852ee4a173599f301aa30446f31126faadb50dcbd502",
+      "svg_sha256": "8a3f7091ee3119a9ee4a53fedc1356f3445a76eb472864dec880c4594792d8cf"
+    },
+    {
+      "page": 22,
+      "label": "5",
+      "title": "地方政策怎样支持开源项目长期发展？",
+      "text_sha256": "315cf53d1709528ab2d7193ef543fc936c72a7dfe2d13067fa5d70292e0548af",
+      "svg_sha256": "94b4191b9b8d347d8795d18fdc312821b2502fcdd163839fc9519c58ea6f5547"
+    },
+    {
+      "page": 23,
+      "label": "6",
+      "title": "人才评价怎样认定一次开源贡献？",
+      "text_sha256": "c6c5bdd50f609ee86bd9fffa2610659c79101074210aea17e653e24c8dac15a0",
+      "svg_sha256": "60a297249eec0d0619bb4138e0db456d4e54b4db3abefd0d18ed68b502f6fd62"
+    },
+    {
+      "page": 24,
+      "label": "7",
+      "title": "怎样选用 OSDI 的 29 项候选指标？",
+      "text_sha256": "86ab14495be41b4a1da488db1d7cd89d8dcc9de5fe01b7709877db6dceb464f6",
+      "svg_sha256": "cf87320156b38c2a0b54ac1ee7264177063fda4771582db84ab3d7ebbe0cfde0"
+    },
+    {
+      "page": 25,
+      "label": "8",
+      "title": "协作影响力上升，维护工作能交接吗？",
+      "text_sha256": "e7e7214dd62b89cbd79c6700961e7fe20bcabf9b1ac4c6b2189370f9748d30a5",
+      "svg_sha256": "a92fb7c6a5be2f8d5f40b7c1f681f7e70788dda50387e40f02214c6dd0c26dbe"
+    },
+    {
+      "page": 26,
+      "label": "9",
+      "title": "怎样判断一项开源投入值不值得延续？",
+      "text_sha256": "94833d261e6ee8fafc29e7ed9f33baacd64ca2b02ad0ae9859f81c0664cc303b",
+      "svg_sha256": "2f7754fd77d938962e4b3136e65a8a062d30a7963dfdc2ed68ec63f13f2e44c2"
+    },
+    {
+      "page": 27,
+      "label": "10",
+      "title": "第二章　中国开源生态地图",
+      "text_sha256": "f1ac28251843fb4c43ce6dd5f9992172e3a604cf26695af995ec9702bb92fdca",
+      "svg_sha256": "9d29df36d2ef8d513a051d9fefc7d81b916507f9ad8d389ff0a7ff040b5e6531"
+    },
+    {
+      "page": 28,
+      "label": "11",
+      "title": "读图指南　同一次协作的四种信息",
+      "text_sha256": "9696d29caef71a7468b19d3909c1dfd5a533f14bdcfe273a4127d305d65e7014",
+      "svg_sha256": "bea5a604fabe87f37cead91576748b6c9bae71366b1cc286137d15b77e9c52e1"
+    },
+    {
+      "page": 29,
+      "label": "12",
+      "title": "中国有多少活跃开发者账号？",
+      "text_sha256": "26b54a0d4cb59d5057de02e86ad153d409e9a835f750eef0c3ba71a01a67d675",
+      "svg_sha256": "2286d559e0e7a7c174ddfa16457efab720ba4dff18493126c3a1e1bb57908ed4"
+    },
+    {
+      "page": 30,
+      "label": "13",
+      "title": "京沪粤占全国活跃账号的一半以上",
+      "text_sha256": "a0bb7590e7e42850b42948ba4e365e1136eaca9c1d110678ff959cc095f55601",
+      "svg_sha256": "eb52aea375f7e51871e74838bd6150207ef5e28ef2973746cacc19c696217edf"
+    },
+    {
+      "page": 31,
+      "label": "14",
+      "title": "跨平台估算怎样扣除重复账号？",
+      "text_sha256": "81da61a257cdec2642c3a75b7886a2070ab2965c6837d08db9a1647a1c422f68",
+      "svg_sha256": "399bb02d760c41ad7ff433ca10c1db524729c98166fab81feb96664330104927"
+    },
+    {
+      "page": 32,
+      "label": "15",
+      "title": "参与规模越大，贡献就越多吗？",
+      "text_sha256": "8e7c1c798508a7e34726930b3932764ded55e28d1a591d300e4c6e2409dc178f",
+      "svg_sha256": "79a5ca45795ce29fc689e191a811e308549c39b0a3e4ca414366740186ce5d54"
+    },
+    {
+      "page": 33,
+      "label": "16",
+      "title": "贡献总量和平均贡献，哪些地区居前？",
+      "text_sha256": "b47a68b8eced6c23de96bbf3624246af4adebcb0f0b336b1c4226b4e225a137d",
+      "svg_sha256": "b73d87deae5bcd49aee0e400ea53446daa32fdf4d4530590f71c6121ce025cf4"
+    },
+    {
+      "page": 34,
+      "label": "17",
+      "title": "在 AtomGit 上，一项修改怎样被采纳？",
+      "text_sha256": "4a18363aaa02989467d609d995b4826e926e5a7c22dd26a71632057b5b199043",
+      "svg_sha256": "3b7f36676055eaaa53d3dafdd618bb213e91b0c3d2f75ea3736e750f890b2a7b"
+    },
+    {
+      "page": 35,
+      "label": "18",
+      "title": "浙江关联项目的国内贡献，过半来自省外",
+      "text_sha256": "bb6894d5c3a2652cfe79ae4bc9b05f626b8bf889561322196d486fec96ee6118",
+      "svg_sha256": "72405e6ec5fea943c09be0fa2e7f71b3281fc48c6f02df14ec0d7224fd417ad7"
+    },
+    {
+      "page": 36,
+      "label": "19",
+      "title": "中国项目在全球协作中处于什么位置？",
+      "text_sha256": "e1830e0660bd1b1e69c43ab59f6d0547ff779edad0ee611437ee96edb6b916d9",
+      "svg_sha256": "f71d81b8fbd23ab56a30c06619458cf2f81018ab698135f1b7baf44743be3919"
+    },
+    {
+      "page": 37,
+      "label": "20",
+      "title": "中美项目影响分的差距为何缩小？",
+      "text_sha256": "33647200f9937f2c30dd86e4f44c74995f50e89b158f48bd486b9df9633874a0",
+      "svg_sha256": "2b74baecb8de0c2747e3113f84d18dedc716be768842ad3be2549a5baacf6c36"
+    },
+    {
+      "page": 38,
+      "label": "21",
+      "title": "项目迁到 AtomGit，维护工作怎样接续？",
+      "text_sha256": "d99399f35244855f362729943a639bf1d7c2b2e27f7afc8cd53a7138d7ff3f6b",
+      "svg_sha256": "25fe96fc1c8c8e0c15b64780136ede491fe4832522007c2698bbcd0e43826ed9"
+    },
+    {
+      "page": 39,
+      "label": "22",
+      "title": "哪些项目汇集了最多的协作？",
+      "text_sha256": "169007e8a76b1a482d7b830419576bcbc8675ea67229361e867bb8eb3bc2d508",
+      "svg_sha256": "5f2ca6a13605bc1c8096ec71db84c48598be9a732e05a6b78188450eab22a594"
+    },
+    {
+      "page": 40,
+      "label": "23",
+      "title": "哪些地方聚集了更多高影响力开发者？",
+      "text_sha256": "211d87b550b056422057bb9e1afabb88f08159dd10ec91e2dd10fc4b810f0f5d",
+      "svg_sha256": "e6d8b2f3377e5167bcb5dd86c2d7eb4a631b2f7d0a926a5f3368c7203d195e1c"
+    },
+    {
+      "page": 41,
+      "label": "24",
+      "title": "十座城市的人才规模、净增量与增速",
+      "text_sha256": "630ab1072d65dd9f15ce67ab040d4cb6ffd986ccbb290c8381e72b0f17ac5b36",
+      "svg_sha256": "6f69f6775398fe53bb8d1963e2fc8546acc3d0b27809ffbeaab4f1322660c4d7"
+    },
+    {
+      "page": 42,
+      "label": "25",
+      "title": "分数线变动，会多选出多少账号？",
+      "text_sha256": "4c7b592caf4262c3afefe0d8954fecb73c7a6ff983a6b8e5e0e305dd26e40e73",
+      "svg_sha256": "28c3336e15740fae25234eeb089cebde435c03e2f508efa9d31ffdc955109844"
+    },
+    {
+      "page": 43,
+      "label": "26",
+      "title": "本章回望　从协作分布看哪些团队在共同开发",
+      "text_sha256": "31f658786a148fc9c0fa16be5f74ed37ebe434dd5e0be8da4bcd6ae48a7be449",
+      "svg_sha256": "54da760670db2ee91a6a4880a2fc9bb73273053a04d56a9ed0912819586d110f"
+    },
+    {
+      "page": 44,
+      "label": "27",
+      "title": "第三章　中国开源影响力榜",
+      "text_sha256": "5095f4833704f8e7fc3918ceb7528b464199f9266aac65853d18c7500161943e",
+      "svg_sha256": "80bdb9e7dc68f6b77f1ad0ee8b47db2c57797e695ae157c0ed0e0d099fef4b4a"
+    },
+    {
+      "page": 45,
+      "label": "28",
+      "title": "读榜方法　一项改进如何进入六类榜单",
+      "text_sha256": "2cfc088785f14a3f8e603b2f770b32775ca0cb841655b8fa5ed26c0c8bec59b2",
+      "svg_sha256": "f4a31aa8ab6cfb7f006e3ada36d9743de6165dfc1b17affd64798df1ee6cc35f"
+    },
+    {
+      "page": 46,
+      "label": "29",
+      "title": "北京、上海和杭州占上榜城市总分的六成",
+      "text_sha256": "9ad08df84fbe7bf102652051bcb8572c08d0409a058a2badb06cda7ea2cd56dd",
+      "svg_sha256": "6e3437084bfa2b9795b5f4085e70642f1a0674393b9208460d6a86cec40abc9c"
+    },
+    {
+      "page": 47,
+      "label": "30",
+      "title": "两座城市的协作影响分为何拉开差距？",
+      "text_sha256": "22997fe926224347c497111c209c1efbf103c56dfaae26248c786e037a3533b9",
+      "svg_sha256": "7f20256474028881c52dcb5770bc424e49f36d596d170852f701b39c9568ae10"
+    },
+    {
+      "page": 48,
+      "label": "31",
+      "title": "地方支持开源，怎样判断哪里需要投入？",
+      "text_sha256": "6f9f00d348af7e8ffc7da28ef086f4fb25de1e65ccd3a27acf0c04e8528c7f19",
+      "svg_sha256": "bcf18e97ffc1bc84f174d4ce098b0e37bdf554b593c874626d6b8400e0a8c43a"
+    },
+    {
+      "page": 49,
+      "label": "32",
+      "title": "中国企业发起的项目吸引了多少协作？",
+      "text_sha256": "59ccb94e1b825ab1b9ceeba62fa68ee33342084ef3a073fea9d548c6f8c91fe5",
+      "svg_sha256": "68521ffb7457d5448f706a0b645f04c3da3f13cc26238d2c57edcaded4a8d9d2"
+    },
+    {
+      "page": 50,
+      "label": "33",
+      "title": "华为的月度得分和累计得分何时升至第一？",
+      "text_sha256": "c092b90e0f6ce160c1af8af8a317e249dd2ba827cf70239f0ac9de2700b4c1ba",
+      "svg_sha256": "8847d6458bd166cfa7a5baee2da59997a2ad94c28164d83236960217e383b114"
+    },
+    {
+      "page": 51,
+      "label": "34",
+      "title": "企业发起项目之后，谁来共同维护？",
+      "text_sha256": "ad1d74614fa7bc1df2f91f91ceac7ece409aa32a9aa4028db8514d483dc4c1b9",
+      "svg_sha256": "06f51002d5bac03282ef7ba47c1faa4e4254394b8e073901fe35e46ad16e6aee"
+    },
+    {
+      "page": 52,
+      "label": "35",
+      "title": "开放原子在全球基金会榜上位居第二",
+      "text_sha256": "949853f43a6355b004b4ad8247c836729d1ee7cb870b53c6133cebece41d65e5",
+      "svg_sha256": "f5ed6a1f28a6d10fecb7aaa9441100f75d46326aa476c0d46ee4f86a334531d1"
+    },
+    {
+      "page": 53,
+      "label": "36",
+      "title": "中国发起的项目怎样走向国际共建？",
+      "text_sha256": "60fd31e43a974a3c5168856e6576e947912b06b0726a78f03347e3b9530be196",
+      "svg_sha256": "5cf8f22b559991b07ad4242247afe246a3bec4de1657acf683e424a1345df23f"
+    },
+    {
+      "page": 54,
+      "label": "37",
+      "title": "项目从基金会毕业，下一版由谁维护？",
+      "text_sha256": "cdfde09bad3a8489801388c5d24d62bc60eb3e45da13645bfc3223c4618e87a1",
+      "svg_sha256": "be9b738a8ffa11a876c9986d811390cd7272723ac4c3f9e2085a7bbbe1198c6b"
+    },
+    {
+      "page": 55,
+      "label": "38",
+      "title": "中国开源项目影响力百强",
+      "text_sha256": "4cc571d04c58e557852699910a1ab646d2e64ac821769c0e943ffb24e9b0646a",
+      "svg_sha256": "88885353f95177e1ba98d36bae21580de61cc8fa7180de57b3037f984a7ef3af"
+    },
+    {
+      "page": 56,
+      "label": "39",
+      "title": "全球开源项目影响力百强",
+      "text_sha256": "702955d866eec3ce4435674d3dc487e358328632a5910fdb1aa85b8515bd3d45",
+      "svg_sha256": "25b2637a857532e296c5d26d65ce19de9e27b472ba86cf9ef54c1a518fb2b803"
+    },
+    {
+      "page": 57,
+      "label": "40",
+      "title": "两榜重合项目为何从 10 项增至 11 项？",
+      "text_sha256": "387f96494f4933b2a2bac673fbf7f19fa077552e5b602bebcb9a8baa7a8a1895",
+      "svg_sha256": "cf82b49cbe63b4f26b8a2a572da83c9b5f3a7457a31b654103c5b149008633a9"
+    },
+    {
+      "page": 58,
+      "label": "41",
+      "title": "开源鸿蒙的显示问题由谁修复和验证？",
+      "text_sha256": "da6f3d889878a2c361bf57b98bf03b092b94d89e825a2fc9fed95e38c3aea3ec",
+      "svg_sha256": "c9145f99ceaf2e861a587cbda250c87c32f1bd52011c5995f7d031a1d8313d5c"
+    },
+    {
+      "page": 59,
+      "label": "42",
+      "title": "中国新建开源仓库三十强",
+      "text_sha256": "c7f20b2195aa1c89bee75ea6a2d1007dafab493b445e6c0e111c0b7762faf29b",
+      "svg_sha256": "5a9be44f19cfed0141eb70424045e5cb64e24d8847c6a3f272b88273c74ece09"
+    },
+    {
+      "page": 60,
+      "label": "43",
+      "title": "九个新仓库，为什么只算一个 CANN？",
+      "text_sha256": "3256c3e6fe2effcb04ea3980b825f086225ae6ffd7762e37914d385c23d76a86",
+      "svg_sha256": "e955bf1a76d58eca1121fef7608ea594ed87dde2e1f31c5733269adef92baf43"
+    },
+    {
+      "page": 61,
+      "label": "44",
+      "title": "CANN 的新仓库交付了哪些可复用的工具？",
+      "text_sha256": "58fcb5623acfc140b2a5a64e202068164bb31b63f7ce8491f7f1af34e8a57488",
+      "svg_sha256": "72333d0513a0916089912f7f1fc950d5b977d6231f1832d2f1fcdfeba146e10c"
+    },
+    {
+      "page": 62,
+      "label": "45",
+      "title": "百强项目分布在哪些技术领域？",
+      "text_sha256": "4a544799c15733c5ddc5295b3d171c5561f64e768904b9d52d3442983f14ac22",
+      "svg_sha256": "5f3bb349b708d40b0f740c7e58c04e3e5c8f1499b7b7f65b510b26a10c6d385f"
+    },
+    {
+      "page": 63,
+      "label": "46",
+      "title": "高校贡献榜怎样记录学生的工作？",
+      "text_sha256": "9c584b690174b572e73532b6ced1edd4853a116b04f39f91aa0d505bd75ef555",
+      "svg_sha256": "84960f64bb69c019673af807e26593cdb6f9404d78f43712f9e6379c15191c38"
+    },
+    {
+      "page": 64,
+      "label": "47",
+      "title": "哪些高校连续三届进入前二十？",
+      "text_sha256": "de5363302f90d652888f899259369fefdaed529d6895df206b94ecd9374274ca",
+      "svg_sha256": "2f4bbe8607846313395132318ec2a16c9452f2a4f8bb55e165e6e6cf547149a7"
+    },
+    {
+      "page": 65,
+      "label": "48",
+      "title": "结项后，还有多少人的修改被社区采纳？",
+      "text_sha256": "3a32069f0ec4c6a81672483e86ae1417e535e6efdcb017d010aa77b3bf7dbf88",
+      "svg_sha256": "5e8dcbb7b21c7eb0ee83eaad07ff879af5bdeba733a9b759d86cd6d0675ff074"
+    },
+    {
+      "page": 66,
+      "label": "49",
+      "title": "本章回望　谁负责把一次修改交到用户手中？",
+      "text_sha256": "a3ab0b6ff57555dfeb76b78d2415d39c40b7448508cd00c7add6bc4f17775d05",
+      "svg_sha256": "cdfdc6fe4703f06a1d08d823ac855b34d8387c89b06237519f282d656abba7f4"
+    },
+    {
+      "page": 67,
+      "label": "50",
+      "title": "第四章　中国开源技术与产业全景",
+      "text_sha256": "2321ac8e36b1929ed9a1ebcae4917bd66e818203f847d2281d0dfec72976912b",
+      "svg_sha256": "5546e8abf06d6d64aad38fcae901f519b36b213b40375b91a392a28053c2b0dc"
+    },
+    {
+      "page": 68,
+      "label": "51",
+      "title": "百强项目与基金会名录，各能说明什么？",
+      "text_sha256": "1e341d942142a168e5d19082312b2d5fcb3cf080722bd3cb06e2a3198482b724",
+      "svg_sha256": "9fa1423436521e80aaded7adc5811b951d07a30dbddfb396cc27c7ce87de1adf"
+    },
+    {
+      "page": 69,
+      "label": "52",
+      "title": "开放原子的 77 个项目覆盖哪些技术？",
+      "text_sha256": "fb64a169171b372de7a7ec45c7a778868eec228b7caacdf3b79165171d7d9dc1",
+      "svg_sha256": "d4e64fbde0ce0b5568e2bda2cae01f0773cfb2eadee4131dae0933f72c765912"
+    },
+    {
+      "page": 70,
+      "label": "53",
+      "title": "项目数量与协作影响分集中在哪些领域？",
+      "text_sha256": "ae04780f563524e97e37484c6f7d557d0f752d0ad1a324388758e4a59d947360",
+      "svg_sha256": "2ff97a356d993ae7a99170bfb6b82f0884c88c29b703422f5dedf3b9f22b2ba5"
+    },
+    {
+      "page": 71,
+      "label": "54",
+      "title": "谁在评审开源鸿蒙的修改？",
+      "text_sha256": "695ac79a1455087a68e0ce124e37c22ecae9d5213363aae4c60928ca926dec91",
+      "svg_sha256": "61af5429b7811daf1fb1ae52a426a377abb486bb9266ae3991e5ff407588c1ee"
+    },
+    {
+      "page": 72,
+      "label": "55",
+      "title": "开源鸿蒙的七层生态，怎样支撑一款应用？",
+      "text_sha256": "25606cc17d796d4f475b7e8119841c2e0e983b93f9e9e6fd068c95f2c43dc12c",
+      "svg_sha256": "18db02acaf0c7550560f80baec6f8686572b446e3d179c5739690e26762e2f0b"
+    },
+    {
+      "page": 73,
+      "label": "56",
+      "title": "开源鸿蒙的增长来自哪些环节？",
+      "text_sha256": "09797a0b6e113659b1c276e29f7419997d9a2a48bde27af842c97a06f0a3123e",
+      "svg_sha256": "4419daf8c23d8861eddb24f9611036a6dab12b8c23640813ea32e98d3ce92807"
+    },
+    {
+      "page": 74,
+      "label": "57",
+      "title": "开源鸿蒙怎样进入电网和办公软件？",
+      "text_sha256": "e0b49f891c3ab7f79f4fa670a34759064c1cd6c6a34f1725e7d496efc7932518",
+      "svg_sha256": "2f42d0bdaf54a17d30c73fea94fc5769cf564656a28f038303a4aa1006c520c8"
+    },
+    {
+      "page": 75,
+      "label": "58",
+      "title": "迁移平台后，谁在维护开源欧拉？",
+      "text_sha256": "908e0a71cfca63d9a4207fde1f705520c7ea8217d26a96237f0775dc78c65e79",
+      "svg_sha256": "a185d6695769864a738557d101de3d55f75cfb0bd8ea1d38a61a3e29130b5404"
+    },
+    {
+      "page": 76,
+      "label": "59",
+      "title": "训练效率提高一成，能节省多少时间？",
+      "text_sha256": "16119e5a80ff181959f570a850586a5bf5b02fd41b7aad0447fa48464db8fced",
+      "svg_sha256": "c29e709776a76a400964d34207c7ec2bc0de2f89740772329f4b301e3b8ee434"
+    },
+    {
+      "page": 77,
+      "label": "60",
+      "title": "换了平台，怎样追踪开放麒麟的维护？",
+      "text_sha256": "293a16081d8eb6b74d165171583f743248cfa39379965762d04d76ae6424bff1",
+      "svg_sha256": "d062e8b6cba757c9fcf462b24fbf9de3366ce9b6a69ee87c3c43aeec9b5dc4c7"
+    },
+    {
+      "page": 78,
+      "label": "61",
+      "title": "新硬件何时能用上开放麒麟？",
+      "text_sha256": "cd26ba80040d456e132bb26ce4fa6f8ec84f3fe9ccd3fdbed0c35dcf1fa4b419",
+      "svg_sha256": "8c0cb598266e34db4ff235ae27d9abcd2f806d30d685e6e74f89723729133d9f"
+    },
+    {
+      "page": 79,
+      "label": "62",
+      "title": "谁在改进如意玲珑的应用安装工具？",
+      "text_sha256": "1fbc906402095e701f978e1cf02eefaf43342d684435fe0d62202086680cb497",
+      "svg_sha256": "b22b635e834714a19337a890b030bb2d6a717ad1ff40e2e1d18131b8e44fb3eb"
+    },
+    {
+      "page": 80,
+      "label": "63",
+      "title": "同一款应用，怎样装上不同电脑？",
+      "text_sha256": "fa6f3ae083a64fa06957e25ca410801f76dbc2ae6e98092f614e2831b1275ece",
+      "svg_sha256": "56f098052eba17746ab903eb9cfc913d4e07dbe124f9f8262dc41a47ae5f60b2"
+    },
+    {
+      "page": 81,
+      "label": "64",
+      "title": "KWDB 怎样把设备读数送上监控看板？",
+      "text_sha256": "0b5429a06792552285207b31f98ab7edf4256fbac198b2e2a346aef89b50ce20",
+      "svg_sha256": "8ebe35e6a838da19d2209bc1f3f5dd40271480ee005789382327bdac0b91255f"
+    },
+    {
+      "page": 82,
+      "label": "65",
+      "title": "读数没有变化，还是设备没有上报？",
+      "text_sha256": "292e05160c431cf184c22c4c30d571e02ca63a6221c1a03d69a0c9eacb8964b9",
+      "svg_sha256": "02940e0568366805c5e4b189503db223704d0a5357fa571b9b78dc9c13446272"
+    },
+    {
+      "page": 83,
+      "label": "66",
+      "title": "OpenTenBase 捐赠后，谁在继续开发？",
+      "text_sha256": "486a219fc118449371af66209f56f289066719b07b520aa14f776dbcabbe4de0",
+      "svg_sha256": "0bfffb076a21054f9cbc8b9ea72217e4fba93fd52b106f003f3b26a8b5e62b63"
+    },
+    {
+      "page": 84,
+      "label": "67",
+      "title": "超过 50 万个节点，部署的是哪个版本？",
+      "text_sha256": "a91218abca6d75bc959c435d0af4af7ba14bd005b7197a2c6e5cf87b46f60dcf",
+      "svg_sha256": "c766a81c4562f8b42e07c41d67e1c7077a4886f9270f7be1836e6409fd552371"
+    },
+    {
+      "page": 85,
+      "label": "68",
+      "title": "企业榜前五家的项目集中在哪些领域？",
+      "text_sha256": "2d196149b299c83ddc05b93639f7847916281e9e21dd106cf17a0ed0afb601d4",
+      "svg_sha256": "1b2ef004af5fc34becd5bd72aebc68d6c571b2cf2f871e9e1b208878ed2dc10e"
+    },
+    {
+      "page": 86,
+      "label": "69",
+      "title": "从 20 个代表项目看五家企业的开源分工",
+      "text_sha256": "379f4a80934861d4894b403f3e49d0778a3ff7d2299418c0312482ebb0d0e5c0",
+      "svg_sha256": "26dcbd04e96311dc3cba3821ae10061c150a337a69c9d034e98b95f6d86fc25a"
+    },
+    {
+      "page": 87,
+      "label": "70",
+      "title": "华为开源　操作系统与人工智能计算",
+      "text_sha256": "fc29aead7b60f347230252ed97557544d2d43111079638ef7bf00d5f3dfd9f8c",
+      "svg_sha256": "2f5187ac78dfcdcdd156feb292639494bafafd4dd58bd202da3f43c459b3645d"
+    },
+    {
+      "page": 88,
+      "label": "71",
+      "title": "阿里开源　从通义千问到企业模型服务",
+      "text_sha256": "60c51fc254b28487d47abd45906ea6cbe99dfe35969fceae190d45014d9805f6",
+      "svg_sha256": "516cdd9c5dcf736f055656576cce6ba0764a83bbd360c92667329e0a1d322ac8"
+    },
+    {
+      "page": 89,
+      "label": "72",
+      "title": "蚂蚁开源　inclusionAI 的技术版图",
+      "text_sha256": "06e7ce16669f5063103509fd7d28bf8ee1d108b85b9396a7f45cdb38b0f6d559",
+      "svg_sha256": "f622760c722eec68a1835d622815825d4b31d05677dc3e6424cd112e1e99dd38"
+    },
+    {
+      "page": 90,
+      "label": "73",
+      "title": "腾讯开源　数据库、应用界面与多端智能",
+      "text_sha256": "fc119b9d87f738a7e47496af43e124faf36d6e54a81808952e7f7a8c9ee66a65",
+      "svg_sha256": "4b16ce84f6853d256febb6321fb63c9846e19204597c07c9411d0afd8e6180b1"
+    },
+    {
+      "page": 91,
+      "label": "74",
+      "title": "麒麟开源　让桌面系统适配硬件和应用",
+      "text_sha256": "f749f667319e27457d8e627cf329259e467b7f9d6fb28d8205b08331712c7039",
+      "svg_sha256": "8ab1042e2107796a0851ef0bf7fb84dd575479a491cd36892d8fef5b5e91dd8d"
+    },
+    {
+      "page": 92,
+      "label": "75",
+      "title": "杭州的人工智能产业，谁在提供开放资源？",
+      "text_sha256": "238b4fe91fecbc70802f523b5818fda64273bc9b4d70bf896668e8c68a3e265c",
+      "svg_sha256": "87b97fb1be9452e4088aa04f053a6e315c0fd91b775cdfc06e426d59f416f353"
+    },
+    {
+      "page": 93,
+      "label": "76",
+      "title": "从模型到应用，杭州企业提供哪些软件？",
+      "text_sha256": "ed6e6339124f01561e78aafe32e852e836fbdecdf203e0aa1f438ba24118ab00",
+      "svg_sha256": "c5f6ac8b61ce448f6d254046d6a3894d424e41b36a6f13d8742a26571208381f"
+    },
+    {
+      "page": 94,
+      "label": "77",
+      "title": "携程怎样让各业务部门共用一个模型入口？",
+      "text_sha256": "1466afb52151b3e8681e134fd6739a93cbac5c04ed43e15d5c7fe517f6951c26",
+      "svg_sha256": "1ef5f11c1b5c5e5c6b5dd245d232cf8466413b6e77c26b8378597a0fbbafe695"
+    },
+    {
+      "page": 95,
+      "label": "78",
+      "title": "在杭州，模型和数据分别由谁提供？",
+      "text_sha256": "48c24b5b6a78a0bf4dec33560452779706823e2adc90157ffbe4d2ceb8447347",
+      "svg_sha256": "b7fe229b4026371a96b53b89fab8c8e925b3b1eb2d7061f912555936ed6fcdd7"
+    },
+    {
+      "page": 96,
+      "label": "79",
+      "title": "机器人叠衣服的数据，后来谁用来训练？",
+      "text_sha256": "bdf1c9e9d4468ae1d5e34e4ec60c66f66853cbed406485fa44f6006485e1c4a9",
+      "svg_sha256": "47a8b661b3e144e88ba3eaf983abea0aaadc35dab2b30ae586de4011a9929c06"
+    },
+    {
+      "page": 97,
+      "label": "80",
+      "title": "一座城市怎样检验开源投入的成效？",
+      "text_sha256": "fd9c9b4e3e5992348a1a5f54b81fa03bc5befa750417173969a81975e35fc693",
+      "svg_sha256": "575ebd6028f5dd997a2b9cd1f30f30a3dfc6e8ca929d57d52ee529f36d92fee5"
+    },
+    {
+      "page": 98,
+      "label": "81",
+      "title": "本章回望　从产业应用追到模型的两种贡献",
+      "text_sha256": "3229cc8ba03851ef4f61fd32731bea0fb6b9d9336405c12235eab6025bb8f957",
+      "svg_sha256": "e0055d154935ab788664fa08fe33e70281561d0ef1c78746a11f131677973998"
+    },
+    {
+      "page": 99,
+      "label": "82",
+      "title": "第五章　中国大模型开源与全球协作",
+      "text_sha256": "d3af203e0fa2218943bd7be492baffe86a13d0a13d0f513c764b3eee0dfc6394",
+      "svg_sha256": "fbd3076d56dc02b75d6ca9b961aa327fe3bd88bf4be517aad217d42f3ad236ca"
+    },
+    {
+      "page": 100,
+      "label": "83",
+      "title": "模型读图指南　中美模型能力阶梯图",
+      "text_sha256": "241bb62ff50da09b549b26421036693f8142eb7763b67ddec3e768cd5a95720d",
+      "svg_sha256": "b0af7c017c7e24ff549d1d1602222ab0bf42adc855d5711e530534e38abb47b6"
+    },
+    {
+      "page": 101,
+      "label": "84",
+      "title": "哪些中国团队同时发布模型和数据集？",
+      "text_sha256": "95139f0fb0f8934cb69da7fc4e90415f44d97410235d7ac310ec35e546ffbd8f",
+      "svg_sha256": "0e315aba42230c0b18e7fe68db811f22d2514d40778a27db9d39621ef9a0900c"
+    },
+    {
+      "page": 102,
+      "label": "85",
+      "title": "千问和深度求索占样本模型下载量近 54%",
+      "text_sha256": "7f742876fae3549afe6b7169747b6681270461b0eba4095b50a0f71756122f5b",
+      "svg_sha256": "2e9f1a44bfa929aca4063e6a8f3821ff93313c1182cef3b26db58e9f051b4230"
+    },
+    {
+      "page": 103,
+      "label": "86",
+      "title": "中国模型全景图",
+      "text_sha256": "f6ab754b6085325529840a09c9b0e8425cb8121615531fbbc1883221aa6e70b1",
+      "svg_sha256": "1708ebbb0faee7d184f5120fcf33a3a32015e52b3bb679f5762c8cf98c71a98f"
+    },
+    {
+      "page": 104,
+      "label": "87",
+      "title": "在文本和图文样本中，中国模型下载量均过半",
+      "text_sha256": "48647d0932887668f8fa4bf3fb83afadaa7e7a7164000a5af7df9ecfed1a66ac",
+      "svg_sha256": "a1baa7f96008520fecfcfea953098f03ea51fb51c5f4474c198ee8535b64b22a"
+    },
+    {
+      "page": 105,
+      "label": "88",
+      "title": "中国模型在全球复用百强中从 7 席增至 46 席",
+      "text_sha256": "5c56f2217c584637015132edf85f1f1e1c5c24de62af35a7524b04d467aec38f",
+      "svg_sha256": "1663f8030edb755f6ab2581e2985de2a81fa0388e68e113ebc57a7dec986f8ee"
+    },
+    {
+      "page": 106,
+      "label": "89",
+      "title": "全球模型复用榜前二十，千问占十六席",
+      "text_sha256": "1d9044d0653fbb71f6e423eb2b69cdd36d061b59b8a8e1610e66d679a1df547b",
+      "svg_sha256": "a99637a51736818fe9135b8b5a003c2edba1db537fc09836689fc2678bb75223"
+    },
+    {
+      "page": 107,
+      "label": "90",
+      "title": "为什么衍生版本少，复用排名反而高？",
+      "text_sha256": "8b71d8396d29b0cfc0eeb08c64f9ffd7af7f65aafe3ce763c3baecdca4788e6e",
+      "svg_sha256": "13ac2a19c01c746c63601f09f75672af2f9cabb9f9ac29c3cd5b85dc8e37adaa"
+    },
+    {
+      "page": 108,
+      "label": "91",
+      "title": "可识别的跨国复用中，过半以中国模型为基础",
+      "text_sha256": "94ed84563ead8023fa19745e5c461ec137e6594dd70edf93009cbaf8567ab923",
+      "svg_sha256": "936e960fcd727e3e8f4b8fb0f1cfaf4b3cbd18e2b55414f9715122ec89a55ccf"
+    },
+    {
+      "page": 109,
+      "label": "92",
+      "title": "千问与深度求索如何共同支持一次训练？",
+      "text_sha256": "8fa719d6e9f90f63da4ff1f4d7c03c5c421e848bfd0c7cf45f742f8b4922885f",
+      "svg_sha256": "e450ccfff9f33a5793ba281f33d71135f0abc246810d9fa4ffb12a2601e028ac"
+    },
+    {
+      "page": 110,
+      "label": "93",
+      "title": "拿到模型后，能改到哪一步？",
+      "text_sha256": "ad158d098aeb62ddb6a3cdfcf66fc4f92ef0b1c3ef992605e868248a3348adcf",
+      "svg_sha256": "21e5da1b2688f3f28d63eecf1e5b8e589fa21c3082ecaee637898da129a0b301"
+    },
+    {
+      "page": 111,
+      "label": "94",
+      "title": "许可较开放的受评版本中，中国团队占 57.4%",
+      "text_sha256": "ccc55f61384d100fabfa5d93d76fba4717e95b074c2c4a98d8ef92322f636474",
+      "svg_sha256": "60cc0bb6350ce53b97bb5f7aa3a0ebe0557e36e7f403e6f1f0f8e532aee30787"
+    },
+    {
+      "page": 112,
+      "label": "95",
+      "title": "中国的 56 个“双高”版本由谁发布？",
+      "text_sha256": "02d4b77a1c4f4523504dda61ccca7aa5c85b9939ce77b2be3353850178400a25",
+      "svg_sha256": "4d6e12e90e921b73ddf2ecbcc250add6ed0e3a6fb8fc96bea5daa6630093e2ca"
+    },
+    {
+      "page": 113,
+      "label": "96",
+      "title": "继续训练中国模型，最常缺的是数据",
+      "text_sha256": "2a9f5ae2dfeb60274e8b154d7610c1ac63bae26303416890088861caa9534f53",
+      "svg_sha256": "a3c4cb9986a2fa4d8bbb667df668e389f1d0ab717893ec3773a47bbcebcd58b9"
+    },
+    {
+      "page": 114,
+      "label": "97",
+      "title": "本章回望　中国模型被广泛复用，接手还缺什么？",
+      "text_sha256": "6487748a97dd19d8baf595e2837a0dad816f5b9c804081d47a06677b90fcbdf7",
+      "svg_sha256": "eae8a2d45a339d4d8aa4ce1d4bdcb44197b7d6e4503632f004646a8b4f2b2691"
+    },
+    {
+      "page": 115,
+      "label": "98",
+      "title": "第六章　关键洞察、前瞻预测与政策建议",
+      "text_sha256": "19ad4d4226d3d7365812e93702b65fa7c5fdf5fa4410eba8317a8c8505417539",
+      "svg_sha256": "8ab9fc95f923ad8145a385183e610d3ee980f49864c3d276daf7259a2705943a"
+    },
+    {
+      "page": 116,
+      "label": "99",
+      "title": "谁在参与，谁在接手，谁从中受益？",
+      "text_sha256": "a6de1b80a9d4d0fd4383f9dc2dbc8d776f235c5d226c58e003aa443a126f6846",
+      "svg_sha256": "f17183b612be010e503ccdd22840a4d0e7de36e7372458093c560b6a2c6aba52"
+    },
+    {
+      "page": 117,
+      "label": "100",
+      "title": "追踪贡献者，为什么要跨出原来的仓库？",
+      "text_sha256": "39686515bc0eab7ff6d41f8304621c5b4f0e0d0e4f9601eef077b089f8810fa2",
+      "svg_sha256": "2668a47f2f6005edc1022c58cb1b4908e93a5cadd6f86b723d5f4b8309cfd14e"
+    },
+    {
+      "page": 118,
+      "label": "101",
+      "title": "少数基础项目集中了多少协作？",
+      "text_sha256": "0be349b45b87bb0cf1dcd4eb820e94c90686a55892b82996d3e863cb812b4c42",
+      "svg_sha256": "f2e92f07ffab727834eec357d0c7ce8b3876dfb9d96790e4625d56c5f2d7d961"
+    },
+    {
+      "page": 119,
+      "label": "102",
+      "title": "中国模型的优势体现在哪些方面？",
+      "text_sha256": "2dc2beb7a4b5f2c7e678e2bc7ba9bf94c7dd5ce906c5af54ca7080741272622b",
+      "svg_sha256": "caf79f2e8db0effb4c60c498300aad021b151e0b1b308f5ec4a78e01e8a6ef76"
+    },
+    {
+      "page": 120,
+      "label": "103",
+      "title": "从部署规模到使用成效，还缺什么证据？",
+      "text_sha256": "75738c5ef68a46af784ffe66509b27c809b52877dd5bd1f56d08da577a71aabc",
+      "svg_sha256": "66a8845331a08274409cdb29b01209a616c56b2613df882f9dbc9e780d337294"
+    },
+    {
+      "page": 121,
+      "label": "104",
+      "title": "2027 至 2030 年，怎样检验十项预测？",
+      "text_sha256": "f4c2439300afc8a72cccc918e4d71904ab2fa0bd1d222645cea5adee24d1c5db",
+      "svg_sha256": "518761b5aaa128ea2a0e28e78afc2a9070e37ffb7120503d3b1ea2649cfa2b8f"
+    },
+    {
+      "page": 122,
+      "label": "105",
+      "title": "更多人参与，协作会向哪些地方集中？",
+      "text_sha256": "6f7ffa2bb2340ac29b65be37719a19c39386515b5a9e7a2ece153fc67cd00398",
+      "svg_sha256": "5cbae32b272f0c5ffcd71fc50a1559d4786c4f865ea427a43f9c4936257c6a67"
+    },
+    {
+      "page": 123,
+      "label": "106",
+      "title": "哪些项目能吸引更多团队共同维护？",
+      "text_sha256": "77d5778c92cb2f5c0acd2dac591ebe402c4ec0111b8c5c49f512da0c861cc7e2",
+      "svg_sha256": "3e90e49284cff0c1aa16f1a1c68cbf8f1e0970b73d95f02ab95491606ff3d0f9"
+    },
+    {
+      "page": 124,
+      "label": "107",
+      "title": "中国模型走向全球，伙伴能否自主改进？",
+      "text_sha256": "4571f522148e31773f33794827c1d32f2b89d7ea9515d4121ce99b2f67036ceb",
+      "svg_sha256": "49d6f5c51e210e0c9881c5a53847ef7fb416ce1bc1af1323e76186b63d933326"
+    },
+    {
+      "page": 125,
+      "label": "108",
+      "title": "下一笔开源投入，优先支持什么？",
+      "text_sha256": "0124bea7f61788235c786df5ac7f0ce7802efbcf198be5bb9a4d6a9e7dc284d1",
+      "svg_sha256": "9ea62b1424b840682390550293b610985f2c341e50af695869e068c3aa4d1379"
+    },
+    {
+      "page": 126,
+      "label": "109",
+      "title": "国家怎样跟踪进展，城市怎样留住人才？",
+      "text_sha256": "643e768ad3053d2c99dce3da55240f01bb73652723e026cc2cdf62a2735d0675",
+      "svg_sha256": "675a285bcbf9a69a9c8d793f5c21e4349738f801a5f6414f861d6d6564bcba29"
+    },
+    {
+      "page": 127,
+      "label": "110",
+      "title": "谁为长期维护付费，谁来认定贡献？",
+      "text_sha256": "05fd7ef26728b992097c9eae49ce217c1868001d922afaf07ed2fd438529a64b",
+      "svg_sha256": "2bcbe2656849865685ebd92e33742a616f259952bd5f1063cd5bc88f619b298a"
+    },
+    {
+      "page": 128,
+      "label": "111",
+      "title": "把独立接手能力纳入项目验收",
+      "text_sha256": "767ecdb09220dadfe6a8000e8232224756c61acd2059f509053e6b625ea3a2e0",
+      "svg_sha256": "5cdf42ee1e574417720bb8b69be64ca5bc3bb0bb3737d5eb08dff002e532e417"
+    },
+    {
+      "page": 129,
+      "label": "112",
+      "title": "结语　让更多使用者成为共同创造者",
+      "text_sha256": "4427b52f7c0b9cb8225e02917f38e56189a0fba4f2e067aa8544bc3fb686b658",
+      "svg_sha256": "4e87bd7831b85e838d68f478f75a76b6db396c91494beebfa851203a29969ff4"
+    },
+    {
+      "page": 130,
+      "label": "113",
+      "title": "附录查阅指南",
+      "text_sha256": "0f166b78fce611825bfbb46db1efd51279fdda040bae0a41cfd7d2f3878c9922",
+      "svg_sha256": "af22b4fe511b3d4fe90de5d5085b7faa2c6e9a3fded6f08987be768dd02214d4"
+    },
+    {
+      "page": 131,
+      "label": "114",
+      "title": "哪些评价方法有标准依据？",
+      "text_sha256": "4272bc4b3d1e30c79710f7216601ac0b82f538891de45e714ef35ea756e5357a",
+      "svg_sha256": "6ad688bd70cc2a03c6156af2dffb7558031d310e4a7f77ec5d8c7d3e185425b1"
+    },
+    {
+      "page": 132,
+      "label": "115",
+      "title": "从公开协作记录到年度观察指标",
+      "text_sha256": "d1fa82e1d7e084891516929670fbc2a08a5dcb8b133b55029f72c950f17a9207",
+      "svg_sha256": "90b2c93d538557b2d69b5fbf2576f321f406111afdbef95534fc22ef7afdac2d"
+    },
+    {
+      "page": 133,
+      "label": "116",
+      "title": "十次协作，为什么只算一个活跃账号？",
+      "text_sha256": "07bbb45d858680e109c1e70bd9fd72e15a928ae93c575ee3d14d3d1b1ce29e78",
+      "svg_sha256": "f3bef6c1507b9beaff9432615fe6e63c4ccd60e248a0b646c93cfa144712d812"
+    },
+    {
+      "page": 134,
+      "label": "117",
+      "title": "一个人参与两个仓库，贡献怎样相加？",
+      "text_sha256": "5c3886926df779013137560efb699df279435a09c0a1d824ce61b64f1836ce3d",
+      "svg_sha256": "3323ac9997b803c4c01145a926d88936c14da1200c77ef2a43c40287f194b426"
+    },
+    {
+      "page": 135,
+      "label": "118",
+      "title": "中国项目的影响，怎样与开发者的贡献区分？",
+      "text_sha256": "dd38392a2f93677b96f278f3688f6fc2440d6509d211eb53f8c9ff580ed8660e",
+      "svg_sha256": "c721f4f682441aea08d4108c97031225897d10c7fa89d7ee41eefe91a68426cb"
+    },
+    {
+      "page": 136,
+      "label": "119",
+      "title": "如何核对 ModelRank 的月度排名？",
+      "text_sha256": "263e0b2d2045c95ece063e5df3081e039aa3bf6d0b87d16f22c5545c418ede22",
+      "svg_sha256": "3e16d12e11ace3aac2d4b2ef27235c8e43f428d26decf4f2f12c88223f77b6eb"
+    },
+    {
+      "page": 137,
+      "label": "120",
+      "title": "模型能用到哪一步，许可允许做什么？",
+      "text_sha256": "1ec3946089a03c95ecf15529434e5a544d2b69a304482a55dba2cbd4aed49f83",
+      "svg_sha256": "0ff8f61de0f9b2f3a9e48b9c4892663e38129f4309a3a742b2f33245549d4db7"
+    },
+    {
+      "page": 138,
+      "label": "121",
+      "title": "415 个中国版本中，怎样找出 56 个“双高”？",
+      "text_sha256": "a747f5222ce79212494f89f45f96b24eaa60c914e702f57084d7ec93f133cf54",
+      "svg_sha256": "a0a2f374880e56bf687d29ab52e6fc708f104aaa233c2a074d0eb27b92bad53c"
+    },
+    {
+      "page": 139,
+      "label": "122",
+      "title": "跨平台估算与跨届追踪，怎样避免重复计数？",
+      "text_sha256": "05087c348d373839ee85336ef87d818e95c1ef8a04577b3aa63490a6eddc241d",
+      "svg_sha256": "a9d9a371f3b6dd1666600a8efd9717fedbbb2e26a2760ad9ac8655be2561c69c"
+    },
+    {
+      "page": 140,
+      "label": "123",
+      "title": "鸿蒙与欧拉合占 98.8% 还是 98.9%？",
+      "text_sha256": "fc41f26e95799e1db13524abe0627923f1808a67811b613b9e122f8b38f30a29",
+      "svg_sha256": "11c3c588515bfc576db1a2261202cf7d733c7e4f6e1ee4ae588c94f28427f851"
+    },
+    {
+      "page": 141,
+      "label": "124",
+      "title": "同一个项目有三个入口，怎样避免漏算？",
+      "text_sha256": "a5634816dac7fe22ab81423281a9cbea4300a7b98290bd7fca5c67b579f7090c",
+      "svg_sha256": "aaf7436f57e66a0dd4bd4365114a5d1f9e1b0c86170a1bc0a18c0a3b35e665b1"
+    },
+    {
+      "page": 142,
+      "label": "125",
+      "title": "怎样核对统计期、测算值和快照？",
+      "text_sha256": "f559a886d00a4ce384dca979834138d87e0a064f14f65902f8549c1b0669a9d4",
+      "svg_sha256": "1407dfdf0f34ec097a0433d33c956dcca4c4d1198f757035e3e902ff45adbb51"
+    },
+    {
+      "page": 143,
+      "label": "126",
+      "title": "从 29 项候选指标到 18 项中国观察量",
+      "text_sha256": "fab145d2b31888bbdce197f0f22eb708e06aec165afdaf0628d2c90f9cc5570b",
+      "svg_sha256": "aa963dbf45f6a2d66e7da36630cb599a418e89b4a00ec30d03051cfd8f893a5d"
+    },
+    {
+      "page": 144,
+      "label": "127",
+      "title": "谁在参与，项目主要在哪里协作？",
+      "text_sha256": "58f83b167b5d765e73497ac1281ae79c153785be393cf558a692e9ccf826c073",
+      "svg_sha256": "7bc85deafc6cac8f3669c7954ec176edefac38bab221368cb4c9083d140ae89d"
+    },
+    {
+      "page": 145,
+      "label": "128",
+      "title": "谁能独立接手，哪些成果得到复用？",
+      "text_sha256": "acae82df200218edb5a40c24ffa0ede882d880556c12de464876ea2fa8243e02",
+      "svg_sha256": "f525896bc0de35d1515518c7923fb7cacafcb16f9f1dcf23d47907aedee8ad78"
+    },
+    {
+      "page": 146,
+      "label": "129",
+      "title": "怎样核实使用成效和长期投入？",
+      "text_sha256": "55df1c522aefec2dde99c1010b74fd5e889f0a3c517f29b86d14cacedd0ac8bd",
+      "svg_sha256": "2f455c8ad566c095b1e621968fca9f5ab1774861914c9b3cc525dc1374470376"
+    },
+    {
+      "page": 147,
+      "label": "130",
+      "title": "开源鸿蒙文档仓库的 136.6 怎样算出？",
+      "text_sha256": "e5cce45195507c9154b1e96f4b413294fcc927bd67998a74d043a46ee54e90c4",
+      "svg_sha256": "71c3ecff625929fe138aa476edf4bc6a1d6cfc8b66f834467b7d60fa398f5336"
+    },
+    {
+      "page": 148,
+      "label": "131",
+      "title": "复核报告数据，怎样记录使用成效？",
+      "text_sha256": "bc6e25e4eaf726b1da8877260eeea5e8ac9e37b8d4639811cac865e05bcdd37d",
+      "svg_sha256": "4af4570b1a87c81134dff38a4492b0f191494f27dc531d204260c0223d66c3d2"
+    },
+    {
+      "page": 149,
+      "label": "132",
+      "title": "致谢",
+      "text_sha256": "4e64f9d72b21293a707e798c744bebe7f4af5a12ebf8f0f467a01586742b478a",
+      "svg_sha256": "2b47790a1a43949ba1470986638dc5aad20b9656d98f59794668028013f613d8"
+    },
+    {
+      "page": 150,
+      "label": "133",
+      "title": "后记　OSIDX 作为公共数据服务",
+      "text_sha256": "72f911f3e240977c773202ffd97d1ef119bcb53e92f7cf78bb1fd915531db8e7",
+      "svg_sha256": "b1629a62eeb5cec1bb8ee92f9b2f7873fe630bdfb9883f78f3d1a149eafc5296"
+    },
+    {
+      "page": 151,
+      "label": "134",
+      "title": "版本与引用说明",
+      "text_sha256": "c6f0bdbdd89af08ee38f05fd13ee53ddb8a8e30e98d48566174bbd224a34789f",
+      "svg_sha256": "20e0509cd3e7104ac7908d7adea066512a9802dc7cc460d23376d838a00543e3"
+    },
+    {
+      "page": 152,
+      "label": "封底",
+      "title": "封底",
+      "text_sha256": "19044593a19ddae1eeaf78a9444dd3712501fb34f007258446fb6e12484a5d6a",
+      "svg_sha256": "2e0502cc1b9fdf515d5ba52697afd818b06386b9b45bc6b85a3a1e2b2f889f79"
+    }
+  ]
+}

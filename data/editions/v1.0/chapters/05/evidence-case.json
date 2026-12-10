@@ -1,0 +1,90 @@
+{
+  "checked_on": "2026-12-03",
+  "standard": {
+    "view": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/grading-specification-reference.pdf",
+    "attachment_sha256": "777307467eaae3a1d14f8376f2178dd6c76319a9f3c78a552d8b2ac75756369f",
+    "attachment_bytes": 1092270,
+    "cover": "SJ/T XXXXX—XXXX",
+    "rule_sections": [
+      "6.2",
+      "7.1",
+      "7.2",
+      "7.3",
+      "8.3",
+      "8.4",
+      "附录 A"
+    ],
+    "effective": "2026-12-01",
+    "official": "https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/30c01f53adfe417fb25bf86f4b8a20d0.pdf#page=134"
+  },
+  "hf_summer": {
+    "article": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+    "published": "2026-08-14",
+    "scope": "HF summer Hub snapshot, report section 4",
+    "unit": "Qwen GGUF conversions recorded on HF",
+    "qwen_gguf": 28531,
+    "qwen_official": 54,
+    "other_accounts": 28477,
+    "article_sha256": "b730a4b607ccd69518f71efdb8cd77e1639d0b35c3ae302be5e1a7d163bb9e7d"
+  },
+  "hf_fall": {
+    "article": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "published_utc": "2026-11-30",
+    "figure": "https://cdn-uploads.huggingface.co/production/uploads/63a369d98c0c89dcae3b8329/CiWUJH_CU0RF3LK2Akfsc.png",
+    "figure_date": "2026-12-01",
+    "figure_title": "Where open-model derivatives come from",
+    "qwen_direct": 185640,
+    "google_direct": 88768,
+    "black_forest_labs_direct": 45772,
+    "scope_records": 3286022,
+    "unit": "direct one-hop derivative counts grouped by declared base model organization; multiple declared bases count once per base",
+    "figure_sha256": "64f075fbabda1af5b4e48eb2fc13408105c9b940be64754dbb042358afc1f47e",
+    "article_sha256": "a65394f452d53f433542fb5c173502aece6633e1b9314c9916b78a54e16374d7"
+  },
+  "deepseek": {
+    "upstream": {
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/a157fa3d494497a54586a333a23df6c2143e7697/README.md",
+      "revision": "a157fa3d494497a54586a333a23df6c2143e7697",
+      "snapshot_date": "2025-02-24",
+      "sha256": "d26d26ddb518fee60c6c6bf7a708bd751b1619d93a4944f188143693d956c77f"
+    },
+    "dataset": {
+      "url": "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/blob/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md",
+      "revision": "e4e141ec9dea9f8326f4d347be56105859b2bd68",
+      "snapshot_date": "2025-02-18",
+      "sha256": "87a0390ba632618254d50c1614feb6a5a7803a28710118e1705bab18bda5e64e"
+    },
+    "student": {
+      "url": "https://huggingface.co/open-r1/OpenR1-Qwen-7B/blob/ae96ffba622dede862815c00d64270028a9ee8e4/README.md",
+      "revision": "ae96ffba622dede862815c00d64270028a9ee8e4",
+      "snapshot_date": "2025-02-11",
+      "sha256": "2dcf97cfadfaa595fe19d5b2692c022da05926082b05be3905f590b8680f4c2b"
+    },
+    "project_article": "https://huggingface.co/blog/open-r1/update-2",
+    "article_date": "2025-02-10",
+    "benchmark": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500",
+    "team": "Hugging Face Open R1",
+    "source_model": "deepseek-ai/DeepSeek-R1",
+    "training_base": "Qwen/Qwen2.5-Math-7B-Instruct",
+    "result_model": "open-r1/OpenR1-Qwen-7B",
+    "solutions_per_problem": [
+      2,
+      4
+    ],
+    "default_questions": 93733,
+    "extended_questions": 131396,
+    "all_questions": 225129,
+    "train_subset": "default",
+    "epochs": 3,
+    "benchmark_questions": 500,
+    "student_math500_reported_pct": 90.6,
+    "independent_rerun": false,
+    "answer_check": "Most final answers were checked with Math-Verify, roughly 12% with a judge model. Each retained problem has at least one solution with a verified final answer.",
+    "rating_snapshot": "2026-10-17",
+    "strict_grade": "L2O3",
+    "training_code": "partial",
+    "training_data": "partial",
+    "brand_source": "https://github.com/deepseek-ai/DeepSeek-V2/blob/ec98ee3cbffc32104cd55dba8af884b3d772602a/figures/logo.svg",
+    "brand_sha256": "ac13bdc805820c46bf0faf053aa5d31f72b051794abfe1dd72a682f09de2966b"
+  }
+}

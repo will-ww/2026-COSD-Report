@@ -1,0 +1,71 @@
+﻿范围,月末,中国版本,中国指数,中国权重,美国版本,美国指数,美国权重,中国减美国
+开放权重,2024-01,Qwen-14B,102.18,Open weights,Llama 2-70B,105.95,Open weights,-3.77
+开放权重,2024-02,Qwen-14B,102.18,Open weights,Llama 2-70B,105.95,Open weights,-3.77
+开放权重,2024-03,Qwen-14B,102.18,Open weights,Llama 2-70B,105.95,Open weights,-3.77
+开放权重,2024-04,Qwen-14B,102.18,Open weights,Llama 3-70B,121.4,Open weights,-19.22
+开放权重,2024-05,"DeepSeek-V2 (MoE-236B, May 2024)",120.8,Open weights,Llama 3-70B,121.4,Open weights,-0.6
+开放权重,2024-06,Qwen2-72B,122.41,Open weights,Llama 3-70B,121.4,Open weights,1.01
+开放权重,2024-07,Qwen2-72B,122.41,Open weights,Llama 3.1-405B,127.92,Open weights,-5.51
+开放权重,2024-08,Qwen2-72B,122.41,Open weights,Llama 3.1-405B,127.92,Open weights,-5.51
+开放权重,2024-09,Qwen2.5-72B,127.22,Open weights,Llama 3.1-405B,127.92,Open weights,-0.7
+开放权重,2024-10,Qwen2.5-72B,127.22,Open weights,Llama 3.1-405B,127.92,Open weights,-0.7
+开放权重,2024-11,Qwen2.5-72B,127.22,Open weights,Llama 3.1-405B,127.92,Open weights,-0.7
+开放权重,2024-12,DeepSeek-V3,131.64,Open weights,Phi-4,129.29,Open weights,2.35
+开放权重,2025-01,DeepSeek-R1,138.57,Open weights,Phi-4,129.29,Open weights,9.28
+开放权重,2025-02,DeepSeek-R1,138.57,Open weights,Phi-4,129.29,Open weights,9.28
+开放权重,2025-03,DeepSeek-R1,138.57,Open weights,Phi-4,129.29,Open weights,9.28
+开放权重,2025-04,DeepSeek-R1,138.57,Open weights,Llama 4 Maverick,132.2,Open weights,6.37
+开放权重,2025-05,DeepSeek-R1 (May 2025),140.68,Open weights,Llama 4 Maverick,132.2,Open weights,8.48
+开放权重,2025-06,DeepSeek-R1 (May 2025),140.68,Open weights,Llama 4 Maverick,132.2,Open weights,8.48
+开放权重,2025-07,Qwen3-235B-A22B-Thinking (Jul 2025),143.27,Open weights,Llama 4 Maverick,132.2,Open weights,11.07
+开放权重,2025-08,Qwen3-235B-A22B-Thinking (Jul 2025),143.27,Open weights,gpt-oss-120b,140.26,Open weights,3.01
+开放权重,2025-09,DeepSeek-V3.2-Exp,144.4,Open weights,gpt-oss-120b,140.26,Open weights,4.14
+开放权重,2025-10,DeepSeek-V3.2-Exp,144.4,Open weights,gpt-oss-120b,140.26,Open weights,4.14
+开放权重,2025-11,Kimi K2 Thinking,145.44,Open weights,gpt-oss-120b,140.26,Open weights,5.18
+开放权重,2025-12,DeepSeek-V3.2,146.21,Open weights,gpt-oss-120b,140.26,Open weights,5.95
+开放权重,2026-01,Kimi K2.5,148.77,Open weights,gpt-oss-120b,140.26,Open weights,8.51
+开放权重,2026-02,Kimi K2.5,148.77,Open weights,gpt-oss-120b,140.26,Open weights,8.51
+开放权重,2026-03,Kimi K2.5,148.77,Open weights,gpt-oss-120b,140.26,Open weights,8.51
+开放权重,2026-04,Kimi K2.6,151.72,Open weights,Gemma 4 31B IT,144.09,Open weights,7.63
+开放权重,2026-05,Kimi K2.6,151.72,Open weights,Gemma 4 31B IT,144.09,Open weights,7.63
+开放权重,2026-06,GLM-5.2,153.02,Open weights,Nemotron 3 Ultra,146.97,Open weights,6.05
+开放权重,2026-07,Kimi K3,158.37,Open weights,Inkling-Small,150.72,Open weights,7.65
+开放权重,2026-08,Kimi K3,158.37,Open weights,Inkling-Small,150.72,Open weights,7.65
+开放权重,2026-09,Kimi K3,158.37,Open weights,Inkling-Small,150.72,Open weights,7.65
+开放权重,2026-10,Kimi K3.1 Pro,160.92,Open weights,Muse Spark Open,155.42,Open weights,5.5
+开放权重,2026-11,Kimi K3.1 Pro,160.92,Open weights,Muse Spark Open,155.42,Open weights,5.5
+全部模型,2024-01,Qwen-14B,102.18,Open weights,GPT-4 Turbo (Nov 2023),124.8,Closed weights,-22.62
+全部模型,2024-02,Qwen-14B,102.18,Open weights,Claude 3 Opus,125.6,Closed weights,-23.42
+全部模型,2024-03,Qwen-14B,102.18,Open weights,Claude 3 Opus,125.6,Closed weights,-23.42
+全部模型,2024-04,Qwen-14B,102.18,Open weights,GPT-4 Turbo (Apr 2024),125.91,Closed weights,-23.73
+全部模型,2024-05,"DeepSeek-V2 (MoE-236B, May 2024)",120.8,Open weights,GPT-4o (May 2024),128.11,Closed weights,-7.31
+全部模型,2024-06,Qwen2-72B,122.41,Open weights,Claude 3.5 Sonnet,130.0,Closed weights,-7.59
+全部模型,2024-07,Qwen2-72B,122.41,Open weights,Claude 3.5 Sonnet,130.0,Closed weights,-7.59
+全部模型,2024-08,Qwen2-72B,122.41,Open weights,Claude 3.5 Sonnet,130.0,Closed weights,-7.59
+全部模型,2024-09,Qwen2.5-72B,127.22,Open weights,o1-mini,135.27,Closed weights,-8.05
+全部模型,2024-10,Qwen2.5-72B,127.22,Open weights,o1-mini,135.27,Closed weights,-8.05
+全部模型,2024-11,Qwen2.5-72B,127.22,Open weights,o1-mini,135.27,Closed weights,-8.05
+全部模型,2024-12,DeepSeek-V3,131.64,Open weights,o1,141.17,Closed weights,-9.53
+全部模型,2025-01,DeepSeek-R1,138.57,Open weights,o1,141.17,Closed weights,-2.6
+全部模型,2025-02,DeepSeek-R1,138.57,Open weights,o1,141.17,Closed weights,-2.6
+全部模型,2025-03,DeepSeek-R1,138.57,Open weights,Gemini 2.5 Pro (Mar 2025),143.95,Closed weights,-5.38
+全部模型,2025-04,DeepSeek-R1,138.57,Open weights,o3,147.03,Closed weights,-8.46
+全部模型,2025-05,DeepSeek-R1 (May 2025),140.68,Open weights,o3,147.03,Closed weights,-6.35
+全部模型,2025-06,DeepSeek-R1 (May 2025),140.68,Open weights,o3-pro,147.43,Closed weights,-6.75
+全部模型,2025-07,Qwen3-235B-A22B-Thinking (Jul 2025),143.27,Open weights,o3-pro,147.43,Closed weights,-4.16
+全部模型,2025-08,Qwen3-235B-A22B-Thinking (Jul 2025),143.27,Open weights,GPT-5,150.0,Closed weights,-6.73
+全部模型,2025-09,DeepSeek-V3.2-Exp,144.4,Open weights,GPT-5,150.0,Closed weights,-5.6
+全部模型,2025-10,DeepSeek-V3.2-Exp,144.4,Open weights,GPT-5 Pro,151.33,Closed weights,-6.93
+全部模型,2025-11,Kimi K2 Thinking,145.44,Open weights,Gemini 3 Pro,152.99,Closed weights,-7.55
+全部模型,2025-12,DeepSeek-V3.2,146.21,Open weights,GPT-5.2 Pro,157.33,Closed weights,-11.12
+全部模型,2026-01,Kimi K2.5,148.77,Open weights,GPT-5.2 Pro,157.33,Closed weights,-8.56
+全部模型,2026-02,Kimi K2.5,148.77,Open weights,GPT-5.2 Pro,157.33,Closed weights,-8.56
+全部模型,2026-03,Qwen 3.6 Plus,148.9,Closed weights,GPT-5.4 Pro,160.19,Closed weights,-11.29
+全部模型,2026-04,Kimi K2.6,151.72,Open weights,GPT-5.5 Pro,162.69,Closed weights,-10.97
+全部模型,2026-05,Qwen3.7-Max,154.39,Closed weights,GPT-5.5 Pro,162.69,Closed weights,-8.3
+全部模型,2026-06,Qwen3.7-Max,154.39,Closed weights,Claude Fable 5,163.93,Closed weights,-9.54
+全部模型,2026-07,Kimi K3,158.37,Open weights,Claude Opus 5,164.41,Closed weights,-6.04
+全部模型,2026-08,Kimi K3,158.37,Open weights,Claude Opus 5,164.41,Closed weights,-6.04
+全部模型,2026-09,Kimi K3,158.37,Open weights,GPT-6 Astra,168.87,Closed weights,-10.5
+全部模型,2026-10,Kimi K3.1 Pro,160.92,Open weights,GPT-6 Astra,168.87,Closed weights,-7.95
+全部模型,2026-11,Kimi K3.1 Pro,160.92,Open weights,Claude Fable 5.2,172.87,Closed weights,-11.95

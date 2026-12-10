@@ -1,0 +1,890 @@
+﻿页码,完整模型ID,团队标签,发布地,主要用途,严格分级,训练代码,训练数据,训练环境,模型卡
+2,a-m-team/AM-Thinking-v1,am team,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/a-m-team/AM-Thinking-v1
+2,ACE-Step/ACE-Step-v1-3.5B,ACE-Step,中国,语音音频,L2O3,完整,完整,完整,https://huggingface.co/ACE-Step/ACE-Step-v1-3.5B
+2,ACE-Step/Ace-Step1.5,ACE-Step,中国,语音音频,L2O3,完整,完整,完整,https://huggingface.co/ACE-Step/Ace-Step1.5
+2,ACE-Step/acestep-captioner,ACE-Step,中国,语音音频,L2O3,部分,部分,完整,https://huggingface.co/ACE-Step/acestep-captioner
+2,ACE-Step/acestep-v15-base,ACE-Step,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/ACE-Step/acestep-v15-base
+2,ACE-Step/acestep-v15-sft,ACE-Step,中国,语音音频,L2O3,完整,完整,完整,https://huggingface.co/ACE-Step/acestep-v15-sft
+2,AIDC-AI/Ovis-Image-7B,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/AIDC-AI/Ovis-Image-7B
+2,AIDC-AI/Ovis2.5-2B,Alibaba,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/AIDC-AI/Ovis2.5-2B
+2,AIDC-AI/Ovis2.5-9B,Alibaba,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/AIDC-AI/Ovis2.5-9B
+2,AIDC-AI/Ovis2.6-30B-A3B,Alibaba,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/AIDC-AI/Ovis2.6-30B-A3B
+2,ali-vilab/ACE_Plus,ali-vilab,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/ali-vilab/ACE_Plus
+2,Alibaba-Apsara/DASD-4B-Thinking,Alibaba,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/Alibaba-Apsara/DASD-4B-Thinking
+2,Alibaba-DAMO-Academy/RynnEC-7B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Alibaba-DAMO-Academy/RynnEC-7B
+2,Alibaba-NLP/gte-base-en-v1.5,Alibaba-NLP,中国,检索,L2O3,部分,部分,部分,https://huggingface.co/Alibaba-NLP/gte-base-en-v1.5
+2,Alibaba-NLP/gte-large-en-v1.5,Alibaba,中国,检索,L2O3,部分,部分,部分,https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5
+2,Alibaba-NLP/gte-multilingual-base,Alibaba-NLP,中国,检索,L2O3,部分,部分,部分,https://huggingface.co/Alibaba-NLP/gte-multilingual-base
+2,Alibaba-NLP/gte-Qwen2-1.5B-instruct,Alibaba-NLP,中国,检索,L2O3,部分,部分,部分,https://huggingface.co/Alibaba-NLP/gte-Qwen2-1.5B-instruct
+2,Alibaba-NLP/gte-Qwen2-7B-instruct,Alibaba,中国,检索,L2O3,完整,部分,完整,https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct
+2,Alibaba-NLP/gte-reranker-modernbert-base,Alibaba,中国,检索,L2O3,部分,部分,完整,https://huggingface.co/Alibaba-NLP/gte-reranker-modernbert-base
+2,Alibaba-NLP/Tongyi-DeepResearch-30B-A3B,Alibaba,中国,语言文本,L2O3,完整,完整,完整,https://huggingface.co/Alibaba-NLP/Tongyi-DeepResearch-30B-A3B
+2,Alibaba-NLP/WebSailor-3B,Alibaba,中国,语言文本,L2O3,部分,部分,部分,https://huggingface.co/Alibaba-NLP/WebSailor-3B
+2,alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union,Alibaba,中国,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union
+2,alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1
+2,Alpha-VLLM/Lumina-DiMOO,Alpha-VLLM,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Alpha-VLLM/Lumina-DiMOO
+2,Alpha-VLLM/Lumina-mGPT-2.0,Alpha-VLLM,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Alpha-VLLM/Lumina-mGPT-2.0
+2,amphion/TaDiCodec,Amphion,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/amphion/TaDiCodec
+3,AngelSlim/HY-1.8B-2Bit,AngelSlim,中国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/AngelSlim/HY-1.8B-2Bit
+3,BAAI/bge-m3,BAAI,中国,检索,L4O3,完整,完整,完整,https://huggingface.co/BAAI/bge-m3
+3,BAAI/bge-reranker-v2-m3,BAAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/BAAI/bge-reranker-v2-m3
+3,BAAI/Emu3.5,BAAI,中国,多模态对话,L2O3,部分,完整,完整,https://huggingface.co/BAAI/Emu3.5
+3,BAAI/Emu3.5-Image,BAAI,中国,视觉与三维,L2O3,部分,完整,完整,https://huggingface.co/BAAI/Emu3.5-Image
+3,BAAI/Video-XL-2,BAAI,中国,多模态对话,L4O3,完整,完整,完整,https://huggingface.co/BAAI/Video-XL-2
+3,baidu/ERNIE-4.5-0.3B-PT,Baidu,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-0.3B-PT
+3,baidu/ERNIE-4.5-21B-A3B-PT,Baidu,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-PT
+3,baidu/ERNIE-4.5-21B-A3B-Thinking,Baidu,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-Thinking
+3,baidu/ERNIE-4.5-300B-A47B-PT,Baidu,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-300B-A47B-PT
+3,baidu/ERNIE-4.5-VL-28B-A3B-Paddle,Baidu,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-VL-28B-A3B-Paddle
+3,baidu/ERNIE-4.5-VL-28B-A3B-PT,Baidu,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/baidu/ERNIE-4.5-VL-28B-A3B-PT
+3,baidu/ERNIE-4.5-VL-28B-A3B-Thinking,Baidu,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-VL-28B-A3B-Thinking
+3,baidu/ERNIE-4.5-VL-424B-A47B-Base-Paddle,Baidu,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-VL-424B-A47B-Base-Paddle
+3,baidu/ERNIE-4.5-VL-424B-A47B-Base-PT,Baidu,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-VL-424B-A47B-Base-PT
+3,baidu/ERNIE-4.5-VL-424B-A47B-PT,Baidu,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/baidu/ERNIE-4.5-VL-424B-A47B-PT
+3,baidu/Qianfan-OCR,Baidu,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/baidu/Qianfan-OCR
+3,baidu/Qianfan-VL-3B,Baidu,中国,多模态对话,L2O1,部分,部分,完整,https://huggingface.co/baidu/Qianfan-VL-3B
+3,baidu/Qianfan-VL-70B,Baidu,中国,多模态对话,L2O1,部分,部分,完整,https://huggingface.co/baidu/Qianfan-VL-70B
+3,baidu/Qianfan-VL-8B,Baidu,中国,多模态对话,L2O1,部分,部分,完整,https://huggingface.co/baidu/Qianfan-VL-8B
+3,bytedance-research/HuMo,ByteDance,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/bytedance-research/HuMo
+3,bytedance-research/Phantom,ByteDance,中国,视觉与三维,L2O3,部分,完整,完整,https://huggingface.co/bytedance-research/Phantom
+3,ByteDance-Seed/Seed-Coder-8B-Base,ByteDance,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Base
+3,ByteDance-Seed/Seed-Coder-8B-Instruct,ByteDance,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Instruct
+3,ByteDance-Seed/Seed-Coder-8B-Reasoning,ByteDance,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Reasoning
+3,ByteDance-Seed/Seed-OSS-36B-Instruct,ByteDance,中国,语言文本,L1O3,部分,部分,完整,https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct
+4,ByteDance-Seed/Seed-X-Instruct-7B,ByteDance,中国,语言文本,L2O1,部分,完整,完整,https://huggingface.co/ByteDance-Seed/Seed-X-Instruct-7B
+4,ByteDance-Seed/Seed-X-PPO-7B,ByteDance,中国,语言文本,L2O1,部分,完整,完整,https://huggingface.co/ByteDance-Seed/Seed-X-PPO-7B
+4,ByteDance-Seed/Stable-DiffCoder-8B-Instruct,ByteDance,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/ByteDance-Seed/Stable-DiffCoder-8B-Instruct
+4,ByteDance-Seed/UI-TARS-1.5-7B,ByteDance,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B
+4,ByteDance/BindWeave,ByteDance,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/ByteDance/BindWeave
+4,ByteDance/Dolphin,ByteDance,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/ByteDance/Dolphin
+4,ByteDance/Dolphin-v2,ByteDance,中国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/ByteDance/Dolphin-v2
+4,ByteDance/MegaTTS3,ByteDance,中国,语音音频,L1O3,部分,部分,完整,https://huggingface.co/ByteDance/MegaTTS3
+4,ByteDance/Ouro-1.4B,ByteDance,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ByteDance/Ouro-1.4B
+4,ByteDance/Ouro-2.6B,ByteDance,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ByteDance/Ouro-2.6B
+4,ByteDance/Ouro-2.6B-Thinking,ByteDance,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ByteDance/Ouro-2.6B-Thinking
+4,deepseek-ai/DeepSeek-OCR,DeepSeek,中国,多模态对话,L2O3,部分,完整,完整,https://huggingface.co/deepseek-ai/DeepSeek-OCR
+4,deepseek-ai/DeepSeek-OCR-2,DeepSeek,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-OCR-2
+4,deepseek-ai/DeepSeek-Prover-V2-671B,DeepSeek,中国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-Prover-V2-671B
+4,deepseek-ai/DeepSeek-Prover-V2-7B,DeepSeek,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/deepseek-ai/DeepSeek-Prover-V2-7B
+4,deepseek-ai/DeepSeek-R1,DeepSeek,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-R1
+4,deepseek-ai/DeepSeek-R1-0528,DeepSeek,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-R1-0528
+4,deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,DeepSeek,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B
+4,deepseek-ai/DeepSeek-R1-Distill-Llama-8B,DeepSeek,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+4,deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,DeepSeek,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+4,deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,DeepSeek,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
+4,deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,DeepSeek,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+4,deepseek-ai/DeepSeek-V3,DeepSeek,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/deepseek-ai/DeepSeek-V3
+4,deepseek-ai/DeepSeek-V3-0324,DeepSeek,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/deepseek-ai/DeepSeek-V3-0324
+4,deepseek-ai/DeepSeek-V3.1-Base,DeepSeek,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Base
+4,deepseek-ai/DeepSeek-V3.2,DeepSeek,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/deepseek-ai/DeepSeek-V3.2
+5,deepseek-ai/DeepSeek-V3.2-Exp,DeepSeek,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp
+5,deepseek-ai/DeepSeek-V3.2-Speciale,DeepSeek,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale
+5,deepseek-ai/DeepSeek-V4-Flash-0731,DeepSeek,中国,语言文本,L2O3,部分,部分,部分,https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731
+5,deepseek-ai/DeepSeek-V4-Flash-Base,DeepSeek,中国,语言文本,L2O3,缺项,部分,部分,https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Base
+5,deepseek-ai/DeepSeek-V4-Flash-Vision-Exp,DeepSeek,中国,多模态对话,L2O3,缺项,部分,部分,https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp
+5,deepseek-ai/DeepSeek-V4-Pro-0813,DeepSeek,中国,语言文本,L2O3,部分,部分,部分,https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813
+5,deepseek-ai/DeepSeek-V4-Pro-Base,DeepSeek,中国,语言文本,L2O3,缺项,部分,部分,https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-Base
+5,deepseek-ai/DeepSeek-V4.1-Flash,DeepSeek,中国,多模态对话,L2O3,缺项,部分,部分,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
+5,deepseek-ai/deepseek-vl2,DeepSeek,中国,多模态对话,L2O1,部分,部分,完整,https://huggingface.co/deepseek-ai/deepseek-vl2
+5,deepseek-ai/Janus-Pro-7B,DeepSeek,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/deepseek-ai/Janus-Pro-7B
+5,depth-anything/DA3NESTED-GIANT-LARGE,Depth Anything,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/depth-anything/DA3NESTED-GIANT-LARGE
+5,DiffSynth-Studio/Qwen-Image-i2L,DiffSynth-Studio,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/DiffSynth-Studio/Qwen-Image-i2L
+5,Dream-org/Dream-v0-Instruct-7B,Dream Org,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Dream-org/Dream-v0-Instruct-7B
+5,FireRedTeam/FireRed-Image-Edit-1.0,FireRedTeam,中国,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/FireRedTeam/FireRed-Image-Edit-1.0
+5,FireRedTeam/FireRed-Image-Edit-1.1,FireRedTeam,中国,视觉与三维,L2O3,完整,完整,完整,https://huggingface.co/FireRedTeam/FireRed-Image-Edit-1.1
+5,FireRedTeam/FireRedTTS2,FireRedTeam,中国,语音音频,L2O2,完整,部分,完整,https://huggingface.co/FireRedTeam/FireRedTTS2
+5,FoundationVision/InfinityStar,FoundationVision,中国,视觉与三维,L2O3,部分,部分,部分,https://huggingface.co/FoundationVision/InfinityStar
+5,FunAudioLLM/Fun-ASR-Nano-2512,Alibaba,中国,语音音频,L2O3,完整,完整,完整,https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512
+5,FunAudioLLM/Fun-Audio-Chat-8B,Alibaba,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B
+5,FunAudioLLM/Fun-CosyVoice3-0.5B-2512,Alibaba,中国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512
+5,FunAudioLLM/ThinkSound,Alibaba,中国,视觉与三维,L2O1,完整,完整,完整,https://huggingface.co/FunAudioLLM/ThinkSound
+5,Genius-Society/chatglm_6b,Genius Society,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Genius-Society/chatglm_6b
+5,Genius-Society/ViT,Genius Society,中国,视觉与三维,L2O3,部分,部分,部分,https://huggingface.co/Genius-Society/ViT
+5,GSAI-ML/LLaDA-8B-Base,GSAI-ML,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/GSAI-ML/LLaDA-8B-Base
+5,GSAI-ML/LLaDA-8B-Instruct,GSAI-ML,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/GSAI-ML/LLaDA-8B-Instruct
+5,HiDream-ai/HiDream-E1-1,HiDream.ai,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/HiDream-ai/HiDream-E1-1
+6,HiDream-ai/HiDream-E1-Full,HiDream.ai,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/HiDream-ai/HiDream-E1-Full
+6,HiDream-ai/HiDream-I1-Dev,HiDream.ai,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/HiDream-ai/HiDream-I1-Dev
+6,HiDream-ai/HiDream-I1-Fast,HiDream.ai,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/HiDream-ai/HiDream-I1-Fast
+6,HiDream-ai/HiDream-I1-Full,HiDream.ai,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/HiDream-ai/HiDream-I1-Full
+6,iFlyBot/iFlyBotVLM,iFlyBot,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/iFlyBot/iFlyBotVLM
+6,inclusionAI/AReaL-1.5B-Preview-Stage-1,inclusionAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/inclusionAI/AReaL-1.5B-Preview-Stage-1
+6,inclusionAI/AReaL-boba-2-14B,inclusionAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/inclusionAI/AReaL-boba-2-14B
+6,inclusionAI/AReaL-boba-2-14B-Open,inclusionAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/inclusionAI/AReaL-boba-2-14B-Open
+6,inclusionAI/AReaL-boba-2-32B,inclusionAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/inclusionAI/AReaL-boba-2-32B
+6,inclusionAI/AReaL-boba-2-8B,inclusionAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/inclusionAI/AReaL-boba-2-8B
+6,inclusionAI/AReaL-boba-2-8B-Open,inclusionAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/inclusionAI/AReaL-boba-2-8B-Open
+6,inclusionAI/Ling-1T,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ling-1T
+6,inclusionAI/Ling-2.5-1T,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ling-2.5-1T
+6,inclusionAI/Ling-Coder-lite,inclusionAI,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/inclusionAI/Ling-Coder-lite
+6,inclusionAI/Ling-Coder-lite-base,inclusionAI,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/inclusionAI/Ling-Coder-lite-base
+6,inclusionAI/Ling-flash-2.0,inclusionAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/inclusionAI/Ling-flash-2.0
+6,inclusionAI/Ling-lite,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ling-lite
+6,inclusionAI/Ling-lite-1.5,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ling-lite-1.5
+6,inclusionAI/Ling-lite-1.5-2506,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ling-lite-1.5-2506
+6,inclusionAI/Ling-lite-1.5-2507,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ling-lite-1.5-2507
+6,inclusionAI/Ling-lite-base,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ling-lite-base
+6,inclusionAI/Ling-lite-base-1.5,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ling-lite-base-1.5
+6,inclusionAI/Ling-mini-2.0,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ling-mini-2.0
+6,inclusionAI/Ling-plus,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ling-plus
+6,inclusionAI/Ling-plus-base,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ling-plus-base
+6,inclusionAI/LLaDA2.0-flash-preview,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/LLaDA2.0-flash-preview
+7,inclusionAI/LLaDA2.0-mini-preview,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/LLaDA2.0-mini-preview
+7,inclusionAI/LLaDA2.1-flash,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/LLaDA2.1-flash
+7,inclusionAI/LLaDA2.1-mini,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/LLaDA2.1-mini
+7,inclusionAI/Ming-flash-omni-2.0,inclusionAI,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ming-flash-omni-2.0
+7,inclusionAI/Ming-Lite-Uni,inclusionAI,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ming-Lite-Uni
+7,inclusionAI/Ming-UniAudio-16B-A3B,inclusionAI,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ming-UniAudio-16B-A3B
+7,inclusionAI/Ming-UniVision-16B-A3B,inclusionAI,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ming-UniVision-16B-A3B
+7,inclusionAI/Ring-1T,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ring-1T
+7,inclusionAI/Ring-1T-preview,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ring-1T-preview
+7,inclusionAI/Ring-2.5-1T,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ring-2.5-1T
+7,inclusionAI/Ring-flash-2.0,inclusionAI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/inclusionAI/Ring-flash-2.0
+7,inclusionAI/Ring-flash-linear-2.0,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ring-flash-linear-2.0
+7,inclusionAI/Ring-lite,inclusionAI,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/inclusionAI/Ring-lite
+7,inclusionAI/Ring-lite-2506,inclusionAI,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/inclusionAI/Ring-lite-2506
+7,inclusionAI/Ring-lite-2507,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ring-lite-2507
+7,inclusionAI/Ring-lite-distill-preview,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ring-lite-distill-preview
+7,inclusionAI/Ring-lite-linear-preview,inclusionAI,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/inclusionAI/Ring-lite-linear-preview
+7,inclusionAI/Ring-mini-2.0,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ring-mini-2.0
+7,inclusionAI/Ring-mini-linear-2.0,inclusionAI,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/inclusionAI/Ring-mini-linear-2.0
+7,IndexTeam/Index-anisora,Index Team,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/IndexTeam/Index-anisora
+7,IndexTeam/Index-TTS,Index Team,中国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/IndexTeam/Index-TTS
+7,IndexTeam/IndexTTS-2,Index Team,中国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/IndexTeam/IndexTTS-2
+7,internlm/Intern-S1,InternLM,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/internlm/Intern-S1
+7,internlm/Intern-S1-mini,InternLM,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/internlm/Intern-S1-mini
+7,internlm/Intern-S1-Pro,InternLM,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/internlm/Intern-S1-Pro
+7,internlm/internlm3-8b-instruct,InternLM,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/internlm/internlm3-8b-instruct
+8,InternRobotics/F1-VLA,Intern Robotics,中国,其他,L3O1,完整,完整,完整,https://huggingface.co/InternRobotics/F1-VLA
+8,jdopensource/JoyAI-LLM-Flash,jdopensource,中国,语言文本,L2O1,部分,部分,部分,https://huggingface.co/jdopensource/JoyAI-LLM-Flash
+8,KlingTeam/SVG-T2I,KlingTeam,中国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/KlingTeam/SVG-T2I
+8,Kwai-Keye/Keye-VL-1_5-8B,Kuaishou,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Kwai-Keye/Keye-VL-1_5-8B
+8,Kwai-Klear/Klear-46B-A2.5B-Instruct,Kuaishou,中国,语言文本,L2O3,完整,完整,完整,https://huggingface.co/Kwai-Klear/Klear-46B-A2.5B-Instruct
+8,Kwaipilot/KAT-Dev,Kuaishou,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Kwaipilot/KAT-Dev
+8,Kwaipilot/KAT-Dev-72B-Exp,Kuaishou,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Kwaipilot/KAT-Dev-72B-Exp
+8,Kwaipilot/KAT-V1-40B,Kuaishou,中国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/Kwaipilot/KAT-V1-40B
+8,Logics-MLLM/Logics-Parsing,Logics-MLLM,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Logics-MLLM/Logics-Parsing
+8,MeiGen-AI/InfiniteTalk,MeiGen-AI,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/MeiGen-AI/InfiniteTalk
+8,MeiGen-AI/MeiGen-MultiTalk,MeiGen-AI,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/MeiGen-AI/MeiGen-MultiTalk
+8,meituan-longcat/LongCat-Flash-Chat,LongCat,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/meituan-longcat/LongCat-Flash-Chat
+8,meituan-longcat/LongCat-Flash-Lite,LongCat,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/meituan-longcat/LongCat-Flash-Lite
+8,meituan-longcat/LongCat-Flash-Omni,LongCat,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/meituan-longcat/LongCat-Flash-Omni
+8,meituan-longcat/LongCat-Flash-Thinking-2601,LongCat,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking-2601
+8,meituan-longcat/LongCat-Image,LongCat,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/meituan-longcat/LongCat-Image
+8,meituan-longcat/LongCat-Image-Edit,LongCat,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/meituan-longcat/LongCat-Image-Edit
+8,meituan-longcat/LongCat-Video,LongCat,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/meituan-longcat/LongCat-Video
+8,meituan-longcat/LongCat-Video-Avatar,LongCat,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/meituan-longcat/LongCat-Video-Avatar
+8,MetaStoneTec/MetaStone-S1-32B,MetaStoneTec,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/MetaStoneTec/MetaStone-S1-32B
+8,MetaStoneTec/XBai-o4,MetaStoneTec,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/MetaStoneTec/XBai-o4
+8,MiniMaxAI/MiniMax-M2,MiniMax,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/MiniMaxAI/MiniMax-M2
+8,MiniMaxAI/MiniMax-M2.1,MiniMax,中国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/MiniMaxAI/MiniMax-M2.1
+8,MiniMaxAI/MiniMax-M2.5,MiniMax,中国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/MiniMaxAI/MiniMax-M2.5
+8,MochunniaN1/One-to-All-14b,MochunniaN1,中国,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/MochunniaN1/One-to-All-14b
+8,moonshotai/Kimi-Audio-7B,Moonshot AI,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/moonshotai/Kimi-Audio-7B
+9,moonshotai/Kimi-Audio-7B-Instruct,Moonshot AI,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct
+9,moonshotai/Kimi-K2-Base,Moonshot AI,中国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/moonshotai/Kimi-K2-Base
+9,moonshotai/Kimi-K2-Instruct,Moonshot AI,中国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/moonshotai/Kimi-K2-Instruct
+9,moonshotai/Kimi-K2-Instruct-0905,Moonshot AI,中国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905
+9,moonshotai/Kimi-K2-Thinking,Moonshot AI,中国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/moonshotai/Kimi-K2-Thinking
+9,moonshotai/Kimi-K2.5,Moonshot AI,中国,多模态对话,L2O1,部分,部分,完整,https://huggingface.co/moonshotai/Kimi-K2.5
+9,moonshotai/Kimi-Linear-48B-A3B-Base,Moonshot AI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Base
+9,moonshotai/Kimi-Linear-48B-A3B-Instruct,Moonshot AI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct
+9,moonshotai/Kimi-VL-A3B-Instruct,Moonshot AI,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/moonshotai/Kimi-VL-A3B-Instruct
+9,moonshotai/Kimi-VL-A3B-Thinking,Moonshot AI,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking
+9,moonshotai/Kimi-VL-A3B-Thinking-2506,Moonshot AI,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking-2506
+9,moonshotai/Moonlight-16B-A3B-Instruct,Moonshot AI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/moonshotai/Moonlight-16B-A3B-Instruct
+9,MYZY-AI/Muyan-TTS,MYZY-AI,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/MYZY-AI/Muyan-TTS
+9,Nanbeige/Nanbeige4-3B-Base,Nanbeige LLM Lab,中国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/Nanbeige/Nanbeige4-3B-Base
+9,Nanbeige/Nanbeige4-3B-Thinking-2511,Nanbeige LLM Lab,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Nanbeige/Nanbeige4-3B-Thinking-2511
+9,Nanbeige/Nanbeige4.1-3B,Nanbeige LLM Lab,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Nanbeige/Nanbeige4.1-3B
+9,NewBie-AI/NewBie-image-Exp0.1,NewBie AI,中国,视觉与三维,L1O1,缺项,缺项,缺项,https://huggingface.co/NewBie-AI/NewBie-image-Exp0.1
+9,openbmb/AgentCPM-GUI,OpenBMB,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/openbmb/AgentCPM-GUI
+9,openbmb/AgentCPM-Report,OpenBMB,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/openbmb/AgentCPM-Report
+9,openbmb/MiniCPM-o-2_6,OpenBMB,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/openbmb/MiniCPM-o-2_6
+9,openbmb/MiniCPM-o-4_5,OpenBMB,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/openbmb/MiniCPM-o-4_5
+9,openbmb/MiniCPM-SALA,OpenBMB,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/openbmb/MiniCPM-SALA
+9,openbmb/MiniCPM-V-4,OpenBMB,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/openbmb/MiniCPM-V-4
+9,openbmb/MiniCPM-V-4_5,OpenBMB,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/openbmb/MiniCPM-V-4_5
+9,openbmb/MiniCPM4.1-8B,OpenBMB,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/openbmb/MiniCPM4.1-8B
+9,openbmb/VoxCPM-0.5B,OpenBMB,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/openbmb/VoxCPM-0.5B
+10,openbmb/VoxCPM1.5,OpenBMB,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/openbmb/VoxCPM1.5
+10,opendatalab/MinerU2.5-2509-1.2B,OpenDataLab,中国,多模态对话,L2O2,完整,部分,完整,https://huggingface.co/opendatalab/MinerU2.5-2509-1.2B
+10,opendatalab/PDF-Extract-Kit-1.0,OpenDataLab,中国,多模态对话,L2O2,完整,部分,完整,https://huggingface.co/opendatalab/PDF-Extract-Kit-1.0
+10,OpenGVLab/InternVL3-14B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3-14B
+10,OpenGVLab/InternVL3-1B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3-1B
+10,OpenGVLab/InternVL3-78B,InternLM,中国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3-78B
+10,OpenGVLab/InternVL3-8B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3-8B
+10,OpenGVLab/InternVL3_5-14B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3_5-14B
+10,OpenGVLab/InternVL3_5-1B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3_5-1B
+10,OpenGVLab/InternVL3_5-241B-A28B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3_5-241B-A28B
+10,OpenGVLab/InternVL3_5-2B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3_5-2B
+10,OpenGVLab/InternVL3_5-30B-A3B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3_5-30B-A3B
+10,OpenGVLab/InternVL3_5-38B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3_5-38B
+10,OpenGVLab/InternVL3_5-4B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3_5-4B
+10,OpenGVLab/InternVL3_5-8B,InternLM,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/OpenGVLab/InternVL3_5-8B
+10,OpenMOSS-Team/MOSS-TTS,OpenMOSS-Team,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/OpenMOSS-Team/MOSS-TTS
+10,OpenMOSS-Team/MOSS-TTS-Realtime,OpenMOSS-Team,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Realtime
+10,OpenMOSS-Team/MOSS-TTSD-v1.0,OpenMOSS-Team,中国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/OpenMOSS-Team/MOSS-TTSD-v1.0
+10,OpenMOSS-Team/MOSS-VoiceGenerator,OpenMOSS-Team,中国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/OpenMOSS-Team/MOSS-VoiceGenerator
+10,OpenMOSS-Team/MOVA-360p,OpenMOSS-Team,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/OpenMOSS-Team/MOVA-360p
+10,OpenMOSS-Team/MOVA-720p,OpenMOSS-Team,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/OpenMOSS-Team/MOVA-720p
+10,PaddlePaddle/PP-DocLayoutV3,PaddlePaddle,中国,视觉与三维,L1O3,缺项,缺项,缺项,https://huggingface.co/PaddlePaddle/PP-DocLayoutV3
+10,Qika/DeepMedix-R1,Qika,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Qika/DeepMedix-R1
+10,Qwen/Qwen-Image,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen-Image
+10,Qwen/Qwen-Image-2512,Alibaba,中国,视觉与三维,L2O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen-Image-2512
+11,Qwen/Qwen-Image-Edit,Alibaba,中国,视觉与三维,L2O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen-Image-Edit
+11,Qwen/Qwen-Image-Edit-2509,Alibaba,中国,视觉与三维,L2O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen-Image-Edit-2509
+11,Qwen/Qwen-Image-Edit-2511,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen-Image-Edit-2511
+11,Qwen/Qwen-Image-Layered,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen-Image-Layered
+11,Qwen/Qwen2.5-0.5B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen2.5-0.5B
+11,Qwen/Qwen2.5-1.5B-Instruct,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct
+11,Qwen/Qwen2.5-3B-Instruct,Alibaba,中国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/Qwen/Qwen2.5-3B-Instruct
+11,Qwen/Qwen2.5-7B-Instruct,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+11,Qwen/Qwen2.5-Coder-32B-Instruct,Alibaba,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct
+11,Qwen/Qwen2.5-Coder-7B-Instruct,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct
+11,Qwen/Qwen2.5-Omni-3B,Alibaba,中国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/Qwen/Qwen2.5-Omni-3B
+11,Qwen/Qwen2.5-Omni-7B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen2.5-Omni-7B
+11,Qwen/Qwen2.5-VL-3B-Instruct,Alibaba,中国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct
+11,Qwen/Qwen2.5-VL-72B-Instruct,Alibaba,中国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct
+11,Qwen/Qwen2.5-VL-7B-Instruct,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct
+11,Qwen/Qwen3-0.6B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-0.6B
+11,Qwen/Qwen3-1.7B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-1.7B
+11,Qwen/Qwen3-14B,Alibaba,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen3-14B
+11,Qwen/Qwen3-235B-A22B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-235B-A22B
+11,Qwen/Qwen3-235B-A22B-Instruct-2507,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507
+11,Qwen/Qwen3-235B-A22B-Thinking-2507,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507
+11,Qwen/Qwen3-30B-A3B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-30B-A3B
+11,Qwen/Qwen3-30B-A3B-Instruct-2507,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507
+11,Qwen/Qwen3-30B-A3B-Thinking-2507,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507
+11,Qwen/Qwen3-32B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-32B
+11,Qwen/Qwen3-4B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-4B
+12,Qwen/Qwen3-4B-Instruct-2507,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+12,Qwen/Qwen3-4B-SafeRL,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-4B-SafeRL
+12,Qwen/Qwen3-4B-Thinking-2507,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507
+12,Qwen/Qwen3-8B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-8B
+12,Qwen/Qwen3-ASR-0.6B,Alibaba,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-ASR-0.6B
+12,Qwen/Qwen3-ASR-1.7B,Alibaba,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-ASR-1.7B
+12,Qwen/Qwen3-Coder-30B-A3B-Instruct,Alibaba,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct
+12,Qwen/Qwen3-Coder-480B-A35B-Instruct,Alibaba,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct
+12,Qwen/Qwen3-Coder-Next,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-Coder-Next
+12,Qwen/Qwen3-Coder-Next-Base,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-Coder-Next-Base
+12,Qwen/Qwen3-Embedding-0.6B,Alibaba,中国,检索,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-Embedding-0.6B
+12,Qwen/Qwen3-Embedding-8B,Alibaba,中国,检索,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-Embedding-8B
+12,Qwen/Qwen3-ForcedAligner-0.6B,Alibaba,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B
+12,Qwen/Qwen3-Next-80B-A3B-Instruct,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct
+12,Qwen/Qwen3-Next-80B-A3B-Thinking,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking
+12,Qwen/Qwen3-Omni-30B-A3B-Instruct,Alibaba,中国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct
+12,Qwen/Qwen3-Omni-30B-A3B-Thinking,Alibaba,中国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Thinking
+12,Qwen/Qwen3-TTS-12Hz-0.6B-Base,Alibaba,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+12,Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice,Alibaba,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice
+12,Qwen/Qwen3-TTS-12Hz-1.7B-Base,Alibaba,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base
+12,Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,Alibaba,中国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice
+12,Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,Alibaba,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+12,Qwen/Qwen3-VL-235B-A22B-Instruct,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct
+12,Qwen/Qwen3-VL-235B-A22B-Thinking,Alibaba,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Thinking
+12,Qwen/Qwen3-VL-2B-Instruct,Alibaba,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+12,Qwen/Qwen3-VL-2B-Thinking,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-2B-Thinking
+13,Qwen/Qwen3-VL-30B-A3B-Instruct,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct
+13,Qwen/Qwen3-VL-30B-A3B-Thinking,Alibaba,中国,多模态对话,L2O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Thinking
+13,Qwen/Qwen3-VL-32B-Instruct,Alibaba,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct
+13,Qwen/Qwen3-VL-4B-Instruct,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct
+13,Qwen/Qwen3-VL-4B-Thinking,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-4B-Thinking
+13,Qwen/Qwen3-VL-8B-Instruct,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct
+13,Qwen/Qwen3-VL-8B-Thinking,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-8B-Thinking
+13,Qwen/Qwen3-VL-Embedding-2B,Alibaba,中国,检索,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B
+13,Qwen/Qwen3-VL-Embedding-8B,Alibaba,中国,检索,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B
+13,Qwen/Qwen3-VL-Reranker-2B,Alibaba,中国,检索,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B
+13,Qwen/Qwen3-VL-Reranker-8B,Alibaba,中国,检索,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B
+13,Qwen/Qwen3.5-0.8B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-0.8B
+13,Qwen/Qwen3.5-122B-A10B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-122B-A10B
+13,Qwen/Qwen3.5-27B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-27B
+13,Qwen/Qwen3.5-2B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-2B
+13,Qwen/Qwen3.5-35B-A3B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-35B-A3B
+13,Qwen/Qwen3.5-35B-A3B-Base,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-35B-A3B-Base
+13,Qwen/Qwen3.5-397B-A17B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-397B-A17B
+13,Qwen/Qwen3.5-4B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-4B
+13,Qwen/Qwen3.5-9B,Alibaba,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Qwen/Qwen3.5-9B
+13,Qwen/QwQ-32B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/QwQ-32B
+13,Qwen/QwQ-32B-Preview,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Qwen/QwQ-32B-Preview
+13,Qwen/WorldPM-72B,Alibaba,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/Qwen/WorldPM-72B
+13,rednote-hilab/dots.llm1.base,rednote-hilab,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/rednote-hilab/dots.llm1.base
+13,rednote-hilab/dots.llm1.inst,rednote-hilab,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/rednote-hilab/dots.llm1.inst
+13,rednote-hilab/dots.ocr,rednote-hilab,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/rednote-hilab/dots.ocr
+14,rednote-hilab/dots.vlm1.inst,rednote-hilab,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/rednote-hilab/dots.vlm1.inst
+14,robbyant/lingbot-world-base-cam,robbyant,中国,视觉与三维,L1O3,完整,部分,完整,https://huggingface.co/robbyant/lingbot-world-base-cam
+14,RUC-DataLab/DeepAnalyze-8B,RUC-DataLab,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/RUC-DataLab/DeepAnalyze-8B
+14,sand-ai/MAGI-1,Sand AI,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/sand-ai/MAGI-1
+14,ScienceOne-AI/S1-Base-671B,ScienceOne-AI,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/ScienceOne-AI/S1-Base-671B
+14,Soul-AILab/SoulX-Podcast-1.7B,Soul-AILab,中国,语音音频,L2O3,部分,部分,部分,https://huggingface.co/Soul-AILab/SoulX-Podcast-1.7B
+14,Soul-AILab/SoulX-Singer,Soul-AILab,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Soul-AILab/SoulX-Singer
+14,Spirit-AI-robotics/Spirit-v1.5,Spirit-AI-robotics,中国,其他,L2O3,部分,部分,完整,https://huggingface.co/Spirit-AI-robotics/Spirit-v1.5
+14,starvector/starvector-8b-im2svg,starvector,中国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/starvector/starvector-8b-im2svg
+14,stepfun-ai/NextStep-1-Large,StepFun,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/stepfun-ai/NextStep-1-Large
+14,stepfun-ai/NextStep-1-Large-Edit,StepFun,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/stepfun-ai/NextStep-1-Large-Edit
+14,stepfun-ai/Step-3.5-Flash,StepFun,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/stepfun-ai/Step-3.5-Flash
+14,stepfun-ai/Step-Audio-2-mini,StepFun,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/stepfun-ai/Step-Audio-2-mini
+14,stepfun-ai/Step-Audio-Chat,StepFun,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/stepfun-ai/Step-Audio-Chat
+14,stepfun-ai/Step-Audio-EditX,StepFun,中国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/stepfun-ai/Step-Audio-EditX
+14,stepfun-ai/Step-Audio-R1,StepFun,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/stepfun-ai/Step-Audio-R1
+14,stepfun-ai/Step-Audio-R1.1,StepFun,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/stepfun-ai/Step-Audio-R1.1
+14,stepfun-ai/Step1X-3D,StepFun,中国,视觉与三维,L2O3,部分,完整,部分,https://huggingface.co/stepfun-ai/Step1X-3D
+14,stepfun-ai/Step1X-Edit,StepFun,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/stepfun-ai/Step1X-Edit
+14,stepfun-ai/Step1X-Edit-v1p2,StepFun,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/stepfun-ai/Step1X-Edit-v1p2
+14,stepfun-ai/step3,StepFun,中国,多模态对话,L2O3,部分,部分,部分,https://huggingface.co/stepfun-ai/step3
+14,stepfun-ai/Step3-VL-10B,StepFun,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/stepfun-ai/Step3-VL-10B
+14,stepfun-ai/Step3-VL-10B-Base,StepFun,中国,多模态对话,L2O3,部分,部分,部分,https://huggingface.co/stepfun-ai/Step3-VL-10B-Base
+14,stepfun-ai/stepvideo-t2v,StepFun,中国,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/stepfun-ai/stepvideo-t2v
+14,tencent/Hunyuan-1.8B-Instruct,Tencent,中国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/tencent/Hunyuan-1.8B-Instruct
+14,tencent/Hunyuan-7B-Instruct,Tencent,中国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/tencent/Hunyuan-7B-Instruct
+15,tencent/Hunyuan-GameCraft-1.0,Tencent,中国,视觉与三维,L2O1,完整,完整,完整,https://huggingface.co/tencent/Hunyuan-GameCraft-1.0
+15,tencent/Hunyuan-MT-7B,Tencent,中国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/tencent/Hunyuan-MT-7B
+15,tencent/Hunyuan3D-2,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/Hunyuan3D-2
+15,tencent/Hunyuan3D-2.1,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/Hunyuan3D-2.1
+15,tencent/Hunyuan3D-Omni,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/Hunyuan3D-Omni
+15,tencent/Hunyuan3D-Part,Tencent,中国,视觉与三维,L2O1,完整,完整,部分,https://huggingface.co/tencent/Hunyuan3D-Part
+15,tencent/HunyuanCustom,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/HunyuanCustom
+15,tencent/HunyuanImage-2.1,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/HunyuanImage-2.1
+15,tencent/HunyuanImage-3.0,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/HunyuanImage-3.0
+15,tencent/HunyuanImage-3.0-Instruct,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/HunyuanImage-3.0-Instruct
+15,tencent/HunyuanOCR,Tencent,中国,多模态对话,L2O2,完整,部分,完整,https://huggingface.co/tencent/HunyuanOCR
+15,tencent/HunyuanVideo,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/HunyuanVideo
+15,tencent/HunyuanVideo-1.5,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/HunyuanVideo-1.5
+15,tencent/HunyuanVideo-Avatar,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/HunyuanVideo-Avatar
+15,tencent/HunyuanVideo-Foley,Tencent,中国,语音音频,L2O1,完整,完整,完整,https://huggingface.co/tencent/HunyuanVideo-Foley
+15,tencent/HunyuanWorld-Mirror,Tencent,中国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/tencent/HunyuanWorld-Mirror
+15,tencent/HunyuanWorld-Voyager,Tencent,中国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/tencent/HunyuanWorld-Voyager
+15,tencent/HY-Motion-1.0,Tencent,中国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/tencent/HY-Motion-1.0
+15,tencent/HY-MT1.5-1.8B,Tencent,中国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/tencent/HY-MT1.5-1.8B
+15,tencent/HY-MT1.5-7B,Tencent,中国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/tencent/HY-MT1.5-7B
+15,tencent/HY-WorldPlay,Tencent,中国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/tencent/HY-WorldPlay
+15,tencent/POINTS-Reader,Tencent,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/tencent/POINTS-Reader
+15,tencent/SRPO,Tencent,中国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/tencent/SRPO
+15,tencent/WeDLM-8B-Instruct,Tencent,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/tencent/WeDLM-8B-Instruct
+15,tencent/Youtu-Embedding,Tencent,中国,检索,L2O1,完整,部分,完整,https://huggingface.co/tencent/Youtu-Embedding
+15,tencent/Youtu-LLM-2B,Tencent,中国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/tencent/Youtu-LLM-2B
+16,tencent/Youtu-VL-4B-Instruct,Tencent,中国,多模态对话,L2O1,部分,部分,完整,https://huggingface.co/tencent/Youtu-VL-4B-Instruct
+16,tensorart/stable-diffusion-3.5-large-TurboX,TensorArt Studios,中国,视觉与三维,L1O1,缺项,缺项,缺项,https://huggingface.co/tensorart/stable-diffusion-3.5-large-TurboX
+16,Tongyi-MAI/MAI-UI-8B,Alibaba,中国,多模态对话,L1O3,缺项,缺项,缺项,https://huggingface.co/Tongyi-MAI/MAI-UI-8B
+16,Tongyi-MAI/Z-Image,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Tongyi-MAI/Z-Image
+16,Tongyi-MAI/Z-Image-Turbo,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Tongyi-MAI/Z-Image-Turbo
+16,Tongyi-Zhiwen/QwenLong-CPRS-7B,Alibaba,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/Tongyi-Zhiwen/QwenLong-CPRS-7B
+16,Tongyi-Zhiwen/QwenLong-L1.5-30B-A3B,Alibaba,中国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/Tongyi-Zhiwen/QwenLong-L1.5-30B-A3B
+16,W2GenAI/LucidFlux,W2GenAI Lab,中国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/W2GenAI/LucidFlux
+16,Wan-AI/Wan2.1-FLF2V-14B-720P,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Wan-AI/Wan2.1-FLF2V-14B-720P
+16,Wan-AI/Wan2.1-I2V-14B-480P,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P
+16,Wan-AI/Wan2.1-I2V-14B-720P,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P
+16,Wan-AI/Wan2.1-T2V-1.3B,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B
+16,Wan-AI/Wan2.1-T2V-14B,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Wan-AI/Wan2.1-T2V-14B
+16,Wan-AI/Wan2.1-VACE-1.3B,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B
+16,Wan-AI/Wan2.1-VACE-14B,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Wan-AI/Wan2.1-VACE-14B
+16,Wan-AI/Wan2.2-I2V-A14B,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B
+16,Wan-AI/Wan2.2-I2V-A14B-Diffusers,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B-Diffusers
+16,Wan-AI/Wan2.2-S2V-14B,Alibaba,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Wan-AI/Wan2.2-S2V-14B
+16,Wan-AI/Wan2.2-T2V-A14B,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B
+16,Wan-AI/Wan2.2-T2V-A14B-Diffusers,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B-Diffusers
+16,Wan-AI/Wan2.2-TI2V-5B,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B
+16,Wan-AI/Wan2.2-TI2V-5B-Diffusers,Alibaba,中国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B-Diffusers
+16,Xiaojiu-Z/EasyControl,EasyControl,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/Xiaojiu-Z/EasyControl
+16,XiaomiMiMo/MiMo-7B-Base,Xiaomi MiMo,中国,语言文本,L2O3,完整,完整,完整,https://huggingface.co/XiaomiMiMo/MiMo-7B-Base
+16,XiaomiMiMo/MiMo-7B-RL,Xiaomi MiMo,中国,语言文本,L2O3,完整,完整,完整,https://huggingface.co/XiaomiMiMo/MiMo-7B-RL
+16,XiaomiMiMo/MiMo-7B-RL-0530,Xiaomi MiMo,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/XiaomiMiMo/MiMo-7B-RL-0530
+17,XiaomiMiMo/MiMo-Audio-7B-Base,Xiaomi MiMo,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/XiaomiMiMo/MiMo-Audio-7B-Base
+17,XiaomiMiMo/MiMo-Audio-7B-Instruct,Xiaomi MiMo,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/XiaomiMiMo/MiMo-Audio-7B-Instruct
+17,XiaomiMiMo/MiMo-Embodied-7B,Xiaomi MiMo,中国,多模态对话,L2O3,部分,部分,部分,https://huggingface.co/XiaomiMiMo/MiMo-Embodied-7B
+17,XiaomiMiMo/MiMo-V2-Flash,Xiaomi MiMo,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash
+17,XiaomiMiMo/MiMo-VL-7B-RL,Xiaomi MiMo,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL
+17,XiaomiMiMo/MiMo-VL-7B-RL-2508,Xiaomi MiMo,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL-2508
+17,YuanLabAI/Yuan3.0-Ultra,YuanLabAI,中国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/YuanLabAI/Yuan3.0-Ultra
+17,zai-org/AutoGLM-Phone-9B,Z.ai,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/zai-org/AutoGLM-Phone-9B
+17,zai-org/AutoGLM-Phone-9B-Multilingual,Z.ai,中国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/zai-org/AutoGLM-Phone-9B-Multilingual
+17,zai-org/GLM-4.5,Z.ai,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-4.5
+17,zai-org/GLM-4.5-Air,Z.ai,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-4.5-Air
+17,zai-org/GLM-4.5V,Z.ai,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-4.5V
+17,zai-org/GLM-4.6,Z.ai,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-4.6
+17,zai-org/GLM-4.6V,Z.ai,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-4.6V
+17,zai-org/GLM-4.6V-Flash,Z.ai,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-4.6V-Flash
+17,zai-org/GLM-4.7,Z.ai,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-4.7
+17,zai-org/GLM-4.7-Flash,Z.ai,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-4.7-Flash
+17,zai-org/GLM-5,Z.ai,中国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-5
+17,zai-org/GLM-ASR-Nano-2512,Z.ai,中国,语音音频,L1O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-ASR-Nano-2512
+17,zai-org/GLM-Image,Z.ai,中国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-Image
+17,zai-org/GLM-OCR,Z.ai,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-OCR
+17,zai-org/GLM-TTS,Z.ai,中国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/zai-org/GLM-TTS
+17,zai-org/SCAIL-Preview,Z.ai,中国,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/zai-org/SCAIL-Preview
+17,ZJU-AI4H/Hulu-Med-14B,ZJU-AI4H,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/ZJU-AI4H/Hulu-Med-14B
+17,ZJU-AI4H/Hulu-Med-7B,ZJU-AI4H,中国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/ZJU-AI4H/Hulu-Med-7B
+17,zju-community/matchanything_eloftr,Zhejiang University,中国,检索,L2O3,部分,完整,完整,https://huggingface.co/zju-community/matchanything_eloftr
+18,1Covenant/Covenant-72B,1Covenant,美国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/1Covenant/Covenant-72B
+18,allenai/OLMo-2-0425-1B,Ai2,美国,语言文本,L5O3,完整,完整,完整,https://huggingface.co/allenai/OLMo-2-0425-1B
+18,allenai/Olmo-3-1125-32B,Ai2,美国,语言文本,L5O3,完整,完整,完整,https://huggingface.co/allenai/Olmo-3-1125-32B
+18,allenai/Olmo-3-32B-Think,Ai2,美国,语言文本,L5O3,完整,完整,完整,https://huggingface.co/allenai/Olmo-3-32B-Think
+18,allenai/Olmo-3-7B-Instruct,Ai2,美国,语言文本,L5O3,完整,完整,完整,https://huggingface.co/allenai/Olmo-3-7B-Instruct
+18,allenai/Olmo-3-7B-Think,Ai2,美国,语言文本,L5O3,完整,完整,完整,https://huggingface.co/allenai/Olmo-3-7B-Think
+18,allenai/Olmo-3.1-32B-Instruct,Ai2,美国,语言文本,L5O3,完整,完整,完整,https://huggingface.co/allenai/Olmo-3.1-32B-Instruct
+18,allenai/Olmo-3.1-32B-Think,Ai2,美国,语言文本,L5O3,完整,完整,完整,https://huggingface.co/allenai/Olmo-3.1-32B-Think
+18,allenai/OLMoASR,Ai2,美国,多模态对话,L5O3,完整,完整,完整,https://huggingface.co/allenai/OLMoASR
+18,allenai/SERA-32B,Ai2,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/allenai/SERA-32B
+18,amazon/chronos-2,Amazon,美国,其他,L2O3,完整,完整,完整,https://huggingface.co/amazon/chronos-2
+18,amd/Nitro-E,AMD,美国,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/amd/Nitro-E
+18,apple/DiffuCoder-7B-cpGRPO,Apple,美国,语言文本,L2O1,部分,完整,完整,https://huggingface.co/apple/DiffuCoder-7B-cpGRPO
+18,apple/FastVLM-0.5B,Apple,美国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/apple/FastVLM-0.5B
+18,apple/FastVLM-1.5B,Apple,美国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/apple/FastVLM-1.5B
+18,apple/FastVLM-7B,Apple,美国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/apple/FastVLM-7B
+18,apple/MobileCLIP2-S0,Apple,美国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/apple/MobileCLIP2-S0
+18,apple/starflow,Apple,美国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/apple/starflow
+18,arcee-ai/Trinity-Large-Preview,Arcee AI,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/arcee-ai/Trinity-Large-Preview
+18,arcee-ai/Trinity-Mini,Arcee AI,美国,语言文本,L2O3,完整,完整,完整,https://huggingface.co/arcee-ai/Trinity-Mini
+18,bosonai/higgs-audio-v2-generation-3B-base,BosonAI,美国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/bosonai/higgs-audio-v2-generation-3B-base
+18,canopylabs/orpheus-3b-0.1-ft,Canopy Labs,美国,语音音频,L1O3,完整,部分,完整,https://huggingface.co/canopylabs/orpheus-3b-0.1-ft
+18,Datadog/Toto-Open-Base-1.0,Datadog,美国,其他,L1O3,缺项,缺项,缺项,https://huggingface.co/Datadog/Toto-Open-Base-1.0
+18,DatologyAI/luxical-one,DatologyAI,美国,检索,L2O3,完整,部分,完整,https://huggingface.co/DatologyAI/luxical-one
+19,distilbert/distilbert-base-uncased,DistilBERT community,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/distilbert/distilbert-base-uncased
+19,EssentialAI/rnj-1-instruct,Essential AI,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/EssentialAI/rnj-1-instruct
+19,facebook/bart-large-mnli,Meta,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/facebook/bart-large-mnli
+19,facebook/blt,Meta,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/facebook/blt
+19,facebook/cwm,Meta,美国,语言文本,L2O1,部分,完整,完整,https://huggingface.co/facebook/cwm
+19,facebook/dinov3-vit7b16-pretrain-lvd1689m,Meta,美国,检索,L3O1,完整,完整,完整,https://huggingface.co/facebook/dinov3-vit7b16-pretrain-lvd1689m
+19,facebook/dinov3-vitb16-pretrain-lvd1689m,Meta,美国,检索,L3O1,完整,完整,完整,https://huggingface.co/facebook/dinov3-vitb16-pretrain-lvd1689m
+19,facebook/dinov3-vitl16-pretrain-lvd1689m,Meta,美国,检索,L3O1,完整,完整,完整,https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m
+19,facebook/dinov3-vits16-pretrain-lvd1689m,Meta,美国,检索,L3O1,完整,完整,完整,https://huggingface.co/facebook/dinov3-vits16-pretrain-lvd1689m
+19,facebook/map-anything,Meta,美国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/facebook/map-anything
+19,facebook/mms-300m,Meta,美国,语音音频,L2O1,部分,部分,部分,https://huggingface.co/facebook/mms-300m
+19,facebook/MobileLLM-Pro,Meta,美国,语言文本,L2O1,部分,完整,完整,https://huggingface.co/facebook/MobileLLM-Pro
+19,facebook/MobileLLM-R1-950M,Meta,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/facebook/MobileLLM-R1-950M
+19,facebook/nllb-200-distilled-1.3B,Meta,美国,语言文本,L2O1,部分,完整,部分,https://huggingface.co/facebook/nllb-200-distilled-1.3B
+19,facebook/ODAC25,Meta,美国,检索,L1O1,缺项,缺项,缺项,https://huggingface.co/facebook/ODAC25
+19,facebook/OMol25,Meta,美国,检索,L1O1,缺项,缺项,缺项,https://huggingface.co/facebook/OMol25
+19,facebook/pe-av-large,Meta,美国,检索,L2O3,完整,完整,完整,https://huggingface.co/facebook/pe-av-large
+19,facebook/Perception-LM-8B,Meta,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/facebook/Perception-LM-8B
+19,facebook/sam-3d-body-dinov3,Meta,美国,视觉与三维,L2O1,部分,完整,完整,https://huggingface.co/facebook/sam-3d-body-dinov3
+19,facebook/sam-3d-objects,Meta,美国,视觉与三维,L2O1,完整,完整,完整,https://huggingface.co/facebook/sam-3d-objects
+19,facebook/sam-audio-large,Meta,美国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/facebook/sam-audio-large
+19,facebook/sam-audio-small,Meta,美国,语音音频,L1O1,缺项,缺项,缺项,https://huggingface.co/facebook/sam-audio-small
+19,facebook/sam3,Meta,美国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/facebook/sam3
+19,facebook/ShapeR,Meta,美国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/facebook/ShapeR
+20,facebook/UMA,Meta,美国,检索,L3O1,完整,完整,完整,https://huggingface.co/facebook/UMA
+20,facebook/VGGT-Omega,Meta,美国,视觉与三维,L2O1,部分,部分,完整,https://huggingface.co/facebook/VGGT-Omega
+20,fastino/gliner2-base-v1,fastino,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/fastino/gliner2-base-v1
+20,FlashLabs/Chroma-4B,FlashLabs,美国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/FlashLabs/Chroma-4B
+20,Gen-Verse/MMaDA-8B-Base,Princeton-AI,美国,多模态对话,L1O3,缺项,缺项,缺项,https://huggingface.co/Gen-Verse/MMaDA-8B-Base
+20,google-bert/bert-base-uncased,BERT community,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/google-bert/bert-base-uncased
+20,google/alphagenome-all-folds,Google,美国,检索,L3O1,完整,完整,完整,https://huggingface.co/google/alphagenome-all-folds
+20,google/embeddinggemma-300m,Google,美国,检索,L2O1,完整,完整,完整,https://huggingface.co/google/embeddinggemma-300m
+20,google/flan-t5-base,Google,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/google/flan-t5-base
+20,google/functiongemma-270m-it,Google,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/google/functiongemma-270m-it
+20,google/gemma-2-2b-it,Google,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-2-2b-it
+20,google/gemma-3-12b-it,Google,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3-12b-it
+20,google/gemma-3-12b-it-qat-q4_0-unquantized,Google,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3-12b-it-qat-q4_0-unquantized
+20,google/gemma-3-1b-it,Google,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3-1b-it
+20,google/gemma-3-270m,Google,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3-270m
+20,google/gemma-3-270m-it,Google,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3-270m-it
+20,google/gemma-3-27b-it,Google,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3-27b-it
+20,google/gemma-3-4b-it,Google,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3-4b-it
+20,google/gemma-3n-E2B-it,Google,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3n-E2B-it
+20,google/gemma-3n-E2B-it-litert-preview,Google,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3n-E2B-it-litert-preview
+20,google/gemma-3n-E4B-it,Google,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/google/gemma-3n-E4B-it
+20,google/gemma-3n-E4B-it-litert-lm,Google,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/google/gemma-3n-E4B-it-litert-lm
+20,google/gemma-3n-E4B-it-litert-preview,Google,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/google/gemma-3n-E4B-it-litert-preview
+20,google/medasr,Google,美国,语音音频,L2O1,完整,完整,完整,https://huggingface.co/google/medasr
+21,google/medgemma-1.5-4b-it,Google,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/google/medgemma-1.5-4b-it
+21,google/medgemma-27b-it,Google,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/google/medgemma-27b-it
+21,google/medgemma-27b-text-it,Google,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/google/medgemma-27b-text-it
+21,google/medgemma-4b-it,Google,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/google/medgemma-4b-it
+21,google/medgemma-4b-pt,Google,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/google/medgemma-4b-pt
+21,google/medsiglip-448,Google,美国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/google/medsiglip-448
+21,google/t5gemma-2-1b-1b,Google,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/google/t5gemma-2-1b-1b
+21,google/t5gemma-2-270m-270m,Google,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/google/t5gemma-2-270m-270m
+21,google/t5gemma-2-4b-4b,Google,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/google/t5gemma-2-4b-4b
+21,google/timesfm-2.5-200m-pytorch,Google,美国,其他,L2O3,完整,完整,完整,https://huggingface.co/google/timesfm-2.5-200m-pytorch
+21,google/translategemma-12b-it,Google,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/google/translategemma-12b-it
+21,google/translategemma-27b-it,Google,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/google/translategemma-27b-it
+21,google/translategemma-4b-it,Google,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/google/translategemma-4b-it
+21,google/vaultgemma-1b,Google,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/google/vaultgemma-1b
+21,guidelabs/steerling-8b,Guide Labs,美国,语言文本,L2O1,部分,完整,完整,https://huggingface.co/guidelabs/steerling-8b
+21,HuggingFaceTB/SmolLM3-3B,Hugging Face Smol Models Research,美国,语言文本,L5O3,完整,完整,完整,https://huggingface.co/HuggingFaceTB/SmolLM3-3B
+21,HuggingFaceTB/SmolLM3-3B-Base,Hugging Face Smol Models Research,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/HuggingFaceTB/SmolLM3-3B-Base
+21,HuggingFaceTB/SmolVLM2-2.2B-Instruct,Hugging Face Smol Models Research,美国,多模态对话,L4O3,完整,完整,完整,https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct
+21,ibm-granite/granite-3.2-2b-instruct,IBM Granite,美国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/ibm-granite/granite-3.2-2b-instruct
+21,ibm-granite/granite-3.2-8b-instruct,IBM Granite,美国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/ibm-granite/granite-3.2-8b-instruct
+21,ibm-granite/granite-3.3-8b-instruct,IBM Granite,美国,语言文本,L2O3,完整,完整,完整,https://huggingface.co/ibm-granite/granite-3.3-8b-instruct
+21,ibm-granite/granite-4.0-1b-speech,IBM Granite,美国,语音音频,L2O3,部分,完整,完整,https://huggingface.co/ibm-granite/granite-4.0-1b-speech
+21,ibm-granite/granite-4.0-h-1b,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-h-1b
+21,ibm-granite/granite-4.0-h-micro,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-h-micro
+22,ibm-granite/granite-4.0-h-micro-base,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-h-micro-base
+22,ibm-granite/granite-4.0-h-small,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-h-small
+22,ibm-granite/granite-4.0-h-small-base,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-h-small-base
+22,ibm-granite/granite-4.0-h-tiny,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-h-tiny
+22,ibm-granite/granite-4.0-h-tiny-base,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-h-tiny-base
+22,ibm-granite/granite-4.0-micro,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-micro
+22,ibm-granite/granite-4.0-micro-base,IBM Granite,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-micro-base
+22,ibm-granite/granite-4.0-tiny-preview,IBM Granite,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/ibm-granite/granite-4.0-tiny-preview
+22,ibm-granite/granite-docling-258M,IBM Granite,美国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/ibm-granite/granite-docling-258M
+22,ibm-granite/granite-embedding-english-r2,IBM Granite,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-embedding-english-r2
+22,ibm-granite/granite-embedding-small-english-r2,IBM Granite,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/ibm-granite/granite-embedding-small-english-r2
+22,ibm-granite/granite-speech-3.2-8b,IBM Granite,美国,语音音频,L2O2,部分,完整,完整,https://huggingface.co/ibm-granite/granite-speech-3.2-8b
+22,ibm-granite/granite-timeseries-ttm-r2,IBM Granite,美国,其他,L1O3,缺项,缺项,缺项,https://huggingface.co/ibm-granite/granite-timeseries-ttm-r2
+22,ibm-granite/granite-vision-3.2-2b,IBM Granite,美国,多模态对话,L2O3,部分,完整,完整,https://huggingface.co/ibm-granite/granite-vision-3.2-2b
+22,jhu-clsp/mmBERT-base,Center for Language and Speech Processing @ JHU,美国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/jhu-clsp/mmBERT-base
+22,KittenML/kitten-tts-mini-0.8,Kitten ML,美国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/KittenML/kitten-tts-mini-0.8
+22,KittenML/kitten-tts-nano-0.1,Kitten ML,美国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/KittenML/kitten-tts-nano-0.1
+22,KittenML/kitten-tts-nano-0.8-int8,Kitten ML,美国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/KittenML/kitten-tts-nano-0.8-int8
+22,Lightricks/LTX-2,Lightricks,美国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/Lightricks/LTX-2
+22,Lightricks/LTX-2.3,Lightricks,美国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/Lightricks/LTX-2.3
+22,Lightricks/LTX-Video,Lightricks,美国,视觉与三维,L1O1,缺项,缺项,缺项,https://huggingface.co/Lightricks/LTX-Video
+22,Linum-AI/linum-v2-360p,Linum-AI,美国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Linum-AI/linum-v2-360p
+22,Linum-AI/linum-v2-720p,Linum-AI,美国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Linum-AI/linum-v2-720p
+22,LiquidAI/LFM2-1.2B,Liquid AI,美国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/LiquidAI/LFM2-1.2B
+23,LiquidAI/LFM2-1.2B-Extract,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-1.2B-Extract
+23,LiquidAI/LFM2-1.2B-RAG,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-1.2B-RAG
+23,LiquidAI/LFM2-1.2B-Tool,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-1.2B-Tool
+23,LiquidAI/LFM2-2.6B,Liquid AI,美国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/LiquidAI/LFM2-2.6B
+23,LiquidAI/LFM2-2.6B-Exp,Liquid AI,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/LiquidAI/LFM2-2.6B-Exp
+23,LiquidAI/LFM2-2.6B-Transcript,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-2.6B-Transcript
+23,LiquidAI/LFM2-24B-A2B,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-24B-A2B
+23,LiquidAI/LFM2-350M,Liquid AI,美国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/LiquidAI/LFM2-350M
+23,LiquidAI/LFM2-350M-ENJP-MT,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT
+23,LiquidAI/LFM2-700M,Liquid AI,美国,语言文本,L2O1,部分,完整,完整,https://huggingface.co/LiquidAI/LFM2-700M
+23,LiquidAI/LFM2-8B-A1B,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-8B-A1B
+23,LiquidAI/LFM2-Audio-1.5B,Liquid AI,美国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-Audio-1.5B
+23,LiquidAI/LFM2-VL-1.6B,Liquid AI,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-VL-1.6B
+23,LiquidAI/LFM2-VL-3B,Liquid AI,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-VL-3B
+23,LiquidAI/LFM2-VL-450M,Liquid AI,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2-VL-450M
+23,LiquidAI/LFM2.5-1.2B-Base,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2.5-1.2B-Base
+23,LiquidAI/LFM2.5-1.2B-Instruct,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct
+23,LiquidAI/LFM2.5-1.2B-JP,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2.5-1.2B-JP
+23,LiquidAI/LFM2.5-1.2B-Thinking,Liquid AI,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking
+23,LiquidAI/LFM2.5-Audio-1.5B,Liquid AI,美国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B
+23,LiquidAI/LFM2.5-VL-1.6B,Liquid AI,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/LiquidAI/LFM2.5-VL-1.6B
+23,manifestai/Brumby-14B-Base,manifest ai,美国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/manifestai/Brumby-14B-Base
+23,marin-community/marin-32b-base,The Marin Project,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/marin-community/marin-32b-base
+24,maya-research/maya1,Maya Research,美国,语音音频,L2O3,部分,部分,完整,https://huggingface.co/maya-research/maya1
+24,meta-llama/Llama-2-7b-chat-hf,Meta,美国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/meta-llama/Llama-2-7b-chat-hf
+24,meta-llama/Llama-2-7b-hf,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-2-7b-hf
+24,meta-llama/Llama-3.1-8B,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-3.1-8B
+24,meta-llama/Llama-3.1-8B-Instruct,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+24,meta-llama/Llama-3.2-11B-Vision-Instruct,Meta,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct
+24,meta-llama/Llama-3.2-1B,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-3.2-1B
+24,meta-llama/Llama-3.2-1B-Instruct,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct
+24,meta-llama/Llama-3.2-3B-Instruct,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct
+24,meta-llama/Llama-3.3-70B-Instruct,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct
+24,meta-llama/Llama-4-Maverick-17B-128E,Meta,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E
+24,meta-llama/Llama-4-Maverick-17B-128E-Instruct,Meta,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct
+24,meta-llama/Llama-4-Maverick-17B-128E-Original,Meta,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Original
+24,meta-llama/Llama-4-Scout-17B-16E,Meta,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E
+24,meta-llama/Llama-4-Scout-17B-16E-Instruct,Meta,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct
+24,meta-llama/Meta-Llama-3-8B,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Meta-Llama-3-8B
+24,meta-llama/Meta-Llama-3-8B-Instruct,Meta,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct
+24,microsoft/BioGPT-Large,Microsoft,美国,语言文本,L2O3,部分,部分,部分,https://huggingface.co/microsoft/BioGPT-Large
+24,microsoft/bitnet-b1.58-2B-4T,Microsoft,美国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/microsoft/bitnet-b1.58-2B-4T
+24,microsoft/Fara-7B,Microsoft,美国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/microsoft/Fara-7B
+24,microsoft/Florence-2-large,Microsoft,美国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/microsoft/Florence-2-large
+24,microsoft/kosmos-2.5,Microsoft,美国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/microsoft/kosmos-2.5
+24,microsoft/Magma-8B,Microsoft,美国,其他,L3O3,完整,完整,完整,https://huggingface.co/microsoft/Magma-8B
+24,microsoft/MediPhi-Instruct,Microsoft,美国,语言文本,L2O3,完整,完整,完整,https://huggingface.co/microsoft/MediPhi-Instruct
+25,microsoft/OmniParser-v2.0,Microsoft,美国,多模态对话,L2O3,完整,完整,完整,https://huggingface.co/microsoft/OmniParser-v2.0
+25,microsoft/phi-4,Microsoft,美国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/microsoft/phi-4
+25,microsoft/Phi-4-mini-flash-reasoning,Microsoft,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/microsoft/Phi-4-mini-flash-reasoning
+25,microsoft/Phi-4-mini-instruct,Microsoft,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/microsoft/Phi-4-mini-instruct
+25,microsoft/Phi-4-mini-reasoning,Microsoft,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/microsoft/Phi-4-mini-reasoning
+25,microsoft/Phi-4-multimodal-instruct,Microsoft,美国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/microsoft/Phi-4-multimodal-instruct
+25,microsoft/Phi-4-reasoning,Microsoft,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/microsoft/Phi-4-reasoning
+25,microsoft/Phi-4-reasoning-plus,Microsoft,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/microsoft/Phi-4-reasoning-plus
+25,microsoft/Phi-4-reasoning-vision-15B,Microsoft,美国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B
+25,microsoft/renderformer-v1.1-swin-large,Microsoft,美国,视觉与三维,L2O3,部分,完整,完整,https://huggingface.co/microsoft/renderformer-v1.1-swin-large
+25,microsoft/TRELLIS.2-4B,Microsoft,美国,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/microsoft/TRELLIS.2-4B
+25,microsoft/VibeVoice-1.5B,Microsoft,美国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/microsoft/VibeVoice-1.5B
+25,microsoft/VibeVoice-ASR,Microsoft,美国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/microsoft/VibeVoice-ASR
+25,microsoft/wham,Microsoft,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/microsoft/wham
+25,MongoDB/mdbr-leaf-ir,MongoDB,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/MongoDB/mdbr-leaf-ir
+25,moondream/moondream3-preview,moondream,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/moondream/moondream3-preview
+25,nasa-ibm-ai4science/Surya-1.0,NASA-IBM AI4Science,美国,检索,L3O3,完整,完整,完整,https://huggingface.co/nasa-ibm-ai4science/Surya-1.0
+25,nomic-ai/nomic-embed-text-v2-moe,Nomic AI,美国,检索,L3O3,部分,完整,完整,https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe
+25,numind/NuMarkdown-8B-Thinking,NuMind,美国,多模态对话,L1O3,缺项,缺项,缺项,https://huggingface.co/numind/NuMarkdown-8B-Thinking
+25,nvidia/AceReason-Nemotron-14B,NVIDIA,美国,语言文本,L2O1,部分,完整,完整,https://huggingface.co/nvidia/AceReason-Nemotron-14B
+25,nvidia/Alpamayo-R1-10B,NVIDIA,美国,其他,L2O1,完整,完整,完整,https://huggingface.co/nvidia/Alpamayo-R1-10B
+25,nvidia/audio-flamingo-3,NVIDIA,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/nvidia/audio-flamingo-3
+25,nvidia/audio-flamingo-3-chat,NVIDIA,美国,多模态对话,L3O3,完整,完整,完整,https://huggingface.co/nvidia/audio-flamingo-3-chat
+25,nvidia/audio-flamingo-3-hf,NVIDIA,美国,多模态对话,L3O1,完整,完整,完整,https://huggingface.co/nvidia/audio-flamingo-3-hf
+26,nvidia/C-RADIOv4-H,NVIDIA,美国,检索,L1O1,完整,完整,完整,https://huggingface.co/nvidia/C-RADIOv4-H
+26,nvidia/canary-1b,NVIDIA,美国,语音音频,L3O1,完整,完整,完整,https://huggingface.co/nvidia/canary-1b
+26,nvidia/canary-1b-v2,NVIDIA,美国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/nvidia/canary-1b-v2
+26,nvidia/diar_streaming_sortformer_4spk-v2,NVIDIA,美国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2
+26,nvidia/Llama-3.1-Nemotron-8B-UltraLong-4M-Instruct,NVIDIA,美国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/nvidia/Llama-3.1-Nemotron-8B-UltraLong-4M-Instruct
+26,nvidia/Llama-3.1-Nemotron-Nano-4B-v1.1,NVIDIA,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/nvidia/Llama-3.1-Nemotron-Nano-4B-v1.1
+26,nvidia/Llama-3.1-Nemotron-Nano-8B-v1,NVIDIA,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/nvidia/Llama-3.1-Nemotron-Nano-8B-v1
+26,nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1,NVIDIA,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1
+26,nvidia/Llama-3_1-Nemotron-Ultra-253B-v1,NVIDIA,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/nvidia/Llama-3_1-Nemotron-Ultra-253B-v1
+26,nvidia/Llama-3_3-Nemotron-Super-49B-v1,NVIDIA,美国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/nvidia/Llama-3_3-Nemotron-Super-49B-v1
+26,nvidia/Llama-3_3-Nemotron-Super-49B-v1_5,NVIDIA,美国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/nvidia/Llama-3_3-Nemotron-Super-49B-v1_5
+26,nvidia/llama-embed-nemotron-8b,NVIDIA,美国,检索,L2O1,完整,完整,完整,https://huggingface.co/nvidia/llama-embed-nemotron-8b
+26,nvidia/magpie_tts_multilingual_357m,NVIDIA,美国,语音音频,L2O1,完整,完整,完整,https://huggingface.co/nvidia/magpie_tts_multilingual_357m
+26,nvidia/multitalker-parakeet-streaming-0.6b-v1,NVIDIA,美国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/nvidia/multitalker-parakeet-streaming-0.6b-v1
+26,nvidia/music-flamingo-hf,NVIDIA,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/nvidia/music-flamingo-hf
+26,nvidia/Nemotron-Elastic-12B,NVIDIA,美国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/nvidia/Nemotron-Elastic-12B
+26,nvidia/nemotron-speech-streaming-en-0.6b,NVIDIA,美国,语音音频,L3O1,完整,完整,完整,https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b
+26,nvidia/NitroGen,NVIDIA,美国,其他,L2O1,部分,完整,完整,https://huggingface.co/nvidia/NitroGen
+26,nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,NVIDIA,美国,语言文本,L5O1,完整,完整,完整,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16
+26,nvidia/NVIDIA-Nemotron-Nano-12B-v2,NVIDIA,美国,语言文本,L3O1,完整,完整,完整,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2
+26,nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16,NVIDIA,美国,多模态对话,L2O1,完整,完整,完整,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16
+26,nvidia/NVIDIA-Nemotron-Nano-9B-v2,NVIDIA,美国,语言文本,L4O1,完整,完整,完整,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2
+26,nvidia/NVIDIA-Nemotron-Nano-9B-v2-Japanese,NVIDIA,美国,语言文本,L4O1,完整,完整,完整,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2-Japanese
+26,nvidia/NVIDIA-Nemotron-Parse-v1.1,NVIDIA,美国,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/nvidia/NVIDIA-Nemotron-Parse-v1.1
+27,nvidia/omni-embed-nemotron-3b,NVIDIA,美国,检索,L2O1,部分,完整,完整,https://huggingface.co/nvidia/omni-embed-nemotron-3b
+27,nvidia/omnivinci,NVIDIA,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/nvidia/omnivinci
+27,nvidia/parakeet-ctc-0.6b-Vietnamese,NVIDIA,美国,语音音频,L3O1,完整,完整,完整,https://huggingface.co/nvidia/parakeet-ctc-0.6b-Vietnamese
+27,nvidia/parakeet-tdt-0.6b-v2,NVIDIA,美国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2
+27,nvidia/parakeet-tdt-0.6b-v3,NVIDIA,美国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+27,nvidia/parakeet_realtime_eou_120m-v1,NVIDIA,美国,语音音频,L3O1,完整,完整,完整,https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1
+27,nvidia/prompt-task-and-complexity-classifier,NVIDIA,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/nvidia/prompt-task-and-complexity-classifier
+27,openai-community/gpt2,OpenAI community,美国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/openai-community/gpt2
+27,openai/circuit-sparsity,OpenAI,美国,语言文本,L2O3,部分,部分,部分,https://huggingface.co/openai/circuit-sparsity
+27,openai/clip-vit-large-patch14,OpenAI,美国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/openai/clip-vit-large-patch14
+27,openai/gpt-oss-120b,OpenAI,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/openai/gpt-oss-120b
+27,openai/gpt-oss-20b,OpenAI,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/openai/gpt-oss-20b
+27,openai/gpt-oss-safeguard-20b,OpenAI,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/openai/gpt-oss-safeguard-20b
+27,openai/whisper-large-v3,OpenAI,美国,语音音频,L2O3,完整,完整,完整,https://huggingface.co/openai/whisper-large-v3
+27,openai/whisper-large-v3-turbo,OpenAI,美国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/openai/whisper-large-v3-turbo
+27,OpenFold/OpenFold3,OpenFold Consortium,美国,检索,L3O3,完整,完整,完整,https://huggingface.co/OpenFold/OpenFold3
+27,ornith-ai/Ornith-1.0-35B,DeepReinforce.AI,美国,多模态对话,L1O3,缺项,缺项,缺项,https://huggingface.co/ornith-ai/Ornith-1.0-35B
+27,ornith-ai/Ornith-1.0-397B,DeepReinforce.AI,美国,多模态对话,L1O3,缺项,部分,缺项,https://huggingface.co/ornith-ai/Ornith-1.0-397B
+27,ornith-ai/Ornith-1.0-9B,DeepReinforce.AI,美国,多模态对话,L1O3,缺项,缺项,缺项,https://huggingface.co/ornith-ai/Ornith-1.0-9B
+27,Overworld/Waypoint-1-Small,Overworld,美国,语言文本,L1O3,缺项,缺项,缺项,https://huggingface.co/Overworld/Waypoint-1-Small
+27,perplexity-ai/pplx-embed-context-v1-0.6b,Perplexity,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/perplexity-ai/pplx-embed-context-v1-0.6b
+27,perplexity-ai/pplx-embed-v1-0.6b,Perplexity,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b
+27,perplexity-ai/pplx-embed-v1-4b,Perplexity,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/perplexity-ai/pplx-embed-v1-4b
+27,pipecat-ai/smart-turn-v3,Pipecat,美国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/pipecat-ai/smart-turn-v3
+28,PrimeIntellect/INTELLECT-2,Prime Intellect,美国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/PrimeIntellect/INTELLECT-2
+28,QuixiAI/Prisma-VL-8B,Quixi AI,美国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/QuixiAI/Prisma-VL-8B
+28,RekaAI/reka-flash-3.1,Reka AI,美国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/RekaAI/reka-flash-3.1
+28,ResembleAI/chatterbox,Resemble AI,美国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/ResembleAI/chatterbox
+28,ResembleAI/chatterbox-turbo,Resemble AI,美国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/ResembleAI/chatterbox-turbo
+28,rl-research/DR-Tulu-8B,rl-research,美国,语言文本,L2O3,完整,完整,部分,https://huggingface.co/rl-research/DR-Tulu-8B
+28,Salesforce/CoDA-v0-Instruct,Salesforce,美国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/Salesforce/CoDA-v0-Instruct
+28,sentence-transformers/all-MiniLM-L6-v2,Sentence Transformers,美国,检索,L3O3,完整,完整,完整,https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+28,ServiceNow-AI/Apriel-1.5-15b-Thinker,ServiceNow-AI,美国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/ServiceNow-AI/Apriel-1.5-15b-Thinker
+28,ServiceNow-AI/Apriel-1.6-15b-Thinker,ServiceNow-AI,美国,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker
+28,ServiceNow-AI/Apriel-5B-Instruct,ServiceNow-AI,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/ServiceNow-AI/Apriel-5B-Instruct
+28,ServiceNow-AI/Apriel-Nemotron-15b-Thinker,ServiceNow-AI,美国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/ServiceNow-AI/Apriel-Nemotron-15b-Thinker
+28,sesame/csm-1b,Sesame,美国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/sesame/csm-1b
+28,suno/bark,Suno,美国,语音音频,L1O3,部分,部分,完整,https://huggingface.co/suno/bark
+28,tahoebio/Tahoe-x1,Tahoe Bio,美国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/tahoebio/Tahoe-x1
+28,tarteel-ai/whisper-base-ar-quran,Tarteel AI,美国,语音音频,L2O3,部分,部分,完整,https://huggingface.co/tarteel-ai/whisper-base-ar-quran
+28,TEN-framework/ten-vad,TEN-framework,美国,语音音频,L3O1,完整,完整,完整,https://huggingface.co/TEN-framework/ten-vad
+28,Tesslate/WEBGEN-OSS-20B,Tesslate,美国,语言文本,L1O3,缺项,缺项,缺项,https://huggingface.co/Tesslate/WEBGEN-OSS-20B
+28,voyageai/voyage-4-nano,Voyage AI,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/voyageai/voyage-4-nano
+28,xai-org/grok-1,xAI,美国,语言文本,L1O3,缺项,缺项,缺项,https://huggingface.co/xai-org/grok-1
+28,xai-org/grok-2,xAI,美国,语言文本,L1O1,缺项,缺项,缺项,https://huggingface.co/xai-org/grok-2
+28,Zyphra/Zonos-v0.1-hybrid,Zyphra,美国,语音音频,L1O3,部分,部分,完整,https://huggingface.co/Zyphra/Zonos-v0.1-hybrid
+28,Zyphra/Zonos-v0.1-transformer,Zyphra,美国,语音音频,L1O3,部分,部分,完整,https://huggingface.co/Zyphra/Zonos-v0.1-transformer
+28,Zyphra/ZUNA,Zyphra,美国,检索,L2O3,部分,部分,完整,https://huggingface.co/Zyphra/ZUNA
+29,Maincode/Maincoder-1B,Maincode,澳大利亚,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Maincode/Maincoder-1B
+29,NX-AI/TiRex,NX-AI,奥地利,其他,L1O1,缺项,缺项,缺项,https://huggingface.co/NX-AI/TiRex
+29,chandar-lab/NeoBERT,Chandar Research Lab,加拿大,检索,L3O3,完整,完整,完整,https://huggingface.co/chandar-lab/NeoBERT
+29,CohereLabs/command-a-reasoning-08-2025,Cohere Labs,加拿大,语言文本,L1O1,缺项,缺项,缺项,https://huggingface.co/CohereLabs/command-a-reasoning-08-2025
+29,CohereLabs/command-a-translate-08-2025,Cohere Labs,加拿大,语言文本,L1O1,缺项,缺项,缺项,https://huggingface.co/CohereLabs/command-a-translate-08-2025
+29,CohereLabs/tiny-aya-global,Cohere Labs,加拿大,语言文本,L2O1,部分,部分,完整,https://huggingface.co/CohereLabs/tiny-aya-global
+29,datalab-to/chandra,Datalab,加拿大,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/datalab-to/chandra
+29,SparkAudio/Spark-TTS-0.5B,Spark Audio,加拿大,语音音频,L2O1,部分,部分,完整,https://huggingface.co/SparkAudio/Spark-TTS-0.5B
+29,JetBrains/Mellum-4b-base,JetBrains,捷克,语言文本,L2O3,部分,部分,完整,https://huggingface.co/JetBrains/Mellum-4b-base
+29,JetBrains/Mellum-4b-sft-python,JetBrains,捷克,语言文本,L2O3,部分,部分,部分,https://huggingface.co/JetBrains/Mellum-4b-sft-python
+29,Helsinki-NLP/opus-mt-tc-big-tr-en,Language Technology Research Group at the University of Helsinki,芬兰,语言文本,L3O3,完整,完整,完整,https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-tr-en
+29,kyutai/mimi,Kyutai,法国,检索,L2O3,完整,部分,完整,https://huggingface.co/kyutai/mimi
+29,kyutai/pocket-tts,Kyutai,法国,语音音频,L2O3,部分,部分,完整,https://huggingface.co/kyutai/pocket-tts
+29,kyutai/tts-1.6b-en_fr,Kyutai,法国,语音音频,L2O2,部分,部分,完整,https://huggingface.co/kyutai/tts-1.6b-en_fr
+29,lerobot/smolvla_base,LeRobot,法国,其他,L3O3,完整,完整,完整,https://huggingface.co/lerobot/smolvla_base
+29,lightonai/LightOnOCR-1B-1025,LightOn AI,法国,多模态对话,L2O3,部分,完整,完整,https://huggingface.co/lightonai/LightOnOCR-1B-1025
+29,lightonai/LightOnOCR-2-1B,LightOn AI,法国,多模态对话,L2O3,部分,完整,完整,https://huggingface.co/lightonai/LightOnOCR-2-1B
+29,lightonai/Reason-ModernColBERT,LightOn AI,法国,检索,L3O1,完整,完整,完整,https://huggingface.co/lightonai/Reason-ModernColBERT
+29,mistralai/Devstral-2-123B-Instruct-2512,Mistral AI,法国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512
+29,mistralai/Devstral-Small-2505,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Devstral-Small-2505
+29,mistralai/Devstral-Small-2507,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Devstral-Small-2507
+29,mistralai/Magistral-Small-2506,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Magistral-Small-2506
+29,mistralai/Magistral-Small-2507,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Magistral-Small-2507
+29,mistralai/Magistral-Small-2509,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Magistral-Small-2509
+30,mistralai/Ministral-3-14B-Reasoning-2512,Mistral AI,法国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/mistralai/Ministral-3-14B-Reasoning-2512
+30,mistralai/Ministral-3-3B-Reasoning-2512,Mistral AI,法国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512
+30,mistralai/Mistral-7B-Instruct-v0.1,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.1
+30,mistralai/Mistral-7B-Instruct-v0.2,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2
+30,mistralai/Mistral-7B-Instruct-v0.3,Mistral AI,法国,语言文本,L1O3,完整,部分,完整,https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3
+30,mistralai/Mistral-7B-v0.1,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Mistral-7B-v0.1
+30,mistralai/Mistral-Large-3-675B-Instruct-2512,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512
+30,mistralai/Mistral-Small-3.1-24B-Instruct-2503,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503
+30,mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral AI,法国,语言文本,L1O3,完整,部分,完整,https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506
+30,mistralai/Mixtral-8x7B-Instruct-v0.1,Mistral AI,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1
+30,mistralai/Voxtral-Mini-3B-2507,Mistral AI,法国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/mistralai/Voxtral-Mini-3B-2507
+30,mistralai/Voxtral-Mini-4B-Realtime-2602,Mistral AI,法国,语音音频,L2O3,完整,部分,完整,https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602
+30,mistralai/Voxtral-Small-24B-2507,Mistral AI,法国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/mistralai/Voxtral-Small-24B-2507
+30,Photoroom/prx-1024-t2i-beta,Photoroom,法国,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Photoroom/prx-1024-t2i-beta
+30,PleIAs/Baguettotron,PleIAs,法国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/PleIAs/Baguettotron
+30,PleIAs/Pleias-RAG-1B,PleIAs,法国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/PleIAs/Pleias-RAG-1B
+30,pyannote/segmentation-3.0,pyannote,法国,语音音频,L3O3,完整,部分,完整,https://huggingface.co/pyannote/segmentation-3.0
+30,pyannote/speaker-diarization-3.1,pyannote,法国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/pyannote/speaker-diarization-3.1
+30,pyannote/speaker-diarization-community-1,pyannote,法国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/pyannote/speaker-diarization-community-1
+30,tanaos/tanaos-text-anonymizer-v1,Tanaos,法国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/tanaos/tanaos-text-anonymizer-v1
+30,Ubisoft/ubisoft-laforge-chord,Ubisoft,法国,视觉与三维,L1O1,缺项,缺项,缺项,https://huggingface.co/Ubisoft/ubisoft-laforge-chord
+30,vidore/colqwen-omni-v0.1,Vidore,法国,检索,L4O3,完整,完整,完整,https://huggingface.co/vidore/colqwen-omni-v0.1
+30,vidore/colqwen2-v1.0-hf,Vidore,法国,检索,L4O3,完整,完整,完整,https://huggingface.co/vidore/colqwen2-v1.0-hf
+30,black-forest-labs/FLUX.1-dev,Black Forest Labs,德国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/black-forest-labs/FLUX.1-dev
+30,black-forest-labs/FLUX.1-Fill-dev,Black Forest Labs,德国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/black-forest-labs/FLUX.1-Fill-dev
+31,black-forest-labs/FLUX.1-Kontext-dev,Black Forest Labs,德国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev
+31,black-forest-labs/FLUX.1-Krea-dev,Black Forest Labs,德国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev
+31,black-forest-labs/FLUX.1-Redux-dev,Black Forest Labs,德国,视觉与三维,L1O1,缺项,缺项,缺项,https://huggingface.co/black-forest-labs/FLUX.1-Redux-dev
+31,black-forest-labs/FLUX.1-schnell,Black Forest Labs,德国,视觉与三维,L1O3,缺项,缺项,缺项,https://huggingface.co/black-forest-labs/FLUX.1-schnell
+31,black-forest-labs/FLUX.2-dev,Black Forest Labs,德国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/black-forest-labs/FLUX.2-dev
+31,black-forest-labs/FLUX.2-klein-4B,Black Forest Labs,德国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/black-forest-labs/FLUX.2-klein-4B
+31,black-forest-labs/FLUX.2-klein-9B,Black Forest Labs,德国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/black-forest-labs/FLUX.2-klein-9B
+31,black-forest-labs/FLUX.2-klein-base-9B,Black Forest Labs,德国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9B
+31,CompVis/stable-diffusion-v1-4,CompVis,德国,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/CompVis/stable-diffusion-v1-4
+31,coqui/XTTS-v2,Coqui.ai,德国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/coqui/XTTS-v2
+31,empero-ai/Qwythos-9B-v2,EmperoAI,德国,语言文本,L2O3,缺项,部分,部分,https://huggingface.co/empero-ai/Qwythos-9B-v2
+31,jinaai/jina-embeddings-v3,Jina AI,德国,检索,L3O1,完整,完整,完整,https://huggingface.co/jinaai/jina-embeddings-v3
+31,jinaai/jina-embeddings-v4,Jina AI,德国,检索,L2O1,完整,部分,完整,https://huggingface.co/jinaai/jina-embeddings-v4
+31,jinaai/ReaderLM-v2,Jina AI,德国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/jinaai/ReaderLM-v2
+31,kugelaudio/kugelaudio-0-open,Kugelaudio,德国,语音音频,L3O3,完整,完整,完整,https://huggingface.co/kugelaudio/kugelaudio-0-open
+31,Prior-Labs/tabpfn_2_5,Prior Labs,德国,其他,L2O1,完整,部分,完整,https://huggingface.co/Prior-Labs/tabpfn_2_5
+31,bharatgenai/Param2-17B-A2.4B-Thinking,BharatGen AI,印度,语言文本,L2O1,部分,完整,完整,https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking
+31,bharatgenai/sooktam2,BharatGen AI,印度,语音音频,L1O1,缺项,缺项,缺项,https://huggingface.co/bharatgenai/sooktam2
+31,HelpingAI/Dhanishtha-nsfw,HelpingAI,印度,语言文本,L1O3,缺项,缺项,缺项,https://huggingface.co/HelpingAI/Dhanishtha-nsfw
+31,sarvamai/sarvam-1,Sarvam AI,印度,语言文本,L2O1,部分,部分,完整,https://huggingface.co/sarvamai/sarvam-1
+31,sarvamai/sarvam-105b,Sarvam AI,印度,语言文本,L2O3,完整,部分,完整,https://huggingface.co/sarvamai/sarvam-105b
+31,sarvamai/sarvam-30b,Sarvam AI,印度,语言文本,L2O3,完整,部分,完整,https://huggingface.co/sarvamai/sarvam-30b
+31,ai21labs/AI21-Jamba-Reasoning-3B,AI21,以色列,语言文本,L2O3,完整,部分,完整,https://huggingface.co/ai21labs/AI21-Jamba-Reasoning-3B
+31,briaai/FIBO,BRIA AI,以色列,视觉与三维,L2O1,缺项,缺项,缺项,https://huggingface.co/briaai/FIBO
+31,briaai/RMBG-2.0,BRIA AI,以色列,视觉与三维,L2O1,缺项,缺项,缺项,https://huggingface.co/briaai/RMBG-2.0
+32,Fastweb/FastwebMIIA-7B,Fastweb,意大利,语言文本,L2O1,部分,完整,完整,https://huggingface.co/Fastweb/FastwebMIIA-7B
+32,t-tech/T-one,T-Tech,日本,语音音频,L3O3,完整,完整,完整,https://huggingface.co/t-tech/T-one
+32,nineninesix/kani-tts-2-en,nineninesix,吉尔吉斯斯坦,语音音频,L3O1,完整,完整,完整,https://huggingface.co/nineninesix/kani-tts-2-en
+32,nineninesix/kani-tts-370m,nineninesix,吉尔吉斯斯坦,语音音频,L3O3,完整,完整,完整,https://huggingface.co/nineninesix/kani-tts-370m
+32,TildeAI/TildeOpen-30b,Tilde,拉脱维亚,语言文本,L3O3,完整,完整,完整,https://huggingface.co/TildeAI/TildeOpen-30b
+32,OuteAI/Llama-OuteTTS-1.0-1B,OuteAI,立陶宛,语音音频,L2O1,完整,部分,完整,https://huggingface.co/OuteAI/Llama-OuteTTS-1.0-1B
+32,driaforall/mem-agent,Dria,葡萄牙,语言文本,L2O3,部分,部分,完整,https://huggingface.co/driaforall/mem-agent
+32,ai-sage/Giga-Embeddings-instruct,ai-sage,俄罗斯,检索,L2O3,部分,部分,部分,https://huggingface.co/ai-sage/Giga-Embeddings-instruct
+32,Vikhrmodels/Borealis,Vikhr models,俄罗斯,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/Vikhrmodels/Borealis
+32,yandex/YandexGPT-5-Lite-8B-pretrain,Yandex,俄罗斯,语言文本,L2O1,部分,完整,完整,https://huggingface.co/yandex/YandexGPT-5-Lite-8B-pretrain
+32,pixai-labs/pixai-tagger-v0.9,PixAI Labs,新加坡,视觉与三维,L1O3,缺项,缺项,缺项,https://huggingface.co/pixai-labs/pixai-tagger-v0.9
+32,Skywork/Matrix-Game-2.0,Skywork,新加坡,视觉与三维,L3O2,完整,完整,完整,https://huggingface.co/Skywork/Matrix-Game-2.0
+32,Skywork/SkyCaptioner-V1,Skywork,新加坡,多模态对话,L2O1,完整,部分,完整,https://huggingface.co/Skywork/SkyCaptioner-V1
+32,Skywork/SkyReels-A2,Skywork,新加坡,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Skywork/SkyReels-A2
+32,Skywork/SkyReels-V2-DF-1.3B-540P,Skywork,新加坡,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/Skywork/SkyReels-V2-DF-1.3B-540P
+32,Skywork/SkyReels-V2-I2V-1.3B-540P,Skywork,新加坡,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/Skywork/SkyReels-V2-I2V-1.3B-540P
+32,Skywork/SkyReels-V2-I2V-14B-540P,Skywork,新加坡,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/Skywork/SkyReels-V2-I2V-14B-540P
+32,Skywork/SkyReels-V2-T2V-14B-720P,Skywork,新加坡,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/Skywork/SkyReels-V2-T2V-14B-720P
+32,Skywork/SkyReels-V3-A2V-19B,Skywork,新加坡,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/Skywork/SkyReels-V3-A2V-19B
+32,Skywork/Skywork-R1V2-38B,Skywork,新加坡,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Skywork/Skywork-R1V2-38B
+32,Skywork/Skywork-UniPic-1.5B,Skywork,新加坡,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/Skywork/Skywork-UniPic-1.5B
+32,TinyLlama/TinyLlama-1.1B-Chat-v1.0,TinyLlama,新加坡,语言文本,L3O3,完整,完整,完整,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0
+32,HancomInSpaceAI/HiEmbed_base_onnx_v1,HancomInSpaceAI,韩国,检索,L2O3,部分,部分,完整,https://huggingface.co/HancomInSpaceAI/HiEmbed_base_onnx_v1
+32,IQuestLab/IQuest-Coder-V1-40B-Instruct,IQuestLab,韩国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/IQuestLab/IQuest-Coder-V1-40B-Instruct
+33,IQuestLab/IQuest-Coder-V1-40B-Loop-Instruct,IQuestLab,韩国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/IQuestLab/IQuest-Coder-V1-40B-Loop-Instruct
+33,kakaocorp/kanana-1.5-8b-instruct-2505,Kakao Corp.,韩国,语言文本,L2O3,部分,部分,部分,https://huggingface.co/kakaocorp/kanana-1.5-8b-instruct-2505
+33,kakaocorp/kanana-2-30b-a3b-instruct,Kakao Corp.,韩国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/kakaocorp/kanana-2-30b-a3b-instruct
+33,kakaocorp/kanana-2-30b-a3b-thinking,Kakao Corp.,韩国,语言文本,L1O1,缺项,缺项,缺项,https://huggingface.co/kakaocorp/kanana-2-30b-a3b-thinking
+33,kakaocorp/kanana-2-30b-a3b-thinking-2601,Kakao Corp.,韩国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/kakaocorp/kanana-2-30b-a3b-thinking-2601
+33,KORMo-Team/KORMo-10B-base,KORMo-Team,韩国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/KORMo-Team/KORMo-10B-base
+33,KORMo-Team/KORMo-10B-sft,KORMo-Team,韩国,语言文本,L3O3,完整,完整,完整,https://huggingface.co/KORMo-Team/KORMo-10B-sft
+33,LGAI-EXAONE/EXAONE-4.0-1.2B,LG AI Research,韩国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B
+33,LGAI-EXAONE/EXAONE-4.0-32B,LG AI Research,韩国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-32B
+33,LGAI-EXAONE/K-EXAONE-236B-A23B,LG AI Research,韩国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/LGAI-EXAONE/K-EXAONE-236B-A23B
+33,Motif-Technologies/Motif-2-12.7B-Instruct,Motif Technologies,韩国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Motif-Technologies/Motif-2-12.7B-Instruct
+33,Motif-Technologies/Motif-2.6B,Motif Technologies,韩国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/Motif-Technologies/Motif-2.6B
+33,nari-labs/Dia-1.6B,Nari Labs,韩国,语音音频,L1O3,完整,部分,完整,https://huggingface.co/nari-labs/Dia-1.6B
+33,nari-labs/Dia2-2B,Nari Labs,韩国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/nari-labs/Dia2-2B
+33,naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B,HyperCLOVA X,韩国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B
+33,naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-1.5B,HyperCLOVA X,韩国,语言文本,L2O1,部分,部分,完整,https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-1.5B
+33,naver-hyperclovax/HyperCLOVAX-SEED-Think-14B,HyperCLOVA X,韩国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-14B
+33,naver-hyperclovax/HyperCLOVAX-SEED-Think-32B,HyperCLOVA X,韩国,语言文本,L2O1,完整,部分,完整,https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-32B
+33,naver-hyperclovax/HyperCLOVAX-SEED-Vision-Instruct-3B,HyperCLOVA X,韩国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Vision-Instruct-3B
+33,NC-AI-consortium-VAETKI/VAETKI,NC-AI-consortium-VAETKI,韩国,语言文本,L2O3,部分,完整,完整,https://huggingface.co/NC-AI-consortium-VAETKI/VAETKI
+33,skt/A.X-K1,SK Telecom,韩国,语言文本,L2O3,完整,部分,完整,https://huggingface.co/skt/A.X-K1
+33,Supertone/supertonic,Supertone,韩国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/Supertone/supertonic
+33,Supertone/supertonic-2,Supertone,韩国,语音音频,L2O1,完整,部分,完整,https://huggingface.co/Supertone/supertonic-2
+33,trillionlabs/gWorld-32B,Trillion Labs,韩国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/trillionlabs/gWorld-32B
+34,trillionlabs/gWorld-8B,Trillion Labs,韩国,多模态对话,L2O3,部分,部分,完整,https://huggingface.co/trillionlabs/gWorld-8B
+34,upstage/Solar-Open-100B,upstage,韩国,语言文本,L2O1,完整,完整,完整,https://huggingface.co/upstage/Solar-Open-100B
+34,Freepik/F-Lite,Freepik,西班牙,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/Freepik/F-Lite
+34,ETH-CVG/lightglue_disk,ETH Zurich - Computer Vision and Geometry Lab,瑞士,视觉与三维,L2O3,部分,完整,完整,https://huggingface.co/ETH-CVG/lightglue_disk
+34,swiss-ai/Apertus-70B-2509,Swiss AI Initiative,瑞士,语言文本,L3O3,完整,完整,完整,https://huggingface.co/swiss-ai/Apertus-70B-2509
+34,swiss-ai/Apertus-70B-Instruct-2509,Swiss AI Initiative,瑞士,语言文本,L3O3,完整,完整,完整,https://huggingface.co/swiss-ai/Apertus-70B-Instruct-2509
+34,swiss-ai/Apertus-8B-2509,Swiss AI Initiative,瑞士,语言文本,L2O3,完整,部分,完整,https://huggingface.co/swiss-ai/Apertus-8B-2509
+34,swiss-ai/Apertus-8B-Instruct-2509,Swiss AI Initiative,瑞士,语言文本,L3O3,完整,完整,完整,https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509
+34,Trendyol/Trendyol-LLM-Asure-12B,Trendyol,土耳其,多模态对话,L2O1,部分,部分,完整,https://huggingface.co/Trendyol/Trendyol-LLM-Asure-12B
+34,vngrs-ai/Kumru-2B,VNGRS,土耳其,语言文本,L2O3,部分,完整,完整,https://huggingface.co/vngrs-ai/Kumru-2B
+34,ytu-ce-cosmos/Turkish-Gemma-9b-T1,Yildiz Technical University Computer Engineering Department Cosmos Research Group,土耳其,语言文本,L2O1,完整,完整,完整,https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-9b-T1
+34,CAMB-AI/MARS5-TTS,CAMB-AI,阿联酋,语音音频,L2O2,完整,部分,完整,https://huggingface.co/CAMB-AI/MARS5-TTS
+34,Falconsai/nsfw_image_detection,Falcons.ai,阿联酋,视觉与三维,L1O3,部分,部分,完整,https://huggingface.co/Falconsai/nsfw_image_detection
+34,tiiuae/Falcon-H1R-7B,Technology Innovation Institute,阿联酋,语言文本,L2O1,部分,部分,完整,https://huggingface.co/tiiuae/Falcon-H1R-7B
+34,fashn-ai/fashn-vton-1.5,FASHN,英国,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/fashn-ai/fashn-vton-1.5
+34,Intelligent-Internet/II-Medical-8B,II,英国,语言文本,L4O3,完整,完整,完整,https://huggingface.co/Intelligent-Internet/II-Medical-8B
+34,knowledgator/gliclass-instruct-large-v1.0,Knowledgator Engineering,英国,语言文本,L2O3,完整,完整,完整,https://huggingface.co/knowledgator/gliclass-instruct-large-v1.0
+34,neuphonic/neucodec,Neuphonic,英国,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/neuphonic/neucodec
+34,radicalnumerics/RND1-Base-0910,Radical Numerics,英国,语言文本,L2O3,部分,部分,完整,https://huggingface.co/radicalnumerics/RND1-Base-0910
+34,stabilityai/stable-audio-open-1.0,Stability AI,英国,语音音频,L3O1,完整,完整,完整,https://huggingface.co/stabilityai/stable-audio-open-1.0
+34,stabilityai/stable-audio-open-small,Stability AI,英国,语音音频,L3O1,完整,完整,完整,https://huggingface.co/stabilityai/stable-audio-open-small
+34,stabilityai/stable-diffusion-3.5-large,Stability AI,英国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/stabilityai/stable-diffusion-3.5-large
+34,stabilityai/stable-diffusion-3.5-medium,Stability AI,英国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/stabilityai/stable-diffusion-3.5-medium
+34,stabilityai/stable-diffusion-xl-base-1.0,Stability AI,英国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
+34,stabilityai/stable-video-diffusion-img2vid-xt,Stability AI,英国,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt
+35,1231czx/llama3_it_ultra_list_and_bold500,1231czx,待核,语言文本,L2O3,部分,部分,部分,https://huggingface.co/1231czx/llama3_it_ultra_list_and_bold500
+35,AdamCodd/vit-base-nsfw-detector,AdamCodd,待核,视觉与三维,L2O3,部分,部分,部分,https://huggingface.co/AdamCodd/vit-base-nsfw-detector
+35,ai-forever/FRIDA,ai-forever,待核,检索,L2O3,部分,完整,完整,https://huggingface.co/ai-forever/FRIDA
+35,allura-forge/Llama-3.3-8B-Instruct,Allura (Forge),待核,语言文本,L2O1,完整,部分,完整,https://huggingface.co/allura-forge/Llama-3.3-8B-Instruct
+35,aoi-ot/VibeVoice-Large,aoi-ot,待核,语音音频,L2O3,完整,部分,完整,https://huggingface.co/aoi-ot/VibeVoice-Large
+35,Aratako/Irodori-TTS-500M,Aratako,待核,语音音频,L2O3,完整,部分,完整,https://huggingface.co/Aratako/Irodori-TTS-500M
+35,Arrexel/pattern-diffusion,Arrexel,待核,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Arrexel/pattern-diffusion
+35,comfyanonymous/flux_text_encoders,comfyanonymous,待核,检索,L1O2,缺项,缺项,缺项,https://huggingface.co/comfyanonymous/flux_text_encoders
+35,CypressYang/SongBloom,CypressYang,待核,语音音频,L2O3,部分,部分,完整,https://huggingface.co/CypressYang/SongBloom
+35,ekwek/Soprano-1.1-80M,ekwek,待核,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/ekwek/Soprano-1.1-80M
+35,ekwek/Soprano-80M,ekwek,待核,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/ekwek/Soprano-80M
+35,ElectricAlexis/NotaGen,ElectricAlexis,待核,语言文本,L1O3,缺项,缺项,缺项,https://huggingface.co/ElectricAlexis/NotaGen
+35,foreverlasting1202/QuestA-Nemotron-1.5B,foreverlasting1202,待核,语言文本,L3O3,完整,完整,完整,https://huggingface.co/foreverlasting1202/QuestA-Nemotron-1.5B
+35,ggerganov/whisper.cpp,ggerganov,待核,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/ggerganov/whisper.cpp
+35,HeartMuLa/HeartMuLa-oss-3B,HeartMuLa,待核,语音音频,L2O3,部分,部分,完整,https://huggingface.co/HeartMuLa/HeartMuLa-oss-3B
+35,HeartMuLa/HeartMuLaGen,HeartMuLa,待核,语音音频,L2O3,部分,部分,完整,https://huggingface.co/HeartMuLa/HeartMuLaGen
+35,herimor/voxtream,herimor,待核,语音音频,L3O3,完整,完整,完整,https://huggingface.co/herimor/voxtream
+35,hexgrad/Kokoro-82M-v1.1-zh,hexgrad,待核,语音音频,L3O3,完整,完整,完整,https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
+35,huaichang/PersonaLive,huaichang,待核,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/huaichang/PersonaLive
+35,intfloat/multilingual-e5-large,intfloat,待核,检索,L2O3,完整,部分,完整,https://huggingface.co/intfloat/multilingual-e5-large
+35,intfloat/multilingual-e5-large-instruct,intfloat,待核,检索,L2O3,完整,部分,完整,https://huggingface.co/intfloat/multilingual-e5-large-instruct
+36,Jamichsu/Stream-DiffVSR,Jamichsu,待核,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Jamichsu/Stream-DiffVSR
+36,JunhaoZhuang/FlashVSR,JunhaoZhuang,待核,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/JunhaoZhuang/FlashVSR
+36,JunhaoZhuang/FlashVSR-v1.1,JunhaoZhuang,待核,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/JunhaoZhuang/FlashVSR-v1.1
+36,KangLiao/Puffin,KangLiao,待核,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/KangLiao/Puffin
+36,karpathy/nanochat-d32,karpathy,待核,语言文本,L3O3,完整,完整,完整,https://huggingface.co/karpathy/nanochat-d32
+36,kpsss34/Stable-Diffusion-3.5-Small-Preview1,kpsss34,待核,视觉与三维,L1O3,缺项,缺项,缺项,https://huggingface.co/kpsss34/Stable-Diffusion-3.5-Small-Preview1
+36,Kr1sJ/iMontage,Kr1sJ,待核,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/Kr1sJ/iMontage
+36,lodestones/Chroma1-Base,lodestones,待核,视觉与三维,L1O3,缺项,缺项,缺项,https://huggingface.co/lodestones/Chroma1-Base
+36,lodestones/Chroma1-HD,lodestones,待核,视觉与三维,L1O3,缺项,缺项,缺项,https://huggingface.co/lodestones/Chroma1-HD
+36,maitrix-org/Voila-chat,Maitrix.org,待核,语音音频,L2O3,部分,部分,部分,https://huggingface.co/maitrix-org/Voila-chat
+36,Marvis-AI/marvis-tts-250m-v0.1,MARVIS,待核,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/Marvis-AI/marvis-tts-250m-v0.1
+36,mrfakename/OpenF5-TTS-Base,mrfakename,待核,语音音频,L1O3,完整,完整,完整,https://huggingface.co/mrfakename/OpenF5-TTS-Base
+36,nitrosocke/Ghibli-Diffusion,nitrosocke,待核,视觉与三维,L1O1,缺项,缺项,缺项,https://huggingface.co/nitrosocke/Ghibli-Diffusion
+36,ostris/Flex.1-alpha-Redux,ostris,待核,视觉与三维,L1O3,缺项,缺项,缺项,https://huggingface.co/ostris/Flex.1-alpha-Redux
+36,ostris/Flex.2-preview,ostris,待核,视觉与三维,L1O3,完整,部分,完整,https://huggingface.co/ostris/Flex.2-preview
+36,RaphaelLiu/Pusa-V0.5,RaphaelLiu,待核,语言文本,L3O3,完整,完整,完整,https://huggingface.co/RaphaelLiu/Pusa-V0.5
+36,rasbt/llama-3.2-from-scratch,rasbt,待核,语言文本,L2O1,完整,部分,完整,https://huggingface.co/rasbt/llama-3.2-from-scratch
+36,rstar2-reproduce/rStar2-Agent-14B,rstar2-reproduce,待核,语言文本,L2O3,完整,部分,完整,https://huggingface.co/rstar2-reproduce/rStar2-Agent-14B
+36,S4nfs/Neeto-1.0-8b,S4nfs,待核,语言文本,L2O1,部分,完整,完整,https://huggingface.co/S4nfs/Neeto-1.0-8b
+36,shallowdream204/BitDance-14B-64x,shallowdream204,待核,视觉与三维,L2O3,完整,部分,完整,https://huggingface.co/shallowdream204/BitDance-14B-64x
+36,shiyi0408/FlexiAct,shiyi0408,待核,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/shiyi0408/FlexiAct
+36,SicariusSicariiStuff/Assistant_Pepe_8B,SicariusSicariiStuff,待核,语言文本,L1O1,缺项,缺项,缺项,https://huggingface.co/SicariusSicariiStuff/Assistant_Pepe_8B
+37,stable-diffusion-v1-5/stable-diffusion-v1-5,SD v1.5,待核,视觉与三维,L3O1,完整,完整,完整,https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5
+37,stdstu123/Yume-5B-720P,stdstu123,待核,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/stdstu123/Yume-5B-720P
+37,SWivid/F5-TTS,SWivid,待核,语音音频,L3O1,完整,完整,完整,https://huggingface.co/SWivid/F5-TTS
+37,thilina/mt5-sinhalese-english,thilina,待核,语言文本,L2O2,部分,完整,部分,https://huggingface.co/thilina/mt5-sinhalese-english
+37,utter-project/EuroLLM-1.7B,UTTER - Unified Transcription and Translation for Extended Reality,待核,语言文本,L2O3,部分,完整,完整,https://huggingface.co/utter-project/EuroLLM-1.7B
+37,utter-project/EuroLLM-9B,UTTER - Unified Transcription and Translation for Extended Reality,待核,语言文本,L2O3,部分,部分,完整,https://huggingface.co/utter-project/EuroLLM-9B
+37,vibevoice/VibeVoice-7B,VibeVoice Community (Unofficial),待核,语音音频,L2O3,完整,部分,完整,https://huggingface.co/vibevoice/VibeVoice-7B
+37,vikhyatk/moondream2,vikhyatk,待核,多模态对话,L1O3,完整,部分,完整,https://huggingface.co/vikhyatk/moondream2
+37,vita-video-gen/svi-model,vita-video-gen,待核,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/vita-video-gen/svi-model
+37,wushuang98/Direct3D-S2,wushuang98,待核,视觉与三维,L2O3,完整,完整,完整,https://huggingface.co/wushuang98/Direct3D-S2
+37,xgen-universe/Capybara,xgen,待核,多模态对话,L2O3,完整,部分,完整,https://huggingface.co/xgen-universe/Capybara
+37,xiabs/DreamOmni2,xiabs,待核,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/xiabs/DreamOmni2
+37,xinsir/controlnet-union-sdxl-1.0,xinsir,待核,视觉与三维,L1O3,部分,部分,完整,https://huggingface.co/xinsir/controlnet-union-sdxl-1.0
+37,XuGuo699/DreamID-V,XuGuo699,待核,视觉与三维,L2O1,完整,部分,完整,https://huggingface.co/XuGuo699/DreamID-V
+37,YatharthS/FlashSR,YatharthS,待核,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/YatharthS/FlashSR
+37,YatharthS/LavaSR,YatharthS,待核,语音音频,L2O3,部分,完整,完整,https://huggingface.co/YatharthS/LavaSR
+37,YatharthS/LuxTTS,YatharthS,待核,语音音频,L2O3,完整,部分,完整,https://huggingface.co/YatharthS/LuxTTS
+37,YatharthS/MiraTTS,YatharthS,待核,语音音频,L1O1,缺项,缺项,缺项,https://huggingface.co/YatharthS/MiraTTS
+37,YatharthS/NovaSR,YatharthS,待核,语音音频,L1O3,缺项,缺项,缺项,https://huggingface.co/YatharthS/NovaSR
+37,yonigozlan/EdgeTAM-hf,yonigozlan,待核,视觉与三维,L2O3,部分,部分,完整,https://huggingface.co/yonigozlan/EdgeTAM-hf
+37,ZhengPeng7/BiRefNet,ZhengPeng7,待核,视觉与三维,L3O3,完整,完整,完整,https://huggingface.co/ZhengPeng7/BiRefNet

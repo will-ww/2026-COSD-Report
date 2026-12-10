@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>10　第二章　中国开源生态地图</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M0 21.91809V-213.08492H596.0077V21.91809ZM596.0077-213.08492" fill="#f6f3e9"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M0-213.08492V-214.23494H596.0077V-213.08492ZM596.0077-214.23494" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".69" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#7fa89e" d="M485.98426-209.16489 600.5927-184.17655 587.39859-171.27439 571.10336-162.13127"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M485.81327-208.45287 599.3377-178.92449 585.6405-166.55735 568.9943-158.0702"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M485.61528-207.74785 597.8747-173.72641 583.6965-161.91428 566.7263-154.09616"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M485.38926-207.05184 596.20669-168.59136 581.56948-157.3522 564.3013-150.2151"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M485.13526-206.36484 594.33468-163.52629 579.26248-152.87915 561.72329-146.43407"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M484.85426-205.68883 592.26266-158.5402 576.77847-148.50009 558.99819-142.75801"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M484.54725-205.02481 589.9946-153.64015 574.12338-144.22403 556.1282-139.19397"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M484.21324-204.3728 587.53359-148.83409 571.2994-140.05699 553.1191-135.74692"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".69" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#7fa89e" d="M483.85325-203.73479 584.8825-144.12905 568.3123-136.00592 549.9751-132.42189"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M483.4692-203.11179 582.0465-139.53397 565.1673-132.0759 546.70108-129.22486"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M483.0602-202.50479 579.03048-135.05593 561.86727-128.27481 543.302-126.1608"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M482.6272-201.91378 575.83847-130.70087 558.4192-124.60779 539.7849-123.23376"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M482.1712-201.34178 572.47537-126.4758 554.82717-121.08072 536.1529-120.44972"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M481.69319-200.78676 568.9473-122.38875 551.0981-117.69969 532.4139-117.81169"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M481.19319-200.25276 565.2593-118.4447 547.23806-114.46967 528.5728-115.32466"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M480.67219-199.73775 561.41726-114.65065 543.25198-111.3956 524.63577-112.99263"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".69" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#7fa89e" d="M480.1312-199.24475 557.4272-111.0126 539.1469-108.48257 520.6087-110.8186"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M479.57118-198.77275 553.2951-107.53557 534.9289-105.73553 516.49868-108.80757"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M478.99217-198.32474 549.02908-104.22551 530.60586-103.15752 512.3116-106.96056"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M478.39616-197.89873 544.634-101.08849 526.1828-100.75449 508.05455-105.28255"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M477.78416-197.49771 540.1179-98.12944 521.6677-98.52943 503.73448-103.7745"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M477.15614-197.12071 535.4869-95.35141 517.0677-96.48442 499.35743-102.4395"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M476.51414-196.76972 530.7498-92.75937 512.3906-94.62541 494.93037-101.27948"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M475.85813-196.4437 525.91378-90.35933 507.64253-92.95337 490.46134-100.29747"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".69" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#7fa89e" d="M475.19013-196.1447 520.9857-88.15231 502.83247-91.47136 485.95625-99.49345"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M474.5101-195.8727 515.97366-86.14328 497.96644-90.18234 481.4232-98.86845"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M473.82008-195.6277 510.88557-84.33527 493.05335-89.08733 476.86915-98.42545"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M473.1211-195.40969 505.7295-82.73224 488.10029-88.18932 472.30009-98.16344"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M472.4141-195.2207 500.51344-81.33423 483.11625-87.4893 467.725-98.08345"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M471.70008-195.0597 495.24638-80.1452 478.10716-86.9873 463.14997-98.18643"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M470.98008-194.9267 489.9363-79.1672 473.08308-86.6853 458.5829-98.47044"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".36998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#b8c7bc" d="M470.25505-194.8227 484.59123-78.40018 468.05003-86.58328 454.03086-98.93546"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".69" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#7fa89e" d="M469.52607-194.74768 479.21916-77.8472 463.01795-86.6813 449.50077-99.58246"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M480.9532-205.60982 567.1433-123.82178 566.4113-121.32074 479.78117-202.1048Z" fill="#b4a072"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M470.37208-204.1938 497.9314-100.61647 488.56929-95.2644 470.37709-201.83179Z" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M469.27006-203.97179 482.3422-109.76859 473.47508-105.12152 468.98805-201.62679Z" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M468.15104-203.88579 469.45503-120.86473 461.09895-116.73068 467.585-201.59278Z" fill="#173c37"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M513.9546-92.75737V-99.75746H520.9547V-92.75737ZM520.9547-99.75746" fill="#bf0002"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-15.14236 55.36769-16.48938 59.00375-27.26253 56.1077-26.1855Z" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M55.90572-11.43932 59.67674-13.05534 62.10078-27.53154 59.54175-28.74355Z" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M60.88876-11.91034 67.48785-10.0253 66.61183-24.16548 63.1108-27.46454Z" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M68.63187-9.08229H72.20091V-12.65134H68.63187Z" fill="#bf0002"/>
+<text x="79.001 88.4592 98.651 105.9346" y="46.5" fill="#38564e" font-size="13.1" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="125.002 129.4975 133.993 138.4885 144.7984 152.8984 160.9984 169.0984 177.1984 185.2984 193.3984 201.4984" y="46.5" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-44.08275H542.00698"/>
+<text x="52.001 62.901 73.801 87.1753 93.8679 101.0183 109.2696 116.2565 123.3306 130.1431 136.8466 146.7438 153.1748 162.0801 175.4544 182.1906 190.5836 197.3852" y="104.001" fill="#bf0002" font-size="10.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第二章/CHAPTER02・COSO</text>
+<text x="51.001 80.401 109.801 139.201 168.601 198.001 227.401 256.801" y="156.002" fill="#1f2c2a" font-size="29.4" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">中国开源生态地图</text>
+<text x="52.001 62.9357 68.3969 74.5469 80.6969 84.1163 90.2663 99.4913 107.6954 113.8454 117.2648 123.4148 128.876 132.2954 140.1428 149.0234 155.1734 160.6346 169.8596 176.6984 182.8484 188.9984 193.0943 198.5555 207.0917 214.607 220.0682 226.2182 231.0029 237.1529 241.9376 245.357 250.8182" y="186.002" fill="#38564e" font-size="12.3" font-family="Liberation Serif" xml:space="preserve">MappingChina’sOpenSourceEcosystem</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-189.08461V-191.38465H98.00125V-189.08461ZM98.00125-191.38465" fill="#bf0002"/>
+<text x="52.001 69.801 87.601 105.401 123.201 141.001 158.801 176.601 194.401 212.201 230.001 247.801 265.601 283.401 301.201 319.001 336.801" y="275.003" fill="#173c37" font-size="17.8" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">一个地方发起的项目，谁在共同维护？</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-322.08634V-392.08723H542.00698V-322.08634ZM542.00698-392.08723" fill="#173c37"/>
+<text x="96.113 107.441 118.769 130.097 136.337 152.0234" y="376.205" fill="#ffffff" font-size="19.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">267.1万</text>
+<text x="73.152 82.152 91.152 100.152 109.152 118.152 127.152 136.152 147.168 158.184 167.184 176.184 185.184" y="397.625" fill="#c8d8cf" font-size="9" font-family="Noto Sans CJK SC" xml:space="preserve">中国活跃账号基准・全年估算</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#527b6d" d="M215.33576-334.0865V-380.08708"/>
+<text x="249.848 261.176 272.504 283.832 290.072 305.7584 324.9584" y="376.205" fill="#ffffff" font-size="19.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">139.3万分</text>
+<text x="240.987 249.987 258.987 267.987 276.987 285.987 294.987 306.003 317.019 326.019 335.019 344.019" y="397.625" fill="#c8d8cf" font-size="9" font-family="Noto Sans CJK SC" xml:space="preserve">中国开发者贡献・全年测算</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#527b6d" d="M378.67189-334.0865V-380.08708"/>
+<text x="417.119 428.447 439.775 446.015 457.343 468.671 484.3574" y="376.205" fill="#ffffff" font-size="19.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">12,653个</text>
+<text x="409.817 418.817 427.817 436.817 445.817 454.817 465.833 476.849 483.86 492.86 501.86" y="397.625" fill="#c8d8cf" font-size="9" font-family="Noto Sans CJK SC" xml:space="preserve">高影响力账号・7月快照</text>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501" y="452.006" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">本章阅读路径</text>
+<text x="476.315 484.415 492.515 500.615 508.715 516.815 521.3105 525.806 533.906" y="452.006" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">读图指南　11　→</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-445.0879H542.00698"/>
+<text x="52.001 58.5795 62.2032" y="492.006" fill="#a53229" font-size="11.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2.1</text>
+<text x="91.001 102.401 113.801 125.201 136.601 148.001 159.401 170.801" y="492.006" fill="#173c37" font-size="11.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国开源活跃地图</text>
+<text x="216.003 221.8634 225.4894 233.8488 239.6406" y="492.006" fill="#38564e" font-size="9.8" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">V‑Map</text>
+<text x="512.095 518.172 524.249 529.8522 535.9292" y="492.006" fill="#173c37" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">12–14</text>
+<text x="91.001 100.851 110.701 120.551 130.401 140.251 150.101 159.951 169.801 179.651 189.501 199.351 209.201 219.051 228.901 238.751 248.601 258.451 268.301 278.151 288.001 297.851 307.701 317.551 327.401 337.251 347.101 356.951 366.801" y="512.007" fill="#53645f" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">估算全国和各地的参与规模，核对国内平台能补充多少活跃账号。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-509.08876H542.00698"/>
+<text x="52.001 58.5795 62.2032" y="556.007" fill="#a53229" font-size="11.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2.2</text>
+<text x="91.001 102.401 113.801 125.201 136.601 148.001 159.401 170.801" y="556.007" fill="#173c37" font-size="11.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国开源贡献地图</text>
+<text x="216.003 222.0692 225.6952 234.0546 239.8464" y="556.007" fill="#38564e" font-size="9.8" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">C‑Map</text>
+<text x="512.095 518.172 524.249 529.8522 535.9292" y="556.007" fill="#173c37" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">15–18</text>
+<text x="91.001 100.851 113.2226 120.0979 123.7128 129.5834 139.1478 146.4466 149.7168 153.3318 163.1818 173.0318 182.8818 192.7318 202.5818 212.4318 222.2818 232.1318 241.9818 251.8318 261.6818 271.5318 281.3818 291.2318 301.0818 310.9318 320.7818 330.6318 340.4818 350.3318 360.1818 370.0318 379.8818 389.7319" y="576.007" fill="#53645f" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">走进AtomGit，沿协作记录追溯浙江关联项目的省外贡献和跨境协作。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-573.0896H542.00698"/>
+<text x="52.001 58.5795 62.2032" y="620.008" fill="#a53229" font-size="11.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2.3</text>
+<text x="91.001 102.401 113.801 125.201 136.601 148.001 159.401 170.801 182.201 193.601" y="620.008" fill="#173c37" font-size="11.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国开源项目影响地图</text>
+<text x="216.003 219.237 222.863 231.2224 237.0142" y="620.008" fill="#38564e" font-size="9.8" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">I‑Map</text>
+<text x="512.095 518.172 524.249 529.8522 535.9292" y="620.008" fill="#173c37" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">19–22</text>
+<text x="91.001 100.851 110.701 120.551 130.401 140.251 150.101 159.951 169.801 179.651 189.501 199.351 209.201 219.051 228.901 238.751 248.601 258.451 268.301 278.151 288.001 297.851 307.701 317.551 327.401" y="640.008" fill="#53645f" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">沿项目查找评审和发布记录，分清平台迁移与协作增长。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-637.0904H542.00698"/>
+<text x="52.001 58.5795 62.2032" y="684.009" fill="#a53229" font-size="11.15" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2.4</text>
+<text x="91.001 102.401 113.801 125.201 136.601 148.001 159.401 170.801" y="684.009" fill="#173c37" font-size="11.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国开源人才地图</text>
+<text x="216.003 221.4028 225.0288 233.3882 239.18" y="684.009" fill="#38564e" font-size="9.8" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T‑Map</text>
+<text x="512.095 518.172 524.249 529.8522 535.9292" y="684.009" fill="#173c37" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">23–25</text>
+<text x="91.001 100.851 110.701 120.551 130.401 140.251 150.101 159.951 169.801 179.651 189.501 199.351 209.201 219.051 228.901 238.751 248.601 258.451 268.301 278.151 288.001 297.851 307.701 317.551 327.401 337.251 347.101 356.951 366.801" y="704.009" fill="#53645f" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">跟踪同一组城市，分别比较高影响力账号的规模、净增量和增速。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-701.09127H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">10</text>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 62.801 73.601 84.401 95.201 106.001 116.801 127.601 138.401 149.201 160.001 170.801 181.601 192.401 203.201 214.001 224.801 235.601 246.401 257.201 268.001 278.801 289.601 300.401 311.201 322.001 332.801 343.601 354.401 365.2011 376.001 386.8011 397.601 408.401 419.201 430.001 440.801 451.601 462.401 473.201 484.0009 494.8009 505.6009 516.4009" y="302.004" fill="#1f2c2a" font-size="10.8" font-family="Noto Serif CJK SC" xml:space="preserve">浙江关联项目获得的国内贡献中，超过一半来自省外。要了解一个地方的开源实力，既要看本地开发</text>
+<text x="52.001 62.801 73.601 84.401 95.201 106.001 116.801 127.601 138.401 149.201 160.001 170.801 181.601 192.401 203.201 214.001 224.801 235.601 246.401 257.201 268.001 278.801 289.601 300.401 311.201 322.001 332.801" y="319.004" fill="#1f2c2a" font-size="10.8" font-family="Noto Serif CJK SC" xml:space="preserve">者投入了多少工作，也要看当地发起的项目吸引了哪些伙伴。</text>
+<text x="52.001 61.501 71.001 80.501 90.001 99.501 109.001 118.501 128.001 137.501" y="766.01" fill="#38564e" font-size="9.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">从地区分布看参与团队</text>
+<text x="509.65 519.15 524.755 532.5165" y="766.01" fill="#a53229" font-size="9.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第26页</text>
+</g>
+</g>
+</svg>

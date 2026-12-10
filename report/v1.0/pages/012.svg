@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>xi　中国开源的八个切面 05—08｜算力软件、训练材料与跨国复用</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_5">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">年度观察　／　中国开源</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="531.579 538.168" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">xi</text>
+<text x="52.001 78.601 105.201 131.801 158.401 185.001 211.601 238.201 264.801" y="111.001" fill="#1f2c2a" font-size="26.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">中国开源的八个切面</text>
+<text x="509.607 515.007 520.407 531.207 536.607" y="147.002" fill="#38564e" font-size="10.8" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">05—08</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-189.08461V-333.08647H291.00376V-189.08461ZM291.00376-333.08647" fill="#eff4ef"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M76.35097-208.08486C76.35097-204.02547 73.06026-200.73476 69.00087-200.73476 64.9415-200.73476 61.65077-204.02547 61.65077-208.08486 61.65077-212.14424 64.9415-215.43495 69.00087-215.43495 73.06026-215.43495 76.35097-212.14424 76.35097-208.08486ZM69.00087-208.08486" fill="#38564e"/>
+<text x="66.788" y="232.953" fill="#ffffff" font-size="8.85" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">5</text>
+<text x="84.001 94.751 105.501 116.251 127.001 137.751 148.501 159.251 170.001 180.751 191.501 202.251 213.001 226.1913 233.2433 240.134 248.1857" y="234.003" fill="#1f2c2a" font-size="10.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">新仓三十强中，九个仓库属于CANN</text>
+<text x="62.001 70.151 78.301 86.451 94.601 102.751 110.901 119.051 127.201 135.351 143.501 151.651 159.801 167.951 176.101 184.251 192.401 200.551 208.701 216.851 225.001 233.151 241.301 249.451" y="255.003" fill="#53645f" font-size="8.15" font-family="Noto Sans CJK SC" xml:space="preserve">中国新势力仓库榜　・　仅合计入围仓　・　全年测算</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".51999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M62.0008-241.08528H281.0036"/>
+<text x="62.001 67.5442 72.9607 79.2897 87.5369 94.4405" y="288.004" fill="#a53229" font-size="8.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CANN9仓</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M131.00168-259.88554V-266.2856H238.00305V-259.88554ZM238.00305-266.2856" fill="#e5ede8"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M131.00168-259.88554V-266.2856H235.49703V-259.88554ZM235.49703-266.2856" fill="#bf0002"/>
+<text x="250.583 255.5685 258.3148 263.3003 268.2858 273.2713 276.0175" y="288.004" fill="#a53229" font-size="8.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">7,031.4</text>
+<text x="62.001 70.451 78.901 87.351 97.6938 104.2764" y="306.004" fill="#1f2c2a" font-size="8.45" font-family="Noto Sans CJK SC" xml:space="preserve">开源九问2仓</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M131.00168-277.88578V-284.28584H238.00305V-277.88578ZM238.00305-284.28584" fill="#e5ede8"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M131.00168-277.88578V-284.28584H176.83525V-277.88578ZM176.83525-284.28584" fill="#38564e"/>
+<text x="250.583 255.5685 258.3148 263.3003 268.2858 273.2713 276.0175" y="306.004" fill="#1f2c2a" font-size="8.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3,084.1</text>
+<text x="62.001 70.451 78.901 87.351 97.6938 104.2764" y="324.004" fill="#1f2c2a" font-size="8.45" font-family="Noto Sans CJK SC" xml:space="preserve">开源鸿蒙3仓</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M131.00168-295.886V-302.28608H238.00305V-295.886ZM238.00305-302.28608" fill="#e5ede8"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M131.00168-295.886V-302.28608H160.33806V-295.886ZM160.33806-302.28608" fill="#38564e"/>
+<text x="250.583 255.5685 258.3148 263.3003 268.2858 273.2713 276.0175" y="324.004" fill="#1f2c2a" font-size="8.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1,974.0</text>
+<text x="62.001 70.051 78.101 86.151 94.201 102.251 110.301 120.1542 126.1273 131.1183 135.578 140.4885 145.5761 150.1082 155.0187 161.2575 169.3075 177.3575 185.4075 193.4575 201.5075 209.5575 217.6075" y="344.004" fill="#53645f" font-size="8.05" font-family="Noto Sans CJK SC" xml:space="preserve">按入围仓合计的OpenRank分排序，列前三项</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-189.08461V-333.08647H542.00698V-189.08461ZM542.00698-333.08647" fill="#f8f7f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M327.35423-208.08486C327.35423-204.02547 324.0635-200.73476 320.00413-200.73476 315.94474-200.73476 312.65403-204.02547 312.65403-208.08486 312.65403-212.14424 315.94474-215.43495 320.00413-215.43495 324.0635-215.43495 327.35423-212.14424 327.35423-208.08486ZM320.00413-208.08486" fill="#38564e"/>
+<text x="317.792" y="232.953" fill="#ffffff" font-size="8.85" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">6</text>
+<text x="335.004 345.754 356.504 367.254 378.004 388.754 399.504 410.254 421.004 431.754 442.504 453.254 464.004 474.754 485.504" y="234.003" fill="#1f2c2a" font-size="10.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">蚂蚁开放了哪些模型和配套工具？</text>
+<text x="313.004 315.392 320.3634 324.5199 326.8345 331.7816 335.5958 337.837 342.7759 347.7474 352.7026 355.0906 363.2406 371.3906 379.5406 387.6906 395.8406 403.9906 412.1406 420.2906 428.4406 436.5906 444.7406 452.8906 461.0406 469.1906" y="255.003" fill="#53645f" font-size="8.15" font-family="Noto Sans CJK SC" xml:space="preserve">InclusionAI　・　按公开项目的主要用途举例</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".51999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M313.004-241.08528H532.00686"/>
+<text x="313.004 321.804" y="287.004" fill="#53645f" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">模型</text>
+<text x="346.004 351.4661 354.3389 360.3963 368.1831 373.9854 380.4303 383.3031 389.3606" y="287.004" fill="#38564e" font-size="9.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">Ling/Ring</text>
+<text x="424.005 432.805" y="287.004" fill="#53645f" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">训练</text>
+<text x="457.006 463.0634 469.4044 474.7625 480.3475" y="287.004" fill="#38564e" font-size="9.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">AReaL</text>
+<text x="313.004 321.804" y="309.004" fill="#53645f" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">推理</text>
+<text x="346.004 352.0898 355.2083 361.2658 364.6772 370.1677" y="309.004" fill="#38564e" font-size="9.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">dInfer</text>
+<text x="424.005 432.805 441.605" y="309.004" fill="#53645f" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">智能体</text>
+<text x="457.006 463.0634 471.7102 477.6259 481.7461 484.7228" y="309.004" fill="#38564e" font-size="9.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">AWorld</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M313.004-298.08604H532.00686"/>
+<text x="313.004 319.0515 327.4258 337.6758 347.9258 358.1758" y="340.004" fill="#a53229" font-size="10.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">31个数据集</text>
+<text x="445.642 455.092 464.542 473.992 485.5871 491.1626 496.7381 502.3136 505.3849 513.1055 522.5555" y="340.004" fill="#1f2c2a" font-size="9.45" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">累计下载128.2万次</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-344.0866V-488.08848H291.00376V-344.0866ZM291.00376-488.08848" fill="#f8f7f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M76.35097-363.08686C76.35097-359.02748 73.06026-355.73677 69.00087-355.73677 64.9415-355.73677 61.65077-359.02748 61.65077-363.08686 61.65077-367.14625 64.9415-370.43696 69.00087-370.43696 73.06026-370.43696 76.35097-367.14625 76.35097-363.08686ZM69.00087-363.08686" fill="#38564e"/>
+<text x="66.788" y="387.955" fill="#ffffff" font-size="8.85" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">7</text>
+<text x="62.001 68.0483 73.1013 77.6164 82.5879 88.2032 92.7917 97.7388 102.2213 106.7364 114.8864 123.0364 131.1864 135.7096 140.2329 146.5736 154.7236 162.8736 171.0236 179.1736 187.3236 195.4736 203.6236 211.7736 219.9236 228.0736 232.5968 238.9457 248.9213 253.4445 259.7934" y="410.005" fill="#53645f" font-size="8.15" font-family="Noto Sans CJK SC" xml:space="preserve">OpenGauge　・　415个中国受评版本　・　11月11日</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".51999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M62.0008-396.08729H281.0036"/>
+<text x="62.001 70.581 79.161 87.741" y="444.006" fill="#1f2c2a" font-size="8.58" font-family="Noto Sans CJK SC" xml:space="preserve">许可达标</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M141.0018-414.98753V-422.2876H255.00327V-414.98753ZM255.00327-422.2876" fill="#e5ede8"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M141.0018-414.98753V-422.2876H238.24605V-414.98753ZM238.24605-422.2876" fill="#38564e"/>
+<text x="265.817 270.8792 275.9414" y="444.006" fill="#1f2c2a" font-size="8.58" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">354</text>
+<text x="62.001 70.581 79.161 87.741 96.321 104.901 113.481 122.061" y="466.006" fill="#a53229" font-size="8.58" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">许可和材料均达标</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M141.0018-436.98783V-444.2879H255.00327V-436.98783ZM255.00327-444.2879" fill="#e5ede8"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M141.0018-436.98783V-444.2879H156.385V-436.98783ZM156.385-444.2879" fill="#bf0002"/>
+<text x="270.879 275.9412" y="466.006" fill="#a53229" font-size="8.58" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">56</text>
+<text x="62.001 70.651 79.301 89.8886 96.3069 101.1077 108.8408 115.2591 121.9974 130.6474 139.2974 147.9474 156.5974 167.185 171.882 176.6827 184.4158 189.1128 195.8511" y="493.006" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">许可取O2—O4级，材料取L3—L5级</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M303.00389-344.0866V-488.08848H542.00698V-344.0866ZM542.00698-488.08848" fill="#eff4ef"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M327.35423-363.08686C327.35423-359.02748 324.0635-355.73677 320.00413-355.73677 315.94474-355.73677 312.65403-359.02748 312.65403-363.08686 312.65403-367.14625 315.94474-370.43696 320.00413-370.43696 324.0635-370.43696 327.35423-367.14625 327.35423-363.08686ZM320.00413-363.08686" fill="#38564e"/>
+<text x="317.792" y="387.955" fill="#ffffff" font-size="8.85" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">8</text>
+<text x="335.004 345.754 356.504 367.254 378.004 388.754 399.504 410.254 421.004 431.754 442.504 453.254 464.004 474.754 485.504 496.254 507.004" y="389.005" fill="#1f2c2a" font-size="10.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">可定位的跨国样本中，中国基座占过半</text>
+<text x="313.004 321.154 329.304 337.454 345.604 353.754 361.904 370.054 378.204 386.354 394.504 402.654 410.804 418.954 427.104 435.254 443.404 451.554 459.704 467.854 476.004 482.3529 492.3285 496.8517 503.2006" y="410.005" fill="#53645f" font-size="8.15" font-family="Noto Sans CJK SC" xml:space="preserve">两端发布地可识别的跨国直接派生关系　・　9月13日</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".51999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M313.004-396.08729H532.00686"/>
+<text x="313.004 322.8403 328.4348 338.2711 348.1074" y="448.006" fill="#a53229" font-size="16.7" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">5,888</text>
+<text x="367.005 373.2985 379.346 385.3935 388.7248 394.7723 400.8198 409.194" y="448.006" fill="#1f2c2a" font-size="10.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">/10,943对</text>
+<text x="487.367 495.9369 504.5069 509.3812 517.9511" y="448.006" fill="#38564e" font-size="14.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">53.8%</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M313.004-439.08784V-447.08796H532.00686V-439.08784ZM532.00686-447.08796" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M313.004-439.08784V-447.08796H430.84056V-439.08784ZM430.84056-447.08796" fill="#bf0002"/>
+<text x="313.004 321.804 332.5752 337.4592 339.9056 344.7896 349.6736 356.5288 365.3288 374.1288 382.9288 391.7288 400.5288 409.3288 418.1288 426.9288 435.7288 444.5288 453.3288 462.1288 470.9288" y="493.006" fill="#1f2c2a" font-size="8.8" font-family="Noto Sans CJK SC" xml:space="preserve">其中4,639对的下游版本由美国团队发布。</text>
+<text x="52.001 62.05 70.26 78.47 86.68 96.7291 106.7781 111.3347 115.8912 123.231 127.7875 134.1831" y="536.007" fill="#38564e" font-size="8.21" font-family="Noto Sans CJK SC" xml:space="preserve">➄新仓归集第43—44页</text>
+<text x="156.233 166.282 174.492 182.702 190.912 199.122 207.332" y="536.007" fill="#38564e" font-size="8.21" font-family="Noto Sans CJK SC" xml:space="preserve">➅蚂蚁项目全景</text>
+<text x="227.543 235.753 243.963 252.173 260.383" y="536.007" fill="#38564e" font-size="8.21" font-family="Noto Sans CJK SC" xml:space="preserve">数据集底表</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-527.089H542.00698"/>
+<text x="52.001 66.101 80.201 94.301 108.401 122.501 136.601 150.701 164.801 178.901 193.001 207.101 221.201 235.301 249.401 263.501 277.601 291.701 305.801" y="576.007" fill="#38564e" font-size="14.1" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">从公开的组件，追到改编和使用它们的团队</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M66.65083-580.2897C66.65083-576.34078 63.44968-573.1396 59.50075-573.1396 55.55182-573.1396 52.35066-576.34078 52.35066-580.2897 52.35066-584.2386 55.55182-587.43978 59.50075-587.43978 63.44968-587.43978 66.65083-584.2386 66.65083-580.2897ZM59.50075-580.2897"/>
+<text x="56.993" y="605.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">5</text>
+<text x="75.001 85.901 96.801 107.701 118.601 129.501 140.401 151.301 162.201 173.101 184.001 194.901 205.801 216.701" y="606.008" fill="#38564e" font-size="10.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">一个计算平台可以分成多个仓库</text>
+<text x="52.001 62.051 72.101 82.151 92.201 102.251 112.301 122.351 132.401 142.451 152.501 162.551 172.601 185.2238 189.2036 192.5402 198.8918 207.1227 212.6201 219.2631 224.7706 233.0417 238.5993 243.2424 253.0311 263.0811 273.1311" y="626.008" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">单仓排名第一的是开源九问的JiuwenSwarm。把入</text>
+<text x="52.001 62.051 72.101 82.151 92.201 102.251 112.301 122.351 132.401 142.451 149.3955 156.5511 164.551 175.1135 185.1635 195.2135 205.2635 215.3135 225.3635 235.4135 245.4635 255.5135 265.5635 275.6135" y="641.008" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">围仓库按项目合并，CANN排在首位。仅看单仓，很</text>
+<text x="52.001 62.051 72.101 82.151 92.201 102.251 112.301 122.351 132.401 142.451 152.501 162.551 172.601 182.651 192.701 202.751 212.801" y="656.008" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">难看全算子、通信和运行工具的分工。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M317.65409-580.2897C317.65409-576.34078 314.4529-573.1396 310.50398-573.1396 306.55509-573.1396 303.3539-576.34078 303.3539-580.2897 303.3539-584.2386 306.55509-587.43978 310.50398-587.43978 314.4529-587.43978 317.65409-584.2386 317.65409-580.2897ZM310.50398-580.2897"/>
+<text x="307.996" y="605.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">6</text>
+<text x="326.004 336.904 347.804 358.704 369.604 380.504 391.404 402.304 413.204 424.104 435.004 445.904 456.804" y="606.008" fill="#38564e" font-size="10.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">训练工具和训练材料分开核对</text>
+<text x="303.004 313.054 325.6768 331.2043 339.3046 351.9274 357.4549 365.5552 375.6052 385.6552 395.7052 405.7552 415.8052 425.8552 435.9052 445.9552 458.578 464.1055 472.2058 482.2558 492.3058 502.3558 512.4058 522.4558 527.9833" y="626.008" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">截至10月17日，蚂蚁账号公开了31个数据集。11</text>
+<text x="303.004 313.054 323.104 333.154 345.7768 351.3043 359.4046 369.4546 379.5046 389.5546 399.6046 409.6546 419.7046 429.7546 439.8046 449.8546 459.9046 469.9546 480.0046 490.0546 500.1046 510.1546 520.2046" y="641.008" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">月受评的40个模型版本中，许可均达到较高等级，</text>
+<text x="303.004 313.054 325.6768 333.7771 343.8271 353.8771 363.9271 373.9771 384.0271 394.0771 404.1271 414.1771 424.2271 434.2771 444.3271 454.3771 464.4271" y="656.008" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">其中8个还提供了再训练所需的材料。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M66.65083-672.29086C66.65083-668.3419 63.44968-665.14077 59.50075-665.14077 55.55182-665.14077 52.35066-668.3419 52.35066-672.29086 52.35066-676.23977 55.55182-679.4409 59.50075-679.4409 63.44968-679.4409 66.65083-676.23977 66.65083-672.29086ZM59.50075-672.29086"/>
+<text x="56.993" y="697.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">7</text>
+<text x="75.001 85.901 96.801 107.701 118.601 129.501 140.401 151.301 162.201 173.101 184.001 194.901 205.801" y="698.009" fill="#38564e" font-size="10.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同一批版本，两个不同的比例</text>
+<text x="52.001 62.051 74.6738 80.2013 85.7288 93.8291 103.8791 113.9291 123.9791 134.0291 144.0791 154.1291 164.1791 174.2291 184.2791 194.3291 204.3791 214.4291 227.0519 232.5794 238.1069 246.2072 256.2572 266.3072" y="718.009" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">全球617个高开放许可版本中，中国有354个，占</text>
+<text x="52.001 57.5285 63.056 66.3423 71.8698 81.146 91.196 101.246 111.296 121.346 131.396 141.446 151.496 161.546 174.1688 179.6963 185.2238 193.3241 203.3741 213.4241 223.4741 233.5241 243.5741 253.6241 263.6741 273.7241" y="733.009" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">57.4%。若只看中国受评的415个版本，许可和训练</text>
+<text x="52.001 62.051 72.101 82.151 92.201 102.251 112.301 122.351 132.401 142.451 152.501 162.551 175.1738 180.7013 188.8016 198.8516 208.9016 221.5244 227.0519 232.5794 235.8657 241.3932 250.6694" y="748.01" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">材料同时达到上述等级的有56个，占13.5%。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M317.65409-672.29086C317.65409-668.3419 314.4529-665.14077 310.50398-665.14077 306.55509-665.14077 303.3539-668.3419 303.3539-672.29086 303.3539-676.23977 306.55509-679.4409 310.50398-679.4409 314.4529-679.4409 317.65409-676.23977 317.65409-672.29086ZM310.50398-672.29086"/>
+<text x="307.996" y="697.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">8</text>
+<text x="326.004 336.904 347.804 358.704 369.604 380.504 391.404 404.7783 411.2093 420.1146 431.0146 441.9146 452.8146 463.7146 474.6146" y="698.009" fill="#38564e" font-size="10.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">沿中国基座找到29个境外发布地</text>
+<text x="303.004 313.054 323.104 333.154 343.204 353.254 363.304 373.354 383.404 393.454 403.504 413.554 426.1768 431.7043 439.8046 449.8546 459.9046 469.9546 480.0046 490.0546 500.1046 510.1546 520.2046" y="718.009" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">中国基座的直接下游分布在29个境外发布地。全部</text>
+<text x="303.004 313.054 323.104 333.154 343.204 353.254 363.304 373.354 383.404 396.0268 401.5543 404.8406 410.3681 415.8956 427.7446 437.7946 447.8446 457.8946 467.9446 477.9946 488.0446 498.0946 508.1446 518.1946" y="733.009" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">直接派生关系中，约2.59%能定位两端，其中还包</text>
+<text x="303.004 313.054 323.104 333.154 343.204 353.254 363.304 373.354 383.404 393.454 403.504 413.554 423.604 433.654 443.704 453.754 463.804 473.854 483.904 493.954 504.004 514.054" y="748.01" fill="#1f2c2a" font-size="10.05" font-family="Noto Serif CJK SC" xml:space="preserve">括境内关系。图中比例只描述可识别的跨国样本。</text>
+</g>
+</g>
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M279 302.89H445V314.89H279Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,0,841.89)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M279 302.89H445V314.89H279Z"/>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="280.594 290.643 298.853 307.063 315.273 323.483 333.5321 338.0886 344.4842" y="536.007" fill="#38564e" font-size="8.21" font-family="Noto Sans CJK SC" xml:space="preserve">➆开放分级第94页</text>
+<text x="368.375 378.424 386.634 394.844 403.054 411.264 421.3131 425.8696 432.2652" y="536.007" fill="#38564e" font-size="8.21" font-family="Noto Sans CJK SC" xml:space="preserve">➇跨国派生第91页</text>
+</g>
+</g>
+<g clip-path="url(#clip_5)">
+<g clip-path="url(#clip_6)">
+<text x="52.001 66.601 81.201 95.801 110.401 125.001 139.601 154.201 168.801 183.401 198.001 212.601 227.201 241.801 256.401 271.001 285.601 300.201" y="148.002" fill="#38564e" font-size="14.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">从算力软件到模型，哪些成果得到复用？</text>
+<text x="52.001 62.751 73.501 84.251 95.001 105.751 116.501 127.251 138.001 148.751 159.501 170.251 181.001 191.751 202.501 213.251 224.001 234.751 245.501 256.251 267.001 277.751 288.501 299.251 310.001 320.751 331.501 342.251 353.001 363.751 374.501 385.251 396.001 406.751 417.501 428.251 439.001 449.751 460.501 471.251 482.001 492.751 503.501 514.251 525.001" y="173.002" fill="#1f2c2a" font-size="10.75" font-family="Noto Sans CJK SC" xml:space="preserve">让模型在新设备上运行，需要能完成基础计算的软件。要在已有模型上继续训练，还需要相应的许可和</text>
+<text x="52.001 62.751 73.501 84.251 95.001 105.751 116.501 127.251 138.001 148.751 159.501 170.251 181.001 191.751 202.501 213.251 224.001 234.751 245.501 256.251 267.001 277.751 288.501 299.251 310.001 320.751 331.501 342.251 353.001 363.751 374.501" y="189.602" fill="#1f2c2a" font-size="10.75" font-family="Noto Sans CJK SC" xml:space="preserve">训练材料。后续团队发布的新版本，记录了哪些中国技术被再次采用。</text>
+<text x="84.001 90.3435 99.1262 109.8762 120.6262 131.3762 142.1262 152.8762 163.6262 174.3762 185.1262 195.8762 206.6262 217.3762" y="389.005" fill="#1f2c2a" font-size="10.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">56个版本的许可与材料均达标</text>
+</g>
+</g>
+</svg>

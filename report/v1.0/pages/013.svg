@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>xii　开源评价的标准化基础</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<text x="56.694 66.5132 77.094 84.6556" y="46.772" fill="#38564e" font-size="13.6" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="102.049 106.6555 111.262 115.8685 122.3342 130.6342 138.9342 147.2342 155.5342 163.8342 172.1342 180.4342" y="45.922" fill="#4d605b" font-size="8.3" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="489.3891 497.5891 505.7891 513.9891 522.1891 530.3891" y="45.922" fill="#4d605b" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">从标准到行动</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".44998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-37.61021H538.5896"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M56.69363-36.61806H85.04045V-38.40393H56.69363Z" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M87.02472-36.61806H93.82799V-38.40393H87.02472Z" fill="#bf0002"/>
+<text x="56.694 67.694 78.694 89.694 103.191 109.945 120.945 131.945 142.945 153.945" y="93.828" fill="#4d605b" font-size="11" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">评价依据/已发布标准</text>
+<text x="55.843 84.043 112.243 140.443 168.643 196.843 225.043 253.243 281.443 309.643" y="140.317" fill="#1f2c2a" font-size="28.2" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">开源评价的标准化基础</text>
+<text x="56.694 67.594 78.494 89.394 100.294 111.194 122.094 132.994 143.894 154.794 165.694 176.594 187.494 198.394 209.294 220.194 231.094 241.994 252.894 263.794 274.694 285.594 296.494 307.394 318.294 329.194 340.094 350.994 361.894 372.7939 383.6939 394.5939 405.4939 416.3939 427.2939 438.1939 449.0939 459.9939 470.8939 481.7939 492.6939 503.5939 514.4939" y="172.916" fill="#1f2c2a" font-size="10.9" font-family="Noto Sans CJK SC" xml:space="preserve">衡量开发者贡献，从标准中确定哪些行为可以计入。评价模型开放程度，分别核对使用者享有哪些</text>
+<text x="56.694 67.594 78.494 89.394 100.294 111.194 122.094 132.994 143.894 154.794 165.694 176.594 187.494 198.394 209.294 220.194 231.094 241.994 252.894 263.794 274.694 285.594 296.494 307.394 318.294" y="190.774" fill="#1f2c2a" font-size="10.9" font-family="Noto Sans CJK SC" xml:space="preserve">权利、能取得哪些材料。两类评价各有相应的标准依据。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".44998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-198.62018H538.5896"/>
+<text x="56.694 69.194 81.694 94.194 106.694 119.194 131.694 144.194 156.694 169.194" y="239.247" fill="#bf0002" font-size="12.5" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">术语、元数据与许可证</text>
+<text x="434.188 442.888 451.588 460.288 468.988 477.688 486.388 495.088 503.788 512.488 521.188 529.888" y="238.964" fill="#4d605b" font-size="8.7" font-family="Noto Sans CJK SC" xml:space="preserve">统一对象、字段和权利表述</text>
+<text x="56.694 65.544 74.394 83.244" y="266.46" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">团体标准</text>
+<text x="96.379 101.5822 105.1822 111.4798 117.3838 123.3742 131.6974 137.3614 143.0254 148.6894 154.3534 163.0702 168.7342 174.3982 180.0622" y="266.46" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1269—2023</text>
+<text x="235.279 244.879 254.479 264.079 273.679 283.279 292.879 302.479 312.079 321.679 331.279 340.879 350.479" y="266.46" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">信息技术　开源　术语与综述</text>
+<text x="56.694 65.544 74.394 83.244" y="289.137" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">团体标准</text>
+<text x="96.379 101.5822 105.1822 111.4798 117.3838 123.3742 131.6974 137.3614 143.0254 148.6894 154.3534 163.0702 168.7342 174.3982 180.0622" y="289.137" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1291—2023</text>
+<text x="235.279 244.879 254.479 264.079 273.679 283.279 292.879 302.479 312.079 321.679 331.279 340.879 350.479 360.079 369.679" y="289.137" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">信息技术　开源　元数据通用要求</text>
+<text x="56.694 65.544 74.394 83.244" y="311.815" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">国家标准</text>
+<text x="96.379 103.2622 109.7998 113.515 121.6942 127.3582 133.0222 138.6862 144.3502 150.0142 158.731 164.395 170.059 175.723" y="311.815" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">GB/T44272—2024</text>
+<text x="235.279 244.879 254.479 264.079 273.679 283.279 292.879 302.479 312.079 321.679 331.279 340.879 350.479 360.079 369.679" y="311.815" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">信息技术　开源　开源许可证框架</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".44998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-312.00746H538.5896"/>
+<text x="56.694 69.194 81.694 94.194 106.694 119.194 131.694" y="352.634" fill="#bf0002" font-size="12.5" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">开源治理与评价</text>
+<text x="390.688 399.388 408.088 416.788 425.488 434.188 442.888 451.588 460.288 468.988 477.688 486.388 495.088 503.788 512.488 521.188 529.888" y="352.351" fill="#4d605b" font-size="8.7" font-family="Noto Sans CJK SC" xml:space="preserve">《信息技术　开源治理》系列团体标准</text>
+<text x="56.694 65.544 74.394 83.244" y="379.847" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">团体标准</text>
+<text x="96.379 101.5822 105.1822 111.4798 117.3838 123.3742 131.6974 137.3614 143.0254 148.6894 154.3534 157.4734 163.1374 171.8542 177.5182 183.1822 188.8462" y="379.847" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1270.1—2023</text>
+<text x="235.279 247.0294 254.5078 264.1078 273.7078 283.3078 292.9078 302.5078 312.1078" y="379.847" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">第1部分　总体框架</text>
+<text x="56.694 65.544 74.394 83.244" y="402.525" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">团体标准</text>
+<text x="96.379 101.5822 105.1822 111.4798 117.3838 123.3742 131.6974 137.3614 143.0254 148.6894 154.3534 157.4734 163.1374 171.8542 177.5182 183.1822 188.8462" y="402.525" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1270.2—2023</text>
+<text x="235.279 247.0294 254.5078 264.1078 273.7078 283.3078 292.9078 302.5078 312.1078 321.7078 331.3078 340.9078 350.5078" y="402.525" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">第2部分　企业治理评估模型</text>
+<text x="56.694 65.544 74.394 83.244" y="425.202" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">团体标准</text>
+<text x="96.379 101.5822 105.1822 111.4798 117.3838 123.3742 131.6974 137.3614 143.0254 148.6894 154.3534 157.4734 163.1374 171.8542 177.5182 183.1822 188.8462" y="425.202" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1270.3—2023</text>
+<text x="235.279 247.0294 254.5078 264.1078 273.7078 283.3078 292.9078 302.5078 312.1078 321.7078 331.3078" y="425.202" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">第3部分　社区治理框架</text>
+<text x="56.694 65.544 74.394 83.244" y="447.88" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">团体标准</text>
+<text x="96.379 101.5822 105.1822 111.4798 117.3838 123.3742 131.6974 137.3614 143.0254 148.6894 154.3534 157.4734 163.1374 171.8542 177.5182 183.1822 188.8462" y="447.88" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1270.4—2023</text>
+<text x="235.279 247.0294 254.5078 264.1078 273.7078 283.3078 292.9078 302.5078 312.1078 321.7078 331.3078" y="447.88" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">第4部分　项目评估模型</text>
+<text x="56.694 65.544 74.394 83.244" y="470.5571" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">团体标准</text>
+<text x="96.379 101.5822 105.1822 111.4798 117.3838 123.3742 131.6974 137.3614 143.0254 148.6894 154.3534 157.4734 163.1374 171.8542 177.5182 183.1822 188.8462" y="470.5571" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1270.5—2023</text>
+<text x="235.279 247.0294 254.5078 264.1078 273.7078 283.3078 292.9078 302.5078 312.1078 321.7078 331.3078 340.9078 350.5078 360.1078" y="470.5571" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">第5部分　开源贡献者评估模型</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".44998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-470.74967H538.5896"/>
+<text x="56.694 69.194 81.694 94.194 106.694 119.194 131.694 144.194" y="511.377" fill="#bf0002" font-size="12.5" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">模型开源开放分级</text>
+<text x="425.488 434.188 442.888 451.588 460.288 468.988 477.688 486.388 495.088 503.788 512.488 521.188 529.888" y="511.093" fill="#4d605b" font-size="8.7" font-family="Noto Sans CJK SC" xml:space="preserve">分别核对使用许可与发布材料</text>
+<text x="56.694 65.544 74.394 83.244" y="538.59" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">行业标准</text>
+<text x="96.379 102.1966 107.6494 111.3646 119.5342 125.1982 130.8622 136.5262 142.1902 147.8542 156.571 162.235 167.899 173.563" y="538.59" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">SJ/T12304—2026</text>
+<text x="235.279 244.879 254.479 264.079 273.679 283.279 292.879 302.479 312.079 321.679 331.279 340.879 350.479 360.079 369.679 379.279 388.879 398.479 408.079 417.679 427.279 436.879 446.479 456.079 465.679 475.279 484.879 494.479 504.079" y="538.59" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">人工智能　关键基础技术　大模型技术体系开源开放分级评估规范</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".44998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-544.4514H538.5896"/>
+<text x="56.694 69.194 81.694 94.194 106.694 119.194 131.694 144.194 156.694 169.194" y="585.078" fill="#bf0002" font-size="12.5" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">软件物料清单与供应链</text>
+<text x="451.589 460.289 468.989 477.689 486.389 495.089 503.789 512.489 521.189 529.889" y="584.795" fill="#4d605b" font-size="8.7" font-family="Noto Sans CJK SC" xml:space="preserve">登记组成、来源及依赖</text>
+<text x="56.694 65.544 74.394 83.244" y="612.291" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">行业标准</text>
+<text x="96.379 102.1966 107.6494 111.3646 119.5342 125.1982 130.8622 136.5262 142.1902 147.8542 156.571 162.235 167.899 173.563" y="612.291" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">SJ/T12097—2026</text>
+<text x="235.279 244.879 254.479 264.079 273.679 283.279 292.879 302.479 312.079 321.679 331.279 340.879 350.479 360.079 369.679 379.279 388.879" y="612.291" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">信息技术　软件物料清单数据格式规范</text>
+<text x="56.694 65.544 74.394 83.244" y="634.969" fill="#4d605b" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">国家标准</text>
+<text x="96.379 103.2622 109.7998 113.515 121.6942 127.3582 133.0222 138.6862 144.3502 150.0142 158.731 164.395 170.059 175.723" y="634.969" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">GB/T43698—2024</text>
+<text x="235.279 244.879 254.479 264.079 273.679 283.279 292.879 302.479 312.079 321.679 331.279 340.879 350.479 360.079 369.679 379.279" y="634.969" fill="#1f2c2a" font-size="9.6" font-family="Noto Sans CJK SC" xml:space="preserve">网络安全技术　软件供应链安全要求</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M56.69363-637.1455H538.5896V-715.09927H56.69363Z" fill="#f2f5f1"/>
+<text x="70.017 75.067 78.9151 85.3589 91.3078 97.3274 105.7205 111.326 116.9315 122.537 128.1425 130.9503 138.8182 148.9182 159.0182 169.1182 179.2182 189.3182 199.4182 209.5182 219.6182 229.7182 239.8182 249.9182 260.0182 265.6237 271.2292 276.8347 282.4402 285.248 293.1159 303.2159 313.3159 323.4159 333.5159 343.6159 353.716 363.8159 373.916 384.016 394.116 404.216 414.316 424.416 434.516 444.616 454.716 464.816 474.916" y="702.151" fill="#1f2c2a" font-size="10.1" font-family="Noto Sans CJK SC" xml:space="preserve">T/CESA1270.3给出社区协作的计算示例，1270.4区分项目健康度、影响力与成熟度。报告用</text>
+<text x="70.017 77.5112 83.7732 89.3686 95.5296 101.9128 107.5991 113.7601 121.5876 131.6876 141.7876 151.8876 161.9876 172.0876 182.1876 192.2876 202.3876 212.4876 222.5876 232.6876 242.7876 252.8876 262.9876 273.0876 283.1876 293.2876 303.3876 313.4876 323.5876 333.6876 343.7876 353.8877 363.9877 374.0877 384.1877 394.2877 404.3877 414.4877" y="717.6" fill="#1f2c2a" font-size="10.1" font-family="Noto Sans CJK SC" xml:space="preserve">OpenRank描述协作影响，结合版本发布和维护交接记录，考察项目能否持续。</text>
+<text x="56.694 64.794 72.894 80.994 89.094 97.194 105.294 113.394 121.494 129.594 137.694 145.794 153.894 161.994 170.094 174.144 177.2301 182.3979 187.1688 191.9964 198.7275 206.8275 214.9275 223.0275 231.1275 239.2275 247.3275 255.4275 263.5275 271.6275 279.7275 287.8275 295.9275 304.0275 312.1275 320.2275 328.3275 336.4275 341.1417 345.4752 348.6504 355.3086 359.8041 364.2996 368.7951 373.2906 379.6005 389.5149 394.0104 398.506 403.0015 409.3114 419.2258 423.7213 430.0312 439.9456 446.2555 454.3555 462.4555 470.5555" y="776.703" fill="#4d605b" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">据全国标准信息公共服务平台、T/CESA系列标准文本及工信部行业标准公告。SJ/T12304于2026年12月1日实施。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".44998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-769.80868H538.5896"/>
+<text x="56.694 61.7342 67.4854 69.8001 75.5118 82.0846 87.9464 92.9471 97.6002 105.0815 109.7899 115.6517 121.3476 126.3641 131.4043 137.827 143.2622 147.9153 152.4578 157.1109 161.1794 167.0412 172.0419 178.4567 183.1098 188.8215 195.3153 200.3318 204.9849 209.9856 215.8474 220.7533" y="811.002" fill="#4d605b" font-size="7.9" font-family="Noto Sans CJK SC" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="524.007 530.7458 534.672" y="812.146" fill="#38564e" font-size="11.25" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">xii</text>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="70.001 80.301 90.601 100.901 111.201 121.501 131.801 142.101 152.401 162.701 173.001 183.301 193.601" y="680.309" fill="#38564e" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">标准怎样用于评价开源贡献？</text>
+</g>
+</g>
+</svg>

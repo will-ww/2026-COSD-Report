@@ -1,0 +1,17 @@
+﻿用途组,机构,品牌或系列,完整模型ID,工作,发布团队,模型卡,材料与许可
+推理与问答,阿里巴巴,通义千问,Qwen/Qwen3-14B,通用问答,Alibaba,https://huggingface.co/Qwen/Qwen3-14B,L3O3
+推理与问答,深度求索,DeepSeek,deepseek-ai/DeepSeek-R1,多步推理,DeepSeek,https://huggingface.co/deepseek-ai/DeepSeek-R1,L2O3
+推理与问答,月之暗面,Kimi,moonshotai/Kimi-K2.5,综合推理,Moonshot AI,https://huggingface.co/moonshotai/Kimi-K2.5,L2O1
+推理与问答,智谱,GLM,zai-org/GLM-4.7-Flash,对话与推理,Z.ai,https://huggingface.co/zai-org/GLM-4.7-Flash,L2O3
+检索与文档,北京智源,BGE,BAAI/bge-m3,多语言检索,BAAI,https://huggingface.co/BAAI/bge-m3,L4O3
+检索与文档,字节跳动,Dolphin,ByteDance/Dolphin,文档版面解析,ByteDance,https://huggingface.co/ByteDance/Dolphin,L2O3
+检索与文档,腾讯,混元 OCR,tencent/HunyuanOCR,文字识别,Tencent,https://huggingface.co/tencent/HunyuanOCR,L2O2
+检索与文档,百度,文心 ERNIE,baidu/ERNIE-4.5-VL-28B-A3B-PT,图文理解,Baidu,https://huggingface.co/baidu/ERNIE-4.5-VL-28B-A3B-PT,L3O3
+编程与操作,蚂蚁集团,Ling,inclusionAI/Ling-Coder-lite,代码生成,inclusionAI,https://huggingface.co/inclusionAI/Ling-Coder-lite,L2O3
+编程与操作,阿里巴巴,千问 Coder,Qwen/Qwen2.5-Coder-7B-Instruct,编程问答,Alibaba,https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct,L2O3
+编程与操作,稀宇科技,MiniMax,MiniMaxAI/MiniMax-M2.5,编程与工具调用,MiniMax,https://huggingface.co/MiniMaxAI/MiniMax-M2.5,L2O1
+编程与操作,字节跳动,UI-TARS,ByteDance-Seed/UI-TARS-1.5-7B,图形界面操作,ByteDance,https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B,L2O3
+视觉与声音,上海人工智能实验室,书生万象,OpenGVLab/InternVL3-8B,图像理解,InternLM,https://huggingface.co/OpenGVLab/InternVL3-8B,L3O3
+视觉与声音,阶跃星辰,Step3-VL,stepfun-ai/Step3-VL-10B,视觉推理,StepFun,https://huggingface.co/stepfun-ai/Step3-VL-10B,L2O3
+视觉与声音,小米,MiMo,XiaomiMiMo/MiMo-Audio-7B-Instruct,语音交互,Xiaomi MiMo,https://huggingface.co/XiaomiMiMo/MiMo-Audio-7B-Instruct,L2O3
+视觉与声音,腾讯,混元 3D,tencent/Hunyuan3D-2,三维生成,Tencent,https://huggingface.co/tencent/Hunyuan3D-2,L2O1

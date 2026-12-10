@@ -1,0 +1,62 @@
+﻿序号,图中简称,技术主类,12月7日治理阶段,公开入口,逐项标签,年度影响力指标状态
+1,开源鸿蒙,系统软件与硬件适配,毕业项目,https://atomgit.com/openharmony,:companies/huawei/openharmony,纳入 1—11 月有公开累计分值的样本
+2,开源欧拉,系统软件与硬件适配,毕业项目,https://atomgit.com/openeuler,:companies/huawei/openeuler,纳入 1—11 月有公开累计分值的样本
+3,XuperCore,安全与可信软件,孵化期项目,https://atomgit.com/OpenAtomFoundation/xupercore,:companies/baidu/xuperchain,公开文件未列示当前年度分值
+4,PikiwiDB,数据库与存储,孵化期项目,https://github.com/OpenAtomFoundation/pika,:companies/360/pikiwidb,纳入 1—11 月有公开累计分值的样本
+5,hapjs,开发工具与应用框架,孵化期项目,https://atomgit.com/hapjs-org,:foundations/openatom/hapjs,纳入 1—11 月有公开累计分值的样本
+6,TobudOS,系统软件与硬件适配,孵化期项目,https://atomgit.com/tobudos,:companies/tencent/tobudos,纳入 1—11 月有公开累计分值的样本
+7,狮偶,开发工具与应用框架,孵化期项目,https://gitee.com/roarlang,:foundations/openatom/openblock,纳入 1—11 月有公开累计分值的样本
+8,铜锁,安全与可信软件,孵化期项目,https://atomgit.com/tongsuo-org,:companies/antgroup/tongsuo,纳入 1—11 月有公开累计分值的样本
+9,源师兄,开发工具与应用框架,孵化期项目,https://atomgit.com/yuanshixiong,:foundations/openatom/open_brother,未取得公开项目 OpenRank 文件
+10,Vearch,数据库与存储,孵化期项目,https://atomgit.com/vearch,:foundations/openatom/vearch,纳入 1—11 月有公开累计分值的样本
+11,UBSICE,云基础设施与网络,孵化期项目,https://atomgit.com/ubsice-org,:foundations/openatom/ubsice,未取得公开项目 OpenRank 文件
+12,RT-TKern,系统软件与硬件适配,孵化期项目,https://github.com/RT-Thread/rtthread-nano,:foundations/openatom/rtthread_nano,纳入 1—11 月有公开累计分值的样本
+13,UBML,开发工具与应用框架,孵化期项目,https://atomgit.com/ubml,:foundations/openatom/ubml,公开文件未列示当前年度分值
+14,OpenKona,开发工具与应用框架,孵化期项目,https://atomgit.com/openkona,:foundations/openatom/openkona,纳入 1—11 月有公开累计分值的样本
+15,元遨 Carsmos,工业软件与行业物联,孵化期项目,https://github.com/carsmos,:foundations/openatom/carsmos,公开文件未列示当前年度分值
+16,SmartIDE,开发工具与应用框架,孵化期项目,https://github.com/smartide,:foundations/openatom/smartide,公开文件未列示当前年度分值
+17,miniweblink,开发工具与应用框架,孵化期项目,https://gitee.com/OpenAtom-Admin/miniblink57,,未匹配至基金会索引直接标签
+18,GreatSQL,数据库与存储,孵化期项目,https://gitee.com/GreatSQL,:companies/greatdb/greatsql,公开文件未列示当前年度分值
+19,OpenTenBase,数据库与存储,孵化期项目,https://atomgit.com/opentenbase-org/OpenTenBase,:companies/tencent/opentenbase,纳入 1—11 月有公开累计分值的样本
+20,openKylin,系统软件与硬件适配,孵化期项目,https://gitee.com/openkylin/,:companies/openkylin/openkylin,纳入 1—11 月有公开累计分值的样本
+21,如意玲珑,系统软件与硬件适配,孵化期项目,https://atomgit.com/linyaps/linglong,:companies/deepin/linglong,纳入 1—11 月有公开累计分值的样本
+22,QUICKPOOL,云基础设施与网络,孵化期项目,https://atomgit.com/quickpool/quickpool,,未匹配至基金会索引直接标签
+23,OpenNJet,云基础设施与网络,孵化期项目,https://atomgit.com/OpenNJet/OpenNJet,:foundations/openatom/opennjet,公开文件未列示当前年度分值
+24,Onps,云基础设施与网络,孵化期项目,https://atomgit.com/onps/open-npstack,,未匹配至基金会索引直接标签
+25,PYSTOR DBS,数据库与存储,孵化期项目,https://atomgit.com/pystor-dbs/Documents,,未匹配至基金会索引直接标签
+26,KWDB,数据库与存储,孵化期项目,https://atomgit.com/kwdb,:companies/inspur/kwdb,纳入 1—11 月有公开累计分值的样本
+27,Dora SSR,开发工具与应用框架,孵化期项目,https://atomgit.com/ippclub/Dora-SSR,:foundations/openatom/dora_ssr,纳入 1—11 月有公开累计分值的样本
+28,EasyAda,系统软件与硬件适配,孵化期项目,https://atomgit.com/easyada,,未匹配至基金会索引直接标签
+29,吉特联鲨,开发工具与应用框架,孵化期项目,https://atomgit.com/openlinksaas-org,,未匹配至基金会索引直接标签
+30,OpenHairuoBC,安全与可信软件,孵化期项目,https://atomgit.com/openibc,,未匹配至基金会索引直接标签
+31,Mobius,人工智能与模型工具,孵化期项目,https://ai.atomgit.com/mobius-org/Mobius,,未匹配至基金会索引直接标签
+32,openDACS,工业软件与行业物联,孵化期项目,https://atomgit.com/opendacs,:foundations/openatom/opendacs,未取得公开项目 OpenRank 文件
+33,OpenLoong,具身智能与机器人,孵化期项目,https://atomgit.com/openloong,,未匹配至基金会索引直接标签
+34,NXROS,具身智能与机器人,孵化期项目,https://atomgit.com/nxrobo1,,未匹配至基金会索引直接标签
+35,IvorySQL,数据库与存储,孵化期项目,https://github.com/IvorySQL/IvorySQL,,未匹配至基金会索引直接标签
+36,Codeya IDE,开发工具与应用框架,孵化期项目,https://atomgit.com/codeya-ide,:companies/deepin/codeya_ide,纳入 1—11 月有公开累计分值的样本
+37,GeniusAI,人工智能与模型工具,孵化期项目,https://atomgit.com/geniusaiplatform,,未匹配至基金会索引直接标签
+38,LLMOne,人工智能与模型工具,孵化期项目,https://github.com/EM-GeekLab/LLMOne,,未匹配至基金会索引直接标签
+39,HalerockHealth,人工智能与模型工具,孵化期项目,https://atomgit.com/inspurhairuo/HaiRuo-72B-Health,,未匹配至基金会索引直接标签
+40,TOMs,工业软件与行业物联,孵化期项目,https://github.com/ganweisoft,,未匹配至基金会索引直接标签
+41,M-Robots,具身智能与机器人,孵化期项目,https://atomgit.com/m-robots,,未匹配至基金会索引直接标签
+42,OPENIOTGO,工业软件与行业物联,孵化期项目,https://github.com/iot-ecology/go-iot-platform,,未匹配至基金会索引直接标签
+43,Aideportal,人工智能与模型工具,孵化期项目,https://atomgit.com/aog-chat,,未匹配至基金会索引直接标签
+44,BlueKernel,系统软件与硬件适配,孵化期项目,https://github.com/vivoblueos,,未匹配至基金会索引直接标签
+45,OpenFascae,工业软件与行业物联,孵化期项目,https://atomgit.com/fastcaecodebase,,未匹配至基金会索引直接标签
+46,CPQCTorchKit,量子计算,孵化期项目,https://github.com/qboson/kaiwu-pytorch-plugin,,未匹配至基金会索引直接标签
+47,WUYUEQbit,量子计算,孵化期项目,https://gitee.com/openwuyue,,未匹配至基金会索引直接标签
+48,OurBMC,系统软件与硬件适配,孵化期项目,https://gitee.com/ourbmc,,未匹配至基金会索引直接标签
+49,DKapture,云基础设施与网络,孵化期项目,https://atomgit.com/DKapture/,,未匹配至基金会索引直接标签
+50,电鸿,工业软件与行业物联,孵化期项目,https://atomgit.com/power-iot,,未匹配至基金会索引直接标签
+51,Open supOS,工业软件与行业物联,孵化期项目,https://atomgit.com/supos-community-edition,,未匹配至基金会索引直接标签
+52,OpenLET,具身智能与机器人,孵化期项目,https://atomgit.com/lejurobot,,未匹配至基金会索引直接标签
+53,JoySafety,人工智能与模型工具,孵化期项目,https://github.com/JoySafety/JoySafety,,未匹配至基金会索引直接标签
+54,LAT,系统软件与硬件适配,孵化期项目,https://github.com/lat-opensource/lat,,未匹配至基金会索引直接标签
+55,xLLM,人工智能与模型工具,孵化期项目,https://github.com/xLLM-AI/xllm,,未匹配至基金会索引直接标签
+56,龙蜥,系统软件与硬件适配,孵化期项目,https://gitee.com/organizations/src-anolis-os/projects,:companies/alibaba/anolis,纳入 1—11 月有公开累计分值的样本
+57,AISHPerf,人工智能与模型工具,孵化期项目,https://gitee.com/aishperf-caict/aishperf_openness/,,未匹配至基金会索引直接标签
+58,ExusData,具身智能与机器人,孵化期项目,https://ai.atomgit.com/psibot-ai/SynData,,未匹配至基金会索引直接标签
+59,Space AICOS,云基础设施与网络,孵化期项目,https://github.com/stateioc/,,未匹配至基金会索引直接标签
+60,RoboFusion,具身智能与机器人,孵化期项目,https://github.com/Tencent-Hunyuan/Hy-Embodied-RoboFusion,,未匹配至基金会索引直接标签
+61,Kindling,云基础设施与网络,孵化期项目,https://github.com/harmonycloud/kindling,,未匹配至基金会索引直接标签

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>15　参与规模越大，贡献就越多吗？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="443.606 451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第二章　中国开源生态地图</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">15</text>
+<text x="52.001 58.078 61.4255 67.5025 77.8025 88.1025 98.4025 108.7025 119.0025 129.3025 139.6025 149.9025" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2.2　中国开源贡献地图</text>
+<text x="414.437 419.8223 423.0413 430.4624 435.6041 441.2069 449.9069 458.6069 467.3069 472.4399 477.5729 482.7059 489.8051 498.5051 507.2051 515.9051 524.6051 533.3051" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">C‑Map　／　2026年自然年测算</text>
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">参与规模越大，贡献就越多吗？</text>
+<text x="52.001 64.9142 70.7695 76.6247 82.48 90.6984 101.2484 111.7984 122.3484 132.8984 143.4484 153.9984 164.5484 175.0984 185.6484 196.1984 206.7484 217.2984 227.8484 240.7616 246.6169 252.4721 258.3274 261.2603 269.4787 280.0287 290.5788 301.1287 314.042 319.8972 325.7525 333.9709 344.5209 355.0709 365.6209 376.1709 386.721 397.2709 407.8209 418.3709 428.9209 439.4709 450.0209 460.5709 471.1209 481.6708 492.2208 502.7708 513.3208 523.8708" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">按2026年全年测算，中国开发者贡献约139.3万分，在236个可比国家和地区中排第三。德国的活跃账</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601 400.151" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">号数排第五，贡献分排第二。要解释这种差别，还要看账号参与协作的程度。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M66.00082-185.33457C66.00082-181.46849 62.86682-178.33448 59.00075-178.33448 55.13466-178.33448 52.00066-181.46849 52.00066-185.33457 52.00066-189.20064 55.13466-192.33464 59.00075-192.33464 62.86682-192.33464 66.00082-189.20064 66.00082-185.33457ZM59.00075-185.33457" fill="#38564e"/>
+<text x="56.552" y="210.203" fill="#ffffff" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="72.001 83.051 94.101 105.151 116.201 127.251 138.301 149.351 160.401 171.451 182.501 193.551 204.601 215.651 226.701 237.751" y="211.003" fill="#173c37" font-size="11.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同一人可以在多个项目中获得贡献分</text>
+<text x="476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="211.003" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">一个月的分配示例</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-204.08481V-296.086H542.00698V-204.08481ZM542.00698-296.086" fill="#eff4ef"/>
+<text x="66.001 76.001 86.001" y="251.003" fill="#38564e" font-size="10" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">甲项目</text>
+<text x="131.002 137.138 145.6348" y="251.003" fill="#1f2c2a" font-size="10.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">60分</text>
+<text x="185.002" y="251.003" fill="#53645f" font-size="10" font-family="Noto Sans CJK SC" xml:space="preserve">×</text>
+<text x="221.972 228.0195 231.9862" y="251.003" fill="#1f2c2a" font-size="10.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1/3</text>
+<text x="266.228" y="251.003" fill="#53645f" font-size="10" font-family="Noto Sans CJK SC" xml:space="preserve">=</text>
+<text x="290.004 296.14 304.6368" y="251.003" fill="#a53229" font-size="10.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">20分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#709587" d="M336.00434-226.0851 372.0048-240.08528"/>
+<text x="66.001 76.001 86.001" y="280.004" fill="#38564e" font-size="10" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">乙项目</text>
+<text x="131.002 137.138 145.6348" y="280.004" fill="#1f2c2a" font-size="10.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">40分</text>
+<text x="185.002" y="280.004" fill="#53645f" font-size="10" font-family="Noto Sans CJK SC" xml:space="preserve">×</text>
+<text x="221.972 228.0195 231.9862" y="280.004" fill="#1f2c2a" font-size="10.25" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1/4</text>
+<text x="266.228" y="280.004" fill="#53645f" font-size="10" font-family="Noto Sans CJK SC" xml:space="preserve">=</text>
+<text x="290.004 296.14 304.6368" y="280.004" fill="#a53229" font-size="10.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">10分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#709587" d="M336.00434-255.08547 372.0048-240.08528"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M372.0048-219.085V-261.08558H527.0068V-219.085ZM527.0068-261.08558" fill="#ffffff"/>
+<text x="414.805 423.355 431.905 440.455 449.005 457.555 466.105 474.655" y="258.003" fill="#53645f" font-size="8.55" font-family="Noto Sans CJK SC" xml:space="preserve">该开发者当月合计</text>
+<text x="432.999 440.846 451.7121" y="276.003" fill="#a53229" font-size="13.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">30分</text>
+<text x="66.001 75.101 84.201 93.301 102.401 111.501 120.601 129.701 138.801 147.901 157.001 166.101 175.201 184.301 193.401 202.501 211.601 220.701 229.801 238.901 248.001 257.101 266.201 275.301 284.401 293.501 302.601 311.701 320.801 329.901 339.001 348.101 357.2011 366.3011" y="306.004" fill="#53645f" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">每个项目可分配的分值乘以个人在其中的贡献份额，再按开发者所在地汇总。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M66.00082-319.3363C66.00082-315.4702 62.86682-312.3362 59.00075-312.3362 55.13466-312.3362 52.00066-315.4702 52.00066-319.3363 52.00066-323.20237 55.13466-326.33638 59.00075-326.33638 62.86682-326.33638 66.00082-323.20237 66.00082-319.3363ZM59.00075-319.3363" fill="#38564e"/>
+<text x="56.552" y="344.204" fill="#ffffff" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="72.001 83.051 94.101 105.151 116.201 127.251 138.301 149.351 160.401 171.451 182.501 193.551 204.601 215.651 226.701 237.751 248.801 259.851 270.901" y="345.004" fill="#173c37" font-size="11.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同一组国家，活跃账号和贡献分的排序不同</text>
+<text x="443.606 451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="345.004" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">按年度贡献分降序列前五位</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-337.08653V-361.08686H542.00698V-337.08653ZM542.00698-361.08686" fill="#24463e"/>
+<text x="59.001 68.101" y="374.281" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">国家</text>
+<text x="128.302 137.402 146.502 155.602 164.702 173.802 182.902" y="374.281" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">活跃账号（万）</text>
+<text x="225.603 234.703 243.803 252.903" y="374.281" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">活跃位次</text>
+<text x="301.204 310.304 319.404 328.504 337.604 346.704 355.804 364.904" y="374.281" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">上年每账号贡献分</text>
+<text x="409.405 418.505 427.605 436.705 445.805 454.905" y="374.281" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">贡献（万分）</text>
+<text x="497.606 506.706 515.806 524.906" y="374.281" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">贡献位次</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-361.08686V-384.08714H542.00698V-361.08686ZM542.00698-384.08714" fill="#f3f6f1"/>
+<text x="59.001 68.651" y="397.979" fill="#173c37" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">美国</text>
+<text x="167.897 173.2527 178.6085 183.9643 186.647" y="397.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">520.9</text>
+<text x="256.648" y="397.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="349.899 355.2548 357.9375 363.2932 368.649" y="397.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">0.913</text>
+<text x="439.9 445.2557 450.6115 455.9673 458.65" y="397.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">477.4</text>
+<text x="528.651" y="397.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-384.08714V-407.08744H542.00698V-384.08714ZM542.00698-407.08744" fill="#ffffff"/>
+<text x="59.001 68.651" y="420.979" fill="#173c37" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">德国</text>
+<text x="167.897 173.2527 178.6085 183.9643 186.647" y="420.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">149.8</text>
+<text x="256.648" y="420.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">5</text>
+<text x="349.899 355.2548 357.9375 363.2932 368.649" y="420.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">1.141</text>
+<text x="439.9 445.2557 450.6115 455.9673 458.65" y="420.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">171.6</text>
+<text x="528.651" y="420.979" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-407.08744V-430.0877H542.00698V-407.08744ZM542.00698-430.0877" fill="#f6e8e1"/>
+<text x="59.001 68.651" y="443.98" fill="#973b2d" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国</text>
+<text x="166.092 171.7855 177.479 183.1725 186.3087" y="443.98" fill="#973b2d" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">267.1</text>
+<text x="256.31" y="443.98" fill="#973b2d" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3</text>
+<text x="348.094 353.7875 356.9237 362.6172 368.3107" y="443.98" fill="#973b2d" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">0.519</text>
+<text x="438.095 443.7885 449.482 455.1755 458.3117" y="443.98" fill="#973b2d" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">139.3</text>
+<text x="528.313" y="443.98" fill="#973b2d" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-430.0877V-453.08805H542.00698V-430.0877ZM542.00698-453.08805" fill="#ffffff"/>
+<text x="59.001 68.651" y="466.98" fill="#173c37" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">英国</text>
+<text x="167.897 173.2527 178.6085 183.9643 186.647" y="466.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">118.7</text>
+<text x="256.648" y="466.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">6</text>
+<text x="349.899 355.2548 357.9375 363.2932 368.649" y="466.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">0.998</text>
+<text x="439.9 445.2557 450.6115 455.9673 458.65" y="466.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">118.9</text>
+<text x="528.651" y="466.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">4</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-453.08805V-476.08833H542.00698V-453.08805ZM542.00698-476.08833" fill="#f3f6f1"/>
+<text x="59.001 68.651" y="489.98" fill="#173c37" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">印度</text>
+<text x="167.897 173.2527 178.6085 183.9643 186.647" y="489.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">296.3</text>
+<text x="256.648" y="489.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<text x="349.899 355.2548 357.9375 363.2932 368.649" y="489.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">0.329</text>
+<text x="445.256 450.6117 455.9675 458.6502" y="489.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">97.8</text>
+<text x="528.651" y="489.98" fill="#1f2c2a" font-size="9.65" font-family="Noto Sans CJK SC" xml:space="preserve">5</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-476.08833H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-487.08848V-556.08938H542.00698V-487.08848ZM542.00698-556.08938" fill="#f8f7f1"/>
+<text x="64.001 73.351 82.701 92.051 101.401 110.751 120.101 129.451 138.801" y="528.007" fill="#38564e" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国开发者年度贡献</text>
+<text x="444.267 452.567 460.867 469.167 479.3262 485.4848 490.6308 495.229 500.292 505.5376 510.2105 515.2735 521.706" y="528.007" fill="#53645f" font-size="8.3" font-family="Noto Sans CJK SC" xml:space="preserve">单位为万OpenRank分</text>
+<text x="86.598 94.7105 102.823 107.2917" y="551.007" fill="#173c37" font-size="13.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">98.3</text>
+<text x="86.795 91.3737 95.9525 100.5312 106.958" y="568.007" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">2022年</text>
+<text x="180.543 188.6555 196.768 204.8805 209.3492" y="551.007" fill="#173c37" font-size="13.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">107.1</text>
+<text x="184.796 189.3748 193.9535 198.5323 204.959" y="568.007" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">2023年</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M150.00193-515.0888V-546.08926"/>
+<text x="278.544 286.6565 294.769 302.8815 307.3502" y="551.007" fill="#173c37" font-size="13.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">116.2</text>
+<text x="282.797 287.3758 291.9545 296.5333 302.96" y="568.007" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">2024年</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M248.00319-515.0888V-546.08926"/>
+<text x="376.545 384.6575 392.77 400.8825 405.3512" y="551.007" fill="#173c37" font-size="13.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">121.9</text>
+<text x="380.798 385.3768 389.9555 394.5342 400.961" y="568.007" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">2025年</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M346.00444-515.0888V-546.08926"/>
+<text x="474.547 482.6595 490.772 498.8845 503.3532" y="551.007" fill="#a53229" font-size="13.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">139.3</text>
+<text x="470.55 475.1287 479.7075 484.2862 490.713 498.963 507.213" y="568.007" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">2026年测算</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M444.0057-515.0888V-546.08926"/>
+<text x="52.001 62.2214 66.8556 69.7531 74.3873 82.7374 91.0874 99.4374 107.7874 116.1374 124.4874 132.8374 141.1874 149.5374 157.8874 166.2373 174.5874 182.9373 191.2874 199.6373 207.9873 216.3373 224.6873 233.0373 243.2577 247.892 252.5262 257.1605 263.6651 272.0152 280.3651 288.7152 297.0652 305.4152 313.7652 323.9856 328.6198 333.2541 340.9444 349.2944 357.6445 365.9945 374.3445 382.6945 391.0445 399.3945 407.7445 416.0945 424.4445 432.7945 441.1445" y="595.008" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">图2‑4　贡献分按项目内的协作关系分配。地区表自2025年起对分值上调15%，跨年比较须考虑这一调整。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-589.0898H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-603.29C67.15083-599.341 63.94968-596.1399 60.00076-596.1399 56.05183-596.1399 52.85068-599.341 52.85068-603.29 52.85068-607.2389 56.05183-610.44009 60.00076-610.44009 63.94968-610.44009 67.15083-607.2389 67.15083-603.29ZM60.00076-603.29"/>
+<text x="57.493" y="628.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="78.001 89.451 100.901 112.351 123.801 135.251 146.701 158.151 169.601 181.051 192.501" y="629.008" fill="#38564e" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">一条评审意见如何计分？</text>
+<text x="78.001 85.9778 92.613 98.3018 105.1346 112.5706 118.3218 125.1962 134.161 144.561 154.961 165.361 175.761 186.161 196.561 206.961 217.361 227.761 238.161 248.561 258.961 269.361 279.761 290.161 300.561 310.961 321.361 331.761 342.161 352.561 362.961 373.361 383.7609 394.161 404.5609 414.9609 425.3609 435.7609 446.1609 456.5609 466.9609 477.3609 487.7609 498.1609 508.5609" y="649.008" fill="#1f2c2a" font-size="10.4" font-family="Noto Serif CJK SC" xml:space="preserve">OpenRank根据开发者提交修改、参与讨论和相互评审形成的联系，计算各人在项目中的贡献份</text>
+<text x="78.001 88.401 98.801 109.201 119.601 130.001 140.401 150.801 161.201 171.601 182.001 192.401 202.801 213.201 223.601 234.001 244.401 254.801 265.201 275.601 286.001 296.401 306.801 317.201 327.601 338.001" y="664.608" fill="#1f2c2a" font-size="10.4" font-family="Noto Serif CJK SC" xml:space="preserve">额。评审次数相同，在不同项目中分得的贡献也可能不同。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-666.2908C67.15083-662.34188 63.94968-659.1407 60.00076-659.1407 56.05183-659.1407 52.85068-662.34188 52.85068-666.2908 52.85068-670.2397 56.05183-673.44088 60.00076-673.44088 63.94968-673.44088 67.15083-670.2397 67.15083-666.2908ZM60.00076-666.2908"/>
+<text x="57.493" y="691.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="78.001 88.401 98.801 109.201 119.601 130.001 140.401 150.801 161.201 171.601 182.001 192.401 202.801 213.201 223.601 234.001 244.401 254.801 265.201 275.601 286.001 296.401 309.4634 315.1834 323.5658 333.9658 344.3658 354.7658 365.1658 375.5658 388.6282 394.3482 397.749 403.469 411.8514 422.2514 432.6514 443.0514 453.4514 463.8514 474.2514 484.6513 495.0513 505.4513 515.8513 526.2513" y="712.009" fill="#1f2c2a" font-size="10.4" font-family="Noto Serif CJK SC" xml:space="preserve">先用预计活跃账号数乘以上年每账号贡献分，再将12月按月均值的1.05倍计入。德国和印度的位次</text>
+<text x="78.001 88.401 98.801 109.201 119.601 130.001 140.401 150.801 161.201 171.601 182.001 192.401 202.801 213.201 223.601 234.001 244.401 254.801 265.201 275.601 286.001 296.401 306.801 317.201 327.601 338.001 348.401 358.801" y="727.609" fill="#1f2c2a" font-size="10.4" font-family="Noto Serif CJK SC" xml:space="preserve">差异也受上年平均值影响，不能据此判断今年个人效率的变化。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="78.001 89.451 100.901 112.351 123.801 135.251 146.701 158.151 169.601 181.051" y="692.009" fill="#38564e" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">全年贡献分怎样估算？</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 88.1225 93.2375 97.808 102.8405 107.7575 112.7653 117.41 120.5285 126.9387 135.1887 143.4387 151.6887 159.9387 168.1887 176.4387 184.6887 192.9387 201.1887 209.4387 217.6887 225.9387 234.1887 242.4387 250.6887 258.9388 267.1888 275.4388" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">OpenShare开发者贡献表、活跃账号表与年度汇总方法</text>
+</g>
+</g>
+</svg>

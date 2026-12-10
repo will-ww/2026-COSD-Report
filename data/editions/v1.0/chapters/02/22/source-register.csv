@@ -1,0 +1,22 @@
+﻿材料,公开链接,冻结文件,冻结文件SHA256,核查日,作用
+全书宪法,https://github.com/will-ww/2026-COSD-Report/blob/93091ddf54a17cb401e72c2e9f77fc3ec5a7ebe8/docs/report-constitution.md,,,2026-12-08,COSD 自然年及公开证据要求
+全书主张地图,https://github.com/will-ww/2026-COSD-Report/blob/93091ddf54a17cb401e72c2e9f77fc3ec5a7ebe8/docs/claims-map.md,,,2026-12-08,中国开源生态地图问题与证据
+国家自然年元数据,https://selfoss.open-digger.cn/openshare/overview/meta.json,annual-meta.json,7eca6fc8dc49806562de6071df9263ffc96517e2aaf452d9563d3e6bda23c810,2026-12-08,冻结于2026-12-08，源表最新完整年2025
+世界自然年贡献,https://selfoss.open-digger.cn/openshare/overview/contribution.json,annual-contribution.json,7df5eb7cd9364e2ebfe9de9f06290055a60e89b957ef23adde702d4e32291c3e,2026-12-08,上年贡献及历年序列
+省份自然年贡献,https://selfoss.open-digger.cn/openshare/overview/CN/contribution.json,annual-cn-contribution.json,8f2bc62dfd05ec48338e919ced310d057b8c37c37a0004286242718aa1c8f5bb,2026-12-08,各地上年贡献
+国家活跃账号,https://selfoss.open-digger.cn/openshare/overview/developers.json,active-countries-cal.csv,f164112e92bd4e14148e8805b23c8a9f5e20364653d71c91e60dc366d2451055,2026-12-08,本报告第2.1节自然年账号冻结表；链接为上游基础表
+省级活跃账号,https://selfoss.open-digger.cn/openshare/overview/CN/developers.json,active-provinces-cal.csv,7fac8d71103603dfae7ab7c838a4ce49c2298450118ef02f28d553da3e6978a2,2026-12-08,本报告第2.1节自然年账号冻结表；链接为上游基础表
+34地区的版面几何,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/chapters/02/v0.2/data/china-drawing-geometry.json,china-geometry.json,8a81f87d629c279a0449a7275dff41388ad5beaea9b0ef8fa57e5f682af18549,2026-12-08,历史出版几何底图
+OpenShare 地理总表计算,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/dataProduction/openshareOverview.ts,openshare-overview.ts,61ace160ed73747a0e0e412026b171e3f8bed875b14cc35df3b893fb3bf49b00,2026-12-08,按地点分摊、国内平台补入和年度校正
+开发者贡献字段,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/metrics/indices.ts#L560-L567,user-contribution-implementation.ts,f1d9623a793f8ab480a784fa84eb470efba07980b6007ce07db08d1ac6d23495,2026-12-08,getUserTalent 对同平台同一 ID 的全部仓库贡献加总
+仓库权重分配与机器人筛除,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/scripts/importNormalizedCommunityOpenrank.ts,normalized-import.ts,6ed672a8710af12084756ca8cce4d44c7e6ea425c49f565dac4f5b13e9f6df68,2026-12-08,同仓同月先向账号分配归一化贡献
+归一化贡献月键,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/cron/tasks/globalOpenrank.ts,global-openrank-months.ts,3b714fc73f759e103f5d458e9f4db956555f8f854aa987bbd9e3cbf8e330a960,2026-12-08,以每月一日记录当月分值
+导出名录范围与顺序；跨境来源等,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/cron/tasks/monthlyExport.ts,monthly-export.ts,405e7a94f8d525b656082fe52f067d89ed16b85b1b45d8e3c247dbce53725d52,2026-12-08,名录按最后一期个人 OpenRank 排序；读取项目来源地域标签
+开发者名录,https://oss.open-digger.cn/user_list.csv,user-directory-provenance.json,5481e51e40a057152114ad16cdb3bcb75b0f4b8b5e55adab0a8568a5094666cc,2026-12-08,2026-12-02 发布批次、完整名录哈希、可导出数量
+所在地核验,https://oss.open-digger.cn/user_list.csv,profile-audit.csv,fe8bd795dc36e2674caefe16a07a7bfd2f3a740a3cbb8cab2fe8f8d1d5c7cfb8,2026-12-08,各行资料链接、状态和校验摘要；AtomGit 查平台公开资料，GitHub 查 OpenDigger 冻结资料
+年度开发者贡献,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/metrics/indices.ts,annual-accounts.csv,2aa625e299c29d54ed5bda9f4a8648d2241e31e15d6c2466ebe4ec9c301bde2c,2026-12-08,各个可识别中国账号的 talent.json，含逐行原始来源及哈希
+分层地点与账户分值,https://oss.open-digger.cn/user_list.csv,stratified-verification.csv,287c253b5bbb35f6801ca95fd41cc539a7ee8d56f3543a4de9e28ad0680c0f9f,2026-12-08,3600个名录后续 GitHub 账号，以可复核固定哈希选取，逐行源址及哈希
+AtomGit 全名录年度贡献度,https://oss.open-digger.cn/user_list.csv,atomgit-directory-scores.csv,8abcc2562f2d07083fb07b30366bd17ccf29456514f2dd3d924ee06de124a688,2026-12-08,核对所有1953个公开名录记录，保留分值、地点确认状态、原始哈希
+跨境批次及原始响应校验,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/cron/tasks/monthlyExport.ts#L404-L420,cross-country-manifest.json,0315a44a852609186cfd8ae9087fba412d4155727678a6130382fe94741f9b68,2026-12-08,本节选用中美两组。清单保留来源批次信息
+中国项目样本贡献来源,https://oss.open-digger.cn/divisions/CN/meta.json,cn-inbound.json,be38fef606439cff7e6f7f155118c7a38fc75f3724ae71e99366bcb454b20178,2026-12-08,取contributions数组，只含可定位的GitHub开发者
+美国项目样本贡献来源,https://oss.open-digger.cn/divisions/US/meta.json,us-inbound.json,78234461ade1457411456a1d5ab3f11a0869083e4dab2ded5cabc9bf30f8793d,2026-12-08,同一上游批次和计算方法

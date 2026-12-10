@@ -1,0 +1,97 @@
+{
+  "lb-alibaba-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/alibaba-color.svg",
+    "原始SVG哈希": "fcc38fc5981688ec4f0376f2c7079baa18841283e369a21e153a139d522f6f1b",
+    "印刷PNG哈希": "22e6ef2e4bf7eb89705cb5ab35a13fb220e64179509710c9e83ce5296c07c196"
+  },
+  "lb-antgroup-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/antgroup-color.svg",
+    "原始SVG哈希": "9b3efb867cdf5df7d215000660155f568fc099153857a0ee91bdae4f0c310bfc",
+    "印刷PNG哈希": "2d18c7c748ac36536705b4e3a13faa62dd6d342f9159139fc731be1d41c10793"
+  },
+  "lb-baidu-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/baidu-color.svg",
+    "原始SVG哈希": "1f5bda21223646797b81f54b1446729952faed953f00c3c9c4b7936bb3a208ea",
+    "印刷PNG哈希": "df4479bdc86a6505725931f37f0fb85cd6afe1674162f732b773abc7a0c1f378"
+  },
+  "lb-claude-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/claude-color.svg",
+    "原始SVG哈希": "d4366130584b1027bbc376e3c06a48500d6e862403a69556726d7722610e5561",
+    "印刷PNG哈希": "c598d921057fcc7572695665ae4521ee9818b1cd1157bceccb8dd106aeb6ecdc"
+  },
+  "lb-doubao-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/doubao-color.svg",
+    "原始SVG哈希": "4c8ef236fcf9173552ccad5c028b4b71f3ae0d61678e2b9996a9d70b315c00bf",
+    "印刷PNG哈希": "02e73c6e670af4fa5a54089d36cc6ca3a96c09f81fb44114d830d0be7c78645e"
+  },
+  "lb-gemini-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/gemini-color.svg",
+    "原始SVG哈希": "4fb5af9c85ca246667d2376d06fc785325e37ce9c9ef3d6606f07ba18602868e",
+    "印刷PNG哈希": "0e70061a8c6c222501d11ab51b509397ecc72ca0b495ffbd24dff4c4f6252c4e"
+  },
+  "lb-hunyuan-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/hunyuan-color.svg",
+    "原始SVG哈希": "97ec4576cb75b4e9cfa8505b6feb77c8c789550e1f4b2a95147312fdb5d314a2",
+    "印刷PNG哈希": "3f17db606ba8a12ac45282ebae6a44c79d31c7af363e4bbfd235ccbd51a0ec91"
+  },
+  "lb-internlm-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/internlm-color.svg",
+    "原始SVG哈希": "134282752050bec14c8ae72fc733ba3360d7db7ea506d69e5da4df05e5afbb52",
+    "印刷PNG哈希": "4690d94c72c215d5229e51fbcfc2db6ab316d6ccd31ea9170b25ee10ccf4a773"
+  },
+  "lb-kimi-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/kimi-color.svg",
+    "原始SVG哈希": "abfdabd5e15924ec40d919005b1bc4b0099a9bfa71eb721672966c0b082690dc",
+    "印刷PNG哈希": "f64c106b3dff9d3af4d5fa446cb64db8e784445c108e664e3888fece8bc4dab4"
+  },
+  "lb-longcat-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/longcat-color.svg",
+    "原始SVG哈希": "9af2a4225a87613d9dad915d457f13ce0745ca58e7d0360053fc66b7db85965e",
+    "印刷PNG哈希": "e079fc5cea716158c4a95d441bae5d46464a617f0806fe177e072aee04b7d9f1"
+  },
+  "lb-meta-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/meta-color.svg",
+    "原始SVG哈希": "e688b9947034e5a1a6e43435da3cd5eeb0d1102290679903dc96c6d43447a99b",
+    "印刷PNG哈希": "bababd7b96d2d5e144609cb9afd20db8a92108701b77b10a8ee99a4173d528d9"
+  },
+  "lb-minimax-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/minimax-color.svg",
+    "原始SVG哈希": "d066ca12e8cfb12c0027be49ea22e06bb62d382f5b3836ff01b9f18af01154ba",
+    "印刷PNG哈希": "30ab679380b73ce0ff0f53c6fde4bfbbfeb703939622b41f8c5310a8996d7345"
+  },
+  "lb-nvidia-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/nvidia-color.svg",
+    "原始SVG哈希": "0cc710e73dc41650ae2178e9ab1617108ed70a3ad7f2d40db363d30bfad4cda9",
+    "印刷PNG哈希": "028bedf278bfee52a309927bb4db7c3a1d4b7b1a654d79eda1f7e04d54fbf53c"
+  },
+  "lb-openai": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/openai.svg",
+    "原始SVG哈希": "802335af1ddb4e135468f689aabe7ac7798a3177c1b71bbd4549fc602e9264ed",
+    "印刷PNG哈希": "6ad674edfbcea5735cd14c32d7aa3f0a6d71f7bffc750460ce49edf863d3b4b9"
+  },
+  "lb-qingyan-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/qingyan-color.svg",
+    "原始SVG哈希": "062d65c249f54a477e50025cf981caf402f70559c293e29edc4d0eb49218833a",
+    "印刷PNG哈希": "2201d7cadf5dc1a9151d01c0f0fc5bbf55cc3a27bd8a328d37b0069e7c914713"
+  },
+  "lb-stepfun-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/stepfun-color.svg",
+    "原始SVG哈希": "554e0fb4d81ef848714ddf6727145670a3ffd3b270f8b5e434067d5063b61348",
+    "印刷PNG哈希": "3d4bfd6ac3c9618ddc16e1b5739f069d726377e4372928f7451adfb6348481d0"
+  },
+  "lb-tencent-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/tencent-color.svg",
+    "原始SVG哈希": "a8f1b0b21d2b8333c4484c3c8628aa3284e07d5d0c090f77925e1eaa07fb0967",
+    "印刷PNG哈希": "a3fffe487705345587502ddb681a9b3795a89c47d86d075b5c3129cab8ec8580"
+  },
+  "lb-wenxin-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/wenxin-color.svg",
+    "原始SVG哈希": "83ffc683f3c563e84aa842b8e140a1edb005e13e293562e319e9aab73850b293",
+    "印刷PNG哈希": "8967caf5e226661bb62bf65b0130aeb85a1ff9b0340f4e80130c53d4734f5307"
+  },
+  "lb-zhipu-color": {
+    "来源": "https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/zhipu-color.svg",
+    "原始SVG哈希": "3a0e993946e43e227f10414df38c29b9eae247218dd750815595583485d1beb1",
+    "印刷PNG哈希": "5b53f3caf730baed6e772d53874a18e27f9d977fa7575c5e6ce8bd91260f9707"
+  }
+}

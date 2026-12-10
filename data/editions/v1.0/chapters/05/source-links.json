@@ -1,0 +1,110 @@
+{
+  "asset": [
+    "HF 资产与新增",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/supplements/figure5-1/hf_verify_data/figure51_verified_data.json"
+  ],
+  "supply": [
+    "组织样本底表",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json"
+  ],
+  "annual": [
+    "发布者年度回溯",
+    "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/c51e3441361407b68f10b339d97eff288319b503/data/processed/chapter5/fig-5-1-1_hf_cumulative_models_publishers.csv"
+  ],
+  "prov": [
+    "省级归属",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/province-mapping.json"
+  ],
+  "fall-spaces": [
+    "HF 应用用途",
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026#what-apps-are-people-building-on-the-hub"
+  ],
+  "fall-datasets": [
+    "HF 数据集主体",
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026#open-datasets"
+  ],
+  "nodes": [
+    "网络节点",
+    "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/lineage-live-full-nodes.csv.gz"
+  ],
+  "edges": [
+    "声明关系",
+    "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/lineage-live-full-edges.csv.gz"
+  ],
+  "chain": [
+    "英伟达模型卡",
+    "https://huggingface.co/nvidia/OpenMath-Nemotron-7B/blob/ae96272a10a973161ce1e9940d10b920ced87da1/README.md"
+  ],
+  "flow": [
+    "186 个流向底表",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/52/data/fig-5-2-2_cross_country_derivation_flows.csv"
+  ],
+  "flow-method": [
+    "归属与覆盖口径",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/52/data/influence-provenance.json"
+  ],
+  "method": [
+    "ModelRank 计分方法",
+    "https://github.com/zhingoll/ModelRank/blob/96fae4d097354939720e206c5470294a03c33641/scoring.py"
+  ],
+  "june": [
+    "六月版本榜",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/modelrank/modelrank-2026-06-top100.raw.json"
+  ],
+  "rank": [
+    "地域月表",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/52/data/fig-5-2-3_modelrank_country_head_trend.csv"
+  ],
+  "fall-derive": [
+    "HF 派生统计原图",
+    "https://cdn-uploads.huggingface.co/production/uploads/63a369d98c0c89dcae3b8329/CiWUJH_CU0RF3LK2Akfsc.png"
+  ],
+  "rating": [
+    "889 个版本明细",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/data/live/api_openness_quadrant"
+  ],
+  "grid": [
+    "11 月分级矩阵",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/data/live/grid889.json"
+  ],
+  "evidence": [
+    "逐项材料证据",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/data/live/api_openness_grid_full"
+  ],
+  "standard": [
+    "工信部公告附件",
+    "https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/30c01f53adfe417fb25bf86f4b8a20d0.pdf#page=134"
+  ],
+  "standard-text": [
+    "规范文本",
+    "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/grading-specification-reference.pdf"
+  ],
+  "r1data": [
+    "训练数据卡",
+    "https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/blob/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md"
+  ],
+  "r1model": [
+    "第三方模型卡",
+    "https://huggingface.co/open-r1/OpenR1-Qwen-7B/blob/ae96ffba622dede862815c00d64270028a9ee8e4/README.md"
+  ],
+  "openr1": [
+    "Open R1 项目记录",
+    "https://huggingface.co/blog/open-r1/update-2"
+  ],
+  "summer": [
+    "HF 夏季报告",
+    "https://huggingface.co/blog/state-of-open-models-summer-2026"
+  ],
+  "r1upstream": [
+    "原版 R1 模型卡",
+    "https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/a157fa3d494497a54586a333a23df6c2143e7697/README.md"
+  ],
+  "next": [
+    "第六章底稿",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter6_Source_v0.4/GOSD_2026_Chapter6_v0.4/data/content.json"
+  ],
+  "appendix": [
+    "附录与卷末目录",
+    "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/editions/insights/distributions/shared/annual-changes/v1/review/zh-bookmarks.json"
+  ]
+}

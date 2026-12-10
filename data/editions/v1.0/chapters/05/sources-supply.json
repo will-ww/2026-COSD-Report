@@ -1,0 +1,72 @@
+{
+  "hf_assets.json": {
+    "sha256": "c699c6f89dccc4f4bc1bb46e17bb1c7decf2ec52e9a513f497e80009b4d5c897",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/supplements/figure5-1/hf_verify_data/figure51_verified_data.json"
+  },
+  "map_source.json": {
+    "sha256": "eaf9ae6a8760dcba8287f743192aef6560c64367d3dab1f9d4278402fb4e1591",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/map-provenance.json"
+  },
+  "supply.json": {
+    "sha256": "8e6d0a8ebeced75cfef9c7bb5986f151325f1115fa8edef5421df45a5806f35a",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json"
+  },
+  "supply_methods.md": {
+    "sha256": "2179eb504bdab8801d313d664debb38d43c3adddc32241cd484b63216e193a23",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-methods.md"
+  },
+  "geometry.json": {
+    "sha256": "586ffb51e43854a290fce46035dd9f7f28893dd0100d42853e415ee958b15512",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/map-geometry.json"
+  },
+  "osdgs.svg": {
+    "sha256": "7de88d97f2153818823302676d3318a9b504dd9f719ef0961810a01cd3d5977f",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/assets/osdgs-symbol-compact.svg"
+  },
+  "provinces.json": {
+    "sha256": "0614b052d8d4130759d2d4d9d6073516532ac36adc13bb9e3bc3b679acd38d3c",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/province-mapping.json"
+  },
+  "sbert.svg": {
+    "sha256": "922501543020a1c61f5be86dafe2ec76d1f9624e7a9c4ce2ea3c86bc2fa75737",
+    "source": "https://api.github.com/repos/huggingface/sentence-transformers/git/blobs/4cfd29d9f100305f18226654870a2788ad368109"
+  },
+  "ai2.svg": {
+    "sha256": "78a7258e6b0b182f312d84c3b48a60539857fc001302ab4583ba9690624aa258",
+    "source": "https://api.github.com/repos/lobehub/lobe-icons/git/blobs/ef3b5dd3d45a6564851acee2defa9a50e4d98218"
+  },
+  "qwen.svg": {
+    "sha256": "a158a0e3ed5b541e4f91384ece02c3acf0a0d81b7b11a46d77bafb248b09e32c",
+    "source": "https://api.github.com/repos/lobehub/lobe-icons/git/blobs/93d3311ac9caa6ab8d1887921922e0883daeec1c"
+  },
+  "intern.png": {
+    "sha256": "08241c6e6c54d84593ebc423634b09cae8bd938b68f440c237ba79a9e331e3b9",
+    "source": "https://github.com/Sage-PhysicalAI/sage-physicalai.github.io/blob/5024b20ca607752e336cdcbd7ca905e498884853/source/en/_static/image/logo192.png"
+  },
+  "external_evidence.json": {
+    "sha256": "3e9efff6799680281a5a84a087196538fd753012cdedddce7e47185fb21d8fea",
+    "source": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+    "additional_source": "https://huggingface.co/datasets/InternRobotics/InternData-A1"
+  },
+  "weekly.csv": {
+    "sha256": "a8873185f80918ea46d9dda805a970b24bfc1b5d100a1ee9ae6ad51531d5b672",
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/supplements/figure5-1/hf_verify_data/verified_common_weekly_series.csv"
+  },
+  "fall_evidence.json": {
+    "sha256": "4ece2fbcc952977c710a949ecf5069e449a63b9346881e00625160737d928f7a",
+    "source": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "additional_sources": [
+      "https://cdn-uploads.huggingface.co/production/uploads/63a369d98c0c89dcae3b8329/CiWUJH_CU0RF3LK2Akfsc.png",
+      "https://huggingface.co/datasets/irenesolaiman/state-of-os-fall-2026/resolve/5850c37b7217e74b11bab9812e06278986ec9c51/images/image-18.png",
+      "https://huggingface.co/swiss-ai/Apertus-v1.5-8B/blob/1519de0ae7f3d114879291810a58259966f64c99/README.md"
+    ]
+  },
+  "modelrank_june_ref.csv": {
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/52/data/fig-5-2-3_modelrank_country_head_trend.csv",
+    "sha256": "05dc64b88c4035519d6e04d3484dce52e1e969b32d2e8934241c2e42332b5b19"
+  },
+  "openness_quadrants_ref.csv": {
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/fig-5-3-1_openness_quadrants.csv",
+    "sha256": "faa29a52488561319476c54b94728751b34e11bcfdf87368ed4cb813fd9e389e"
+  }
+}

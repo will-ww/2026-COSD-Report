@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>131　复核报告数据，怎样记录使用成效？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="378.981 387.181 397.2178 402.6052 410.8052 419.0052 427.2052 435.4052 443.6052 451.8052 460.0052 468.2052 476.4052 484.6052 492.8052 501.0052 509.2052 517.4052 525.6052 533.8052" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">附录B　开源发展监测指标建议与开放数据集</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="522.57 529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">131</text>
+<text x="52.001 62.301 74.9391 81.9534 92.2534 102.5534 112.8534 123.1534 133.4534 143.7534 154.0534" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">附录B　／　开放数据集</text>
+<text x="428.906 437.606 446.306 455.006 463.706 472.406 481.106 489.806 498.506 507.206 515.906 524.606 533.306" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">数据表　・　证据　・　修订</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 128.2142 134.618 142.4461 148.7339 155.9923 159.6532 166.9116 172.693 176.4171 182.3568 185.9333 191.4298 197.2851 200.218 206.0732 209.0061 214.0174 216.9186 225.8123 236.3623 246.9123 257.4623 268.0123 278.5623 289.1123 299.6623 310.2123 320.7623 331.3123 341.8623 352.4123 362.9623 373.5123 384.0623 394.6123 407.5254 411.2602 417.1998 423.7197 426.7159 432.5606 439.8506 450.4006 460.9506 471.5006 482.0506 492.6006 503.1506 513.7006 524.2505" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">电子查阅版所附COSD-Data-v1.0.zip收录下列数据表。核对榜单和比例可查tables目录中的分项记录。</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">检验实际使用效果，还需要另一家单位在同样条件下完成任务。</text>
+<text x="420.505 428.605 436.705 444.805 452.905 461.005 469.105 477.205 485.305 493.405 501.505 509.605 517.705 525.805 533.905" y="211.003" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">原始资料的使用条件以各来源为准</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-204.08481V-233.08518H542.00698V-204.08481ZM542.00698-233.08518" fill="#24463e"/>
+<text x="59.001 68.101 77.201 86.301" y="243.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">对应位置</text>
+<text x="141.002 150.102 159.202" y="243.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">文件名</text>
+<text x="389.005 398.105 407.205 416.305" y="243.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">复核用途</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-233.08518V-258.68553H542.00698V-233.08518ZM542.00698-258.68553" fill="#f3f6f1"/>
+<text x="59.001 70.1667 75.5357 82.9704" y="271.079" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第51页</text>
+<text x="141.002 146.0525 151.103 154.2607 163.3607 172.4607 181.5607 190.6607 199.7607 208.8607 217.9607 227.0607 236.1607 245.2607 254.3607 263.4607 272.5607 281.6607 290.7607 299.8607 308.9607 318.0607 327.1607 329.5813 334.2223 338.4811" y="271.079" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">04-中国项目百强与开放原子直接标签逐项对照.csv</text>
+<text x="389.005 398.105 409.2434 414.2939 419.3444 426.4333 435.5333 444.6333 453.7333 462.8333 471.9333 481.0333 490.1333 499.2333" y="271.079" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">核对100行项目及其名录阶段</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-258.68553V-284.28584H542.00698V-258.68553ZM542.00698-284.28584" fill="#ffffff"/>
+<text x="59.001 70.1667 75.5357 82.9704" y="296.68" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第68页</text>
+<text x="141.002 146.0525 151.103 154.2607 163.3607 172.4607 181.5607 190.6607 199.7607 208.8607 217.9607 227.0607 236.1607 245.2607 247.6813 252.3223 256.5811" y="296.68" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">04-企业与技术领域交叉表.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 461.805 470.905 480.005 489.105" y="296.68" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">按企业和六类技术重新计数</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-284.28584V-309.88618H542.00698V-284.28584ZM542.00698-309.88618" fill="#f3f6f1"/>
+<text x="59.001 70.1667 75.5357 80.9047 88.3394" y="322.28" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第119页</text>
+<text x="141.002 150.102 159.202 168.302 177.402 186.502 195.602 200.6889 209.7889 218.8889 227.9889 230.4095 235.0505 239.3093" y="322.28" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">六月模型排名_冻结表.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 436.5434 439.2097 445.4705 454.5705 463.6705 472.7705 481.8705 490.9705" y="322.28" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">查完整模型ID、名次与得分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-309.88618V-335.4865H542.00698V-309.88618ZM542.00698-335.4865" fill="#ffffff"/>
+<text x="59.001 70.1667 75.5357 80.9047 88.3394" y="347.88" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第121页</text>
+<text x="141.002 150.102 159.202 168.302 177.402 186.502 195.602 200.6889 205.7394 210.7899 215.8404 224.9404 234.0404 243.1404 245.561 250.202 254.4608" y="347.88" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">模型开放分级_889个版本.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 463.8434 470.8231 481.9615" y="347.88" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">按发布地交叉统计L和O</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-335.4865V-361.08686H542.00698V-335.4865ZM542.00698-361.08686" fill="#f3f6f1"/>
+<text x="59.001 70.1667 75.5357 80.9047 88.3394" y="373.481" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第126页</text>
+<text x="141.002 146.5166 150.7754 156.4174 158.9199 162.0776 166.7186 170.1584 175.673 179.9318 184.1906 191.3887 196.512 199.0964 204.2379 206.6585 211.2995 215.5583" y="373.481" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">osdi-crosswalk.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 461.805 470.905 480.005" y="373.481" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">对照十个方向与国内编号</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-361.08686V-386.68717H542.00698V-361.08686ZM542.00698-386.68717" fill="#ffffff"/>
+<text x="59.001 70.1667 75.5357 80.9047 86.2737 91.2241 96.5931 101.9621 109.3968" y="399.081" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第127–129页</text>
+<text x="141.002 146.5166 150.7754 156.4174 158.9199 162.0776 167.7196 170.2221 174.7721 178.2028 180.7053 186.2199 191.7709 196.8942 200.6798 205.0842 207.4957 212.1367 216.3955" y="399.081" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">osdi-dictionary.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 461.805 470.905 480.005 489.105" y="399.081" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">核对频率、分母和质量要求</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-386.68717V-412.28749H542.00698V-386.68717ZM542.00698-412.28749" fill="#f3f6f1"/>
+<text x="59.001 70.1667 75.5357 80.9047 88.3394" y="424.681" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第130页</text>
+<text x="141.002 147.7542 153.3962 158.4376 163.9886 170.6134 175.7367 179.2675 187.6941 193.2087 198.7597 203.5008 208.5877 215.3399 220.7635 223.4298 229.5268 234.7411 239.828 244.7966 249.2283 254.3516 262.7782 268.4202 271.0046 276.046 278.4575 283.0985 287.3573" y="424.681" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">OpenHarmony_OSIDX_example.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 461.805 470.905 480.005 489.105" y="424.681" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">用六个观测值复算分项指数</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-412.28749V-437.88783H542.00698V-412.28749ZM542.00698-437.88783" fill="#ffffff"/>
+<text x="59.001 70.1667 75.5357 80.9047 85.8551 91.2241 96.5931 104.0278" y="450.282" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第99–111页</text>
+<text x="141.002 146.5257 153.2779 158.7015 164.9623 168.12 173.9258 179.4495 184.5728 190.0419 193.3361 198.3775 201.9083 206.9588 212.0093 215.167 220.2175 225.268 227.6795 232.3205 236.5793" y="450.282" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">COSD-Chapter06-32.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 461.805 470.905 480.005 489.105 498.205 507.305" y="450.282" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">逐项查阅依据、门槛与复核安排</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-437.88783V-463.48814H542.00698V-437.88783ZM542.00698-463.48814" fill="#f3f6f1"/>
+<text x="59.001 68.101 77.201 86.301" y="475.882" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">成本算例</text>
+<text x="141.002 148.3912 153.4417 158.4922 161.6499 170.7499 179.8499 188.9499 198.0499 207.1499 216.2499 225.3499 234.4499 243.5499 252.6499 255.0705 259.7115 263.9703" y="475.882" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">M14-单位服务成本两年算例.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 461.805 470.905 480.005 489.105 498.205" y="475.882" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">复算两年达标服务的单位成本</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-463.48814V-489.0885H542.00698V-463.48814ZM542.00698-489.0885" fill="#ffffff"/>
+<text x="59.001 68.101 77.201 86.301" y="501.482" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">试点记录</text>
+<text x="141.002 146.9807 150.1384 159.2384 168.3384 177.4384 186.5384 195.6384 204.7384 213.8384 222.9384 225.359 230 234.2588" y="501.482" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">B-产业复测记录空表.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 461.805 470.905 480.005 489.105" y="501.482" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">登记版本、独立复测和成本</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-489.0885V-514.6888H542.00698V-489.0885ZM542.00698-514.6888" fill="#f3f6f1"/>
+<text x="59.001 68.101 77.201 86.301" y="527.0831" fill="#173c37" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">勘误记录</text>
+<text x="141.002 146.9807 150.1384 159.2384 168.3384 177.4384 186.5384 195.6384 204.7384 213.8384 222.9384 225.359 230 234.2588" y="527.0831" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">B-数据勘误记录空表.csv</text>
+<text x="389.005 398.105 407.205 416.305 425.405 434.505 443.605 452.705 461.805 470.905 480.005 489.105 498.205" y="527.0831" fill="#1f2c2a" font-size="9.1" font-family="Noto Sans CJK SC" xml:space="preserve">保留原值、建议值和修订依据</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-514.6888H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-533.08908H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-551.7893C67.65085-547.84036 64.44969-544.6392 60.50076-544.6392 56.55183-544.6392 53.35068-547.84036 53.35068-551.7893 53.35068-555.7382 56.55183-558.9394 60.50076-558.9394 64.44969-558.9394 67.65085-555.7382 67.65085-551.7893ZM60.50076-551.7893"/>
+<text x="57.993" y="576.757" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501 203.051 214.601 226.151 237.701 249.251 260.801 272.351 283.901 295.451 307.001" y="578.007" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">算例　总费用增加，每次达标服务的成本却下降</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 151.6085 157.3395 165.738 176.158 186.578 196.998 207.418 220.5055 226.2366 229.6439 235.3749 241.1059 249.5044 259.9244 270.3444 280.7644 291.1844 301.6044 312.0244 322.4444 335.5319 341.2629 349.6615 360.0815 370.5015 380.9215 391.3415 401.7614 412.1815 425.269 431 436.731 440.1383 448.5368 458.9568 469.3768 479.7968 490.2169 503.3044 509.0354 512.4427 518.1737 523.9047" y="598.808" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">假设第一年支出12万元，提供6,000次达标服务，每次20元。第二年支出13.5万元，达标7,500</text>
+<text x="76.001 86.421 96.841 107.261 120.3485 126.0795 134.478 144.898 155.318 165.738 176.158 186.578 196.998 207.418 220.5055 226.2366 231.9676 241.5852 252.0052 262.4252 272.8452 283.2652 293.6852 304.1052 314.5252 324.9452 335.3652 345.7852 356.2052 366.6252 377.0452 387.4652 397.8852 408.3052 418.7252 429.1452 439.5652 449.9853 460.4053 470.8253 481.2453" y="614.808" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">次，每次18元，单位成本下降10%。两年按同一质量要求核算，均计入失败尝试的支出。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-630.0903H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-648.7905C67.65085-644.8416 64.44969-641.64047 60.50076-641.64047 56.55183-641.64047 53.35068-644.8416 53.35068-648.7905 53.35068-652.73947 56.55183-655.9406 60.50076-655.9406 64.44969-655.9406 67.65085-652.73947 67.65085-648.7905ZM60.50076-648.7905"/>
+<text x="57.993" y="673.759" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501" y="675.009" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">复测与勘误各留一份记录</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 148.941 159.361 169.781 180.201 190.621 201.041 211.461 221.881 232.301 242.721 253.141 263.561 273.981 284.401 294.821 305.241 315.661 326.081 336.501 346.921 357.341 367.761 378.181 388.601 399.021 409.441 419.861 430.281 440.701 451.121 461.5411 471.9611 482.3811 492.8011 503.2211 513.6411 524.0611" y="695.809" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">复测前先登记任务、版本、设备和截止日，结束时记下成功与失败。原表如有错漏，勘误表同时保存</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 148.941 159.361 169.781 180.201 190.621 201.041 211.461 221.881 232.301 242.721 253.141 263.561 273.981 284.401 294.821 305.241 315.661 326.081 336.501 346.921 357.341 367.761 378.181 388.601 399.021 409.441 419.861 430.281 440.701 451.121" y="711.809" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">原值、建议值、来源和影响页码。资料更新后仍能解释上一版为何得出当时的结论。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401 406.001" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">复核报告数据，怎样记录使用成效？</text>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501 124.601 136.701 148.801 160.901 173.001 185.101 197.201" y="211.003" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">复算数据、试点记录与勘误表</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 87.0088 93.1303 98.0473 103.7233 106.586 112.262 116.783 119.6953 124.34 127.1367 131.435 136.0137 138.3072 142.886 145.1795 149.0982 151.367 158.3217 166.5717 174.8218 183.0718 191.3217 199.5717 207.8217 216.0717 224.3218 232.5718 240.8218 249.0718 257.3218 265.5718 273.8218 282.0717 290.3217 298.5717 306.8217 315.0717 323.3217 331.5717 339.8217 349.9198" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">COSD-Data-v1.0.zip数据表与复测样表　・　计算范围及原始资料见附录A</text>
+<text x="511.205 519.955 525.1175 532.2662" y="577.507" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第80页</text>
+<text x="506.043 514.793 519.9555 525.118 532.2667" y="674.509" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第124页</text>
+</g>
+</g>
+</svg>

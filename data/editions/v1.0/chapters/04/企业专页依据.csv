@@ -1,0 +1,45 @@
+﻿页码,企业,材料,来源,待核事项
+70,华为,开源鸿蒙 · 智能终端,https://www.openharmony.cn/,请核对项目名称、图标、企业角色及用途。让不同厂商的设备使用共同的系统接口。
+70,华为,开源欧拉 · 服务器,https://www.openeuler.org/zh/,请核对项目名称、图标、企业角色及用途。在不同处理器上运行后台业务。
+70,华为,CANN · 昇腾计算,https://www.hiascend.com/cann,请核对项目名称、图标、企业角色及用途。为昇腾芯片提供模型计算所需的基础程序。
+70,华为,昇思 MindSpore · AI 框架,https://www.mindspore.cn/,请核对项目名称、图标、企业角色及用途。组织模型训练，运行训练好的模型。
+70,华为,华为全联接大会,https://www.huawei.com/cn/news/2026/9/hc-wang-keynote,请核对外部开发者的统计时间和认定方法，补充一项外部修改随版本发布后的复测记录。
+70,华为,南网数字披露,https://static.cninfo.com.cn/finalpage/2026-09-04/1225548162.PDF#page=2,请核对外部开发者的统计时间和认定方法，补充一项外部修改随版本发布后的复测记录。
+70,华为,计算库合入记录,https://oss.open-digger.cn/atomgit/cann/ops-blas/change_requests_accepted.json,请核对外部开发者的统计时间和认定方法，补充一项外部修改随版本发布后的复测记录。
+71,阿里巴巴,通义千问 Qwen3 · 开放模型,https://github.com/QwenLM/Qwen3,请核对项目名称、图标、企业角色及用途。下载公开权重，按需调整模型。
+71,阿里巴巴,魔搭 ModelScope · 模型社区,https://github.com/modelscope/modelscope,请核对项目名称、图标、企业角色及用途。查找模型、数据集和使用示例。
+71,阿里巴巴,AgentScope · 智能体,https://github.com/agentscope-ai/agentscope,请核对项目名称、图标、企业角色及用途。把复杂任务拆给多个智能体协作完成。
+71,阿里巴巴,Higress · 模型网关,https://www.cncf.io/projects/higress/,请核对项目名称、图标、企业角色及用途。统一管理多个业务系统对模型的调用。
+71,阿里巴巴,阿里云技术说明,https://www.alibabacloud.com/blog/agentscope-service-open-source-agent-control-plane-with-deepseek-harness-support_603768,请确认四个项目的维护分工，补充一项使用方提出的需求及首次包含改进的版本。
+71,阿里巴巴,携程技术分享,https://higress.ai/blog/higress-gvr7dx_awbbpb_gi01wdalqztg58z3/,请确认四个项目的维护分工，补充一项使用方提出的需求及首次包含改进的版本。
+71,阿里巴巴,Higress 月报,https://higress.ai/en/blog/higress-community-2026-10,请确认四个项目的维护分工，补充一项使用方提出的需求及首次包含改进的版本。
+71,阿里巴巴,训练工具,https://github.com/modelscope/ms-swift,请确认四个项目的维护分工，补充一项使用方提出的需求及首次包含改进的版本。
+72,蚂蚁集团,Ant Design · 界面组件,https://ant.design/docs/react/introduce-cn,请核对项目名称、图标、企业角色及用途。用现成的表格、表单等组件搭建业务界面。
+72,蚂蚁集团,百灵 Ling · 开放模型,https://github.com/inclusionAI/Ling,请核对项目名称、图标、企业角色及用途。让模型理解文字，完成问答和推理任务。
+72,蚂蚁集团,AReaL · 模型训练,https://github.com/areal-project/AReaL,请核对项目名称、图标、企业角色及用途。让模型根据任务结果改进下一次回答。
+72,蚂蚁集团,AWorld · 智能体,https://github.com/inclusionAI/AWorld,请核对项目名称、图标、企业角色及用途。组织智能体执行多步任务，检验完成情况。
+72,蚂蚁集团,官网,https://www.inclusion-ai.org/,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,技术全景,https://www.inclusion-ai.org/landscape/,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,ZoomGain,https://github.com/inclusionAI/ZoomGain,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,4B 模型卡,https://huggingface.co/inclusionAI/ZoomGain-4B,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,9B 模型卡,https://huggingface.co/inclusionAI/ZoomGain-9B,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,公开演示,https://huggingface.co/spaces/hugging-apps/zoomgain-4b,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,评测集,https://huggingface.co/datasets/inclusionAI/ZoomGainBench,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,例题,https://github.com/inclusionAI/ZoomGain/blob/main/docs/figures/zoomgain-overview.png,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,Ming,https://github.com/inclusionAI/Ming,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+72,蚂蚁集团,训练数据,https://huggingface.co/datasets/inclusionAI/ZoomGain-RL-Data,请核对品牌全景与项目群统计范围，并补充一项外部团队复测后推动模型或工具更新的实例。
+73,腾讯,OpenTenBase · 数据库,https://github.com/OpenTenBase/OpenTenBase,请核对项目名称、图标、企业角色及用途。让多台服务器共同存储和处理业务数据。
+73,腾讯,TDesign · 界面组件,https://github.com/Tencent/tdesign,请核对项目名称、图标、企业角色及用途。在网页和小程序中复用相同的界面设计。
+73,腾讯,ncnn · 端侧计算,https://github.com/Tencent/ncnn,请核对项目名称、图标、企业角色及用途。让手机等设备在本地运行神经网络模型。
+73,腾讯,混元 3D 2.0 · 三维生成,https://github.com/Tencent-Hunyuan/Hunyuan3D-2,请核对项目名称、图标、企业角色及用途。根据图片生成三维物体的形状和纹理。
+73,腾讯,基金会公告,https://www.openatom.org/journalism/detail/Fz0929fC1PNM,请核对社区版与高校安装包的对应关系，补充实际部署的系统版本、测试和维护记录。
+73,腾讯,年度技术论坛,https://www.opentenbase.org/event/event-post-18/,请核对社区版与高校安装包的对应关系，补充实际部署的系统版本、测试和维护记录。
+73,腾讯,高校安装包与测试清单,https://github.com/CDUESTC-OpenAtom-Open-Source-Club/OpenTenBase-Packages,请核对社区版与高校安装包的对应关系，补充实际部署的系统版本、测试和维护记录。
+74,麒麟软件,开放麒麟 openKylin · 操作系统,https://www.openkylin.top/,请核对项目名称、图标、企业角色及用途。把系统内核、桌面和应用打包发布。
+74,麒麟软件,UKUI 控制中心 · 桌面设置,https://github.com/ukui/ukui-control-center,请核对项目名称、图标、企业角色及用途。集中调整屏幕、声音和网络等设置。
+74,麒麟软件,麒麟移动运行环境 · KMRE,https://www.kylinos.cn/about/news/1943512226102579201.html,请核对项目名称、图标、企业角色及用途。让安卓应用在 Linux 桌面上运行。
+74,麒麟软件,软件商店 · 应用分发,https://github.com/openkylin/kylin-software-center,请核对项目名称、图标、企业角色及用途。在桌面上查找、安装和管理应用。
+74,麒麟软件,麒麟软件披露,https://www.kylinos.cn/about/news/2096765590484127746.html,请核对麒麟软件与社区的分工，补充一组实测设备型号、系统版本和使用结果。
+74,麒麟软件,开放麒麟月报,https://www.openkylin.top/news/4256-cn.html,请核对麒麟软件与社区的分工，补充一组实测设备型号、系统版本和使用结果。
+74,麒麟软件,赛事与入库记录,https://www.openkylin.top/news/4211-cn.html,请核对麒麟软件与社区的分工，补充一组实测设备型号、系统版本和使用结果。
+74,麒麟软件,应用图标,https://github.com/openKylin/openkylin-theme,请核对麒麟软件与社区的分工，补充一组实测设备型号、系统版本和使用结果。

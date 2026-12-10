@@ -1,0 +1,438 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>6　人才评价怎样认定一次开源贡献？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_5">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="427.206 435.406 443.606 451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第一章　从开放协作到公共价值</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">6</text>
+<text x="52.001 58.4025 61.9288" y="93.001" fill="#bf0002" font-size="10.85" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1.3</text>
+<text x="79.001 89.551 100.101 110.651 121.201 131.751 142.301 152.851 163.401" y="93.001" fill="#38564e" font-size="10.55" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">怎样逐年衡量进展？</text>
+<text x="438.206 446.856 455.506 464.156 472.806 481.456 490.106 498.756 507.406 516.056 524.706 533.356" y="93.001" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">开源与标准　／　贡献评价</text>
+<text x="52.001 62.851 73.701 84.551 95.401 106.251 117.101 127.951 138.801 149.651 160.501 171.351 182.201 193.051 203.901 214.751 225.601 236.451 247.301 258.151 269.001 279.851 290.701 301.551 312.401 323.251 334.101 344.9511 355.8011 366.6511 377.5011 388.3511 399.2011 410.0511 420.9011 431.7511 442.6011 453.4511 464.3011 475.1511 486.0011 496.8511 507.7011 518.5512" y="162.002" fill="#1f2c2a" font-size="10.85" font-family="Noto Sans CJK SC" xml:space="preserve">《上海市加强开源体系建设实施方案》鼓励市属国企在人才评价中参考开源贡献。只数谁改了多少行</text>
+<text x="52.001 62.851 73.701 84.551 95.401 106.251 117.101 127.951 138.801 149.651 160.501 171.351 182.201 193.051 203.901 214.751 225.601 236.451 247.301 258.151 269.001 279.851 290.701 301.551 312.401 323.251 334.101 344.9511 355.8011 366.6511 377.5011 388.3511 399.2011 410.0511 420.9011 431.7511 442.6011 453.4511 464.3011 475.1511 486.0011 496.8511 507.7011 518.5512" y="178.802" fill="#1f2c2a" font-size="10.85" font-family="Noto Sans CJK SC" xml:space="preserve">代码，会漏掉指出问题和审查修改方案的人。怎样让这些工作在职称评聘和业绩考核中也有据可查？</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-189.08461V-301.08607H542.00698V-189.08461ZM542.00698-301.08607" fill="#eff4ef"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.05" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M149.0019-254.08545 265.0034-212.0849"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M265.0034-212.0849 259.70436-211.96492 261.00935-215.56896Z" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.05" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M445.0057-254.08545 329.00425-212.0849"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M329.00425-212.0849 332.9983-215.56896 334.3033-211.96492Z" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M266.00343-194.58469V-219.58502H328.0042V-194.58469ZM328.0042-219.58502" fill="#bf0002"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M278.5036-207.08486C278.5036-200.18112 272.90715-194.58469 266.00343-194.58469 259.0997-194.58469 253.50327-200.18112 253.50327-207.08486 253.50327-213.98859 259.0997-219.58502 266.00343-219.58502 272.90715-219.58502 278.5036-213.98859 278.5036-207.08486ZM266.00343-207.08486" fill="#bf0002"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M340.5044-207.08486C340.5044-200.18112 334.90797-194.58469 328.0042-194.58469 321.1005-194.58469 315.50407-200.18112 315.50407-207.08486 315.50407-213.98859 321.1005-219.58502 328.0042-219.58502 334.90797-219.58502 340.5044-213.98859 340.5044-207.08486ZM328.0042-207.08486" fill="#bf0002"/>
+<text x="274.304 285.654 297.004 308.354" y="232.903" fill="#ffffff" font-size="11.35" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">开放生态</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M93.00117-253.58544V-278.5858H159.00203V-253.58544ZM159.00203-278.5858" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M105.50134-266.0856C105.50134-259.1819 99.90492-253.58544 93.00117-253.58544 86.09744-253.58544 80.50102-259.1819 80.50102-266.0856 80.50102-272.98933 86.09744-278.5858 93.00117-278.5858 99.90492-278.5858 105.50134-272.98933 105.50134-266.0856ZM93.00117-266.0856" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M171.5022-266.0856C171.5022-259.1819 165.90576-253.58544 159.00203-253.58544 152.0983-253.58544 146.50186-259.1819 146.50186-266.0856 146.50186-272.98933 152.0983-278.5858 159.00203-278.5858 165.90576-278.5858 171.5022-272.98933 171.5022-266.0856ZM159.00203-266.0856" fill="#38564e"/>
+<text x="103.301 114.651 126.001 137.351" y="291.904" fill="#ffffff" font-size="11.35" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">开源项目</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M435.00559-253.58544V-278.5858H501.00645V-253.58544ZM501.00645-278.5858" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M447.50575-266.0856C447.50575-259.1819 441.90934-253.58544 435.00559-253.58544 428.10185-253.58544 422.50544-259.1819 422.50544-266.0856 422.50544-272.98933 428.10185-278.5858 435.00559-278.5858 441.90934-278.5858 447.50575-272.98933 447.50575-266.0856ZM435.00559-266.0856" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M513.5066-266.0856C513.5066-259.1819 507.91017-253.58544 501.00645-253.58544 494.1027-253.58544 488.5063-259.1819 488.5063-266.0856 488.5063-272.98933 494.1027-278.5858 501.00645-278.5858 507.91017-278.5858 513.5066-272.98933 513.5066-266.0856ZM501.00645-266.0856" fill="#38564e"/>
+<text x="445.306 456.656 468.006 479.356" y="291.904" fill="#ffffff" font-size="11.35" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">开源标准</text>
+<text x="109.801 119.351 128.901 138.451 148.001 157.551 167.101 176.651" y="242.003" fill="#38564e" font-size="9.55" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">提供可复用的技术</text>
+<text x="403.03 412.58 422.13 431.68 441.23 450.78 460.33 469.88 479.43" y="242.003" fill="#38564e" font-size="9.55" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">提供共同遵循的规则</text>
+<text x="254.253 263.753 273.253 282.753 292.253 301.753 311.253 320.753 330.253" y="259.003" fill="#53645f" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">技术共建与产业应用</text>
+<text x="80.751 89.801 98.851 107.901 116.951 126.001 135.051 144.101 153.151 162.201" y="315.004" fill="#53645f" font-size="9.05" font-family="Noto Sans CJK SC" xml:space="preserve">社区、代码与测试工具</text>
+<text x="422.755 431.805 440.855 449.905 458.955 468.005 477.055 486.105 495.155 504.205" y="315.004" fill="#53645f" font-size="9.05" font-family="Noto Sans CJK SC" xml:space="preserve">术语、指标与验证方法</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".84999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M175.00225-256.08549H224.00289"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".84999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M370.00477-256.08549H419.0054"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M419.0054-256.08549 414.06434-254.16846V-258.00254Z" fill="#38564e"/>
+<text x="236.228 245.578 254.928 264.278 273.628 282.978 292.328 301.678 311.028 320.378 329.728 339.078 348.428" y="281.004" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">把实践中有效的做法写进标准</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".84999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#a53229" d="M376.00483-274.08573H419.0054"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".84999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#a53229" d="M218.00279-274.08573H175.00225"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M175.00225-274.08573 179.9433-276.00276V-272.16868Z" fill="#a53229"/>
+<text x="226.878 236.228 245.578 254.928 264.278 273.628 282.978 292.328 301.678 311.028 320.378 329.728 339.078 348.428 357.778" y="299.004" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">按标准复测，把差异反馈给起草组</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-307.08616V-413.0875H542.00698V-307.08616ZM542.00698-413.0875" fill="#f8f7f1"/>
+<g transform="matrix(.18663639,0,0,.1866364,63.001008,351.0029)">
+<image id="image_3" width="434" height="327" xlink:href="data:image/png;base64,
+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
+xCIAaPwffOilOpy8w2AAAAAASUVORK5CYII="/>
+</g>
+<text x="158.002 168.552 179.102 189.652 200.202 210.752 221.302 231.852 242.402 252.952 263.502 274.052 284.602 295.152 305.702 316.252 326.802 337.352 347.902 358.452 369.002 379.552 390.102 400.652 411.202" y="349.004" fill="#38564e" font-size="10.55" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">已发布的团体标准　中国电子技术标准化研究院参与起草</text>
+<text x="158.002 163.3678 167.0803 173.5747 179.6632 185.8408 194.4241 200.2651 206.1061 211.9471 217.7881 221.0056 226.8466 235.8358 241.6768 247.5178 253.3588" y="369.005" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1270.3—2023</text>
+<text x="277.004 286.904 296.804 306.704 316.604 326.504" y="369.005" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">社区治理框架</text>
+<text x="158.002 163.3678 167.0803 173.5747 179.6632 185.8408 194.4241 200.2651 206.1061 211.9471 217.7881 221.0056 226.8466 235.8358 241.6768 247.5178 253.3588" y="385.705" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1270.4—2023</text>
+<text x="277.004 286.904 296.804 306.704 316.604 326.504" y="385.705" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">项目评估模型</text>
+<text x="158.002 163.3678 167.0803 173.5747 179.6632 185.8408 194.4241 200.2651 206.1061 211.9471 217.7881 221.0056 226.8466 235.8358 241.6768 247.5178 253.3588" y="402.405" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">T/CESA1270.5—2023</text>
+<text x="277.004 286.904 296.804 306.704 316.604 326.504 336.404 346.304 356.204" y="402.405" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开源贡献者评估模型</text>
+<text x="158.002 166.852 175.702 184.552 193.402 204.2344 213.0844 221.9344 230.7844 239.6344 248.4844 257.3344 266.1844 275.0344 283.8844 292.7344 301.5844 310.4344 319.2844 328.1344 336.9844 345.8344 354.6844 363.5344 372.3844 381.2344 390.0844 398.9344 407.7844 416.6344 425.4844 434.3344 443.1844" y="423.005" fill="#53645f" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">《信息技术开源治理》系列团体标准由中国电子工业标准化技术协会发布。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-419.0876V-502.08866H542.00698V-419.0876ZM542.00698-502.08866" fill="#f3f6f1"/>
+<g transform="matrix(.18663639,0,0,.18663638,63.001008,452.00459)">
+<image id="image_4" width="434" height="326" xlink:href="data:image/png;base64,
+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
+QRYjwPZ5YlHxE7U17XKf2M/2fbGfkf+4UG1B6wlO+3KV+SzfsvN7vdWsqlpWXm5d
+HuYyOjmLiZu+Vf9KhUfAPaVCzGLYXoj/OaKFksW0I5lhey0B/61ygmcqi7bPE9U6
+Y1Tvp0d/UH8e6RlZ5kvJ199+Z02zabteVVVV5vfdkZKuv4OOHTHFc51xU3JK2D5n
+dHIWHbWyEGIWI/78PYWSxbXf7I7483eUZyeL/cfO9FxPLCgqVlvTLvcO24dPZNdq
+KdErmJYjmadrdfeUtAx9XAnbOqNVzPpGFg2RRT3Ios0zksXRUxM8vwJ2H+zr6bFU
+X2kVk3HyTK0Wkbv3H9pW68ZMS6jtcrZn/2FdwCET5nmubO5MPRiGMpJFQ2RRD7Jo
+8yxkcfL8lZ7pUU3s1PfpH7b6A7b9Ms9krPp6p236f23T1bb/o8lITT+qCzhh9lee
+l6cdyVSxrtc3hCwaIot6kEWbhp1FtVq3Zssuzxmsmqg3gdVfr89DKwYc1sFoPSXt
+rvXvptXY9d2Puoy2c2mpJfi193rW39tCFg2RRT3Iok0DzuJLLTup7njO3bLy8l4j
+p6qrGrWI/vHYqSCWj2s37/h8rG6D44Nb4LbtOaCnsD5pr+fleddvWQf9rnNk0RBZ
+1IMs2jTULDZ+p3tm9jnPWau2o4dMmOdy74vzw+HM4JYPtVrn8+FeaNrh9t0HoUxT
+rdiqzWrPy+8/zPe5Zho6smiILOpBFm0aZBb/3XWI7UCHakxb+D+Xuz7J++wnFTAf
+aso1Pejy9duDnqz+3aH3KRNKS8tGT02o8/eHLBoii3qQRZuGl8XuQ+ILCots89Va
+y/M+BLf5yL2U5+dx/xXdv1Y7MHoOa022yQexN2/fs127dG2Sz9MNBo0sGiKLepBF
+mwaWxWlf2k+iosb2vWn62hkJq0NZymcvWev/0W2b7bUapWVlej/Ktt2HeZ+ies/+
+w6+82aWu3iWyaIgs6kEWbRpMFv/YsrP3Kfeqn5556rz+jZdtD8EgRvbZi+kZWWkZ
+J5et22Y9rprsztSD2qWr10OZ/oNHj/UJAlUavK+9nHfj7S6D6+S9IouGyKIeZNGm
+YWTx9Xa9T5/zcRjtvOu39Pn2Phww3vBkLCbj9PlL1kPb9q0JcZy7eFWf7MXnZAuL
+ivU36SEii4bIoh5k0aYBZPGT4ZMf5j/2npePCwrV37+6QYsOfe8/eBTC4m0fR7PO
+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
+67XFz2ctvXDlmv5IMfdSnipvxF8mABNk8Rcdeo32/vWLbVhn9fOpc79x6jZx4+fo
+LL7YLOri1WtTFiS2jolTl1tnNQDgcGTxN56ndfYeOblXXmrZyf8Ujp86e+vu/dgR
+U/Q+LiqIgz6bnZl9/ubte077JQyAmpDF37zQtMOxrJyaPlLUB+L2r8kHsSdPny8s
+Kl63dY+K7MqNyXfuPci7fss67g4A5yOLQusPBz0p8XHgxeHx8w2noLad1Y13ph5M
+z8hKScuIn7vs5VYxEX9dAMyRRbupCxJtTWTfGuC5QhbtGjWPPnT8J6uJ2Wcv8rEg
+8Fwhiz6oDeHuQ+KnLEgcMy1BH3oWwPODLAKAQBYBQCCLACCQRQAQyCIACGQRAASy
+CAACWQQAgSwCgEAWAUAgiwAgkEUAEMgiAAhkEQAEsggAAlkEAIEsAoBAFgFAIIsA
+IJBFABDIIgAIZBEABLIIAAJZBACBLAKAQBYBQCCLACCQRQAQyCIACGQRAASyCAAC
+WQQAgSwCgEAWAUAgiwAgkEUAEMgiAAhkEQAEsggAAlkEAIEsAoBAFgFAIIsAIJBF
+ABDIIgAIZBEABLIIAAJZBACBLAKAQBYBQCCLACCQRQAQyCIACGQRAASyCAACWQQA
+gSwCgEAWAUAgiwAgkEUAEMgiAAhkEQAEsggAAlkEAIEsAoBAFgFAIIsAIJBFABDI
+IgAIZBEABLIIAAJZBACBLAKAQBYBQCCLACCQRQAQyCIACGQRAASyCAACWQQAgSwC
+gEAWAUAgiwAgkEUAEMgiAAhkEQAEsggAAlkEAIEsAoBAFgFAIIsAIJBFABDIIgAI
+ZBEABLIIAAJZBACBLAKAQBYBQCCLACCQRQAQyCIACGQRAASyCAACWQQAgSwCgEAW
+AUAgiwAgkEUAEMgiAAhkEQAEsggAAlkEAIEsAoBAFgFA+H+r1rDznIinbgAAAABJ
+RU5ErkJggg=="/>
+</g>
+<text x="158.002 161.4835 167.9718 174.46 183.3431 193.8931 204.4431 214.9931 225.5431 236.0931 246.6431 257.1931 267.7431 278.2931 288.8431" y="459.006" fill="#38564e" font-size="10.55" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">IEEE在研项目　开源治理评价</text>
+<text x="158.002 161.269 167.3575 173.446 181.7818 188.3851 194.2261 200.0671 205.9081" y="478.006" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">IEEEP4209</text>
+<text x="238.003 247.903 257.803 267.703 277.603 287.503 297.403 307.303" y="478.006" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开源项目评价模型</text>
+<text x="158.002 161.269 167.3575 173.446 181.7818 188.3851 194.2261 200.0671 205.9081" y="494.306" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">IEEEP4210</text>
+<text x="238.003 247.903 257.803 267.703 277.603 287.503 297.403 307.303 317.203" y="494.306" fill="#1f2c2a" font-size="9.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开源贡献者评估模型</text>
+<text x="158.002 166.902 175.802 184.702 195.5956 200.5351 205.4746 210.4141 217.3472 228.2408 235.1739 246.0675 251.007 257.9401 266.8401 275.7401 284.6401 293.5401 302.4401 311.3401 320.2401 329.1401 338.0401 346.9401 355.8401 364.7401 373.6401 382.5401 387.9513 392.4013 395.7566 398.2041 402.8054 409.7207 414.8649 420.2761 425.9276 434.8276" y="514.007" fill="#53645f" font-size="8.9" font-family="Noto Sans CJK SC" xml:space="preserve">两项均于2026年9月25日获批立项，仍处于研制阶段（ActivePAR）。</text>
+<text x="52.001 62.3078 67.2638 70.3718" y="541.007" fill="#38564e" font-size="8.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">图1‑5</text>
+<text x="92.001 100.401 108.801 117.201 125.601 134.001 142.401 150.801 159.201 167.601 176.001 184.401 192.801 201.201 209.601 218.001 226.401 234.801 243.201 251.601 260.001 268.401 276.801 285.201 293.601 302.001 310.401 318.801 327.201 335.601 344.001 352.401 360.801 369.201 377.601 386.001 394.4009 402.8009 411.2009 419.6009 428.0009 436.4009 444.8009 453.2009 461.6009 470.0009" y="541.007" fill="#53645f" font-size="8.4" font-family="Noto Sans CJK SC" xml:space="preserve">三角图据中国电子技术标准化研究院《开源与标准协同发展研究报告》改绘。立项与正式发布分别列示。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-532.08908H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-553.2893C67.15083-549.3404 63.94968-546.1392 60.00076-546.1392 56.05183-546.1392 52.85068-549.3404 52.85068-553.2893 52.85068-557.2382 56.05183-560.4394 60.00076-560.4394 63.94968-560.4394 67.15083-557.2382 67.15083-553.2893ZM60.00076-553.2893"/>
+<text x="57.493" y="578.257" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="78.001 91.001 104.001 117.001 130.001 143.001 156.001 169.001 182.001 195.001 208.001 221.001 234.001 247.001 260.001 273.001 286.001 299.001" y="580.007" fill="#38564e" font-size="13" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">提交、评审和采纳，分别留下什么证据？</text>
+<text x="52.001 62.621 73.241 83.861 94.481 105.101 115.721 126.341 136.961 147.581 158.201 168.821 179.441 190.061 200.681 211.301 221.921 232.541 243.161 253.781 264.401 275.021 285.641 296.261 306.881 317.501 328.121 338.741 349.361 359.981 370.601 381.221 391.841 402.4609 413.0809 423.7009 434.3209 444.9409 455.5609 466.1809 476.8009 487.4209 498.0409" y="604.008" fill="#1f2c2a" font-size="10.62" font-family="Noto Serif CJK SC" xml:space="preserve">《开源贡献者评估模型》区分提出问题、参加讨论、提出修改、评审和修改获采纳等行为。建议用</text>
+<text x="52.001 62.621 73.241 83.861 94.481 105.101 115.721 126.341 136.961 147.581 158.201 168.821 179.441 190.061 200.681 211.301 221.921 232.541 243.161 253.781 264.401 275.021 285.641 296.261 306.881 317.501 328.121 338.741 349.361 359.981 370.601 381.221 391.841 402.4609 413.0809 423.7009 434.3209 444.9409 455.5609 466.1809 476.8009 487.4209 498.0409" y="620.708" fill="#1f2c2a" font-size="10.62" font-family="Noto Serif CJK SC" xml:space="preserve">项目记录核对每个人承担的工作，再由同行说明改动解决了什么问题。一条找出关键错误的评审意</text>
+<text x="52.001 62.621 73.241 83.861 94.481 105.101 115.721 126.341 136.961 147.581 158.201" y="637.408" fill="#1f2c2a" font-size="10.62" font-family="Noto Serif CJK SC" xml:space="preserve">见，也能体现专业贡献。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-643.29049C67.15083-639.34158 63.94968-636.1404 60.00076-636.1404 56.05183-636.1404 52.85068-639.34158 52.85068-643.29049 52.85068-647.2394 56.05183-650.44058 60.00076-650.44058 63.94968-650.44058 67.15083-647.2394 67.15083-643.29049ZM60.00076-643.29049"/>
+<text x="57.493" y="668.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="52.001 62.561 73.121 83.681 94.241 104.801 115.361 125.921 136.481 147.041 157.601 168.161 178.721 189.281 199.841 210.401 216.5258 227.0858 237.6458 248.2058 258.7658 269.3258 279.8858 290.4458 301.0058 311.5658 324.8291 330.6371 336.4451 342.2531 350.7645 361.3245 371.8845 385.1479 393.6592 404.2192 414.7792 425.3392 435.8992 446.4592 457.0192 467.5792 478.1392 488.6992 499.2592 509.8192 520.3792" y="694.009" fill="#1f2c2a" font-size="10.56" font-family="Noto Serif CJK SC" xml:space="preserve">工业和信息化部介绍，“人工智能+软件”专项行动提出到2028年孵化5个以上重点开源项目。判断一</text>
+<text x="52.001 62.561 73.121 83.681 94.241 104.801 115.361 125.921 136.481 147.041 157.601 168.161 178.721 189.281 199.841 210.401 223.6644 231.7639 238.5012 244.2775 251.2154 258.7658 264.6055 271.5857 280.6884 291.2484 301.8084 312.3684 322.9284 333.4884 344.0484 354.6084 365.1684 375.7284 386.2884 396.8484 407.4084 417.9684 428.5284 439.0884 449.6484 460.2084 470.7684 481.3284 491.8884 502.4484 513.0084 526.2717" y="710.709" fill="#1f2c2a" font-size="10.56" font-family="Noto Serif CJK SC" xml:space="preserve">个项目能否吸引各方长期共建，可用OpenRank观察协作关系，再看外部团队是否持续参与维护。第8</text>
+<text x="52.001 62.561 73.121 83.681 94.241 104.801 115.361 125.921 136.481 147.041 157.601 168.161 178.721 189.281 199.841 210.401 220.961 231.521 242.081 252.641" y="727.409" fill="#1f2c2a" font-size="10.56" font-family="Noto Serif CJK SC" xml:space="preserve">页用一个文档仓库演示怎样比较两年的得分。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-736.0917H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M138.52178-752.09188C138.52178-751.5285 138.06511-751.0719 137.50177-751.0719 136.93843-751.0719 136.48175-751.5285 136.48175-752.09188 136.48175-752.6552 136.93843-753.1119 137.50177-753.1119 138.06511-753.1119 138.52178-752.6552 138.52178-752.09188ZM137.50177-752.09188" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M207.78566-752.09188C207.78566-751.5285 207.329-751.0719 206.76566-751.0719 206.20232-751.0719 205.74565-751.5285 205.74565-752.09188 205.74565-752.6552 206.20232-753.1119 206.76566-753.1119 207.329-753.1119 207.78566-752.6552 207.78566-752.09188ZM206.76566-752.09188" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M253.98625-752.09188C253.98625-751.5285 253.52959-751.0719 252.96625-751.0719 252.40291-751.0719 251.94625-751.5285 251.94625-752.09188 251.94625-752.6552 252.40291-753.1119 252.96625-753.1119 253.52959-753.1119 253.98625-752.6552 253.98625-752.09188ZM252.96625-752.09188" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M309.33995-752.09188C309.33995-751.5285 308.8833-751.0719 308.31996-751.0719 307.7566-751.0719 307.29994-751.5285 307.29994-752.09188 307.29994-752.6552 307.7566-753.1119 308.31996-753.1119 308.8833-753.1119 309.33995-752.6552 309.33995-752.09188ZM308.31996-752.09188" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M364.6937-752.09188C364.6937-751.5285 364.23704-751.0719 363.67369-751.0719 363.11036-751.0719 362.65367-751.5285 362.65367-752.09188 362.65367-752.6552 363.11036-753.1119 363.67369-753.1119 364.23704-753.1119 364.6937-752.6552 364.6937-752.09188ZM363.67369-752.09188" fill="#709587"/>
+</g>
+</g>
+<g clip-path="url(#clip_5)">
+<g clip-path="url(#clip_6)">
+<text x="52.001 76.851 101.701 126.551 151.401 176.251 201.101 225.951 250.801 275.651 300.501 325.351 350.201 375.051 399.901" y="133.002" fill="#1f2c2a" font-size="24.85" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">人才评价怎样认定一次开源贡献？</text>
+<text x="78.001 91.001 104.001 117.001 130.001 143.001 156.001 169.001 182.001 195.001 208.001 221.001 234.001" y="670.009" fill="#38564e" font-size="13" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">个人贡献与项目成效分别计量</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 90.251 98.501 106.751 115.001 125.099 133.349 141.599 149.849 158.099 166.349 174.599 182.849 191.099 199.349 207.599 215.849 224.099 232.349 240.599 243.0163 247.8755 252.7348 259.442 264.6643 269.243 273.8218 278.4005 282.9793 291.2293 296.4515 301.0303 305.609 310.1877 316.6145 324.8645 333.1145 341.3645 349.6145 357.8645 366.1145 374.3645 382.6145 390.8645 399.1145 407.3645 415.6145 423.8645 432.1145 440.3645 448.6145 456.8645" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">《信息技术开源治理》系列团体标准　・　IEEEP4209、P4210项目登记　・　工业和信息化部专项行动</text>
+</g>
+</g>
+</svg>

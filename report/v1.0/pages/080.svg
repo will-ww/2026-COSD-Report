@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>63　同一款应用，怎样装上不同电脑？</title>
+<defs>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="419.005 427.205 435.405 443.605 451.805 460.005 468.205 476.405 484.605 492.805 501.005 509.205 517.405 525.605 533.805" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第四章　中国开源技术与产业全景</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">63</text>
+<text x="52.001 58.078 61.4255 67.5025 77.8025 88.1025 98.4025 108.7025 119.0025 129.3025 139.6025 149.9025 160.2025 170.5025 180.8025" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">4.3　服务器、桌面与应用分发</text>
+<text x="446.306 455.006 463.706 472.406 481.106 489.806 498.506 507.206 515.906 524.606 533.306" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">如意玲珑　／　应用分发</text>
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">同一款应用，怎样装上不同电脑？</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 128.2142 133.9428 136.8441 143.2796 149.6834 157.3006 167.8505 178.4005 188.9506 199.5006 210.0505 220.6006 231.1506 241.7006 252.2506 262.8006 273.3506 283.9006 294.4506 305.0006 315.5506 326.1006 336.6506 347.2006 357.7506 368.3006 378.8506 389.4006 399.9506 410.5006 421.0506 431.6006 442.1505 452.7005 463.2505 473.8005 484.3505 494.9005 505.4505 516.0005 526.5504" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">不同团队发布的Linux系统，预装的软件和版本会有差别。如意玲珑把应用和它运行所需的基础软件一起</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">管理。社区的打包工具与应用商店，让开发者和使用者能从两端参与改进。</text>
+<g transform="matrix(.41935728,0,0,.41934175,464.00599,111.55052)">
+<image id="image_1" width="186" height="57" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAALoAAAA5CAIAAAAOSKbQAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAAXx0lEQVR4nO2deVRUV5rA+0ySTqd7uqd7ln/mzJyZnn9mzpnuM006
+mSQaNXHcjXGJxo1FcY0acYsLigJGVIwGl7gFY0RBcUORgPuCoqKIoCIoiwiigIoL
+rlVvmV/Vpy/PqgKKxUITvvMOp+rVfffde7/f/Zb7Fn5hqYc8tlgePLLeuKsU39QK
+r+vubEU39dLb6p371kePLY8f1+fkTdII8ou6HYay7z203qxUSiq0yzfcAsXYLl/X
+i59Ao0BbEzQvkdQaF7Rbed96/Y5aB1AcNqC5WqFev2O9e9/axMxLIbXA5bHdopTf
+VotuaGIk6sMKW0GZduayFp+mHsnBzDy/PjZJg4lbuDx8alGKb7gbo1SzXSrXLl7T
+TuWr8WlaRKISvFFJOKXcf/i8e9okDSA14PLoMZ5CKW9AUK5qx3PVTceUiEQ1ZLMy
+faNta8LlZZEqcXn0yHLnnlJ6Wyuu0OsZoxgWBVCiDytf7VAMUAxc7j3wZK+bpI7i
+ApeHjyxYlNJbWlG9KZEAJRdQLtpACYt7hhJj25qqVFQqj5rC3RdefsSFSJa09rbd
+ojQIKJfK9awr2qHzWvQRdV68ErzJNStsG46qUFVmT61xf404HE1SvdhwAZQ794hk
+lasVDWRRyrXsEu1AlvbdAWXu9upAMXDJK7UdKOsx2LamxZgXU2y43L1vWbFX+XKb
+fjRXR21YhTqbE4lRDmZpK/aoNVLijItsIHvtllr54KVfwXtkkscve2fsYsPlzj3L
+hHXq6776/0zWJ0TrcSf1M0V6flntWMkr1TIvq3vOat/uU7/c4i4oLnFhI7jG0pCR
+3X1gJZZq2JGurKy8cOHCqVOn0tPTi4uL66NIjr1///49V3Lt2rXVq1fPnj17zpw5
+27Ztu3PnjstiDx48MBrw8OFDl2UcigHflStXTj0rubm5lHFoG3uqqlAIzsnJiYuL
+27p1686dOysqKqQNFy9ePHr0aEpKSnZ2Nl/Ndf6Iy9/019l+PUD/r/G67zL9uwN6
++iXcSs0pD2BlXtYS0tXle5RZVQSztcXFZGlsMQ3u6WHDreMVFBSMHz++a9euvXr1
+Wr9+Pfo2/8o43r17t6IKuXXrlrk8EMTGxn7jSqCkQ4cOf7VL7969Fy9e7Fxm6dKl
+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
+A8+HUULLJomaAAAAAElFTkSuQmCC"/>
+</g>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M66.00082-183.33455C66.00082-179.46848 62.86682-176.33446 59.00075-176.33446 55.13466-176.33446 52.00066-179.46848 52.00066-183.33455 52.00066-187.20063 55.13466-190.33463 59.00075-190.33463 62.86682-190.33463 66.00082-187.20063 66.00082-183.33455ZM59.00075-183.33455" fill="#38564e"/>
+<text x="56.552" y="208.203" fill="#ffffff" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="72.001 83.051 94.101 105.151 116.201 127.251 138.301 149.351 160.401 171.451 182.501 193.551 204.601 215.651 226.701 237.751" y="209.003" fill="#173c37" font-size="11.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">软件送到用户手中，要经过哪几步？</text>
+<text x="459.99 464.541 469.092 473.643 480.0308 490.0676 494.6186 501.0064 509.2064 517.4064 525.6064 533.8064" y="209.003" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">2026年11月社区披露</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-203.08481V-249.08539H542.00698V-203.08481ZM542.00698-249.08539" fill="#eff4ef"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-203.08481V-249.08539H54.00069V-203.08481ZM54.00069-249.08539" fill="#38564e"/>
+<text x="75.876 86.526 97.176 107.826 118.476" y="251.603" fill="#38564e" font-size="10.65" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">开发者打包</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M153.00197-211.0849V-241.08528"/>
+<text x="164.002 173.502 183.002 192.502 202.002 211.502 221.002 230.502 240.002 249.502 259.002 268.502 278.002 287.502 297.002 306.502 316.002 325.502 335.002 344.502 354.002 363.502 373.002 382.502 392.002 401.502 411.002 420.502 430.002 439.502 449.002 458.502 468.002 477.502 487.002 496.502 506.002 515.502" y="244.223" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">用共同格式说明应用需要哪些基础软件。打包工具检查缺失的文件和失效的链接，帮助</text>
+<text x="164.002 173.502 183.002 192.502 202.002 211.502 221.002 230.502 240.002 249.502" y="258.623" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">开发者修复安装问题。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-252.08544V-298.08604H542.00698V-252.08544ZM542.00698-298.08604" fill="#f8f7f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-252.08544V-298.08604H54.00069V-252.08544ZM54.00069-298.08604" fill="#38564e"/>
+<text x="65.54 71.8129 75.3806 81.6535 87.9263 96.8617 107.5117 118.1617 128.8117" y="300.604" fill="#38564e" font-size="10.65" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">7,000余款应用</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M153.00197-260.08555V-290.0859"/>
+<text x="164.002 173.502 183.002 192.502 202.002 211.502 221.002 230.502 240.002 249.502 259.002 268.502 278.002 287.502 297.002 306.502 316.002 325.502 335.002 344.502 354.002 363.502 373.002 382.502 392.002 401.502 411.002 420.502 430.002 439.502 449.002 458.502 468.002 477.502" y="300.424" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">商店收录了玲珑格式的应用。开发者更新软件后，还要查商店提供了哪一版。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-301.08607V-347.08665H542.00698V-301.08607ZM542.00698-347.08665" fill="#eff4ef"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-301.08607V-347.08665H54.00069V-301.08607ZM54.00069-347.08665" fill="#a53229"/>
+<text x="68.272 74.5448 83.4802 94.1302 104.7802 115.4302 126.0802" y="349.604" fill="#a53229" font-size="10.65" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">25款以上系统</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M153.00197-309.08619V-339.08656"/>
+<text x="164.002 173.502 183.002 192.502 204.13 210.9795 216.8505 222.617 228.412 231.9935 237.76 247.26 252.371 257.634 263.524 269.281 272.7105 278.059 287.559 293.335 296.9165 301.7615 309.6465 319.1465 328.6465 338.1465 347.6465 357.1465 366.6465 376.1465 385.6465 395.1465 404.6465 414.1465 423.6465 433.1465 442.6465 452.1465 461.6465 471.1465 480.6465 490.1465 499.6465 509.1465" y="342.224" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">用户可在Ubuntu、Fedora、Arch等系统上安装应用。还要看目标电脑采用哪种处理</text>
+<text x="164.002 173.502 183.002 192.502 202.002 211.502 221.002 230.502 240.002 249.502 259.002 268.502 278.002" y="356.624" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">器，能否安装对应的软件包。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M66.00082-378.33705C66.00082-374.47099 62.86682-371.33699 59.00075-371.33699 55.13466-371.33699 52.00066-374.47099 52.00066-378.33705 52.00066-382.20314 55.13466-385.33714 59.00075-385.33714 62.86682-385.33714 66.00082-382.20314 66.00082-378.33705ZM59.00075-378.33705" fill="#38564e"/>
+<text x="56.552" y="403.205" fill="#ffffff" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="72.001 83.051 94.101 105.151 116.201 127.251 138.301 149.351 160.401 171.451 182.501" y="404.005" fill="#173c37" font-size="11.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">两项改进，分别帮了谁？</text>
+<text x="378.005 386.205 394.405 402.605 410.805 419.005 427.205 435.405 443.605 451.805 460.005 468.205 476.405 484.605 492.805 501.005 509.205 517.405 525.605 533.805" y="404.005" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">一项来自海外参与者，一项来自打包工具团队</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-401.08735V-545.0892H292.00376V-401.08735ZM292.00376-545.0892" fill="#eff4ef"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-401.08735V-402.38737H292.00376V-401.08735ZM292.00376-402.38737" fill="#38564e"/>
+<text x="63.001 73.751 84.501 95.251 106.001 116.751 127.501 138.251 149.001 155.3435 161.686 168.0285 176.8113 190.0015 198.7843" y="446.006" fill="#38564e" font-size="10.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">商店社区版　／　2026年7月</text>
+<text x="63.001 70.2752 77.5493 87.911 100.261 112.611 124.961 137.311" y="470.006" fill="#173c37" font-size="12.35" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">495个界面词条</text>
+<text x="63.001 72.401 81.801 91.201 100.601 110.001 119.401 128.801 138.201 147.601 157.001 166.401 175.801 185.201 194.601 204.001 213.401 222.801 232.201 241.601 251.001 260.401" y="491.006" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">一位海外开发者完成了商店全部界面词条的西班牙</text>
+<text x="63.001 72.401 81.801 91.201 100.601 110.001 119.401 128.801 138.201 147.601 157.001 166.401 175.801 185.201 194.601 204.001 213.401 222.801 232.201 241.601 251.001 260.401" y="505.306" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">语翻译。使用者可以用熟悉的语言，在商店中查找</text>
+<text x="63.001 72.401 81.801 91.201 100.601 110.001" y="519.607" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">和安装软件。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M63.0008-515.0888H280.0036"/>
+<text x="63.001 71.951 80.901 89.851 98.801 107.751 116.701 125.651 134.601 143.551" y="556.007" fill="#38564e" font-size="8.95" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">翻译范围为商店界面。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M302.00389-401.08735V-545.0892H542.00698V-401.08735ZM542.00698-545.0892" fill="#f8f7f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M302.00389-401.08735V-402.38737H542.00698V-401.08735ZM542.00698-402.38737" fill="#b4a072"/>
+<text x="313.004 316.3903 319.6583 326.549 332.483 338.8363 345.7055 351.145 355.1225 361.4758 367.7 373.9458 380.8365 385.2333 390.5545 401.3045 412.0545 422.8045 428.9965 435.339 438.8328 445.1753 451.5178 457.8603 464.2028 467.6965 474.039" y="446.006" fill="#8b632f" font-size="10.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">linyaps‑agents　／　v3.2026.10</text>
+<text x="313.004 320.2782 327.5523 337.914 350.264 362.614 374.964 387.314 394.5881 404.9498 417.2998 429.6498 441.9998" y="470.006" fill="#173c37" font-size="12.35" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">145次提交，48项新功能</text>
+<text x="313.004 322.404 331.804 341.204 350.604 360.004 369.404 378.804 388.204 397.604 407.004 416.404 425.804 435.204 444.604 454.004 463.404 472.804 482.204 491.604 501.004 510.404" y="491.006" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">应用启动时找不到所需的文件，过去要人工逐项排</text>
+<text x="313.004 322.404 331.804 341.204 350.604 360.004 369.404 378.804 388.204 397.604 407.004 416.404 425.804 435.204 444.604 454.004 463.404 472.804 482.204 491.604 501.004 510.404" y="505.306" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">查。新版工具可以查找文件所属的软件包，补齐依</text>
+<text x="313.004 322.404 331.804 341.204 350.604" y="519.607" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">赖后再试。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M313.004-515.0888H530.00686"/>
+<text x="313.004 321.954 330.904 339.854 348.804 357.754 366.704 375.654 384.604 393.554 402.504 411.454 420.404 429.354" y="556.007" fill="#8b632f" font-size="8.95" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">使用范围为应用的构建和调试。</text>
+<text x="52.001 62.2214 66.8556 69.7531 74.3873 79.0216 87.3716 95.7216 104.0716 112.4216 120.7716 129.1216 137.4716 145.8216 154.1716 162.5216 170.8716 179.2216 187.5716 195.9216 204.2716 212.6216 220.9716 229.3216 237.6716 246.0216 254.3716 262.7216 271.0716 279.4216 287.7716 296.1216 304.4716 312.8216 321.1716 329.5217 337.8717 346.2217 354.5717 362.9217 371.2717 379.6217 387.9717 396.3217 404.6717 413.0217 421.3717 429.7217 438.0717" y="594.008" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">图4‑13　同一应用可支持多种系统。应用数、系统种类和已翻译的词条分别计数，不据此推算实际安装量。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-600.0899H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M297.0038-615.09017V-721.0915"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M66.15082-614.2901C66.15082-610.3412 62.94966-607.14 59.00075-607.14 55.05182-607.14 51.85066-610.3412 51.85066-614.2901 51.85066-618.239 55.05182-621.4402 59.00075-621.4402 62.94966-621.4402 66.15082-618.239 66.15082-614.2901ZM59.00075-614.2901"/>
+<text x="56.493" y="639.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.151 98.301 109.451 120.601 131.751 142.901 154.051" y="640.008" fill="#38564e" font-size="11.15" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">在两种电脑上试装</text>
+<text x="52.001 61.651 71.301 80.951 90.601 100.251 109.901 119.551 129.201 138.851 148.501 158.151 167.801 177.451 187.101 196.751 206.401 216.051 225.701 235.351 245.001 254.651 264.301" y="660.008" fill="#1f2c2a" font-size="9.65" font-family="Noto Serif CJK SC" xml:space="preserve">选择一款日常办公软件，在两台采用不同处理器的电</text>
+<text x="52.001 61.651 71.301 80.951 90.601 100.251 109.901 119.551 129.201 138.851 148.501 158.151 167.801 177.451 187.101 196.751 206.401 216.051 225.701 235.351 245.001 254.651 264.301" y="675.309" fill="#1f2c2a" font-size="9.65" font-family="Noto Serif CJK SC" xml:space="preserve">脑上试装同一版。记录是否要手动补装其他软件，升</text>
+<text x="52.001 61.651 71.301 80.951 90.601 100.251 109.901 119.551 129.201 138.851 148.501" y="690.609" fill="#1f2c2a" font-size="9.65" font-family="Noto Serif CJK SC" xml:space="preserve">级后能否打开原有文档。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M321.1541-614.2901C321.1541-610.3412 317.95298-607.14 314.00404-607.14 310.0551-607.14 306.85395-610.3412 306.85395-614.2901 306.85395-618.239 310.0551-621.4402 314.00404-621.4402 317.95298-621.4402 321.1541-618.239 321.1541-614.2901ZM314.00404-614.2901"/>
+<text x="311.497" y="639.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="331.004 342.154 353.304 364.454 375.604 386.754 397.904 409.054 420.204 431.354" y="640.008" fill="#38564e" font-size="11.15" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">本地化要走到哪一步？</text>
+<text x="307.004 316.654 326.304 335.954 345.604 355.254 364.904 374.554 384.204 393.854 403.504 413.154 422.804 432.454 442.104 451.754 461.404 471.054 480.704 490.354 500.004 509.654 519.304" y="660.008" fill="#1f2c2a" font-size="9.65" font-family="Noto Serif CJK SC" xml:space="preserve">商店已经有西班牙语界面。要验收具体应用的语言支</text>
+<text x="307.004 316.654 326.304 335.954 345.604 355.254 364.904 374.554 384.204 393.854 403.504 413.154 422.804 432.454 442.104 451.754 461.404 471.054 480.704 490.354 500.004 509.654 519.304" y="675.309" fill="#1f2c2a" font-size="9.65" font-family="Noto Serif CJK SC" xml:space="preserve">持，还应请当地用户从查找、安装一直试到打印，分</text>
+<text x="307.004 316.654 326.304 335.954 345.604 355.254 364.904 374.554 384.204 393.854 403.504 413.154 422.804 432.454 442.104" y="690.609" fill="#1f2c2a" font-size="9.65" font-family="Noto Serif CJK SC" xml:space="preserve">清问题出在商店、应用还是字体。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 90.251 98.501 106.751 115.001 123.251 131.501 139.751 148.001 156.251 164.501 172.751 181.001 189.251 197.501 205.751 214.001 222.251 230.501 238.751 247.001 255.251 263.501 271.751 280.001" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">如意玲珑社区大会资料、打包工具发布说明与本地化记录</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>5　地方政策怎样支持开源项目长期发展？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="427.206 435.406 443.606 451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第一章　从开放协作到公共价值</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">5</text>
+<text x="52.001 58.4025 61.9288" y="93.001" fill="#bf0002" font-size="10.85" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1.2</text>
+<text x="79.001 89.551 100.101 110.651 121.201 131.751 142.301 152.851 163.401 173.951 184.501 195.051 205.601" y="93.001" fill="#38564e" font-size="10.55" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">哪些开源发展目标值得追踪？</text>
+<text x="436.623 445.273 453.923 462.573 471.223 479.873 488.523 497.173 505.823 514.473 520.8913 526.0467 531.9979 537.9578" y="93.001" fill="#53645f" font-size="8.65" font-family="Noto Sans CJK SC" xml:space="preserve">开源发展目标　／　OSDGs</text>
+<text x="52.001 62.851 73.701 84.551 95.401 106.251 117.101 127.951 138.801 149.651 160.501 171.351 182.201 193.051 203.901 214.751 220.7727 231.6227 242.4727 253.3228 264.1728 275.0228 285.8728 296.7228 307.5728 318.4228 329.2728 340.1228 350.9728 361.8228 372.6728 383.5228 394.3728 405.2228 416.0729 426.9229 437.7729 448.6229 459.4729 470.3229 481.1729 492.0229 502.8729 513.7229 524.5729" y="162.002" fill="#1f2c2a" font-size="10.85" font-family="Noto Sans CJK SC" xml:space="preserve">国务院《关于深入实施“人工智能+”行动的意见》提出，健全开源贡献评价和激励机制。怎样识别贡</text>
+<text x="52.001 62.851 73.701 84.551 95.401 106.251 117.101 127.951 138.801 149.651 160.501 171.351 182.201 193.051 203.901 214.751 225.601 236.451 247.301 258.151 269.001 279.851 290.701 301.551 312.401 323.251 331.3017 337.7683 345.2331 352.7088 357.7866 368.6366 379.4866 390.3366 401.1866 412.0366 422.8866 433.7366 444.5866 455.4366 466.2867 477.1367 487.9867 498.8367 509.6867 520.5367" y="178.802" fill="#1f2c2a" font-size="10.85" font-family="Noto Sans CJK SC" xml:space="preserve">献？哪些投入值得长期支持？本报告沿用开源发展目标（OSDGs）的四个支柱和十个维度，把地方文</text>
+<text x="52.001 62.851 73.701 84.551 95.401 106.251 117.101 127.951 138.801 149.651 160.501 171.351 182.201 193.051" y="195.602" fill="#1f2c2a" font-size="10.85" font-family="Noto Sans CJK SC" xml:space="preserve">件中的政策工具放在一起观察。</text>
+<text x="52.001 62.301 72.601 82.901 93.201 103.501 113.801 124.101 134.401 144.701" y="220.003" fill="#38564e" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">四个支柱及其参照目标</text>
+<text x="226.003 236.303 246.603 256.903 267.203 277.503" y="220.003" fill="#38564e" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">十个观察维度</text>
+<text x="343.004 353.304 363.604 373.904 384.204 394.504" y="220.003" fill="#38564e" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">地方政策选例</text>
+<text x="483.306 491.406 499.506 507.606 515.706 523.806 531.906" y="220.003" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">文件与适用对象</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".8" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#709587" d="M52.00066-207.08486H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-207.08486V-278.0858H542.00698V-207.08486ZM542.00698-278.0858" fill="#f3f6f1"/>
+<text x="60.001 67.1488" y="249.003" fill="#bf0002" font-size="9.9" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">X1</text>
+<text x="80.001 90.351 100.701 111.051 121.401 131.751 142.101 152.451" y="249.003" fill="#173c37" font-size="10.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">人才规模与多样性</text>
+<text x="60.001 69.451 78.901 88.351 97.801 107.251 116.701 126.151 135.601" y="268.003" fill="#1f2c2a" font-size="9.45" font-family="Noto Sans CJK SC" xml:space="preserve">谁能参与并留下来？</text>
+<text x="60.001 64.918 70.594 78.1262 82.705 90.955 99.205 107.455 115.705" y="285.004" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">SDG4　优质教育</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M217.00278-215.08496V-270.08567"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M332.00428-215.08496V-270.08567"/>
+<text x="226.003 232.3005 237.5043" y="259.653" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D01</text>
+<text x="249.003 258.253 267.503 276.753 286.003" y="259.653" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">规模与密度</text>
+<text x="226.003 232.3005 237.5043" y="276.153" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D02</text>
+<text x="249.003 258.253 267.503 276.753 286.003" y="276.153" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">生态多样性</text>
+<text x="343.004 352.754 362.504 372.254 382.004 391.754 401.504 411.254" y="246.003" fill="#38564e" font-size="9.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">上海市政府办公厅</text>
+<text x="456.096 464.146 472.196 480.246 488.296 492.7637 497.2315 501.6992 506.167 514.217 518.6847 524.9557" y="246.003" fill="#53645f" font-size="8.05" font-family="Noto Sans CJK SC" xml:space="preserve">沪府办〔2025〕33号</text>
+<text x="343.004 352.194 361.384 370.574 379.764 388.954 398.144 407.334 416.524 425.714 434.904 444.094 453.284 462.474 471.664 480.854 490.044 499.234 508.424 517.614" y="262.003" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">鼓励市属国企把开源贡献作为职称评聘、职务</text>
+<text x="343.004 352.194 361.384 370.574 379.764 388.954 398.144 407.334 416.524 425.714 434.904 444.094 453.284" y="275.803" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">晋升和业绩考核的重要参考。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".47998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M52.00066-278.0858H542.00698"/>
+<text x="60.001 67.1488" y="320.004" fill="#bf0002" font-size="9.9" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">X2</text>
+<text x="80.001 90.351 100.701 111.051 121.401 131.751 142.101 152.451 162.801" y="320.004" fill="#173c37" font-size="10.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">技术产出与开放供给</text>
+<text x="60.001 69.451 78.901 88.351 97.801 107.251 116.701 126.151 135.601" y="339.004" fill="#1f2c2a" font-size="9.45" font-family="Noto Sans CJK SC" xml:space="preserve">哪些资源可供使用？</text>
+<text x="60.001 64.918 70.594 78.1262 82.705 90.955 99.205 107.455 115.705 123.955 132.205 140.455 148.705 156.955 165.205" y="356.004" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">SDG9　产业、创新和基础设施</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M217.00278-286.08589V-341.08656"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M332.00428-286.08589V-341.08656"/>
+<text x="226.003 232.3005 237.5043" y="322.404" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D03</text>
+<text x="249.003 258.253 267.503 276.753" y="322.404" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">代码产出</text>
+<text x="226.003 232.3005 237.5043" y="338.904" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D04</text>
+<text x="249.003 258.253 267.503 276.753 286.003 295.253" y="338.904" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">模型开放供给</text>
+<text x="226.003 232.3005 237.5043" y="355.404" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D05</text>
+<text x="249.003 258.253 267.503 276.753 286.003 295.253" y="355.404" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">数据开放供给</text>
+<text x="343.004 352.754 362.504 372.254 382.004 391.754" y="317.004" fill="#38564e" font-size="9.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">浙江省经信厅</text>
+<text x="431.914 439.964 448.014 456.064 464.114 472.164 480.214 488.264 496.314 504.364 514.2172 518.6849 524.9559" y="317.004" fill="#53645f" font-size="8.05" font-family="Noto Sans CJK SC" xml:space="preserve">服务商培育行动方案第13项</text>
+<text x="343.004 352.194 361.384 370.574 379.764 388.954 398.144 407.334 416.524 425.714 434.904 444.094 453.284 462.474 471.664 480.854 490.044 499.234 508.424 517.614" y="333.004" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">推进模型、数据等开源社区建设，支持服务商</text>
+<text x="343.004 352.194 361.384 370.574 379.764 388.954 398.144 407.334 416.524 425.714 434.904 444.094 453.284 462.474 471.664 480.854 490.044 499.234 508.424" y="346.804" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">使用基础模型、开发工具和高质量数据集。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".47998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M52.00066-349.08668H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-349.08668V-420.0876H542.00698V-349.08668ZM542.00698-420.0876" fill="#f3f6f1"/>
+<text x="60.001 67.1488" y="391.005" fill="#bf0002" font-size="9.9" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">X3</text>
+<text x="80.001 90.351 100.701 111.051 121.401 131.751 142.101 152.451 162.801" y="391.005" fill="#173c37" font-size="10.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">全球连接与网络效应</text>
+<text x="60.001 69.451 78.901 88.351 97.801 107.251 116.701 126.151 135.601 145.051" y="410.005" fill="#1f2c2a" font-size="9.45" font-family="Noto Sans CJK SC" xml:space="preserve">谁接着用了这些成果？</text>
+<text x="60.001 64.918 70.594 78.1262 82.705 87.2837 95.5337 103.7837 112.0337 120.2837 128.5337 136.7837 145.0337 153.2837 161.5337 169.7837 178.0337" y="427.005" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">SDG17　促进目标实现的伙伴关系</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M217.00278-357.0868V-412.0875"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M332.00428-357.0868V-412.0875"/>
+<text x="226.003 232.3005 237.5043" y="393.405" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D06</text>
+<text x="249.003 258.253 267.503 276.753 286.003" y="393.405" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">代码影响力</text>
+<text x="226.003 232.3005 237.5043" y="409.905" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D07</text>
+<text x="249.003 258.253 267.503 276.753 286.003" y="409.905" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">模型影响力</text>
+<text x="226.003 232.3005 237.5043" y="426.405" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D08</text>
+<text x="249.003 258.253 267.503 276.753 286.003 295.253" y="426.405" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">数据集影响力</text>
+<text x="343.004 352.754 362.504 372.254 382.004 391.754" y="388.005" fill="#38564e" font-size="9.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">北京市经信局</text>
+<text x="448.046 456.096 464.146 472.196 480.246 488.296 492.7637 497.2315 501.6992 506.167 514.217 518.6847 524.9557" y="388.005" fill="#53645f" font-size="8.05" font-family="Noto Sans CJK SC" xml:space="preserve">京经信发〔2025〕56号</text>
+<text x="343.004 348.1045 353.2049 358.3053 363.4058 371.6217 376.7221 381.8226 386.923 394.082 403.272 412.462 421.652 430.842 440.032 451.2806 456.381 463.54 472.73 481.92 491.11 500.3 509.49 518.68" y="404.005" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">2026—2028年，力争培育10个具有国际影响</text>
+<text x="343.004 352.194 361.384 370.574 379.764 388.954 398.144 407.334 416.524 425.714 434.904 444.094 453.284 462.474 471.664 480.854 490.044 499.234 508.424 517.614" y="417.805" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">力的开源项目，其中起国际引领作用的项目不</text>
+<text x="343.004 352.194 363.4426 370.6016 379.7916" y="431.605" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">少于5个。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".47998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M52.00066-420.0876H542.00698"/>
+<text x="60.001 67.1488" y="462.006" fill="#bf0002" font-size="9.9" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">X4</text>
+<text x="80.001 90.351 100.701 111.051 121.401 131.751 142.101 152.451 162.801" y="462.006" fill="#173c37" font-size="10.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">开源善治与公共价值</text>
+<text x="60.001 69.451 78.901 88.351 97.801 107.251 116.701 126.151" y="481.006" fill="#1f2c2a" font-size="9.45" font-family="Noto Sans CJK SC" xml:space="preserve">谁负责持续运营？</text>
+<text x="60.001 64.918 70.594 78.1262 82.705 87.2837 95.5337 103.7837 112.0337 120.2837 128.5337" y="498.006" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">SDG10　减少不平等</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M217.00278-428.0877V-483.0884"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M332.00428-428.0877V-483.0884"/>
+<text x="226.003 232.3005 237.5043" y="472.6561" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D09</text>
+<text x="249.003 258.253 267.503 276.753 286.003" y="472.6561" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">治理成熟度</text>
+<text x="226.003 232.3005 237.5043" y="489.1561" fill="#38564e" font-size="8.82" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">D10</text>
+<text x="249.003 258.253 267.503 276.753" y="489.1561" fill="#1f2c2a" font-size="9.25" font-family="Noto Sans CJK SC" xml:space="preserve">公共福祉</text>
+<text x="343.004 352.754 362.504 372.254 382.004" y="459.006" fill="#38564e" font-size="9.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">武汉市政府</text>
+<text x="456.096 464.146 472.196 480.246 488.296 492.7637 497.2315 501.6992 506.167 514.217 518.6847 524.9557" y="459.006" fill="#53645f" font-size="8.05" font-family="Noto Sans CJK SC" xml:space="preserve">武政规〔2024〕13号</text>
+<text x="343.004 352.194 361.384 370.574 379.764 388.954 398.144 407.334 416.524 425.714 434.904 444.094 453.284 462.474 471.664 480.854 490.044 499.234 508.424 517.614" y="475.006" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">对有开发者影响力的开源社区，按年运营费用</text>
+<text x="343.004 354.2526 359.353 364.4535 374.976 384.166 393.356 402.546 411.736 420.926 430.116 439.306 448.496 459.7446 464.845 469.9455 477.1045 486.2945 495.4845" y="488.806" fill="#1f2c2a" font-size="9.19" font-family="Noto Sans CJK SC" xml:space="preserve">的30%补助运营单位，最高300万元。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".47998" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M52.00066-491.0885H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-500.08863V-532.08908H542.00698V-500.08863ZM542.00698-532.08908" fill="#173c37"/>
+<text x="89.551 101.001" y="542.007" fill="#ffffff" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">参与</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".82" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c8d8cf" d="M135.00173-516.0888H162.00208"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M162.00208-516.0888 157.061-514.1718V-518.00588Z" fill="#c8d8cf"/>
+<text x="187.552 199.002" y="542.007" fill="#ffffff" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">供给</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".82" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c8d8cf" d="M233.00299-516.0888H260.00334"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M260.00334-516.0888 255.06229-514.1718V-518.00588Z" fill="#c8d8cf"/>
+<text x="285.554 297.004" y="542.007" fill="#ffffff" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">复用</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".82" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c8d8cf" d="M331.00428-516.0888H358.0046"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M358.0046-516.0888 353.06355-514.1718V-518.00588Z" fill="#c8d8cf"/>
+<text x="383.555 395.005" y="542.007" fill="#ffffff" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">治理</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".82" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c8d8cf" d="M429.00553-516.0888H456.00587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M456.00587-516.0888 451.0648-514.1718V-518.00588Z" fill="#c8d8cf"/>
+<text x="470.106 481.556 493.006 504.456" y="542.007" fill="#ffffff" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">公共价值</text>
+<text x="52.001 62.3078 67.2638 70.3718" y="571.007" fill="#38564e" font-size="8.4" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">图1‑4</text>
+<text x="92.001 100.401 108.801 117.201 125.601 134.001 142.401 150.801 159.201 167.601 176.001 184.401 192.801 201.201 209.601 218.001 226.401 234.801 243.201 251.601 260.001 268.401 273.4074 279.1866 284.9742 293.3742 301.7742 310.1742 318.5742 326.9742 335.3742 343.7742 352.1742 360.5742 368.9742 377.3742 385.7741 394.1741 402.5741 410.9741 419.3741 427.7741 436.1741 444.5741 452.9741 461.3741 469.7741" y="571.007" fill="#53645f" font-size="8.4" font-family="Noto Sans CJK SC" xml:space="preserve">各行由本报告选取一项联合国可持续发展目标（SDG）作参照。培育目标和资助上限均不代表实际结果。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-561.0894H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-580.2897C67.15083-576.34078 63.94968-573.1396 60.00076-573.1396 56.05183-573.1396 52.85068-576.34078 52.85068-580.2897 52.85068-584.2386 56.05183-587.43978 60.00076-587.43978 63.94968-587.43978 67.15083-584.2386 67.15083-580.2897ZM60.00076-580.2897"/>
+<text x="57.493" y="605.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="78.001 91.001 104.001 117.001 130.001 143.001 156.001 169.001 182.001 195.001 208.001 221.001 234.001 247.001 260.001 273.001 286.001" y="607.008" fill="#38564e" font-size="13" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">支持项目和支持运营，如何分别评价？</text>
+<text x="52.001 62.351 72.701 83.051 93.401 103.751 114.101 124.451 134.801 145.151 155.501 165.851 176.201 186.551 196.901 207.251 217.601 227.951 238.301 248.651 259.001 269.351 279.701 290.051 300.401 310.751 321.101 331.451 341.801 352.151 362.501 372.851 383.2011 393.5511 403.9011 414.2511 424.6011 434.9511 445.3011 455.6511 466.0011 476.3511 486.7011 497.0511 507.4011 517.7511" y="631.008" fill="#1f2c2a" font-size="10.35" font-family="Noto Serif CJK SC" xml:space="preserve">武汉将优秀项目入选、优质项目捐赠并获重点开源机构接收、社区日常运营分开支持。前两类一次性奖励</text>
+<text x="52.001 62.351 72.701 85.7006 91.3931 99.7352 110.0852 120.4352 133.4348 139.1273 144.8198 153.1619 163.5119 173.8619 184.2119 194.5619 204.9119 215.2619 225.6119 235.9619 246.3119 256.6619 267.0119 277.3619 287.7119 298.0619 308.4119 318.7619 329.1119 339.4619 349.812 360.162 370.512 380.862 391.212 401.562 411.912 422.262 432.612 442.962 453.312 463.662 474.012 484.362 494.712 505.062 515.4121 525.7621" y="647.708" fill="#1f2c2a" font-size="10.35" font-family="Noto Serif CJK SC" xml:space="preserve">分别为30万元和100万元，第三类按年运营费用补助。同一单位的同一项目就高不重复。评估成效，应分</text>
+<text x="52.001 62.351 72.701 83.051 93.401 103.751 114.101 124.451 134.801 145.151 155.501 165.851 176.201 186.551 196.901" y="664.408" fill="#1f2c2a" font-size="10.35" font-family="Noto Serif CJK SC" xml:space="preserve">别查入选、接收和持续维护记录。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-663.2907C67.15083-659.3418 63.94968-656.1406 60.00076-656.1406 56.05183-656.1406 52.85068-659.3418 52.85068-663.2907 52.85068-667.2396 56.05183-670.4408 60.00076-670.4408 63.94968-670.4408 67.15083-667.2396 67.15083-663.2907ZM60.00076-663.2907"/>
+<text x="57.493" y="688.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="52.001 57.71 63.419 69.128 77.4943 90.5316 98.8978 109.2778 119.6578 130.0378 140.4178 150.7978 161.1778 171.5578 181.9378 192.3178 202.6978 213.0778 223.4578 233.8378 244.2178 254.5978 264.9778 275.3578 285.7378 296.1178 306.4979 319.5352 326.8946 333.7454 344.1254 354.5054 364.8854 375.2654 385.6454 396.0254 406.4054 416.7854 422.4944 425.8887 431.5977 441.9777 452.3577 462.7377 473.1177 483.4977 493.8777 504.2577 514.6377 525.0177" y="714.009" fill="#1f2c2a" font-size="10.38" font-family="Noto Serif CJK SC" xml:space="preserve">2026年7月，国务院国资委发布行业高质量数据集，上线AI开源“焕新社区”2.0。要判断哪些资源让其</text>
+<text x="52.001 62.381 72.761 83.141 93.521 103.901 114.281 124.661 135.041 145.421 155.801 166.181 176.561 186.941 197.321 207.701 218.081 228.461 238.841 249.221 259.601 269.981 280.361 290.741 301.121 311.501 321.881 332.261 342.641 353.021 363.401" y="730.709" fill="#1f2c2a" font-size="10.38" font-family="Noto Serif CJK SC" xml:space="preserve">他企业少做了重复工作，还需查使用授权、外部采用记录和实际成本。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".53" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-736.0917H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M183.24034-752.09188C183.24034-751.5285 182.78368-751.0719 182.22034-751.0719 181.657-751.0719 181.20032-751.5285 181.20032-752.09188 181.20032-752.6552 181.657-753.1119 182.22034-753.1119 182.78368-753.1119 183.24034-752.6552 183.24034-752.09188ZM182.22034-752.09188" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M274.1505-752.09188C274.1505-751.5285 273.69386-751.0719 273.13053-751.0719 272.56718-751.0719 272.1105-751.5285 272.1105-752.09188 272.1105-752.6552 272.56718-753.1119 273.13053-753.1119 273.69386-753.1119 274.1505-752.6552 274.1505-752.09188ZM273.13053-752.09188" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M348.99348-752.09188C348.99348-751.5285 348.5368-751.0719 347.97346-751.0719 347.41014-751.0719 346.95347-751.5285 346.95347-752.09188 346.95347-752.6552 347.41014-753.1119 347.97346-753.1119 348.5368-753.1119 348.99348-752.6552 348.99348-752.09188ZM347.97346-752.09188" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M395.1941-752.09188C395.1941-751.5285 394.7374-751.0719 394.17408-751.0719 393.61073-751.0719 393.15406-751.5285 393.15406-752.09188 393.15406-752.6552 393.61073-753.1119 394.17408-753.1119 394.7374-753.1119 395.1941-752.6552 395.1941-752.09188ZM394.17408-752.09188" fill="#709587"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M486.10527-752.09188C486.10527-751.5285 485.64857-751.0719 485.08525-751.0719 484.5219-751.0719 484.06523-751.5285 484.06523-752.09188 484.06523-752.6552 484.5219-753.1119 485.08525-753.1119 485.64857-753.1119 486.10527-752.6552 486.10527-752.09188ZM485.08525-752.09188" fill="#709587"/>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="52.001 76.851 101.701 126.551 151.401 176.251 201.101 225.951 250.801 275.651 300.501 325.351 350.201 375.051 399.901 424.751 449.601" y="133.002" fill="#1f2c2a" font-size="24.85" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">地方政策怎样支持开源项目长期发展？</text>
+<text x="78.001 91.001 104.001 117.001 130.001 143.001 156.001 169.001 182.001 195.001 208.001 221.001 234.001 247.001 260.001" y="690.009" fill="#38564e" font-size="13" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">哪些记录能证明成果被持续使用？</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 90.251 98.501 106.751 115.001 123.251 131.501 139.751 148.001 152.5798 160.8298 169.0798 177.3297 185.5797 193.8297 202.0797 210.3297 218.5797 226.8297 235.0797 243.3297 251.5797 256.1585 260.7373 265.316 269.8947 278.1447 282.7235 289.1503 297.4003 305.6503 313.9003 322.1503 330.4003 338.6503 346.9003 355.1503 363.4003 371.6503 379.9003 388.1503 396.4003 404.6503 412.9003 421.1503 429.4003 437.6503 445.9003 454.1503 462.4003 470.6503 475.229 479.8077 484.3865 488.9652 497.2152 501.7939 508.2207" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">国务院“人工智能+”行动意见　・　沪府办〔2025〕33号　・　浙江、北京开源实施方案　・　武政规〔2024〕13号</text>
+</g>
+</g>
+</svg>

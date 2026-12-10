@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>78　在杭州，模型和数据分别由谁提供？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="419.005 427.205 435.405 443.605 451.805 460.005 468.205 476.405 484.605 492.805 501.005 509.205 517.405 525.605 533.805" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第四章　中国开源技术与产业全景</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">78</text>
+<text x="52.001 58.078 61.4255 67.5025 77.8025 88.1025 98.4025 108.7025 119.0025 129.3025 139.6025 149.9025 160.2025 177.7331 188.0331 198.3331 208.6331 218.9331 229.2331 239.5331 249.8331" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">4.6　城市开源生态观察⸺杭州人工智能产业</text>
+<text x="409.2 417.9 426.6 435.3 444 452.7 461.4 470.1 475.233 480.366 485.499 492.6069 503.2818 510.3897 521.0646 526.1976 533.3055" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">发布机构　／　2026年7月17日</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601 400.151 410.701 421.251 431.801 442.351 452.901 465.8036 474.0221 484.5826 495.1326 505.6826 516.2326 526.7826" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">只看模型下载量，容易漏掉一批参与人工智能研发的机构。杭州样本中，宇树科技发布了5个模型，却提</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 328.6642 334.5195 342.738 353.288 363.838 374.388 384.938" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">供了近三分之一的数据集。浙江大学和西湖大学合计提供了74个数据集。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M66.00082-182.33454C66.00082-178.46845 62.86682-175.33444 59.00075-175.33444 55.13466-175.33444 52.00066-178.46845 52.00066-182.33454 52.00066-186.2006 55.13466-189.33461 59.00075-189.33461 62.86682-189.33461 66.00082-186.2006 66.00082-182.33454ZM59.00075-182.33454" fill="#38564e"/>
+<text x="56.552" y="207.203" fill="#ffffff" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="72.001 85.5593 92.0789 101.1067 112.1567 123.2067 134.2567 145.3067 156.3567 167.4067 180.9651 187.4846 196.5124 207.5624 218.6124" y="208.003" fill="#173c37" font-size="11.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">从57个发布账号回到12家机构</text>
+<text x="435.406 443.606 451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="208.003" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">同一机构名下的账号合并展示</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-203.08481V-227.08512H542.00698V-203.08481ZM542.00698-227.08512" fill="#24463e"/>
+<text x="59.001 68.101 77.201 86.301" y="240.279" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">机构简称</text>
+<text x="171.802 180.902" y="240.279" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">账号</text>
+<text x="258.803 267.903" y="240.279" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">模型</text>
+<text x="311.404 320.504 329.604 338.704 347.804 356.904" y="240.279" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">模型累计下载</text>
+<text x="419.705 428.805 437.905" y="240.279" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">数据集</text>
+<text x="470.306 479.406 488.506 497.606 506.706 515.806 524.906" y="240.279" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">数据集累计下载</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-227.08512V-248.6854H542.00698V-227.08512ZM542.00698-248.6854" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601 95.801 105.001" y="263.115" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">阿里巴巴集团</text>
+<text x="179.79 184.896" y="263.115" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">26</text>
+<text x="254.022 259.128 261.6856 266.7916 271.8976" y="263.115" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1,166</text>
+<text x="307.271 312.377 314.9346 320.0406 325.1466 330.2526 332.8102 337.9162 343.0222 348.1282 350.6858 355.7918 360.8978" y="263.115" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">3,020,195,743</text>
+<text x="436.794 441.9" y="263.115" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">79</text>
+<text x="500.813 505.919 511.025 516.131 518.6886 523.7946 528.9006" y="263.115" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">630,417</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-248.6854V-270.28569H542.00698V-248.6854ZM542.00698-270.28569" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601" y="284.716" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">深度求索</text>
+<text x="184.896" y="284.716" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="261.685 266.791 271.897" y="284.716" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">101</text>
+<text x="314.935 320.041 325.147 330.253 332.8106 337.9166 343.0226 348.1286 350.6862 355.7922 360.8982" y="284.716" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">319,572,257</text>
+<text x="441.9" y="284.716" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<text x="505.919 511.025 516.131 518.6886 523.7946 528.9006" y="284.716" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">13,823</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-270.28569V-291.88594H542.00698V-270.28569ZM542.00698-291.88594" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601" y="306.316" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">蚂蚁集团</text>
+<text x="184.896" y="306.316" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">3</text>
+<text x="261.685 266.791 271.897" y="306.316" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">179</text>
+<text x="325.147 330.253 332.8106 337.9166 343.0226 348.1286 350.6862 355.7922 360.8982" y="306.316" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2,806,740</text>
+<text x="436.794 441.9" y="306.316" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">32</text>
+<text x="493.149 498.255 500.8126 505.9186 511.0246 516.1306 518.6882 523.7942 528.9002" y="306.316" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1,175,338</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-291.88594V-313.4862H542.00698V-291.88594ZM542.00698-313.4862" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601" y="327.916" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">西湖大学</text>
+<text x="184.896" y="327.916" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">7</text>
+<text x="266.791 271.897" y="327.916" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">38</text>
+<text x="325.147 330.253 332.8106 337.9166 343.0226 348.1286 350.6862 355.7922 360.8982" y="327.916" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2,671,352</text>
+<text x="441.9" y="327.916" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">9</text>
+<text x="500.813 505.919 511.025 516.131 518.6886 523.7946 528.9006" y="327.916" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">112,602</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-313.4862V-335.0865H542.00698V-313.4862ZM542.00698-335.0865" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601" y="349.516" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">浙江大学</text>
+<text x="179.79 184.896" y="349.516" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">13</text>
+<text x="261.685 266.791 271.897" y="349.516" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">131</text>
+<text x="332.811 337.917 343.023 348.129 350.6866 355.7926 360.8986" y="349.516" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">540,471</text>
+<text x="436.794 441.9" y="349.516" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">65</text>
+<text x="500.813 505.919 511.025 516.131 518.6886 523.7946 528.9006" y="349.516" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">365,252</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-335.0865V-356.68678H542.00698V-335.0865ZM542.00698-356.68678" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601" y="371.117" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">群核科技</text>
+<text x="184.896" y="371.117" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="271.898" y="371.117" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">9</text>
+<text x="332.811 337.917 343.023 348.129 350.6866 355.7926 360.8986" y="371.117" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">225,333</text>
+<text x="441.9" y="371.117" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">5</text>
+<text x="505.919 511.025 516.131 518.6886 523.7946 528.9006" y="371.117" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">53,415</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-356.68678V-378.28706H542.00698V-356.68678ZM542.00698-378.28706" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601 95.801 105.001 114.201 123.401" y="392.717" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">杭州电子科技大学</text>
+<text x="184.896" y="392.717" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="271.898" y="392.717" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">6</text>
+<text x="337.917 343.023 348.129 350.6866 355.7926 360.8986" y="392.717" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">42,208</text>
+<text x="441.9" y="392.717" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="528.901" y="392.717" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-378.28706V-399.88734H542.00698V-378.28706ZM542.00698-399.88734" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601" y="414.317" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">网易有道</text>
+<text x="184.896" y="414.317" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="266.791 271.897" y="414.317" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">11</text>
+<text x="337.917 343.023 348.129 350.6866 355.7926 360.8986" y="414.317" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">18,337</text>
+<text x="441.9" y="414.317" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="528.901" y="414.317" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-399.88734V-421.4876H542.00698V-399.88734ZM542.00698-421.4876" fill="#f3f6f1"/>
+<text x="59.001 68.201 77.401 86.601" y="435.918" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">宇树科技</text>
+<text x="184.896" y="435.918" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="271.898" y="435.918" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">5</text>
+<text x="343.023 348.129 350.6866 355.7926 360.8986" y="435.918" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">5,847</text>
+<text x="436.794 441.9" y="435.918" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">98</text>
+<text x="500.813 505.919 511.025 516.131 518.6886 523.7946 528.9006" y="435.918" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">390,119</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-421.4876V-443.0879H542.00698V-421.4876ZM542.00698-443.0879" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601" y="457.518" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">菜鸟集团</text>
+<text x="184.896" y="457.518" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="271.898" y="457.518" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">3</text>
+<text x="343.023 348.129 350.6866 355.7926 360.8986" y="457.518" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">4,148</text>
+<text x="441.9" y="457.518" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">3</text>
+<text x="505.919 511.025 516.131 518.6886 523.7946 528.9006" y="457.518" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">38,893</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-443.0879V-464.68818H542.00698V-443.0879ZM542.00698-464.68818" fill="#f3f6f1"/>
+<text x="59.001 65.2662 71.8626 74.8986 78.3026 85.267 90.7042 96.6014 101.9282 106.6294 112.5174 118.2766 124.137 130.0342" y="479.118" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">BGI‑HangzhouAI</text>
+<text x="184.896" y="479.118" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="271.898" y="479.118" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">9</text>
+<text x="343.023 348.129 350.6866 355.7926 360.8986" y="479.118" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1,479</text>
+<text x="441.9" y="479.118" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">4</text>
+<text x="511.025 516.131 518.6886 523.7946 528.9006" y="479.118" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1,511</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-464.68818V-486.28846H542.00698V-464.68818ZM542.00698-486.28846" fill="#ffffff"/>
+<text x="59.001 68.201 77.401 86.601 95.801" y="500.718" fill="#173c37" font-size="9.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">之江实验室</text>
+<text x="184.896" y="500.718" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="266.791 271.897" y="500.718" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">10</text>
+<text x="343.023 348.129 350.6866 355.7926 360.8986" y="500.718" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">1,131</text>
+<text x="441.9" y="500.718" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<text x="511.025 516.131 518.6886 523.7946 528.9006" y="500.718" fill="#1f2c2a" font-size="9.2" font-family="Noto Sans CJK SC" xml:space="preserve">2,900</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-486.28846H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-236.08522V-241.2853H249.0032V-236.08522ZM249.0032-241.2853" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-236.08522V-241.2853H249.0032V-236.08522ZM249.0032-241.2853" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-236.08522V-241.2853H426.0055V-236.08522ZM426.0055-241.2853" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-236.08522V-241.2853H417.47438V-236.08522ZM417.47438-241.2853" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-257.6855V-262.88557H249.0032V-257.6855ZM249.0032-262.88557" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-257.6855V-262.88557H208.81369V-257.6855ZM208.81369-262.88557" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-257.6855V-262.88557H426.0055V-257.6855ZM426.0055-262.88557" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-257.6855V-262.88557H382.90293V-257.6855ZM382.90293-262.88557" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-279.28578V-284.48585H249.0032V-279.28578ZM249.0032-284.48585" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-279.28578V-284.48585H211.75772V-279.28578ZM211.75772-284.48585" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-279.28578V-284.48585H426.0055V-279.28578ZM426.0055-284.48585" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-279.28578V-284.48585H396.3721V-279.28578ZM396.3721-284.48585" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-300.88606V-306.08613H249.0032V-300.88606ZM249.0032-306.08613" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-300.88606V-306.08613H206.43666V-300.88606ZM206.43666-306.08613" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-300.88606V-306.08613H426.0055V-300.88606ZM426.0055-306.08613" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-300.88606V-306.08613H386.04597V-300.88606ZM386.04597-306.08613" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-322.48634V-327.6864H249.0032V-322.48634ZM249.0032-327.6864" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-322.48634V-327.6864H209.94568V-322.48634ZM209.94568-327.6864" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-322.48634V-327.6864H426.0055V-322.48634ZM426.0055-327.6864" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-322.48634V-327.6864H411.1893V-322.48634ZM411.1893-327.6864" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-344.0866V-349.28669H249.0032V-344.0866ZM249.0032-349.28669" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-344.0866V-349.28669H205.65264V-344.0866ZM205.65264-349.28669" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-344.0866V-349.28669H426.0055V-344.0866ZM426.0055-349.28669" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-344.0866V-349.28669H384.24995V-344.0866ZM384.24995-349.28669" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-365.6869V-370.88697H249.0032V-365.6869ZM249.0032-370.88697" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-365.6869V-370.88697H205.65264V-365.6869ZM205.65264-370.88697" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-365.6869V-370.88697H426.0055V-365.6869ZM426.0055-370.88697" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-387.28718V-392.48725H249.0032V-387.28718ZM249.0032-392.48725" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-387.28718V-392.48725H205.65264V-387.28718ZM205.65264-392.48725" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-387.28718V-392.48725H426.0055V-387.28718ZM426.0055-392.48725" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-408.88746V-414.08753H249.0032V-408.88746ZM249.0032-414.08753" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-408.88746V-414.08753H205.65264V-408.88746ZM205.65264-414.08753" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-408.88746V-414.08753H426.0055V-408.88746ZM426.0055-414.08753" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-408.88746V-414.08753H426.0055V-408.88746ZM426.0055-414.08753" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-430.48774V-435.6878H249.0032V-430.48774ZM249.0032-435.6878" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-430.48774V-435.6878H205.65264V-430.48774ZM205.65264-435.6878" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-430.48774V-435.6878H426.0055V-430.48774ZM426.0055-435.6878" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-430.48774V-435.6878H383.35194V-430.48774ZM383.35194-435.6878" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-452.088V-457.28807H249.0032V-452.088ZM249.0032-457.28807" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-452.088V-457.28807H205.65264V-452.088ZM205.65264-457.28807" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-452.088V-457.28807H426.0055V-452.088ZM426.0055-457.28807" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-452.088V-457.28807H383.80094V-452.088ZM383.80094-457.28807" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-473.6883V-478.88835H249.0032V-473.6883ZM249.0032-478.88835" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M205.00263-473.6883V-478.88835H205.65264V-473.6883ZM205.65264-478.88835" fill="#38564e"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-473.6883V-478.88835H426.0055V-473.6883ZM426.0055-478.88835" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M382.0049-473.6883V-478.88835H382.90293V-473.6883ZM382.90293-478.88835" fill="#8b632f"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-486.28846V-510.28877H542.00698V-486.28846ZM542.00698-510.28877" fill="#24463e"/>
+<text x="59.001 68.101" y="523.483" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">合计</text>
+<text x="179.264 184.633" y="523.483" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">57</text>
+<text x="252.57 257.939 260.8965 266.2655 271.6345" y="523.483" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1,668</text>
+<text x="303.441 308.81 311.7675 317.1365 322.5055 327.8745 330.832 336.201 341.57 346.939 349.8965 355.2655 360.6345" y="523.483" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3,346,085,046</text>
+<text x="430.899 436.268 441.637" y="523.483" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">299</text>
+<text x="490.508 495.877 498.8345 504.2035 509.5725 514.9415 517.899 523.268 528.637" y="523.483" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2,784,270</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-510.28877H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-525.0889V-532.08908H59.00075V-525.0889ZM59.00075-532.08908" fill="#38564e"/>
+<text x="64.001 72.401 80.801 89.201" y="554.007" fill="#53645f" font-size="8.4" font-family="Noto Sans CJK SC" xml:space="preserve">模型仓库</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M133.00171-525.0889V-532.08908H140.00179V-525.0889ZM140.00179-532.08908" fill="#8b632f"/>
+<text x="145.002 153.402 161.802 170.202 178.602" y="554.007" fill="#53645f" font-size="8.4" font-family="Noto Sans CJK SC" xml:space="preserve">数据集仓库</text>
+<text x="383.355 391.705 400.055 408.405 416.755 425.105 433.455 441.805 450.155 458.505 466.855 475.205 483.555 491.905 500.255 508.605 516.955 525.305 533.655" y="554.007" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">条长按各列最大值折算　／　下载单位为次</text>
+<text x="52.001 60.851 69.701 78.551 87.401 96.251 105.101 113.951 122.801 131.651 140.501" y="578.007" fill="#38564e" font-size="8.85" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">阿里与深度求索占模型数</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M159.00203-549.08926V-556.08938H248.00319V-549.08926ZM248.00319-556.08938" fill="#e5ede8"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M159.00203-549.08926V-556.08938H226.60692V-549.08926ZM226.60692-556.08938" fill="#38564e"/>
+<text x="260.494 266.1875 271.881 275.0172 280.7107" y="578.007" fill="#38564e" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">76.0%</text>
+<text x="302.004 310.854 319.704 328.554 337.404 346.254 355.104 363.954 372.804" y="578.007" fill="#8b632f" font-size="8.85" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">蚂蚁占数据集下载量</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M409.00526-549.08926V-556.08938H498.0064V-549.08926ZM498.0064-556.08938" fill="#e5ede8"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M409.00526-549.08926V-556.08938H446.57579V-549.08926ZM446.57579-556.08938" fill="#8b632f"/>
+<text x="510.497 516.1905 521.884 525.0202 530.7137" y="578.007" fill="#8b632f" font-size="9.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">42.2%</text>
+<text x="52.001 62.2214 66.8556 69.7531 74.3873 79.0216 87.3716 93.4504 98.5188 103.2283 107.9377 110.2339 115.3274 121.9072 126.2075 130.9085 134.9666 141.4546 149.8046 158.1546 166.5046 174.8546 183.2046 191.5546 199.9046 208.2545 216.6045 224.9545 233.3045 241.6545 250.0045 258.3546 266.7046 275.0546 283.4046 291.7546 300.1046 308.4546 316.8046 325.1546 333.5046 341.8546 350.2046 358.5546 366.9046 375.2546 383.6046 391.9547 400.3047 408.6547 417.0047" y="601.008" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">图4‑28　HuggingFace的公开发布记录按机构归属杭州，下载可来自全球，快照数不代表年度新增。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-604.08999H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M297.0038-619.09017V-721.0915"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M66.15082-618.29019C66.15082-614.34127 62.94966-611.1401 59.00075-611.1401 55.05182-611.1401 51.85066-614.34127 51.85066-618.29019 51.85066-622.2391 55.05182-625.44027 59.00075-625.44027 62.94966-625.44027 66.15082-622.2391 66.15082-618.29019ZM59.00075-618.29019"/>
+<text x="56.493" y="643.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.151 98.301 109.451 120.601 131.751 142.901 154.051 165.201 176.351 187.501" y="644.008" fill="#38564e" font-size="11.15" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">模型传播集中在两家企业</text>
+<text x="52.001 61.951 71.901 81.851 91.801 101.751 111.701 121.651 131.601 141.551 151.501 161.451 173.9482 179.4207 182.6744 188.1469 193.6194 201.6391 211.5891 221.5391 231.4891 241.4391 251.3891 261.3391 271.2891" y="664.008" fill="#1f2c2a" font-size="9.95" font-family="Noto Serif CJK SC" xml:space="preserve">阿里巴巴和深度求索发布了1,267个模型，占样本的</text>
+<text x="52.001 57.4735 62.946 66.1997 71.6722 80.856 90.806 100.756 110.706 120.656 130.606 140.556 150.506 160.456 170.406 180.356 190.306 200.256 212.7532 218.2257 223.6982 226.9519 232.4244 241.6082 251.5582 261.5082 271.4582" y="679.309" fill="#1f2c2a" font-size="9.95" font-family="Noto Serif CJK SC" xml:space="preserve">76.0%。两家合占模型累计下载量的99.8%。哪些团</text>
+<text x="52.001 61.951 71.901 81.851 91.801 101.751 111.701 121.651 131.601 141.551 151.501 161.451 171.401 181.351 191.301 201.251 211.201 221.151 231.101 241.051 251.001" y="694.609" fill="#1f2c2a" font-size="9.95" font-family="Noto Serif CJK SC" xml:space="preserve">队还在接着开发？可以查后续版本注明的来源。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M321.1541-618.29019C321.1541-614.34127 317.95298-611.1401 314.00404-611.1401 310.0551-611.1401 306.85395-614.34127 306.85395-618.29019 306.85395-622.2391 310.0551-625.44027 314.00404-625.44027 317.95298-625.44027 321.1541-622.2391 321.1541-618.29019ZM314.00404-618.29019"/>
+<text x="311.497" y="643.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="307.004 316.954 326.904 336.854 346.804 356.754 366.704 379.2012 384.6737 392.6934 402.6434 412.5934 422.5434 432.4934 442.4434 452.3934 462.3434 474.8406 480.3131 485.7856 489.0393 494.5118 503.6956 513.6456 523.5956" y="664.008" fill="#1f2c2a" font-size="9.95" font-family="Noto Serif CJK SC" xml:space="preserve">宇树科技发布的98个数据集占样本的32.8%。蚂蚁</text>
+<text x="307.004 316.954 326.904 336.854 349.3512 354.8237 362.8434 372.7934 382.7434 392.6934 402.6434 412.5934 422.5434 435.0406 440.5131 445.9856 454.0053 463.9553 473.9053 483.8553 493.8053 503.7553 513.7053" y="679.309" fill="#1f2c2a" font-size="9.95" font-family="Noto Serif CJK SC" xml:space="preserve">集团发布32个，累计下载约118万次，居样本首</text>
+<text x="307.004 316.954 326.904 336.854 346.804 356.754 366.704 376.654 386.604 396.554 406.504 416.454 426.404 436.354 446.304 458.7912 464.2737 472.2934 482.2434 492.1934 502.1434 512.0934 522.0434" y="694.609" fill="#1f2c2a" font-size="9.95" font-family="Noto Serif CJK SC" xml:space="preserve">位。机构的下载量不能全部归到第72页的项目群。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401 406.001" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">在杭州，模型和数据分别由谁提供？</text>
+<text x="331.004 342.154 353.304 364.454 375.604 386.754 397.904 409.054 420.204 431.354 442.504 453.654" y="644.008" fill="#38564e" font-size="11.15" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">数据集指向另一批合作伙伴</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 90.251 98.501 106.751 115.001 123.251 131.501 139.751 148.001 156.251 166.349 170.9278 179.1778 183.7565 188.3353 195.7108 200.2895 204.8683 213.1183 221.3682 229.6182 235.6242 240.632 245.285 249.938 252.2067 257.2392 263.7403 267.989 272.6338 276.6433 283.0535 291.3035 299.5535 307.8035 316.0535 324.3035" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">杭州报告预览版，附表2、23—26　・　HuggingFace机构发布记录</text>
+</g>
+</g>
+</svg>

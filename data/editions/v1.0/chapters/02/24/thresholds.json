@@ -1,0 +1,148 @@
+{
+  "same_2025_cut": {
+    "2022": {
+      "cut": 89.69,
+      "github": 336.1666666666667,
+      "github_detail": {
+        "positive": 208070.8888888889,
+        "positive_direct": 7794,
+        "high_all": 10993.338888888886,
+        "high_all_direct": 1798,
+        "china_direct": 53,
+        "location_unfilled": 3263.8233333333337,
+        "location_unfilled_direct": 517,
+        "other_or_unconfirmed": 7393.348888888888,
+        "positive_china_direct": 274
+      },
+      "atomgit": 0.0,
+      "atomgit_detail": {
+        "positive": 0.0,
+        "positive_direct": 0,
+        "high_all": 0.0,
+        "high_all_direct": 0,
+        "china_direct": 0,
+        "location_unfilled": 0.0,
+        "location_unfilled_direct": 0,
+        "other_or_unconfirmed": 0.0,
+        "positive_china_direct": 0
+      },
+      "identified_share_atomgit": 0.0
+    },
+    "2023": {
+      "cut": 89.69,
+      "github": 209.68222222222224,
+      "github_detail": {
+        "positive": 216685.71111111113,
+        "positive_direct": 8251,
+        "high_all": 10473.37111111111,
+        "high_all_direct": 2112,
+        "china_direct": 61,
+        "location_unfilled": 2724.4877777777774,
+        "location_unfilled_direct": 622,
+        "other_or_unconfirmed": 7539.20111111111,
+        "positive_china_direct": 284
+      },
+      "atomgit": 0.0,
+      "atomgit_detail": {
+        "positive": 4.0,
+        "positive_direct": 4,
+        "high_all": 0.0,
+        "high_all_direct": 0,
+        "china_direct": 0,
+        "location_unfilled": 0.0,
+        "location_unfilled_direct": 0,
+        "other_or_unconfirmed": 0.0,
+        "positive_china_direct": 1
+      },
+      "identified_share_atomgit": 0.0
+    },
+    "2024": {
+      "cut": 89.69,
+      "github": 229.89777777777778,
+      "github_detail": {
+        "positive": 212622.57555555558,
+        "positive_direct": 8430,
+        "high_all": 11930.927777777775,
+        "high_all_direct": 2479,
+        "china_direct": 68,
+        "location_unfilled": 4295.134444444444,
+        "location_unfilled_direct": 764,
+        "other_or_unconfirmed": 7405.895555555553,
+        "positive_china_direct": 285
+      },
+      "atomgit": 0.0,
+      "atomgit_detail": {
+        "positive": 69.0,
+        "positive_direct": 69,
+        "high_all": 0.0,
+        "high_all_direct": 0,
+        "china_direct": 0,
+        "location_unfilled": 0.0,
+        "location_unfilled_direct": 0,
+        "other_or_unconfirmed": 0.0,
+        "positive_china_direct": 6
+      },
+      "identified_share_atomgit": 0.0
+    },
+    "2025": {
+      "cut": 89.69,
+      "github": 168.9688888888889,
+      "github_detail": {
+        "positive": 207280.65,
+        "positive_direct": 8630,
+        "high_all": 10475.564444444442,
+        "high_all_direct": 2667,
+        "china_direct": 74,
+        "location_unfilled": 3296.8700000000003,
+        "location_unfilled_direct": 825,
+        "other_or_unconfirmed": 7009.725555555554,
+        "positive_china_direct": 281
+      },
+      "atomgit": 0.0,
+      "atomgit_detail": {
+        "positive": 1353.0,
+        "positive_direct": 1353,
+        "high_all": 8.0,
+        "high_all_direct": 8,
+        "china_direct": 0,
+        "location_unfilled": 8.0,
+        "location_unfilled_direct": 8,
+        "other_or_unconfirmed": 0.0,
+        "positive_china_direct": 27
+      },
+      "identified_share_atomgit": 0.0
+    },
+    "2026": {
+      "cut": 89.69,
+      "github": 104.62777777777778,
+      "github_detail": {
+        "positive": 179466.19333333333,
+        "positive_direct": 9047,
+        "high_all": 3573.785555555555,
+        "high_all_direct": 2665,
+        "china_direct": 84,
+        "location_unfilled": 1264.5877777777778,
+        "location_unfilled_direct": 889,
+        "other_or_unconfirmed": 2204.57,
+        "positive_china_direct": 285
+      },
+      "atomgit": 4.0,
+      "atomgit_detail": {
+        "positive": 1914.0,
+        "positive_direct": 1914,
+        "high_all": 123.0,
+        "high_all_direct": 123,
+        "china_direct": 4,
+        "location_unfilled": 118.0,
+        "location_unfilled_direct": 118,
+        "other_or_unconfirmed": 1.0,
+        "positive_china_direct": 35
+      },
+      "identified_share_atomgit": 3.6822993913977395
+    }
+  },
+  "audited": 15258,
+  "two_platform_directory": 282002,
+  "profile_date": "2026-12-08",
+  "december_mode": "1.05 × mean(Sep, Oct, Nov) per account"
+}

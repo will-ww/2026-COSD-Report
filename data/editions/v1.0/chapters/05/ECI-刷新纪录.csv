@@ -1,0 +1,73 @@
+﻿范围,发布机构所在国,绘图日期,类型,发布日期,模型,机构,ECI,区间下界,区间上界,获取方式
+开放权重,中国,2024-01-01,期初已发布最佳,2023-09-24,Qwen-14B,Alibaba,102.18,93.71,109.75,Open weights (restricted use)
+开放权重,中国,2024-05-07,刷新纪录,2024-05-07,"DeepSeek-V2 (MoE-236B, May 2024)",DeepSeek,120.8,114.31,127.31,Open weights (restricted use)
+开放权重,中国,2024-06-07,刷新纪录,2024-06-07,Qwen2-72B,Alibaba,122.41,118.79,125.59,Open weights (unrestricted)
+开放权重,中国,2024-09-19,刷新纪录,2024-09-19,Qwen2.5-72B,Alibaba,127.22,124.38,129.87,Open weights (unrestricted)
+开放权重,中国,2024-12-26,刷新纪录,2024-12-26,DeepSeek-V3,DeepSeek,131.64,129.14,134.03,Open weights (restricted use)
+开放权重,中国,2025-01-20,刷新纪录,2025-01-20,DeepSeek-R1,DeepSeek,138.57,136.65,140.38,Open weights (unrestricted)
+开放权重,中国,2025-05-28,刷新纪录,2025-05-28,DeepSeek-R1 (May 2025),DeepSeek,140.68,138.91,142.43,Open weights (unrestricted)
+开放权重,中国,2025-07-12,刷新纪录,2025-07-12,Kimi K2 (Jul 2025),Moonshot,141.2,138.2,143.91,Open weights (restricted use)
+开放权重,中国,2025-07-25,刷新纪录,2025-07-25,Qwen3-235B-A22B-Thinking (Jul 2025),Alibaba,143.27,141.37,145.13,Open weights (unrestricted)
+开放权重,中国,2025-09-29,刷新纪录,2025-09-29,DeepSeek-V3.2-Exp,DeepSeek,144.4,142.12,146.79,Open weights (unrestricted)
+开放权重,中国,2025-11-06,刷新纪录,2025-11-06,Kimi K2 Thinking,Moonshot,145.44,143.6,147.27,Open weights (restricted use)
+开放权重,中国,2025-12-01,刷新纪录,2025-12-01,DeepSeek-V3.2,DeepSeek,146.21,144.71,147.69,Open weights (unrestricted)
+开放权重,中国,2026-01-27,刷新纪录,2026-01-27,Kimi K2.5,Moonshot,148.77,147.23,150.39,Open weights (unrestricted)
+开放权重,中国,2026-04-07,刷新纪录,2026-04-07,GLM-5.1,Z.ai (Zhipu AI),150.63,148.59,152.65,Open weights (unrestricted)
+开放权重,中国,2026-04-20,刷新纪录,2026-04-20,Kimi K2.6,Moonshot,151.72,149.97,153.55,Open weights (unrestricted)
+开放权重,中国,2026-06-16,刷新纪录,2026-06-16,GLM-5.2,Z.ai (Zhipu AI),153.02,151.34,154.82,Open weights (unrestricted)
+开放权重,中国,2026-07-16,刷新纪录,2026-07-16,Kimi K3,Moonshot,158.37,156.41,160.48,Open weights (non-commercial)
+开放权重,中国,2026-10-17,刷新纪录,2026-10-17,DeepSeek V4.1 Flash 1017,DeepSeek,159.23,157.07,161.6,Open weights (unrestricted)
+开放权重,中国,2026-10-23,刷新纪录,2026-10-23,Kimi K3.1 Pro,Moonshot,160.92,158.72,163.31,Open weights (restricted use)
+开放权重,美国,2024-01-01,期初已发布最佳,2023-07-18,Llama 2-70B,Meta AI,105.95,100.05,111.31,Open weights (restricted use)
+开放权重,美国,2024-04-18,刷新纪录,2024-04-18,Llama 3-70B,Meta AI,121.4,117.61,124.69,Open weights (restricted use)
+开放权重,美国,2024-07-23,刷新纪录,2024-07-23,Llama 3.1-405B,Meta AI,127.92,125.11,130.54,Open weights (restricted use)
+开放权重,美国,2024-12-12,刷新纪录,2024-12-12,Phi-4,Microsoft Research,129.29,126.27,132.05,Open weights (unrestricted)
+开放权重,美国,2025-04-06,刷新纪录,2025-04-06,Llama 4 Maverick,Meta AI,132.2,129.79,134.37,Open weights (restricted use)
+开放权重,美国,2025-08-05,刷新纪录,2025-08-05,gpt-oss-120b,OpenAI,140.26,138.37,142.1,Open weights (unrestricted)
+开放权重,美国,2026-04-02,刷新纪录,2026-04-02,Gemma 4 31B IT,Google DeepMind,144.09,141.72,146.55,Open weights (restricted use)
+开放权重,美国,2026-06-04,刷新纪录,2026-06-04,Nemotron 3 Ultra,Nvidia,146.97,144.93,149.02,Open weights (unrestricted)
+开放权重,美国,2026-07-15,刷新纪录,2026-07-15,Inkling-Small,Thinking Machines,150.72,148.98,152.55,Open weights (unrestricted)
+开放权重,美国,2026-10-05,刷新纪录,2026-10-05,Beam 1.0,Reflection,150.8,148.58,153.04,Open weights (unrestricted)
+开放权重,美国,2026-10-15,刷新纪录,2026-10-15,Muse Spark Open,Meta AI,155.42,153.34,157.64,Open weights (restricted use)
+全部模型,中国,2024-01-01,期初已发布最佳,2023-09-24,Qwen-14B,Alibaba,102.18,93.71,109.75,Open weights (restricted use)
+全部模型,中国,2024-05-07,刷新纪录,2024-05-07,"DeepSeek-V2 (MoE-236B, May 2024)",DeepSeek,120.8,114.31,127.31,Open weights (restricted use)
+全部模型,中国,2024-06-07,刷新纪录,2024-06-07,Qwen2-72B,Alibaba,122.41,118.79,125.59,Open weights (unrestricted)
+全部模型,中国,2024-09-19,刷新纪录,2024-09-19,Qwen2.5-72B,Alibaba,127.22,124.38,129.87,Open weights (unrestricted)
+全部模型,中国,2024-12-26,刷新纪录,2024-12-26,DeepSeek-V3,DeepSeek,131.64,129.14,134.03,Open weights (restricted use)
+全部模型,中国,2025-01-20,刷新纪录,2025-01-20,DeepSeek-R1,DeepSeek,138.57,136.65,140.38,Open weights (unrestricted)
+全部模型,中国,2025-05-28,刷新纪录,2025-05-28,DeepSeek-R1 (May 2025),DeepSeek,140.68,138.91,142.43,Open weights (unrestricted)
+全部模型,中国,2025-07-12,刷新纪录,2025-07-12,Kimi K2 (Jul 2025),Moonshot,141.2,138.2,143.91,Open weights (restricted use)
+全部模型,中国,2025-07-25,刷新纪录,2025-07-25,Qwen3-235B-A22B-Thinking (Jul 2025),Alibaba,143.27,141.37,145.13,Open weights (unrestricted)
+全部模型,中国,2025-09-29,刷新纪录,2025-09-29,DeepSeek-V3.2-Exp,DeepSeek,144.4,142.12,146.79,Open weights (unrestricted)
+全部模型,中国,2025-11-06,刷新纪录,2025-11-06,Kimi K2 Thinking,Moonshot,145.44,143.6,147.27,Open weights (restricted use)
+全部模型,中国,2025-12-01,刷新纪录,2025-12-01,DeepSeek-V3.2,DeepSeek,146.21,144.71,147.69,Open weights (unrestricted)
+全部模型,中国,2026-01-27,刷新纪录,2026-01-27,Kimi K2.5,Moonshot,148.77,147.23,150.39,Open weights (unrestricted)
+全部模型,中国,2026-03-31,刷新纪录,2026-03-31,Qwen 3.6 Plus,Alibaba,148.9,146.86,150.91,API access
+全部模型,中国,2026-04-07,刷新纪录,2026-04-07,GLM-5.1,Z.ai (Zhipu AI),150.63,148.59,152.65,Open weights (unrestricted)
+全部模型,中国,2026-04-20,刷新纪录,2026-04-20,Kimi K2.6,Moonshot,151.72,149.97,153.55,Open weights (unrestricted)
+全部模型,中国,2026-05-19,刷新纪录,2026-05-19,Qwen3.7-Max,Alibaba,154.39,152.41,156.41,API access
+全部模型,中国,2026-07-16,刷新纪录,2026-07-16,Kimi K3,Moonshot,158.37,156.41,160.48,Open weights (non-commercial)
+全部模型,中国,2026-10-17,刷新纪录,2026-10-17,DeepSeek V4.1 Flash 1017,DeepSeek,159.23,157.07,161.6,Open weights (unrestricted)
+全部模型,中国,2026-10-23,刷新纪录,2026-10-23,Kimi K3.1 Pro,Moonshot,160.92,158.72,163.31,Open weights (restricted use)
+全部模型,美国,2024-01-01,期初已发布最佳,2023-03-14,GPT-4 (Mar 2023),OpenAI,121.63,117.88,124.97,API access
+全部模型,美国,2024-01-25,刷新纪录,2024-01-25,GPT-4 Turbo (Nov 2023),OpenAI,124.8,121.62,127.83,API access
+全部模型,美国,2024-02-29,刷新纪录,2024-02-29,Claude 3 Opus,Anthropic,125.6,122.73,128.19,API access
+全部模型,美国,2024-04-09,刷新纪录,2024-04-09,GPT-4 Turbo (Apr 2024),OpenAI,125.91,122.95,128.7,API access
+全部模型,美国,2024-05-13,刷新纪录,2024-05-13,GPT-4o (May 2024),OpenAI,128.11,125.42,130.67,API access
+全部模型,美国,2024-06-20,刷新纪录,2024-06-20,Claude 3.5 Sonnet,Anthropic,130.0,,,API access
+全部模型,美国,2024-09-12,刷新纪录,2024-09-12,o1-mini,OpenAI,135.27,133.09,137.34,API access
+全部模型,美国,2024-12-17,刷新纪录,2024-12-17,o1,OpenAI,141.17,139.55,142.74,API access
+全部模型,美国,2025-03-31,刷新纪录,2025-03-31,Gemini 2.5 Pro (Mar 2025),Google DeepMind,143.95,141.97,145.9,API access
+全部模型,美国,2025-04-16,刷新纪录,2025-04-16,o3,OpenAI,147.03,145.53,148.52,API access
+全部模型,美国,2025-06-10,刷新纪录,2025-06-10,o3-pro,OpenAI,147.43,145.58,149.35,API access
+全部模型,美国,2025-08-07,刷新纪录,2025-08-07,GPT-5,OpenAI,150.0,,,API access
+全部模型,美国,2025-10-07,刷新纪录,2025-10-07,GPT-5 Pro,OpenAI,151.33,149.46,153.31,API access
+全部模型,美国,2025-11-18,刷新纪录,2025-11-18,Gemini 3 Pro,Google DeepMind,152.99,151.36,154.7,API access
+全部模型,美国,2025-12-11,刷新纪录,2025-12-11,GPT-5.2 Pro,OpenAI,157.33,155.02,159.87,API access
+全部模型,美国,2026-03-05,刷新纪录,2026-03-05,GPT-5.4 Pro,OpenAI,160.19,157.76,162.9,API access
+全部模型,美国,2026-04-23,刷新纪录,2026-04-23,GPT-5.5 Pro,OpenAI,162.69,160.06,165.56,API access
+全部模型,美国,2026-06-09,刷新纪录,2026-06-09,Claude Fable 5,Anthropic,163.93,161.53,166.54,API access
+全部模型,美国,2026-07-24,刷新纪录,2026-07-24,Claude Opus 5,Anthropic,164.41,161.98,167.07,API access
+全部模型,美国,2026-09-01,刷新纪录,2026-09-01,Claude Fable 5.1,Anthropic,166.71,164.08,169.58,API access
+全部模型,美国,2026-09-03,刷新纪录,2026-09-03,GPT-6 Astra,OpenAI,168.87,166.01,171.94,API access
+全部模型,美国,2026-11-09,刷新纪录,2026-11-09,Claude Fable 5.2,Anthropic,172.87,169.46,176.52,API access

@@ -4,3 +4,6 @@ chapters/01/data/OpenHarmony_OSIDX_example.csv -text whitespace=trailing-space,s
 chapters/01/data/model-flows-2026-09-13.csv -text
 data/osdi-crosswalk.csv -text
 data/osdi-dictionary.csv -text
+
+# Preserve the frozen review tables and their SHA-256 checksums byte for byte.
+data/editions/v1.0/** -text -whitespace

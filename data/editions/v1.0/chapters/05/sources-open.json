@@ -1,0 +1,86 @@
+{
+  "quadrants.csv": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/data/processed/chapter5/fig-5-3-1_openness_quadrants.csv",
+    "sha256": "faa29a52488561319476c54b94728751b34e11bcfdf87368ed4cb813fd9e389e",
+    "as_of": "2026-09-14",
+    "working_repository": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/fig-5-3-1_openness_quadrants.csv"
+  },
+  "regions.csv": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/data/processed/chapter5/fig-5-3-2_openness_region_structure.csv",
+    "sha256": "7647863d7843514a5c790f24d39310196103a22927f71cb4c4262622a38d7a3b",
+    "as_of": "2026-09-14",
+    "working_repository": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/fig-5-3-2_openness_region_structure.csv"
+  },
+  "publishers.csv": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/data/processed/chapter5/fig-5-3-3_openness_publisher_types.csv",
+    "sha256": "94d63f011007a6c499a08cf946ecb1b6beb98b65a4183c1e7ae37cfc1846be35",
+    "as_of": "2026-09-14",
+    "working_repository": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/fig-5-3-3_openness_publisher_types.csv"
+  },
+  "publication.json": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/standard-publication.json",
+    "sha256": "35b91a43c954a181b538c513db0f269284279851dae000049bd1fa42f7d6a130",
+    "as_of": "2026-10-18",
+    "working_repository": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/standard-publication.json"
+  },
+  "requirements.json": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/standard-requirements.json",
+    "sha256": "c899cd0d20378d6a7c575d7d982fdc69d50396b4d2d61e97df0ef96c65e6577e",
+    "as_of": "2026-10-18",
+    "working_repository": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/standard-requirements.json"
+  },
+  "method.json": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/openness-method.json",
+    "sha256": "2b3cb6a5c5cc38e656dfbb80dca5bfecfd01e94ebc506032fd764b063a3736b2",
+    "as_of": "2026-10-17",
+    "working_repository": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/openness-method.json"
+  },
+  "method_notes.md": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/openness53-methods.md",
+    "sha256": "80577c8fb0f8c42a745e016ee1211352d0d55d1c6880d3b6f87d91f654ecd532",
+    "as_of": "2026-10-22",
+    "working_repository": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/openness53-methods.md"
+  },
+  "cases.json": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/cases.json",
+    "sha256": "467c4e9d7a379bc2cff1e05afaa4950b45b264da8c46aa9da92f69a389263cd4",
+    "as_of": "2026-10-17",
+    "working_repository": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/cases.json"
+  },
+  "matrix884.csv": {
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/chart_data/platform884_level_matrix.csv",
+    "sha256": "26a733aecc1e9f808b67dd5f8090642165c8e3cd5143694d6d5c5bdd9810ad6e",
+    "as_of": "2026-10-17"
+  },
+  "license_review22.csv": {
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/chart_data/platform884_license_grade_differences22.csv",
+    "sha256": "fe5918310f95b9579c52e0b7214471af216363175e807ab347108804c2ab149e",
+    "as_of": "2026-10-17"
+  },
+  "qualification_review1.csv": {
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/chart_data/platform884_qualification_exception1.csv",
+    "sha256": "bd552864c50edfa09b553a6fa05117dd4b4e2feb9bc44bf7fd480316bfb3cbe8",
+    "as_of": "2026-10-17"
+  },
+  "levels.json": {
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/openness53.json",
+    "sha256": "594ebf2713b59c3d9f6993dd2f9f26d63f45ef5df8e98f47ece1fa90c45f2f70",
+    "note": "原文件 standard 下的标题、范围、两轴释义等指定字段。"
+  },
+  "rating884.json.gz": {
+    "source": "https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/openness-evidence-884.json.gz",
+    "sha256": "5995fc3a16db1e0db13f2aeebba96b15c07eff8642ba38a3444d71ab9c759ec5",
+    "as_of": "2026-10-17"
+  },
+  "osdgs.svg": {
+    "source": "https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/assets/osdgs-symbol-compact.svg",
+    "sha256": "7de88d97f2153818823302676d3318a9b504dd9f719ef0961810a01cd3d5977f",
+    "as_of": "2026-11"
+  },
+  "primary_checks.json": {
+    "source": "https://wap.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_eb6516dbd5014ddb9984b77494d6b54c.html",
+    "sha256": "ab0c78590bb72f4aff901f81cb97c254580c42ab814cdc1534f1708e5a549f70",
+    "as_of": "2026-12-03",
+    "note": "独立核对的公告、附件及两套模型原始资料；逐件URL与散列见文件。"
+  }
+}

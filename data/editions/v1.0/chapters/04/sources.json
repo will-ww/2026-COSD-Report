@@ -1,0 +1,224 @@
+{
+ "01": [
+  "OpenHarmony 社区",
+  "开源鸿蒙技术架构总览",
+  "平台文档，12 月 8 日核对",
+  "https://atomgit.com/openharmony/docs/blob/master/zh-cn/OpenHarmony-Overview_zh.md"
+ ],
+ "02": [
+  "OpenHarmony 社区",
+  "6.1 Release 固定标签的源码清单",
+  "3 月 8 日发布，提交 51585d3",
+  "https://atomgit.com/openharmony/manifest/blob/51585d3ad15dde0c809fafa0b0dcf07da3b8aecf/default.xml"
+ ],
+ "03": [
+  "OpenHarmony 社区",
+  "6.1 LTS 固定标签的源码清单",
+  "7 月 31 日公告，提交 2929176",
+  "https://atomgit.com/openharmony/manifest/blob/2929176279e011ade6df28357566d95fa3829e9c/default.xml"
+ ],
+ "04": [
+  "OpenHarmony 社区",
+  "7.0 Release 固定标签的源码清单",
+  "8 月 22 日发布，提交 2cf9dc1",
+  "https://atomgit.com/openharmony/manifest/blob/2cf9dc1ee5c1738f1aa5ef31a96c4de705e8bd1f/default.xml"
+ ],
+ "05": [
+  "OpenHarmony 社区",
+  "发布公告与源码获取说明",
+  "2026 年，6.1 Release、6.1 LTS、7.0 Release",
+  "https://atomgit.com/openharmony"
+ ],
+ "06": [
+  "OpenDigger",
+  "OpenHarmony 项目标签",
+  "固定提交 7411250，核对 12 个平台组织",
+  "https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openharmony.yml"
+ ],
+ "07": [
+  "AtomGit 开放平台",
+  "组织的公开代码仓目录",
+  "12 月 8 日；清单含每一页 URL 与摘要值",
+  "https://api.atomgit.com/api/v5/orgs/openharmony/repos?type=public&repo_type=code&per_page=100&page=1"
+ ],
+ "08": [
+  "ApplicationTPC SIG",
+  "开源鸿蒙原生三方库适配目录",
+  "11 月 4 日 README 最近改动，提交 3ea31a7",
+  "https://atomgit.com/CPF-ApplicationTPC/docs/blob/3ea31a75bcd71d203dc9714cdca189a9a67722a9/README.md"
+ ],
+ "09": [
+  "OpenHarmony-TPC",
+  "三方库组织迁移说明",
+  "目录与迁移公告，12 月 8 日核对",
+  "https://atomgit.com/openharmony-tpc"
+ ],
+ "10": [
+  "Flutter SIG",
+  "Flutter for OpenHarmony 适配与迁移",
+  "项目说明、框架与插件，12 月 8 日核对",
+  "https://atomgit.com/CPF-Flutter"
+ ],
+ "11": [
+  "React Native SIG",
+  "React Native for OpenHarmony 及迁移入口",
+  "分支状态与框架说明，12 月 8 日核对",
+  "https://atomgit.com/CPF-RN"
+ ],
+ "12": [
+  "KMP/CMP SIG",
+  "跨平台逻辑与界面开发文档",
+  "社区项目说明，12 月 8 日核对",
+  "https://atomgit.com/CPF-KMP-CMP/docs"
+ ],
+ "13": [
+  "AtomGit 开放平台",
+  "组织级 PR 列表",
+  "组织、状态、日期过滤与分页规则",
+  "https://atomgit-api-doc.atomgit.com/en/5.pull_requests/114.organization_pull_request_list.html"
+ ],
+ "14": [
+  "新华网",
+  "2026 开源鸿蒙技术大会启幕，三大新版本集中发布",
+  "11 月 30 日，报道 11 月 28 日大会",
+  "https://www.xinhuanet.com/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html"
+ ],
+ "15": [
+  "开源鸿蒙项目群、C114",
+  "开源鸿蒙持续完善技术解决方案",
+  "11 月大会发言；累计兼容性测评等由社区披露",
+  "https://www.c114.com.cn/news/126/a1321825.html"
+ ],
+ "16": [
+  "开放原子开源基金会",
+  "生态大会项目捐赠及电鸿的两个上游",
+  "6 月 25 日",
+  "https://openatom.org/journalism/detail/0uZHDVIiwISV"
+ ],
+ "17": [
+  "开源电鸿项目",
+  "系统组成、五个分支及治理约定",
+  "主仓 README，12 月 8 日核对",
+  "https://atomgit.com/power-iot/dianhong"
+ ],
+ "18": [
+  "南网数字",
+  "投资者关系活动记录表 2026-015，第 2 页",
+  "9 月 2—4 日，答复上半年电鸿产品推广",
+  "https://static.cninfo.com.cn/finalpage/2026-09-04/1225548162.PDF#page=2"
+ ],
+ "19": [
+  "Eclipse Oniro",
+  "下游与上游的维护关系",
+  "关系说明以 6.1 为例，12 月 8 日核对",
+  "https://docs.oniroproject.org/eclipse-oniro-project/openharmony-relationship/"
+ ],
+ "20": [
+  "Eclipse Oniro",
+  "7.0 分支的下游构建清单",
+  "10 月 21 日，提交 204f377",
+  "https://github.com/eclipse-oniro4openharmony/manifest/blob/204f377680d9c210dfa5334dbb7df0720fa26678/oniro.xml"
+ ],
+ "21": [
+  "具身智能项目群",
+  "RoboOH 项目清单与源码入口",
+  "仓目录及 2.0 发布公告，12 月 8 日核对",
+  "https://atomgit.com/openharmony-robot/manifest"
+ ],
+ "22": [
+  "开放原子开源基金会",
+  "项目名录，M-Robots 及开源鸿蒙条目",
+  "12 月 8 日核对",
+  "https://www.openatom.org/projects"
+ ],
+ "23": [
+  "OpenHarmony 社区",
+  "ACTS 软件兼容性测试套件",
+  "7.0 版测试范围与用例",
+  "https://atomgit.com/openharmony/xts_acts/tree/OpenHarmony-v7.0-Release"
+ ],
+ "24": [
+  "OpenDigger",
+  "OpenHarmony 项目影响力分值",
+  "1—11 月，经 12 月 8 日回查",
+  "https://oss.open-digger.cn/companies/huawei/openharmony/openrank.json"
+ ],
+ "25": [
+  "OpenDigger",
+  "OpenHarmony 项目参与账号",
+  "11 月与期间账号分别去重",
+  "https://oss.open-digger.cn/companies/huawei/openharmony/participants.json"
+ ],
+ "26": [
+  "开放原子项目组",
+  "ArkUI-X 跨平台技术与源码",
+  "技术路线、支持平台",
+  "https://gitee.com/arkui-x"
+ ],
+ "27": [
+  "OneConnect 社区",
+  "统一互联的项目清单与分仓",
+  "12 月 8 日核对",
+  "https://atomgit.com/ohos-oneconnect/manifest"
+ ],
+ "28": [
+  "Eclipse Oniro",
+  "构建 Oniro",
+  "示例选用 7.0 分支与 oniro.xml",
+  "https://docs.oniroproject.org/device-development/building-oniro/"
+ ],
+ "29": [
+  "GOSD 2026 编写组",
+  "第四章 RISC-V 与 PyTorch 研究数据",
+  "用于借鉴核心与生态、维护与复用关系的表达",
+  "https://github.com/will-ww/2026-GOSD-Report/tree/main/reports/print-v1.1/upstream-source/GOSD_2026_Chapter_4_Integrated_Source_v0.1/GOSD_2026_Chapter_4_v0.1/inputs"
+ ],
+ "30": [
+  "OpenHarmony 社区",
+  "RISC-V 特别兴趣组",
+  "系统构建与软件包入口，12 月 8 日核对",
+  "https://atomgit.com/openharmony-sig/riscv"
+ ],
+ "31": [
+  "Cordova SIG",
+  "面向 OpenHarmony 的 Cordova 平台适配",
+  "框架与插件仓各自维护",
+  "https://atomgit.com/CPF-Cordova/cordova-openharmony"
+ ],
+ "32": [
+  "OpenHarmony 社区",
+  "OHPM 三方库中心仓",
+  "应用开发者按包名检索发布物及安装文档",
+  "https://ohpm.openharmony.cn/#/cn/home"
+ ],
+ "33": [
+  "OpenHarmony 社区",
+  "项目品牌视觉规范与官方图形",
+  "页面及官网图标，12 月 8 日核对",
+  "https://www.openharmony.cn/"
+ ],
+ "34": [
+  "ApplicationTPC SIG",
+  "ImageKnife 的维护与迁移说明",
+  "原仓 README，12 月 8 日核对",
+  "https://atomgit.com/CPF-ApplicationTPC/ImageKnife"
+ ],
+ "35": [
+  "ApplicationTPC SIG",
+  "ImageKnife Pro 应用图片库",
+  "当前维护仓与程序接口，12 月 8 日核对",
+  "https://atomgit.com/CPF-ApplicationTPC/imageknifepro"
+ ],
+ "36": [
+  "GitNext 维护者",
+  "GitNext 项目标识与鸿蒙客户端说明",
+  "项目 README，12 月 8 日核对",
+  "https://atomgit.com/OpenHarmonyPCDeveloper/GitNext"
+ ],
+ "37": [
+  "狮偶项目组",
+  "OpenBlock 上游与开源鸿蒙 SIG 集成入口",
+  "上游组织页面直接列出鸿蒙适配仓",
+  "https://gitee.com/openblock"
+ ]
+}

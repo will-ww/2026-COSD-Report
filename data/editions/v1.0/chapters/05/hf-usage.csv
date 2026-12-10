@@ -1,0 +1,6 @@
+﻿5.1页,对象,期间或时间说明,占比（%）,原文精度,分母,来源
+2,智能体、工具和模型上下文协议（MCP）基础设施,2024 全年,3,正文值,HF 公开新建 Spaces 中可由元数据识别用途者，每个时段分别取分母,https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026#what-apps-are-people-building-on-the-hub
+2,智能体、工具和模型上下文协议（MCP）基础设施,2026-01 至 2026-09,20,约数,HF 公开新建 Spaces 中可由元数据识别用途者，每个时段分别取分母,https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026#what-apps-are-people-building-on-the-hub
+3,个人账号发布的数据集,秋季报告未为发布主体比例单列统计日；报告描述的累计下载变化截至 2026-09。,81,正文值,HF 平台数据集数,https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026#open-datasets
+3,组织账号发布的数据集,秋季报告未为发布主体比例单列统计日；报告描述的累计下载变化截至 2026-09。,19,正文值,HF 平台数据集数,https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026#open-datasets
+3,组织发布的数据集获得的下载量,秋季报告未为发布主体比例单列统计日；报告描述的累计下载变化截至 2026-09。,50,原文约一半,HF 平台数据集累计下载次数,https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026#open-datasets

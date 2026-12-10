@@ -1,0 +1,308 @@
+[
+ {
+  "org": "CPF-ApplicationTPC",
+  "month": "10",
+  "complete": true,
+  "rawreturned": 468,
+  "distinct": 468,
+  "repos": 113,
+  "authors": 47,
+  "top": [
+   [
+    "openharmony_tpc_samples",
+    161
+   ],
+   [
+    "cicd",
+    28
+   ],
+   [
+    "tpc_c_cplusplus",
+    20
+   ],
+   [
+    "lottie_turbo",
+    14
+   ],
+   [
+    "ohos_webrtc",
+    13
+   ]
+  ]
+ },
+ {
+  "org": "CPF-ApplicationTPC",
+  "month": "11",
+  "complete": true,
+  "rawreturned": 1039,
+  "distinct": 1039,
+  "repos": 137,
+  "authors": 57,
+  "top": [
+   [
+    "openharmony_tpc_samples",
+    361
+   ],
+   [
+    "tpc_c_cplusplus",
+    175
+   ],
+   [
+    "cicd",
+    37
+   ],
+   [
+    "ohos_webrtc",
+    22
+   ],
+   [
+    "ohos_ijkplayer",
+    17
+   ]
+  ]
+ },
+ {
+  "org": "CPF-Flutter",
+  "month": "10",
+  "complete": true,
+  "rawreturned": 890,
+  "distinct": 890,
+  "repos": 211,
+  "authors": 39,
+  "top": [
+   [
+    "flutter_flutter",
+    184
+   ],
+   [
+    "manifest",
+    82
+   ],
+   [
+    "flutter_packages",
+    67
+   ],
+   [
+    "flutter_engine",
+    37
+   ],
+   [
+    "tests",
+    20
+   ]
+  ]
+ },
+ {
+  "org": "CPF-Flutter",
+  "month": "11",
+  "complete": true,
+  "rawreturned": 1275,
+  "distinct": 1275,
+  "repos": 257,
+  "authors": 41,
+  "top": [
+   [
+    "flutter_flutter",
+    318
+   ],
+   [
+    "manifest",
+    91
+   ],
+   [
+    "flutter_packages",
+    73
+   ],
+   [
+    "tests",
+    69
+   ],
+   [
+    "flutter_samples",
+    52
+   ]
+  ]
+ },
+ {
+  "org": "CPF-RN",
+  "month": "10",
+  "complete": true,
+  "rawreturned": 2341,
+  "distinct": 2341,
+  "repos": 242,
+  "authors": 68,
+  "top": [
+   [
+    "rnt",
+    517
+   ],
+   [
+    "ohos_react_native",
+    240
+   ],
+   [
+    "usage-docs",
+    68
+   ],
+   [
+    "rnoh_test",
+    51
+   ],
+   [
+    "rntpc_react-native-gesture-handler",
+    36
+   ]
+  ]
+ },
+ {
+  "org": "CPF-RN",
+  "month": "11",
+  "complete": true,
+  "rawreturned": 2457,
+  "distinct": 2457,
+  "repos": 259,
+  "authors": 68,
+  "top": [
+   [
+    "rnt",
+    562
+   ],
+   [
+    "ohos_react_native",
+    253
+   ],
+   [
+    "usage-docs",
+    79
+   ],
+   [
+    "rnoh_test",
+    56
+   ],
+   [
+    "rntpc_react-native-gesture-handler",
+    44
+   ]
+  ]
+ },
+ {
+  "org": "CPF-KMP-CMP",
+  "month": "10",
+  "complete": true,
+  "rawreturned": 371,
+  "distinct": 371,
+  "repos": 57,
+  "authors": 42,
+  "top": [
+   [
+    "docs",
+    65
+   ],
+   [
+    "compose-multiplatform-core",
+    45
+   ],
+   [
+    "kotlin",
+    40
+   ],
+   [
+    "kmp-thirdlibdemo",
+    35
+   ],
+   [
+    "akinterop",
+    25
+   ]
+  ]
+ },
+ {
+  "org": "CPF-KMP-CMP",
+  "month": "11",
+  "complete": true,
+  "rawreturned": 981,
+  "distinct": 981,
+  "repos": 73,
+  "authors": 54,
+  "top": [
+   [
+    "kotlin",
+    97
+   ],
+   [
+    "compose-multiplatform-core",
+    92
+   ],
+   [
+    "kmp-thirdlibdemo",
+    90
+   ],
+   [
+    "docs",
+    89
+   ],
+   [
+    "akinterop",
+    36
+   ]
+  ]
+ },
+ {
+  "org": "CPF-Cordova",
+  "month": "10",
+  "complete": true,
+  "rawreturned": 6,
+  "distinct": 6,
+  "repos": 4,
+  "authors": 3,
+  "top": [
+   [
+    "cordova-openharmony",
+    2
+   ],
+   [
+    "hcordova",
+    2
+   ],
+   [
+    "cordova-plugin-camera",
+    1
+   ],
+   [
+    "manifest",
+    1
+   ]
+  ]
+ },
+ {
+  "org": "CPF-Cordova",
+  "month": "11",
+  "complete": true,
+  "rawreturned": 8,
+  "distinct": 8,
+  "repos": 8,
+  "authors": 2,
+  "top": [
+   [
+    "cordova-plugin-nativestorage",
+    1
+   ],
+   [
+    "cordova-plugin-screen-orientation",
+    1
+   ],
+   [
+    "cordova-plugin-device-motion",
+    1
+   ],
+   [
+    "cordova-plugin-battery-status",
+    1
+   ],
+   [
+    "cordova-sqlite-storage",
+    1
+   ]
+  ]
+ }
+]

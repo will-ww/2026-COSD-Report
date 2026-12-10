@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>121　415 个中国版本中，怎样找出 56 个“双高”？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="436.783 444.983 455.0198 460.0054 468.2054 476.4054 484.6054 492.8054 501.0054 509.2054 517.4054 525.6054 533.8054" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">附录A　指标体系与数据来源</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="522.57 529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">121</text>
+<text x="52.001 62.301 74.9391 81.5414 91.8414 102.1414 112.4414 122.7414 133.0414 143.3414" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">附录A　／　开放模型</text>
+<text x="417.108 422.241 425.0685 430.2015 438.9015 445.6005 448.6368 454.0221 456.6669 461.6868 469.1949 477.8949 486.5949 495.2949 500.4279 505.5609 510.6939 515.8269 518.6544 523.7874 528.9204 531.7479 536.8809" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">5.3　O-View　・　2026.11.11</text>
+<text x="52.001 59.8291 66.3701 72.2148 78.6503 85.9193 91.8589 98.2628 104.0653 112.2626 122.8126 128.6679 136.8863 149.7995 155.6548 163.8732 174.4232 184.9732 195.5232 208.4364 214.2917 220.1469 228.3654 238.9153 249.4654 260.0154 270.5654 281.1154 291.6654 302.2154 315.1286 320.9838 326.8391 335.0575 345.6076 356.1576 366.7076 377.2576 387.8076 398.3576 408.9075 419.4575 430.0075 440.5575 451.1075 461.6575 472.2075 482.7574 493.3074 503.8574 514.4074 524.9574" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">OpenGauge的11月11日快照有889个受评版本，其中415个归属中国发布团队。每个版本在矩阵中只</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">计一次。按行加总看材料，按列加总看许可。</text>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501" y="211.003" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">中国受评版本</text>
+<text x="266.603 271.0985 275.594 281.9039" y="211.003" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">415个</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-204.08481V-229.08513H290.00373V-204.08481ZM290.00373-229.08513" fill="#24463e"/>
+<text x="59.001 68.101" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">等级</text>
+<text x="109.625 116.632" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O1</text>
+<text x="146.626 153.633" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O2</text>
+<text x="185.626 192.633" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O3</text>
+<text x="222.627 229.634" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O4</text>
+<text x="263.803 272.903" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">合计</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-229.08513V-254.78546H290.00373V-229.08513ZM290.00373-254.78546" fill="#f3f6f1"/>
+<text x="59.001 64.4053" y="267.219" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L1</text>
+<text x="116.812" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<text x="153.813" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="192.813" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">7</text>
+<text x="229.814" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="276.814" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">9</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-254.78546V-280.48579H290.00373V-254.78546ZM290.00373-280.48579" fill="#ffffff"/>
+<text x="59.001 64.4053" y="292.92" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2</text>
+<text x="111.623 116.8122" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">47</text>
+<text x="153.813" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">4</text>
+<text x="182.435 187.6243 192.8135" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">287</text>
+<text x="229.814" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="266.436 271.6252 276.8145" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">338</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-280.48579V-306.18614H290.00373V-280.48579ZM290.00373-306.18614" fill="#f3f6f1"/>
+<text x="59.001 64.4053" y="318.62" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3</text>
+<text x="111.623 116.8122" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">12</text>
+<text x="153.813" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="187.624 192.8133" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">54</text>
+<text x="229.814" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="271.625 276.8143" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">66</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-306.18614V-331.88648H290.00373V-306.18614ZM290.00373-331.88648" fill="#ffffff"/>
+<text x="59.001 64.4053" y="344.32" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L4</text>
+<text x="116.812" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="153.813" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="192.813" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<text x="229.814" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="276.814" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-331.88648V-357.5868H290.00373V-331.88648ZM290.00373-357.5868" fill="#f3f6f1"/>
+<text x="59.001 64.4053" y="370.021" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L5</text>
+<text x="116.812" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="153.813" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="192.813" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="229.814" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="276.814" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-357.5868V-383.2871H290.00373V-357.5868ZM290.00373-383.2871" fill="#f6e8e1"/>
+<text x="59.001 68.351" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">合计</text>
+<text x="110.968 116.4845" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">61</text>
+<text x="153.485" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">4</text>
+<text x="181.453 186.9695 192.486" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">350</text>
+<text x="229.486" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">0</text>
+<text x="265.454 270.9705 276.487" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">415</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-383.2871H290.00373"/>
+<text x="304.004 316.104 328.204 340.304 352.404 364.504" y="211.003" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">全球受评版本</text>
+<text x="518.606 523.1015 527.597 533.9069" y="211.003" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">889个</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M304.0039-204.08481V-229.08513H542.00698V-204.08481ZM542.00698-229.08513" fill="#24463e"/>
+<text x="311.004 320.104" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">等级</text>
+<text x="361.629 368.636" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O1</text>
+<text x="398.629 405.636" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O2</text>
+<text x="437.63 444.637" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O3</text>
+<text x="474.63 481.637" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">O4</text>
+<text x="515.807 524.907" y="241.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">合计</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M304.0039-229.08513V-254.78546H542.00698V-229.08513ZM542.00698-254.78546" fill="#f3f6f1"/>
+<text x="311.004 316.4083" y="267.219" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L1</text>
+<text x="363.626 368.8152" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">18</text>
+<text x="405.816" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="439.627 444.8163" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">53</text>
+<text x="481.817" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="523.628 528.8173" y="267.219" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">72</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M304.0039-254.78546V-280.48579H542.00698V-254.78546ZM542.00698-280.48579" fill="#ffffff"/>
+<text x="311.004 316.4083" y="292.92" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L2</text>
+<text x="358.437 363.6263 368.8155" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">196</text>
+<text x="405.816" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">8</text>
+<text x="434.438 439.6273 444.8165" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">438</text>
+<text x="481.817" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="518.439 523.6282 528.8175" y="292.92" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">642</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M304.0039-280.48579V-306.18614H542.00698V-280.48579ZM542.00698-306.18614" fill="#f3f6f1"/>
+<text x="311.004 316.4083" y="318.62" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L3</text>
+<text x="363.626 368.8152" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">55</text>
+<text x="405.816" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="434.438 439.6273 444.8165" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">101</text>
+<text x="481.817" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="518.439 523.6282 528.8175" y="318.62" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">157</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M304.0039-306.18614V-331.88648H542.00698V-306.18614ZM542.00698-331.88648" fill="#ffffff"/>
+<text x="311.004 316.4083" y="344.32" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L4</text>
+<text x="368.815" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<text x="405.816" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="444.8161" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">6</text>
+<text x="481.817" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="528.818" y="344.32" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">8</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M304.0039-331.88648V-357.5868H542.00698V-331.88648ZM542.00698-357.5868" fill="#f3f6f1"/>
+<text x="311.004 316.4083" y="370.021" fill="#173c37" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">L5</text>
+<text x="368.815" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="405.816" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="444.8161" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">9</text>
+<text x="481.817" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<text x="523.628 528.8173" y="370.021" fill="#1f2c2a" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">10</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M304.0039-357.5868V-383.2871H542.00698V-357.5868ZM542.00698-383.2871" fill="#f6e8e1"/>
+<text x="311.004 320.354" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">合计</text>
+<text x="357.455 362.9715 368.488" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">272</text>
+<text x="399.972 405.4885" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">10</text>
+<text x="433.456 438.9725 444.489" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">607</text>
+<text x="481.49" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">0</text>
+<text x="517.457 522.9735 528.49" y="395.721" fill="#973b2d" font-size="9.35" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">889</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M304.0039-383.2871H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-425.08766V-493.08854H542.00698V-425.08766ZM542.00698-493.08854" fill="#173c37"/>
+<text x="65.001 77.981 90.961 108.935 122.443 135.423 148.403" y="478.966" fill="#ffffff" font-size="22" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">354/415</text>
+<text x="65.001 73.851 82.701 91.551 100.401 109.251 118.101 126.951 135.801 140.7127 145.6245 148.0848 152.9965" y="498.686" fill="#c8d8cf" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">中国组内高开放　85.3%</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#527b6d" d="M215.33576-438.08784V-480.08836"/>
+<text x="228.336 241.316 254.296 272.27 285.778 298.758 311.738" y="478.966" fill="#ffffff" font-size="22" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">354/617</text>
+<text x="228.336 237.186 246.036 254.886 263.736 272.586 281.436 290.286 299.136 307.986 312.8977 317.8095 320.2698 325.1815" y="498.686" fill="#c8d8cf" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">中国占全球高开放　57.4%</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#527b6d" d="M378.67189-438.08784V-480.08836"/>
+<text x="391.672 404.652 422.626 436.134 449.114 462.094" y="478.966" fill="#ffffff" font-size="22" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">56/415</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-513.0888H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-531.789C67.65085-527.8401 64.44969-524.639 60.50076-524.639 56.55183-524.639 53.35068-527.8401 53.35068-531.789 53.35068-535.738 56.55183-538.93917 60.50076-538.93917 64.44969-538.93917 67.65085-535.738 67.65085-531.789ZM60.50076-531.789"/>
+<text x="57.993" y="556.757" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501 203.051 214.601" y="558.007" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">先按材料条件筛选，再看许可</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 145.0335 150.7645 161.1845 167.697 173.428 183.848 190.3605 198.759 209.179 219.599 230.019 243.1065 248.8375 257.236 267.656 278.0761 288.496 298.916 309.336 319.756 332.8436 340.8357 349.2342 362.3218 368.0528 376.4513 386.8713 397.2913 407.7113 420.7988 426.5298 434.9283 445.3483 455.7683 466.1884 476.6084 487.0284 497.4484 507.8684 518.2884 528.7084" y="578.807" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">中国样本中，L3、L4、L5三行合计68个。扣除只达到O1的12个，剩下56个。全球按同样方法得</text>
+<text x="76.001 89.0885 94.8195 100.5505 108.949 119.369 129.789 140.209 150.629 161.049 171.469 181.889 194.9765 200.7075 206.4385 209.8459 215.5769 225.1945" y="594.808" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">到117个，中国占其中的47.9%。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-620.09017H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-638.7904C67.65085-634.8415 64.44969-631.6403 60.50076-631.6403 56.55183-631.6403 53.35068-634.8415 53.35068-638.7904 53.35068-642.7393 56.55183-645.9405 60.50076-645.9405 64.44969-645.9405 67.65085-642.7393 67.65085-638.7904ZM60.50076-638.7904"/>
+<text x="57.993" y="663.758" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="76.001 87.551 99.101 113.5385 120.3415 130.0319 141.5819 153.1319 164.6819 176.2319 183.0349 189.8378 193.7071 200.51 214.5548 228.9923 235.7953 242.5982 246.4674 253.2704 267.3152 278.8652 290.4152 301.9652 313.5152 325.0652" y="665.008" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">同样是56个版本，13.5%和15.8%各回答什么？</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 148.941 159.361 169.781 180.201 190.621 201.041 211.461 221.881 232.301 242.721 253.141 263.561 276.6485 282.3795 290.778 301.198 314.2856 320.0166 325.7476 331.4786 341.8986 352.3186 365.4061 371.1371 376.8681 380.2754 386.0064 395.6241" y="701.809" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">版本中，有多少也备齐较高等级的材料，用56除以354，得到15.8%。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="52.001 65.9014 79.8018 99.6022 123.2022 146.8022 170.4022 194.0022 217.6022 241.2022 264.8022 288.4022 312.0022 335.6022 365.1022 379.0026 398.803 422.4031 446.0031 469.6031 493.2031 516.8031" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">415个中国版本中，怎样找出56个“双高”？</text>
+<text x="52.001 60.351 68.701 77.051 85.401 93.751 102.101 110.451 118.801 127.151 135.501 143.851 152.201 160.551 168.901 177.251 185.601 193.951 202.301 210.651 219.001 227.351 235.701 244.051 252.401 260.751 266.9467 271.5809 276.0565 282.2522 286.8865 295.2365 303.5865 311.9365 320.2865 328.6365 336.9865 345.3365 349.8706 354.5048 358.9804 363.5145 368.1487 376.4987 384.8487 393.1987 401.5487 409.8987 418.2487 426.5988 434.9488 443.2988 451.6488 459.9988" y="424.005" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">计数单位为模型发布版本。全球样本包含中国。高开放取O2–O4，材料高完整取L3–L5，双高为两个范围的交集。</text>
+<text x="391.705 400.555 409.405 418.255 427.105 435.955 444.805 453.655 458.5667 463.4785 465.9388 470.8505" y="498.706" fill="#c8d8cf" font-size="8.85" font-family="Noto Sans CJK SC" xml:space="preserve">中国组内双高　13.5%</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 148.941 159.361 169.781 180.201 190.621 201.041 211.461 221.881 232.301 242.721 253.141 258.872 267.2705 277.6905 288.1105 293.8415 299.5725 305.3035 315.7235 326.1435 336.5635 342.2945 348.0255 351.4329 357.1639 366.7815 377.2015 387.6215 398.0415 408.4615 418.8815 429.3016 439.7216 447.7137 456.1122 466.5322 476.9522 487.3722 497.7922 508.2123" y="685.809" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">问中国全部受评版本中有多少双高，用56除以415，得到13.5%。问许可已达到O2及以上的中国</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 88.1225 93.2375 97.808 102.8405 108.5248 113.1695 118.1773 122.7148 129.125 137.375 145.625 153.875 162.125 170.375 178.625 186.875 195.125 203.375 211.625 219.875 228.125 236.375 244.625 252.875 261.125 269.375 277.625 285.875 290.4538 295.0325 299.6113 306.038 316.136 320.7148 327.1415 337.2395 341.8183 348.245 356.495 364.745" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">OpenGauge逐版分级记录、地区与发布方复算表　・　2026年11月11日快照</text>
+<text x="511.205 519.955 525.1175 532.2662" y="557.507" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第95页</text>
+<text x="506.043 514.793 519.9555 525.118 532.2667" y="664.508" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第128页</text>
+</g>
+</g>
+</svg>

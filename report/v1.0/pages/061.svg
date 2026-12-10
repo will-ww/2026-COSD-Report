@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>44　CANN 的新仓库交付了哪些可复用的工具？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1.01548,0,0,-1.01548,52,424.4832)" d="M0 0H482.53V225H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1.01548,0,0,-1.01548,52,424.4832)" d="M0 0H482.53V225H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,839.7028)" d="M56.38 408.89H538.91V633.89H56.38Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,839.7028)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_5">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,839.7028)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,839.7028)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_7">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_8">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-37.61021H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M56.69363-36.61806H85.04045V-38.65903H56.69363Z" fill="#38564e"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M87.02472-36.61806H93.82799V-38.65903H87.02472Z" fill="#bf0002"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M68.45753-197.54299C68.45753-194.17702 65.72896-191.44844 62.36299-191.44844 58.99702-191.44844 56.26845-194.17702 56.26845-197.54299 56.26845-200.90895 58.99702-203.63753 62.36299-203.63753 65.72896-203.63753 68.45753-200.90895 68.45753-197.54299ZM62.36299-197.54299" fill="#38564e"/>
+<text x="56.0447" y="210.4018" fill="#ffffff" font-size="8.1238" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">1</text>
+<text x="69.8775 81.0478 92.2181 105.924 113.2517 120.4119 128.7784 139.6806 150.8509 162.0212 173.1915 184.3617 195.532 206.7023 217.8726 229.0429" y="210.747" fill="#173c37" font-size="11.1703" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">新仓在CANN全部协作中占多少？</text>
+<text x="473.5785 481.7532 491.7589 497.8244 502.8927 507.4214 512.408 517.5743 522.1766 527.1631 533.4985" y="210.747" fill="#4d605b" font-size="8.1746" font-family="Noto Sans CJK SC" xml:space="preserve">月度OpenRank分</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M56.69363-214.49437H209.76647V-265.51866H56.69363Z" fill="#f8eee8"/>
+<text x="58.6514 67.8923 73.1482 82.3891 91.63 100.871 106.1268" y="249.1758" fill="#ac3127" font-size="15.6892" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">9,572.4</text>
+<text x="58.6514 66.9276 75.2037 83.4799 91.7561 100.0322 108.3084" y="265.7281" fill="#4d605b" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">新仓全年测算分</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M221.1052-214.49437H374.17805V-265.51866H221.1052Z" fill="#eff4ef"/>
+<text x="225.6075 234.8484 244.0894 249.3452 258.5862" y="249.1758" fill="#36584c" font-size="15.6892" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">22.2%</text>
+<text x="225.6075 235.7376 241.0177 246.0497 252.0333 259.8708 268.147 276.4232 284.6993 292.9755" y="265.7281" fill="#4d605b" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">占CANN全部项目分</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M385.51679-214.49437H538.5896V-265.51866H385.51679Z" fill="#eff4ef"/>
+<text x="392.5646 401.8055 411.0465 416.3023 425.5433" y="249.1758" fill="#36584c" font-size="15.6892" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">34.6%</text>
+<text x="392.5646 397.1579 403.605 411.8812 420.1573 428.4335 436.7097 444.9858 453.262 461.5382" y="265.7281" fill="#4d605b" font-size="8.2762" font-family="Noto Sans CJK SC" xml:space="preserve">11月当月的新仓占比</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d8dfd5" d="M88.44206-389.96125H535.188"/>
+<text x="75.6353" y="406.2594" fill="#4d605b" font-size="7.2607" font-family="Noto Sans CJK SC" xml:space="preserve">0</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d8dfd5" d="M88.44206-348.6185H535.188"/>
+<text x="61.5273 65.5569 67.5754 71.6051 75.6348" y="364.2764" fill="#4d605b" font-size="7.2607" font-family="Noto Sans CJK SC" xml:space="preserve">3,000</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".4" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#d8dfd5" d="M88.44206-307.2758H535.188"/>
+<text x="61.5273 65.5569 67.5754 71.6051 75.6348" y="322.2944" fill="#4d605b" font-size="7.2607" font-family="Noto Sans CJK SC" xml:space="preserve">6,000</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M90.70982-376.3329H112.39513V-389.96125H90.70982Z" fill="#adbcb1"/>
+<text x="92.1866 96.2445" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">1月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M128.26937-369.63996H149.95467V-389.96125H128.26937Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M128.26937-369.62919H149.95467V-369.63996H128.26937Z" fill="#ac3127"/>
+<text x="130.3281 134.3859" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">2月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M165.82889-361.47126H187.51419V-389.96125H165.82889Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M165.82889-361.14045H187.51419V-361.47126H165.82889Z" fill="#ac3127"/>
+<text x="168.4685 172.5263" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">3月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M203.38843-356.7895H225.07373V-389.96125H203.38843Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M203.38843-355.0969H225.07373V-356.7895H203.38843Z" fill="#ac3127"/>
+<text x="206.6099 210.6678" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">4月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M240.94797-352.3705H262.63328V-389.96125H240.94797Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M240.94797-348.87846H262.63328V-352.3705H240.94797Z" fill="#ac3127"/>
+<text x="244.7513 248.8092" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">5月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M278.5075-348.62168H300.19285V-389.96125H278.5075Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M278.5075-341.44618H300.19285V-348.62168H278.5075Z" fill="#ac3127"/>
+<text x="282.8918 286.9496" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">6月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M316.06706-346.92228H337.75236V-389.96125H316.06706Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M316.06706-335.8738H337.75236V-346.92228H316.06706Z" fill="#ac3127"/>
+<text x="321.0332 325.0911" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">7月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M353.6266-345.29H375.3119V-389.96125H353.6266Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M353.6266-331.6498H375.3119V-345.29H353.6266Z" fill="#ac3127"/>
+<text x="359.1736 363.2315" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">8月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M391.18614-344.11024H412.87144V-389.96125H391.18614Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M391.18614-326.0448H412.87144V-344.11024H391.18614Z" fill="#ac3127"/>
+<text x="397.315 401.3729" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">9月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M428.74568-343.0469H450.43098V-389.96125H428.74568Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M428.74568-323.03694H450.43098V-343.0469H428.74568Z" fill="#ac3127"/>
+<text x="433.4265 437.4844 441.5422" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">10月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M466.3052-337.8481H487.9905V-389.96125H466.3052Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M466.3052-310.31205H487.9905V-337.8481H466.3052Z" fill="#ac3127"/>
+<text x="471.5679 475.6258 479.6837" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">11月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M503.86476-335.24253H525.55007V-389.96125H503.86476Z" fill="#adbcb1"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M503.86476-306.3296H525.55007V-335.24253H503.86476Z" fill="#ac3127"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".6" stroke-linecap="butt" stroke-dasharray="3.96854,2.83466" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#79563f" d="M501.8805-303.4949H527.53439"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".6" stroke-linecap="butt" stroke-dasharray="3.96854,2.83466" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#79563f" d="M501.8805-303.4949V-389.96125"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".6" stroke-linecap="butt" stroke-dasharray="3.96854,2.83466" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#79563f" d="M527.53439-303.4949V-389.96125"/>
+<text x="509.7083 513.7662 517.8241" y="416.5645" fill="#4d605b" font-size="7.3115" font-family="Noto Sans CJK SC" xml:space="preserve">12月</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M90.70982-277.42436H101.76506V-284.7945H90.70982Z" fill="#adbcb1"/>
+<text x="101.2539 109.1746 117.0953 125.0161" y="295.6655" fill="#4d605b" font-size="7.9207" font-family="Noto Sans CJK SC" xml:space="preserve">往年建仓</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M186.52208-277.42436H197.57732V-284.7945H186.52208Z" fill="#ac3127"/>
+<text x="198.55 202.946 207.3421 211.7381 217.9083 225.8291 233.7498" y="295.6655" fill="#4d605b" font-size="7.9207" font-family="Noto Sans CJK SC" xml:space="preserve">2026年建仓</text>
+<text x="421.455 425.7101 432.5643 436.8194 442.7919 450.4588 458.1257 465.7926 473.4594 481.1263 488.7932 496.4601 500.7152 506.6877 514.3545 522.0214 529.6883" y="295.6655" fill="#4d605b" font-size="7.6669" font-family="Noto Sans CJK SC" xml:space="preserve">1—11月为实绩　・　12月为测算</text>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-433.33186H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M68.45753-454.64869C68.45753-451.2827 65.72896-448.5541 62.36299-448.5541 58.99702-448.5541 56.26845-451.2827 56.26845-454.64869 56.26845-458.01463 58.99702-460.74324 62.36299-460.74324 65.72896-460.74324 68.45753-458.01463 68.45753-454.64869ZM62.36299-454.64869" fill="#38564e"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M56.69363-474.43479H293.3896V-620.70437H56.69363Z" fill="#eff4ef"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M64.20552-521.4905H283.32646"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" d="M301.61018-474.43479H538.3061V-620.70437H301.61018Z" fill="#f6f3eb"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M309.1221-521.4905H528.24307"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-637.1455H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-742.87918H538.5896"/>
+<path transform="matrix(1.01548,0,0,-1.01548,-5.252754,7.0375978)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M56.69363-770.0921H538.5896"/>
+<g clip-path="url(#clip_5)">
+<g clip-path="url(#clip_6)">
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="443.606 451.806 460.006 468.206 476.406 484.606 492.806 501.006 509.206 517.406 525.606 533.806" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">第三章　中国开源影响力榜</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">44</text>
+<text x="52.001 58.078 61.4255 67.5025 77.8025 88.1025 98.4025 108.7025 119.0025 129.3025 139.6025 149.9025" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3.5　新势力仓库与项目</text>
+<text x="378.167 383.5175 386.7365 392.609 397.7507 403.3274 408.5822 411.227 416.8037 421.9976 430.6976 439.3976 448.0976 453.8048 459.3815 465.8978 472.4141 481.1141 489.8141 498.5141 507.2141 515.9141 524.6141 533.3141" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">E‑Ranking　／　CANN　・　实绩与测算</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 159.8642 168.0827 178.6327 189.1827 199.7327 210.2827 220.8327 231.3827 241.9327 252.4827 263.0327 275.9459 282.6768 289.0912 296.7188 306.7097 317.2597 327.8097 338.3597 348.9097 359.4597 370.0097 380.5597 391.1097 404.0229 409.8781 418.0966 428.6466 439.1965 449.7465 460.2965 470.8465 481.3965 491.9465 502.4965 513.0465 523.5964" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">上页只看入围三十强的9个仓库。把范围扩大到CANN公开目录，可以找到60个今年新建的仓库，其中</text>
+<text x="52.001 57.8563 66.0747 76.6247 87.1747 97.7247 108.2747 118.8247 129.3747 139.9247 152.8379 158.6931 166.9116 177.4616 188.0116 198.5616 209.1116 219.6616 230.2116 240.7616 251.3116 261.8616 272.4116 282.9616 293.5116 304.0616 316.9748 322.8301 328.6853 331.6182 337.4735 347.1901" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">59个已有协作分。到11月，新仓库占项目当月影响分的34.6%。</text>
+<text x="52.001 62.2214 66.8556 69.7531 74.3873 79.0216 87.3716 95.7216 104.0716 112.4216 120.7716 129.1216 137.4716 145.8216 154.1716 162.5216 170.8716 179.2216 187.5716 195.9216 204.2716 212.6216 222.842 227.4762 233.9809 242.3309 250.6809 259.0309 269.2513 273.8855 278.5198 280.8411 285.4753 295.0361 303.3861 311.7361 320.0861 330.3065 335.6338 340.7106 346.7477 354.6551 363.0051 371.3551 379.7052 388.0552 396.4052 404.7552 413.1052 421.4552 429.8052 438.1552 446.5052 451.1394 455.7737 458.095 462.7292 472.2899 480.64 488.99 497.34 507.5604 512.1946 518.6993 527.0493" y="440.006" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">图3‑16　全年测算先按月合并新仓库，再估计12月。图中22.2%的分母为CANN全部仓库的全年测算分，34.6%的分母为11月当</text>
+<text x="52.001 60.351 68.701" y="452.056" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">月分。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M66.00082-452.338C66.00082-448.47193 62.86682-445.33793 59.00075-445.33793 55.13466-445.33793 52.00066-448.47193 52.00066-452.338 52.00066-456.2041 55.13466-459.3381 59.00075-459.3381 62.86682-459.3381 66.00082-456.2041 66.00082-452.338ZM59.00075-452.338" fill="#38564e"/>
+<text x="56.552" y="477.206" fill="#ffffff" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="72.001 83.051 94.101 105.151 116.201 127.251 138.301 149.351 160.401 171.451 182.501 193.551 204.601 215.651 226.701 237.751" y="478.006" fill="#173c37" font-size="11.05" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同样是修改获采纳，下一步查什么？</text>
+<text x="392.552 400.752 408.952 417.152 425.352 433.552 441.752 449.952 458.152 466.352 474.552 482.752 492.7888 497.3398 501.8908 506.4418 512.8296 522.8664 527.4174 533.8052" y="478.006" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">参与账号与采纳次数均截至2026年11月</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-470.08824V-613.0901H292.00376V-470.08824ZM292.00376-613.0901" fill="#eff4ef"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-470.08824V-471.38829H292.00376V-470.08824ZM292.00376-471.38829" fill="#38564e"/>
+<text x="63.001 68.548 74.9013 81.792 88.6828 92.6603 99.3898 106.2375 110.7633 115.3213 121.4165 127.7698 133.435 140.315 151.065 161.815 172.565 183.315 194.065 204.815" y="515.007" fill="#38564e" font-size="10.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">cann‑outreach　／　社区活动</text>
+<text x="63.001 75.351 87.701 100.051 112.401 124.751 137.101 149.451 161.801 174.151 186.501 198.851 211.201" y="539.007" fill="#173c37" font-size="12.35" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">一份参赛作品后来被谁采用？</text>
+<text x="63.001 72.401 81.801 91.201 100.601 110.001 119.401 128.801 138.201 147.601 157.001 166.401 175.801 185.201 194.601 204.001 213.401 222.801 232.201 241.601 251.001 260.401" y="560.007" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">作品按年份和活动归档。可以从一份已提交的作品</text>
+<text x="63.001 72.401 81.801 91.201 100.601 110.001 119.401 128.801 138.201 147.601 157.001 166.401 175.801 185.201 194.601 204.001 213.401 222.801 232.201 241.601 251.001 260.401" y="573.357" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">查起，看哪些项目引用过它，作者是否又根据使用</text>
+<text x="63.001 72.401 81.801 91.201 100.601 110.001 119.401 128.801 138.201" y="586.707" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">者的意见做了改进。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M63.0008-583.08969H280.0036"/>
+<text x="63.001 68.2815 71.1903 76.4708 81.7512 89.0634 98.0134 106.9634 115.9134 124.8634 133.8134 142.7634 151.7134 160.6634 165.9439 168.8527 174.1332 179.4137 186.7258 195.6758 204.6258 213.5758 222.5258 231.4758" y="624.008" fill="#38564e" font-size="8.95" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">4,153个账号参与　・　4,102项修改获采纳</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M302.00389-470.08824V-613.0901H542.00698V-470.08824ZM542.00698-613.0901" fill="#f8f7f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M302.00389-470.08824V-471.38829H542.00698V-470.08824ZM542.00698-471.38829" fill="#b4a072"/>
+<text x="313.004 319.7335 326.6135 332.053 336.0305 342.9535 346.3398 352.693 358.0143 368.7643 379.5143 390.2643 401.0143 411.7643 422.5143" y="515.007" fill="#8b632f" font-size="10.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">ops‑blas　／　计算工具</text>
+<text x="313.004 325.354 337.704 350.054 362.404 374.754 387.104 399.454 411.804 424.154 436.504 448.854 461.204" y="539.007" fill="#173c37" font-size="12.35" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">一项计算功能能否重复使用？</text>
+<text x="313.004 322.404 331.804 341.204 350.604 360.004 369.404 378.804 388.204 397.604 407.004 416.404 425.804 435.204 444.604 454.004 463.404 472.804 482.204 491.604 501.004 510.404" y="560.007" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">这个仓库提供一组常用数学计算功能。其他团队可</text>
+<text x="313.004 322.404 331.804 341.204 350.604 360.004 369.404 378.804 388.204 397.604 407.004 416.404 425.804 435.204 444.604 454.004 463.404 472.804 482.204 491.604 501.004 510.404" y="573.357" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">以调用现成的矩阵乘法程序，再用相同输入核对计</text>
+<text x="313.004 322.404 331.804 341.204 350.604 360.004 369.404 378.804 388.204 397.604 407.004 416.404 425.804 435.204 444.604" y="586.707" fill="#1f2c2a" font-size="9.4" font-family="Noto Serif CJK SC" xml:space="preserve">算结果，记录适用的软硬件版本。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cddad1" d="M313.004-583.08969H530.00686"/>
+<text x="313.004 318.2845 323.565 330.8772 339.8272 348.7772 357.7272 366.6772 375.6272 384.5772 393.5272 402.4772 407.7577 410.6664 415.9469 421.2274 428.5396 437.4896 446.4396 455.3896 464.3396 473.2896" y="624.008" fill="#8b632f" font-size="8.95" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">401个账号参与　・　1,010项修改获采纳</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-640.29049C67.15083-636.3415 63.94968-633.1403 60.00076-633.1403 56.05183-633.1403 52.85068-636.3415 52.85068-640.29049 52.85068-644.2394 56.05183-647.4405 60.00076-647.4405 63.94968-647.4405 67.15083-644.2394 67.15083-640.29049ZM60.00076-640.29049"/>
+<text x="57.493" y="665.258" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="78.001 89.451 100.901 112.351 123.801 135.251 146.701 158.151 169.601 181.051 192.501 203.951 215.401 226.851 238.301 249.751 261.201 272.651 284.101" y="666.008" fill="#38564e" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">新仓占比上升，原有仓库仍在承担主要工作</text>
+<text x="78.001 87.851 97.701 107.551 117.401 127.251 137.101 146.951 156.801 166.651 176.501 186.351 196.201 206.051 215.901 225.751 235.601 245.451 255.301 265.151 275.001 284.851 294.701 304.551 314.401 324.251 334.101 343.951 353.801 363.651 373.501 383.351 393.2011 403.0511 412.9011 422.7511 432.6011 442.4511 452.3011 462.1511 472.0011 481.8511 491.7011 501.5511 511.4011 521.2511" y="686.009" fill="#1f2c2a" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">全年测算中，新仓约占项目总分的五分之一。评估持续维护能力，还需把新功能对应到旧版本，查清哪些</text>
+<text x="78.001 87.851 97.701 107.551 117.401 127.251 137.101 146.951 156.801 166.651" y="700.409" fill="#1f2c2a" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">单位在维护原有接口。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.15083-693.2911C67.15083-689.34219 63.94968-686.141 60.00076-686.141 56.05183-686.141 52.85068-689.34219 52.85068-693.2911 52.85068-697.24008 56.05183-700.4412 60.00076-700.4412 63.94968-700.4412 67.15083-697.24008 67.15083-693.2911ZM60.00076-693.2911"/>
+<text x="57.493" y="718.259" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="78.001 87.851 97.701 107.551 117.401 127.251 137.101 146.951 156.801 166.651 176.501 186.351 196.201 206.051 215.901 225.751 235.601 245.451 255.301 265.151 275.001 284.851 294.701 304.551 314.401 324.251 334.101 343.951 353.801 363.651 373.501 383.351 393.2011 403.0511 412.9011 422.7511 432.6011" y="739.009" fill="#1f2c2a" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">活动作品可查后续采用的项目，计算工具可查使用方提交的测试结果及其对应版本。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+<g clip-path="url(#clip_7)">
+<g clip-path="url(#clip_8)">
+<text x="52.001 68.4974 86.0322 105.2662 130.3766 153.9766 177.5766 201.1766 224.7766 248.3766 271.9766 295.5766 319.1766 342.7766 366.3766 389.9766 413.5766 437.1766 460.7767 484.3767" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">CANN的新仓库交付了哪些可复用的工具？</text>
+<text x="78.001 89.451 100.901 112.351 123.801 135.251 146.701 158.151 169.601 181.051 192.501 203.951 215.401 226.851 238.301" y="719.009" fill="#38564e" font-size="11.45" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">工具能否复用，要查后续测试记录</text>
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 87.2645 92.2805 98.2453 106.058 114.308 122.558 130.808 139.058 147.308 155.558 163.808 172.058 180.308 188.558 196.808 205.058 213.308 221.558 229.808 238.058 246.308 254.558" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">CANN公开目录、活动作品及计算工具的合入记录</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>116　十次协作，为什么只算一个活跃账号？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="436.783 444.983 455.0198 460.0054 468.2054 476.4054 484.6054 492.8054 501.0054 509.2054 517.4054 525.6054 533.8054" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">附录A　指标体系与数据来源</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="522.57 529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">116</text>
+<text x="52.001 62.301 74.9391 81.5414 91.8414 102.1414 112.4414 122.7414 133.0414 143.3414 153.6414" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">附录A　／　开发者协作</text>
+<text x="485.413 490.546 493.3735 498.5065 507.2065 515.9065 524.6065 533.3065" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2.1　活跃地图</text>
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401 406.001 429.601" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">十次协作，为什么只算一个活跃账号？</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601 400.151 410.701 421.251 431.801 442.351 452.901 463.451 474.0009 484.5509 495.1009 505.6509 516.2009 526.7509" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">同一账号在一个仓库、一个月内参与十次，统计参与规模时只计一次。想知道参与有多深入，可以把不同</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">类型的协作换算成一项活跃度分值。</text>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501 124.601 136.701 148.801 160.901 173.001 185.101" y="207.003" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">从五类公开记录计算活跃度</text>
+<text x="380.07 388.17 396.27 404.37 412.47 420.57 428.67 436.77 444.87 452.97 461.07 469.17 479.0844 485.0946 490.1166 494.604 499.545 505.1178 507.3453 511.9137 516.3687 520.8561 525.8052 533.9052" y="207.003" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">次数为示例　／　权重来自OpenDigger实现</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-199.08473V-228.08513H542.00698V-199.08473ZM542.00698-228.08513" fill="#24463e"/>
+<text x="59.001 68.101 77.201 86.301" y="238.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">协作行为</text>
+<text x="201.303 210.403 219.503 228.603" y="238.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">标准缩写</text>
+<text x="265.803 274.903 284.003 293.103" y="238.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">实现字段</text>
+<text x="355.805 364.905" y="238.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">权重</text>
+<text x="412.805 421.905" y="238.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">次数</text>
+<text x="484.375 493.475 504.6407 515.8064 524.9064" y="238.779" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">次数×权重</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-228.08513V-257.6855H542.00698V-228.08513ZM542.00698-257.6855" fill="#f3f6f1"/>
+<text x="59.001 68.701 78.401 88.101" y="268.295" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">新建议题</text>
+<text x="214.483 221.6804" y="268.295" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">OI</text>
+<text x="278.984 286.1814" y="268.295" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">OI</text>
+<text x="344.39 349.7735 352.4701 357.8536 363.2371 368.6206" y="268.295" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">2.2235</text>
+<text x="425.622" y="268.295" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<text x="504.392 509.7755 512.4721 517.8556 523.2391 528.6226" y="268.295" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">4.4470</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-257.6855V-287.28587H542.00698V-257.6855ZM542.00698-287.28587" fill="#ffffff"/>
+<text x="59.001 68.701 78.401 88.101 97.801 107.501" y="297.896" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">参与一般讨论</text>
+<text x="214.987 217.8291" y="297.896" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">IC</text>
+<text x="279.246 282.0881" y="297.896" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">ID</text>
+<text x="344.39 349.7735 352.4701 357.8536 363.2371 368.6206" y="297.896" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">0.5252</text>
+<text x="425.622" y="297.896" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">4</text>
+<text x="504.392 509.7755 512.4721 517.8556 523.2391 528.6226" y="297.896" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">2.1008</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-287.28587V-316.88627H542.00698V-287.28587ZM542.00698-316.88627" fill="#f3f6f1"/>
+<text x="59.001 68.701 78.401 88.101 97.801 107.501" y="327.496" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">提交修改请求</text>
+<text x="212.834 220.0314" y="327.496" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">OP</text>
+<text x="274.255 281.4524 287.5925" y="327.496" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">OPR</text>
+<text x="344.39 349.7735 352.4701 357.8536 363.2371 368.6206" y="327.496" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">4.0679</text>
+<text x="425.622" y="327.496" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="504.392 509.7755 512.4721 517.8556 523.2391 528.6226" y="327.496" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">4.0679</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-316.88627V-346.48664H542.00698V-316.88627ZM542.00698-346.48664" fill="#ffffff"/>
+<text x="59.001 68.701 78.401 88.101 97.801 107.501 117.201 126.901" y="357.096" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">发表代码评审意见</text>
+<text x="210.273 216.4131 222.5726" y="357.096" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">PRR</text>
+<text x="274.774 280.9141 287.0736" y="357.096" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">PRR</text>
+<text x="344.39 349.7735 352.4701 357.8536 363.2371 368.6206" y="357.096" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">0.7427</text>
+<text x="425.622" y="357.096" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">2</text>
+<text x="504.392 509.7755 512.4721 517.8556 523.2391 528.6226" y="357.096" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">1.4854</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-346.48664V-376.087H542.00698V-346.48664ZM542.00698-376.087" fill="#f3f6f1"/>
+<text x="59.001 68.701 78.401 88.101 97.801 107.501 117.201" y="386.697" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">修改请求获采纳</text>
+<text x="212.494 220.3704" y="386.697" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">MP</text>
+<text x="273.916 281.7924 287.9325" y="386.697" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">MPR</text>
+<text x="344.39 349.7735 352.4701 357.8536 363.2371 368.6206" y="386.697" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">2.0339</text>
+<text x="425.622" y="386.697" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">1</text>
+<text x="504.392 509.7755 512.4721 517.8556 523.2391 528.6226" y="386.697" fill="#1f2c2a" font-size="9.7" font-family="Noto Sans CJK SC" xml:space="preserve">2.0339</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-376.087H542.00698"/>
+<text x="52.001 60.351 68.701 77.051 85.401 93.751 102.101 110.451 118.801 127.151 135.501 143.851 152.201 160.551 168.901 177.251 185.601 193.951 202.301 210.651 219.001 227.351 235.701 244.051 252.401 260.751 269.101 277.451 285.801 294.151 302.501 310.851 319.201 327.551 335.901 344.251 352.601 360.9511 369.3011 377.6511 386.0011 394.3511" y="417.005" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">一般讨论包括议题和修改请求下的评论。最后一项依照本版引用的算法，记给提交修改的作者。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-411.0875V-473.0883H542.00698V-411.0875ZM542.00698-473.0883" fill="#173c37"/>
+<text x="111.644 122.441 137.3921" y="461.526" fill="#ffffff" font-size="18.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">10次</text>
+<text x="106.668 115.668 124.668 133.668 142.668 151.668" y="480.498" fill="#c8d8cf" font-size="9" font-family="Noto Sans CJK SC" xml:space="preserve">五类行为合计</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#527b6d" d="M215.33576-423.08763V-461.08815"/>
+<text x="261.639 272.436 283.233 289.1805 299.9775 310.7745 321.5715" y="461.526" fill="#ffffff" font-size="18.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">14.1350</text>
+<text x="265.503 274.503 283.503 292.503 301.503 310.503 319.503" y="480.498" fill="#c8d8cf" font-size="9" font-family="Noto Sans CJK SC" xml:space="preserve">各项加权值相加</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".6" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#527b6d" d="M378.67189-423.08763V-461.08815"/>
+<text x="424.544 435.341 441.2885 452.0855 462.8825 477.8336" y="461.526" fill="#ffffff" font-size="18.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3.760分</text>
+<text x="433.339 442.339 451.339 460.339 469.339 478.339" y="480.498" fill="#c8d8cf" font-size="9" font-family="Noto Sans CJK SC" xml:space="preserve">加权和开平方</text>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501 124.601 136.701 148.801 160.901 173.001 185.101 197.201 209.301 221.401 233.501 245.601 257.701 269.801 281.901 294.001" y="530.007" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">再做同样的十次协作，发生在哪个月有区别吗？</text>
+<text x="469.106 477.206 485.306 493.406 501.506 509.606 517.706 525.806 533.906" y="530.007" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">分组后计算，再相加</text>
+<text x="52.001 61.701 71.401 81.101 90.801 100.501" y="560.007" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">原来的一个月</text>
+<text x="159.002 164.1913 171.4749" y="560.007" fill="#53645f" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">10次</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M245.00315-529.089V-539.0891H483.00624V-529.089ZM483.00624-539.0891" fill="#f3f6f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M245.00315-529.089V-539.0891H356.8546V-529.089ZM356.8546-539.0891" fill="#709587"/>
+<text x="514.157 520.057 523.307 529.207 535.107" y="560.007" fill="#173c37" font-size="10" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">3.760</text>
+<text x="52.001 61.701 71.401 81.101 90.801 100.501" y="585.007" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">都在同一个月</text>
+<text x="159.002 164.1913 171.4749" y="585.007" fill="#53645f" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">20次</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M245.00315-554.0893V-564.0895H483.00624V-554.0893ZM483.00624-564.0895" fill="#f3f6f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M245.00315-554.0893V-564.0895H403.1842V-554.0893ZM403.1842-564.0895" fill="#38564e"/>
+<text x="514.157 520.057 523.307 529.207 535.107" y="585.007" fill="#173c37" font-size="10" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">5.317</text>
+<text x="52.001 61.701 71.401 81.101 90.801" y="610.008" fill="#173c37" font-size="9.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">分在两个月</text>
+<text x="159.002 168.352 177.702 189.1464 194.3356 201.6193" y="610.008" fill="#53645f" font-size="9.35" font-family="Noto Sans CJK SC" xml:space="preserve">每月各10次</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M245.00315-579.08969V-589.0898H483.00624V-579.08969ZM483.00624-589.0898" fill="#f3f6f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M245.00315-579.08969V-589.0898H468.70503V-579.08969ZM468.70503-589.0898" fill="#355b6d"/>
+<text x="514.157 520.057 523.307 529.207 535.107" y="610.008" fill="#173c37" font-size="10" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">7.519</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-622.0902V-711.0914H542.00698V-622.0902ZM542.00698-711.0914" fill="#f3f6f1"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-622.0902V-711.0914H54.6007V-622.0902ZM54.6007-711.0914" fill="#38564e"/>
+<text x="64.001 74.651 85.301 95.951 106.601 117.251 127.901 138.551 149.201" y="664.008" fill="#38564e" font-size="10.65" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">为什么要保留月份？</text>
+<text x="64.001 73.851 83.701 93.551 103.401 113.251 123.101 132.951 142.801 152.651 162.501 172.351 182.201 192.051 201.901 211.751 221.601 231.451 241.301 251.151 261.001 270.851 280.701 290.551 300.401 310.251 320.101 329.951 339.801 349.651 359.501 371.8727 377.2902 380.5111 385.9286 393.8677 403.7177 413.5677 423.4177 433.2677 443.1177 452.9678 462.8178 472.6678 482.5178 492.3678 502.2178 512.0678" y="684.009" fill="#1f2c2a" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">同一个月内，协作次数翻倍，加权和也翻倍，开平方后分值约为原来的1.41倍。若两个月分别完成同样的</text>
+<text x="64.001 73.851 83.701 93.551 103.401 113.251 123.101 132.951 142.801 152.651 162.501 172.351 182.201 192.051 201.901 211.751 221.601 231.451 241.301 251.151 261.001 270.851 280.701 290.551 300.401 310.251" y="699.509" fill="#1f2c2a" font-size="9.85" font-family="Noto Serif CJK SC" xml:space="preserve">十次协作，就各算一次再相加。图中最后一步才取近似值。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 86.126 89.2692 94.5328 99.392 104.309 111.1647 115.7435 120.3222 124.901 129.4797 131.7733 136.352 143.7275 148.3063 152.885 157.4638 163.8905 173.9885 180.11 185.225 189.7955 194.828 200.504 202.7728 207.4257 211.9633 216.5337 221.5745 229.8245 238.0745 246.3245 254.5745 262.8245 271.0745" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">T/CESA1270.5—2023与OpenDigger活跃度计算程序</text>
+<text x="498.524 507.474 512.7545 520.0667" y="664.008" fill="#38564e" font-size="8.95" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第11页</text>
+</g>
+</g>
+</svg>

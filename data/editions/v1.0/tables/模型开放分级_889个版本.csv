@@ -1,0 +1,890 @@
+﻿model_id,country,strict_completeness_num,openness_num,strict_final_grade
+1231czx/llama3_it_ultra_list_and_bold500,Unknown,2,3,L2O3
+1Covenant/Covenant-72B,United States of America,2,3,L2O3
+ACE-Step/ACE-Step-v1-3.5B,China,2,3,L2O3
+ACE-Step/Ace-Step1.5,China,2,3,L2O3
+ACE-Step/acestep-captioner,China,2,3,L2O3
+ACE-Step/acestep-v15-base,China,2,3,L2O3
+ACE-Step/acestep-v15-sft,China,2,3,L2O3
+AIDC-AI/Ovis-Image-7B,China,2,3,L2O3
+AIDC-AI/Ovis2.5-2B,China,3,3,L3O3
+AIDC-AI/Ovis2.5-9B,China,3,3,L3O3
+AIDC-AI/Ovis2.6-30B-A3B,China,2,3,L2O3
+AdamCodd/vit-base-nsfw-detector,Unknown,2,3,L2O3
+Alibaba-Apsara/DASD-4B-Thinking,China,3,3,L3O3
+Alibaba-DAMO-Academy/RynnEC-7B,China,2,3,L2O3
+Alibaba-NLP/Tongyi-DeepResearch-30B-A3B,China,2,3,L2O3
+Alibaba-NLP/WebSailor-3B,China,2,3,L2O3
+Alibaba-NLP/gte-Qwen2-1.5B-instruct,China,2,3,L2O3
+Alibaba-NLP/gte-Qwen2-7B-instruct,China,2,3,L2O3
+Alibaba-NLP/gte-base-en-v1.5,China,2,3,L2O3
+Alibaba-NLP/gte-large-en-v1.5,China,2,3,L2O3
+Alibaba-NLP/gte-multilingual-base,China,2,3,L2O3
+Alibaba-NLP/gte-reranker-modernbert-base,China,2,3,L2O3
+Alpha-VLLM/Lumina-DiMOO,China,2,3,L2O3
+Alpha-VLLM/Lumina-mGPT-2.0,China,2,3,L2O3
+AngelSlim/HY-1.8B-2Bit,China,3,1,L3O1
+Aratako/Irodori-TTS-500M,Unknown,2,3,L2O3
+Arrexel/pattern-diffusion,Unknown,2,3,L2O3
+BAAI/Emu3.5,China,2,3,L2O3
+BAAI/Emu3.5-Image,China,2,3,L2O3
+BAAI/Video-XL-2,China,4,3,L4O3
+BAAI/bge-m3,China,4,3,L4O3
+BAAI/bge-reranker-v2-m3,China,3,3,L3O3
+ByteDance-Seed/Seed-Coder-8B-Base,China,2,3,L2O3
+ByteDance-Seed/Seed-Coder-8B-Instruct,China,2,3,L2O3
+ByteDance-Seed/Seed-Coder-8B-Reasoning,China,2,3,L2O3
+ByteDance-Seed/Seed-OSS-36B-Instruct,China,1,3,L1O3
+ByteDance-Seed/Seed-X-Instruct-7B,China,2,1,L2O1
+ByteDance-Seed/Seed-X-PPO-7B,China,2,1,L2O1
+ByteDance-Seed/Stable-DiffCoder-8B-Instruct,China,2,3,L2O3
+ByteDance-Seed/UI-TARS-1.5-7B,China,2,3,L2O3
+ByteDance/BindWeave,China,2,3,L2O3
+ByteDance/Dolphin,China,2,3,L2O3
+ByteDance/Dolphin-v2,China,2,1,L2O1
+ByteDance/MegaTTS3,China,1,3,L1O3
+ByteDance/Ouro-1.4B,China,2,3,L2O3
+ByteDance/Ouro-2.6B,China,2,3,L2O3
+ByteDance/Ouro-2.6B-Thinking,China,2,3,L2O3
+CAMB-AI/MARS5-TTS,United Arab Emirates,2,2,L2O2
+CohereLabs/command-a-reasoning-08-2025,Canada,1,1,L1O1
+CohereLabs/command-a-translate-08-2025,Canada,1,1,L1O1
+CohereLabs/tiny-aya-global,Canada,2,1,L2O1
+CompVis/stable-diffusion-v1-4,Germany,3,1,L3O1
+CypressYang/SongBloom,Unknown,2,3,L2O3
+Datadog/Toto-Open-Base-1.0,United States of America,1,3,L1O3
+DatologyAI/luxical-one,United States of America,2,3,L2O3
+DiffSynth-Studio/Qwen-Image-i2L,China,2,3,L2O3
+Dream-org/Dream-v0-Instruct-7B,China,2,3,L2O3
+ETH-CVG/lightglue_disk,Switzerland,2,3,L2O3
+ElectricAlexis/NotaGen,Unknown,1,3,L1O3
+EssentialAI/rnj-1-instruct,United States of America,2,3,L2O3
+Falconsai/nsfw_image_detection,United Arab Emirates,1,3,L1O3
+Fastweb/FastwebMIIA-7B,Italy,2,1,L2O1
+FireRedTeam/FireRed-Image-Edit-1.0,China,3,3,L3O3
+FireRedTeam/FireRed-Image-Edit-1.1,China,2,3,L2O3
+FireRedTeam/FireRedTTS2,China,2,2,L2O2
+FlashLabs/Chroma-4B,United States of America,2,3,L2O3
+FoundationVision/InfinityStar,China,2,3,L2O3
+Freepik/F-Lite,Spain,2,1,L2O1
+FunAudioLLM/Fun-ASR-Nano-2512,China,2,3,L2O3
+FunAudioLLM/Fun-Audio-Chat-8B,China,3,3,L3O3
+FunAudioLLM/Fun-CosyVoice3-0.5B-2512,China,3,3,L3O3
+FunAudioLLM/ThinkSound,China,2,1,L2O1
+GSAI-ML/LLaDA-8B-Base,China,2,3,L2O3
+GSAI-ML/LLaDA-8B-Instruct,China,2,3,L2O3
+Gen-Verse/MMaDA-8B-Base,United States of America,1,3,L1O3
+Genius-Society/ViT,China,2,3,L2O3
+Genius-Society/chatglm_6b,China,2,3,L2O3
+HancomInSpaceAI/HiEmbed_base_onnx_v1,South Korea,2,3,L2O3
+HeartMuLa/HeartMuLa-oss-3B,Unknown,2,3,L2O3
+HeartMuLa/HeartMuLaGen,Unknown,2,3,L2O3
+HelpingAI/Dhanishtha-nsfw,India,1,3,L1O3
+Helsinki-NLP/opus-mt-tc-big-tr-en,Finland,3,3,L3O3
+HiDream-ai/HiDream-E1-1,China,2,3,L2O3
+HiDream-ai/HiDream-E1-Full,China,2,3,L2O3
+HiDream-ai/HiDream-I1-Dev,China,2,3,L2O3
+HiDream-ai/HiDream-I1-Fast,China,2,3,L2O3
+HiDream-ai/HiDream-I1-Full,China,2,3,L2O3
+HuggingFaceTB/SmolLM3-3B,United States of America,5,3,L5O3
+HuggingFaceTB/SmolLM3-3B-Base,United States of America,3,3,L3O3
+HuggingFaceTB/SmolVLM2-2.2B-Instruct,United States of America,4,3,L4O3
+IQuestLab/IQuest-Coder-V1-40B-Instruct,South Korea,2,1,L2O1
+IQuestLab/IQuest-Coder-V1-40B-Loop-Instruct,South Korea,2,1,L2O1
+IndexTeam/Index-TTS,China,2,1,L2O1
+IndexTeam/Index-anisora,China,2,3,L2O3
+IndexTeam/IndexTTS-2,China,2,1,L2O1
+Intelligent-Internet/II-Medical-8B,United Kingdom,4,3,L4O3
+InternRobotics/F1-VLA,China,3,1,L3O1
+Jamichsu/Stream-DiffVSR,Unknown,2,3,L2O3
+JetBrains/Mellum-4b-base,Czech Republic,2,3,L2O3
+JetBrains/Mellum-4b-sft-python,Czech Republic,2,3,L2O3
+JunhaoZhuang/FlashVSR,Unknown,2,3,L2O3
+JunhaoZhuang/FlashVSR-v1.1,Unknown,2,3,L2O3
+KORMo-Team/KORMo-10B-base,South Korea,3,3,L3O3
+KORMo-Team/KORMo-10B-sft,South Korea,3,3,L3O3
+KangLiao/Puffin,Unknown,3,1,L3O1
+KittenML/kitten-tts-mini-0.8,United States of America,1,3,L1O3
+KittenML/kitten-tts-nano-0.1,United States of America,1,3,L1O3
+KittenML/kitten-tts-nano-0.8-int8,United States of America,1,3,L1O3
+KlingTeam/SVG-T2I,China,3,1,L3O1
+Kr1sJ/iMontage,Unknown,2,3,L2O3
+Kwai-Keye/Keye-VL-1_5-8B,China,2,3,L2O3
+Kwai-Klear/Klear-46B-A2.5B-Instruct,China,2,3,L2O3
+Kwaipilot/KAT-Dev,China,2,3,L2O3
+Kwaipilot/KAT-Dev-72B-Exp,China,2,3,L2O3
+Kwaipilot/KAT-V1-40B,China,2,1,L2O1
+LGAI-EXAONE/EXAONE-4.0-1.2B,South Korea,2,1,L2O1
+LGAI-EXAONE/EXAONE-4.0-32B,South Korea,2,1,L2O1
+LGAI-EXAONE/K-EXAONE-236B-A23B,South Korea,2,1,L2O1
+Lightricks/LTX-2,United States of America,2,1,L2O1
+Lightricks/LTX-2.3,United States of America,2,1,L2O1
+Lightricks/LTX-Video,United States of America,1,1,L1O1
+Linum-AI/linum-v2-360p,United States of America,2,3,L2O3
+Linum-AI/linum-v2-720p,United States of America,2,3,L2O3
+LiquidAI/LFM2-1.2B,United States of America,2,1,L2O1
+LiquidAI/LFM2-1.2B-Extract,United States of America,2,1,L2O1
+LiquidAI/LFM2-1.2B-RAG,United States of America,2,1,L2O1
+LiquidAI/LFM2-1.2B-Tool,United States of America,2,1,L2O1
+LiquidAI/LFM2-2.6B,United States of America,2,1,L2O1
+LiquidAI/LFM2-2.6B-Exp,United States of America,3,1,L3O1
+LiquidAI/LFM2-2.6B-Transcript,United States of America,2,1,L2O1
+LiquidAI/LFM2-24B-A2B,United States of America,2,1,L2O1
+LiquidAI/LFM2-350M,United States of America,2,1,L2O1
+LiquidAI/LFM2-350M-ENJP-MT,United States of America,2,1,L2O1
+LiquidAI/LFM2-700M,United States of America,2,1,L2O1
+LiquidAI/LFM2-8B-A1B,United States of America,2,1,L2O1
+LiquidAI/LFM2-Audio-1.5B,United States of America,2,1,L2O1
+LiquidAI/LFM2-VL-1.6B,United States of America,2,1,L2O1
+LiquidAI/LFM2-VL-3B,United States of America,2,1,L2O1
+LiquidAI/LFM2-VL-450M,United States of America,2,1,L2O1
+LiquidAI/LFM2.5-1.2B-Base,United States of America,2,1,L2O1
+LiquidAI/LFM2.5-1.2B-Instruct,United States of America,2,1,L2O1
+LiquidAI/LFM2.5-1.2B-JP,United States of America,2,1,L2O1
+LiquidAI/LFM2.5-1.2B-Thinking,United States of America,2,1,L2O1
+LiquidAI/LFM2.5-Audio-1.5B,United States of America,2,1,L2O1
+LiquidAI/LFM2.5-VL-1.6B,United States of America,2,1,L2O1
+Logics-MLLM/Logics-Parsing,China,2,3,L2O3
+MYZY-AI/Muyan-TTS,China,2,3,L2O3
+Maincode/Maincoder-1B,Australia,2,3,L2O3
+Marvis-AI/marvis-tts-250m-v0.1,Unknown,1,3,L1O3
+MeiGen-AI/InfiniteTalk,China,2,3,L2O3
+MeiGen-AI/MeiGen-MultiTalk,China,2,3,L2O3
+MetaStoneTec/MetaStone-S1-32B,China,3,3,L3O3
+MetaStoneTec/XBai-o4,China,2,3,L2O3
+MiniMaxAI/MiniMax-M2,China,2,3,L2O3
+MiniMaxAI/MiniMax-M2.1,China,2,1,L2O1
+MiniMaxAI/MiniMax-M2.5,China,2,1,L2O1
+MochunniaN1/One-to-All-14b,China,3,3,L3O3
+MongoDB/mdbr-leaf-ir,United States of America,2,3,L2O3
+Motif-Technologies/Motif-2-12.7B-Instruct,South Korea,2,3,L2O3
+Motif-Technologies/Motif-2.6B,South Korea,2,3,L2O3
+NC-AI-consortium-VAETKI/VAETKI,South Korea,2,3,L2O3
+NX-AI/TiRex,Austria,1,1,L1O1
+Nanbeige/Nanbeige4-3B-Base,China,2,3,L2O3
+Nanbeige/Nanbeige4-3B-Thinking-2511,China,2,3,L2O3
+Nanbeige/Nanbeige4.1-3B,China,2,3,L2O3
+NewBie-AI/NewBie-image-Exp0.1,China,1,1,L1O1
+OpenFold/OpenFold3,United States of America,3,3,L3O3
+OpenGVLab/InternVL3-14B,China,3,3,L3O3
+OpenGVLab/InternVL3-1B,China,3,3,L3O3
+OpenGVLab/InternVL3-78B,China,3,1,L3O1
+OpenGVLab/InternVL3-8B,China,3,3,L3O3
+OpenGVLab/InternVL3_5-14B,China,3,3,L3O3
+OpenGVLab/InternVL3_5-1B,China,3,3,L3O3
+OpenGVLab/InternVL3_5-241B-A28B,China,3,3,L3O3
+OpenGVLab/InternVL3_5-2B,China,3,3,L3O3
+OpenGVLab/InternVL3_5-30B-A3B,China,3,3,L3O3
+OpenGVLab/InternVL3_5-38B,China,3,3,L3O3
+OpenGVLab/InternVL3_5-4B,China,3,3,L3O3
+OpenGVLab/InternVL3_5-8B,China,3,3,L3O3
+OpenMOSS-Team/MOSS-TTS,China,2,3,L2O3
+OpenMOSS-Team/MOSS-TTS-Realtime,China,2,3,L2O3
+OpenMOSS-Team/MOSS-TTSD-v1.0,China,3,3,L3O3
+OpenMOSS-Team/MOSS-VoiceGenerator,China,1,3,L1O3
+OpenMOSS-Team/MOVA-360p,China,2,3,L2O3
+OpenMOSS-Team/MOVA-720p,China,2,3,L2O3
+OuteAI/Llama-OuteTTS-1.0-1B,Lithuania,2,1,L2O1
+Overworld/Waypoint-1-Small,United States of America,1,3,L1O3
+PaddlePaddle/PP-DocLayoutV3,China,1,3,L1O3
+Photoroom/prx-1024-t2i-beta,France,2,3,L2O3
+PleIAs/Baguettotron,France,2,3,L2O3
+PleIAs/Pleias-RAG-1B,France,2,3,L2O3
+PrimeIntellect/INTELLECT-2,United States of America,3,3,L3O3
+Prior-Labs/tabpfn_2_5,Germany,2,1,L2O1
+Qika/DeepMedix-R1,China,2,3,L2O3
+QuixiAI/Prisma-VL-8B,United States of America,2,3,L2O3
+Qwen/QwQ-32B,China,2,3,L2O3
+Qwen/QwQ-32B-Preview,China,2,3,L2O3
+Qwen/Qwen-Image,China,2,3,L2O3
+Qwen/Qwen-Image-2512,China,2,3,L2O3
+Qwen/Qwen-Image-Edit,China,2,3,L2O3
+Qwen/Qwen-Image-Edit-2509,China,2,3,L2O3
+Qwen/Qwen-Image-Edit-2511,China,2,3,L2O3
+Qwen/Qwen-Image-Layered,China,2,3,L2O3
+Qwen/Qwen2.5-0.5B,China,2,3,L2O3
+Qwen/Qwen2.5-1.5B-Instruct,China,2,3,L2O3
+Qwen/Qwen2.5-3B-Instruct,China,3,1,L3O1
+Qwen/Qwen2.5-7B-Instruct,China,2,3,L2O3
+Qwen/Qwen2.5-Coder-32B-Instruct,China,3,3,L3O3
+Qwen/Qwen2.5-Coder-7B-Instruct,China,2,3,L2O3
+Qwen/Qwen2.5-Omni-3B,China,3,1,L3O1
+Qwen/Qwen2.5-Omni-7B,China,2,3,L2O3
+Qwen/Qwen2.5-VL-3B-Instruct,China,2,1,L2O1
+Qwen/Qwen2.5-VL-72B-Instruct,China,2,1,L2O1
+Qwen/Qwen2.5-VL-7B-Instruct,China,2,3,L2O3
+Qwen/Qwen3-0.6B,China,2,3,L2O3
+Qwen/Qwen3-1.7B,China,2,3,L2O3
+Qwen/Qwen3-14B,China,3,3,L3O3
+Qwen/Qwen3-235B-A22B,China,2,3,L2O3
+Qwen/Qwen3-235B-A22B-Instruct-2507,China,2,3,L2O3
+Qwen/Qwen3-235B-A22B-Thinking-2507,China,2,3,L2O3
+Qwen/Qwen3-30B-A3B,China,2,3,L2O3
+Qwen/Qwen3-30B-A3B-Instruct-2507,China,2,3,L2O3
+Qwen/Qwen3-30B-A3B-Thinking-2507,China,2,3,L2O3
+Qwen/Qwen3-32B,China,2,3,L2O3
+Qwen/Qwen3-4B,China,2,3,L2O3
+Qwen/Qwen3-4B-Instruct-2507,China,2,3,L2O3
+Qwen/Qwen3-4B-SafeRL,China,2,3,L2O3
+Qwen/Qwen3-4B-Thinking-2507,China,2,3,L2O3
+Qwen/Qwen3-8B,China,2,3,L2O3
+Qwen/Qwen3-ASR-0.6B,China,2,3,L2O3
+Qwen/Qwen3-ASR-1.7B,China,2,3,L2O3
+Qwen/Qwen3-Coder-30B-A3B-Instruct,China,3,3,L3O3
+Qwen/Qwen3-Coder-480B-A35B-Instruct,China,3,3,L3O3
+Qwen/Qwen3-Coder-Next,China,2,3,L2O3
+Qwen/Qwen3-Coder-Next-Base,China,2,3,L2O3
+Qwen/Qwen3-Embedding-0.6B,China,2,3,L2O3
+Qwen/Qwen3-Embedding-8B,China,2,3,L2O3
+Qwen/Qwen3-ForcedAligner-0.6B,China,2,3,L2O3
+Qwen/Qwen3-Next-80B-A3B-Instruct,China,2,3,L2O3
+Qwen/Qwen3-Next-80B-A3B-Thinking,China,2,3,L2O3
+Qwen/Qwen3-Omni-30B-A3B-Instruct,China,2,1,L2O1
+Qwen/Qwen3-Omni-30B-A3B-Thinking,China,2,1,L2O1
+Qwen/Qwen3-TTS-12Hz-0.6B-Base,China,2,3,L2O3
+Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice,China,2,3,L2O3
+Qwen/Qwen3-TTS-12Hz-1.7B-Base,China,2,3,L2O3
+Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,China,3,3,L3O3
+Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign,China,2,3,L2O3
+Qwen/Qwen3-VL-235B-A22B-Instruct,China,2,3,L2O3
+Qwen/Qwen3-VL-235B-A22B-Thinking,China,3,3,L3O3
+Qwen/Qwen3-VL-2B-Instruct,China,3,3,L3O3
+Qwen/Qwen3-VL-2B-Thinking,China,2,3,L2O3
+Qwen/Qwen3-VL-30B-A3B-Instruct,China,2,3,L2O3
+Qwen/Qwen3-VL-30B-A3B-Thinking,China,2,3,L2O3
+Qwen/Qwen3-VL-32B-Instruct,China,3,3,L3O3
+Qwen/Qwen3-VL-4B-Instruct,China,2,3,L2O3
+Qwen/Qwen3-VL-4B-Thinking,China,2,3,L2O3
+Qwen/Qwen3-VL-8B-Instruct,China,2,3,L2O3
+Qwen/Qwen3-VL-8B-Thinking,China,2,3,L2O3
+Qwen/Qwen3-VL-Embedding-2B,China,2,3,L2O3
+Qwen/Qwen3-VL-Embedding-8B,China,2,3,L2O3
+Qwen/Qwen3-VL-Reranker-2B,China,2,3,L2O3
+Qwen/Qwen3-VL-Reranker-8B,China,2,3,L2O3
+Qwen/Qwen3.5-0.8B,China,2,3,L2O3
+Qwen/Qwen3.5-122B-A10B,China,2,3,L2O3
+Qwen/Qwen3.5-27B,China,2,3,L2O3
+Qwen/Qwen3.5-2B,China,2,3,L2O3
+Qwen/Qwen3.5-35B-A3B,China,2,3,L2O3
+Qwen/Qwen3.5-35B-A3B-Base,China,2,3,L2O3
+Qwen/Qwen3.5-397B-A17B,China,2,3,L2O3
+Qwen/Qwen3.5-4B,China,2,3,L2O3
+Qwen/Qwen3.5-9B,China,2,3,L2O3
+Qwen/WorldPM-72B,China,3,3,L3O3
+RUC-DataLab/DeepAnalyze-8B,China,3,3,L3O3
+RaphaelLiu/Pusa-V0.5,Unknown,3,3,L3O3
+RekaAI/reka-flash-3.1,United States of America,2,3,L2O3
+ResembleAI/chatterbox,United States of America,2,1,L2O1
+ResembleAI/chatterbox-turbo,United States of America,2,3,L2O3
+S4nfs/Neeto-1.0-8b,Unknown,2,1,L2O1
+SWivid/F5-TTS,Unknown,3,1,L3O1
+Salesforce/CoDA-v0-Instruct,United States of America,2,1,L2O1
+ScienceOne-AI/S1-Base-671B,China,2,3,L2O3
+ServiceNow-AI/Apriel-1.5-15b-Thinker,United States of America,2,3,L2O3
+ServiceNow-AI/Apriel-1.6-15b-Thinker,United States of America,2,3,L2O3
+ServiceNow-AI/Apriel-5B-Instruct,United States of America,2,3,L2O3
+ServiceNow-AI/Apriel-Nemotron-15b-Thinker,United States of America,2,3,L2O3
+SicariusSicariiStuff/Assistant_Pepe_8B,Unknown,1,1,L1O1
+Skywork/Matrix-Game-2.0,Singapore,3,2,L3O2
+Skywork/SkyCaptioner-V1,Singapore,2,1,L2O1
+Skywork/SkyReels-A2,Singapore,2,3,L2O3
+Skywork/SkyReels-V2-DF-1.3B-540P,Singapore,2,1,L2O1
+Skywork/SkyReels-V2-I2V-1.3B-540P,Singapore,2,1,L2O1
+Skywork/SkyReels-V2-I2V-14B-540P,Singapore,2,1,L2O1
+Skywork/SkyReels-V2-T2V-14B-720P,Singapore,2,1,L2O1
+Skywork/SkyReels-V3-A2V-19B,Singapore,2,1,L2O1
+Skywork/Skywork-R1V2-38B,Singapore,2,3,L2O3
+Skywork/Skywork-UniPic-1.5B,Singapore,2,3,L2O3
+Soul-AILab/SoulX-Podcast-1.7B,China,2,3,L2O3
+Soul-AILab/SoulX-Singer,China,2,3,L2O3
+SparkAudio/Spark-TTS-0.5B,Canada,2,1,L2O1
+Spirit-AI-robotics/Spirit-v1.5,China,2,3,L2O3
+Supertone/supertonic,South Korea,2,1,L2O1
+Supertone/supertonic-2,South Korea,2,1,L2O1
+TEN-framework/ten-vad,United States of America,3,1,L3O1
+Tesslate/WEBGEN-OSS-20B,United States of America,1,3,L1O3
+TildeAI/TildeOpen-30b,Latvia,3,3,L3O3
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,Singapore,3,3,L3O3
+Tongyi-MAI/MAI-UI-8B,China,1,3,L1O3
+Tongyi-MAI/Z-Image,China,2,3,L2O3
+Tongyi-MAI/Z-Image-Turbo,China,2,3,L2O3
+Tongyi-Zhiwen/QwenLong-CPRS-7B,China,2,3,L2O3
+Tongyi-Zhiwen/QwenLong-L1.5-30B-A3B,China,3,3,L3O3
+Trendyol/Trendyol-LLM-Asure-12B,Turkey,2,1,L2O1
+Ubisoft/ubisoft-laforge-chord,France,1,1,L1O1
+Vikhrmodels/Borealis,Russia,1,3,L1O3
+W2GenAI/LucidFlux,China,3,1,L3O1
+Wan-AI/Wan2.1-FLF2V-14B-720P,China,2,3,L2O3
+Wan-AI/Wan2.1-I2V-14B-480P,China,2,3,L2O3
+Wan-AI/Wan2.1-I2V-14B-720P,China,2,3,L2O3
+Wan-AI/Wan2.1-T2V-1.3B,China,2,3,L2O3
+Wan-AI/Wan2.1-T2V-14B,China,2,3,L2O3
+Wan-AI/Wan2.1-VACE-1.3B,China,2,3,L2O3
+Wan-AI/Wan2.1-VACE-14B,China,2,3,L2O3
+Wan-AI/Wan2.2-I2V-A14B,China,2,3,L2O3
+Wan-AI/Wan2.2-I2V-A14B-Diffusers,China,2,3,L2O3
+Wan-AI/Wan2.2-S2V-14B,China,2,3,L2O3
+Wan-AI/Wan2.2-T2V-A14B,China,2,3,L2O3
+Wan-AI/Wan2.2-T2V-A14B-Diffusers,China,2,3,L2O3
+Wan-AI/Wan2.2-TI2V-5B,China,2,3,L2O3
+Wan-AI/Wan2.2-TI2V-5B-Diffusers,China,2,3,L2O3
+Xiaojiu-Z/EasyControl,China,2,3,L2O3
+XiaomiMiMo/MiMo-7B-Base,China,2,3,L2O3
+XiaomiMiMo/MiMo-7B-RL,China,2,3,L2O3
+XiaomiMiMo/MiMo-7B-RL-0530,China,2,3,L2O3
+XiaomiMiMo/MiMo-Audio-7B-Base,China,2,3,L2O3
+XiaomiMiMo/MiMo-Audio-7B-Instruct,China,2,3,L2O3
+XiaomiMiMo/MiMo-Embodied-7B,China,2,3,L2O3
+XiaomiMiMo/MiMo-V2-Flash,China,2,3,L2O3
+XiaomiMiMo/MiMo-VL-7B-RL,China,2,3,L2O3
+XiaomiMiMo/MiMo-VL-7B-RL-2508,China,2,3,L2O3
+XuGuo699/DreamID-V,Unknown,2,1,L2O1
+YatharthS/FlashSR,Unknown,1,3,L1O3
+YatharthS/LavaSR,Unknown,2,3,L2O3
+YatharthS/LuxTTS,Unknown,2,3,L2O3
+YatharthS/MiraTTS,Unknown,1,1,L1O1
+YatharthS/NovaSR,Unknown,1,3,L1O3
+YuanLabAI/Yuan3.0-Ultra,China,3,3,L3O3
+ZJU-AI4H/Hulu-Med-14B,China,2,3,L2O3
+ZJU-AI4H/Hulu-Med-7B,China,2,3,L2O3
+ZhengPeng7/BiRefNet,Unknown,3,3,L3O3
+Zyphra/ZUNA,United States of America,2,3,L2O3
+Zyphra/Zonos-v0.1-hybrid,United States of America,1,3,L1O3
+Zyphra/Zonos-v0.1-transformer,United States of America,1,3,L1O3
+a-m-team/AM-Thinking-v1,China,2,3,L2O3
+ai-forever/FRIDA,Unknown,2,3,L2O3
+ai-sage/Giga-Embeddings-instruct,Russia,2,3,L2O3
+ai21labs/AI21-Jamba-Reasoning-3B,Israel,2,3,L2O3
+ali-vilab/ACE_Plus,China,2,3,L2O3
+alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union,China,3,3,L3O3
+alibaba-pai/Z-Image-Turbo-Fun-Controlnet-Union-2.1,China,2,3,L2O3
+allenai/OLMo-2-0425-1B,United States of America,5,3,L5O3
+allenai/OLMoASR,United States of America,5,3,L5O3
+allenai/Olmo-3-1125-32B,United States of America,5,3,L5O3
+allenai/Olmo-3-32B-Think,United States of America,5,3,L5O3
+allenai/Olmo-3-7B-Instruct,United States of America,5,3,L5O3
+allenai/Olmo-3-7B-Think,United States of America,5,3,L5O3
+allenai/Olmo-3.1-32B-Instruct,United States of America,5,3,L5O3
+allenai/Olmo-3.1-32B-Think,United States of America,5,3,L5O3
+allenai/SERA-32B,United States of America,2,3,L2O3
+allura-forge/Llama-3.3-8B-Instruct,Unknown,2,1,L2O1
+amazon/chronos-2,United States of America,2,3,L2O3
+amd/Nitro-E,United States of America,3,3,L3O3
+amphion/TaDiCodec,China,2,3,L2O3
+aoi-ot/VibeVoice-Large,Unknown,2,3,L2O3
+apple/DiffuCoder-7B-cpGRPO,United States of America,2,1,L2O1
+apple/FastVLM-0.5B,United States of America,2,1,L2O1
+apple/FastVLM-1.5B,United States of America,2,1,L2O1
+apple/FastVLM-7B,United States of America,2,1,L2O1
+apple/MobileCLIP2-S0,United States of America,3,1,L3O1
+apple/starflow,United States of America,2,1,L2O1
+arcee-ai/Trinity-Large-Preview,United States of America,2,3,L2O3
+arcee-ai/Trinity-Mini,United States of America,2,3,L2O3
+baidu/ERNIE-4.5-0.3B-PT,China,2,3,L2O3
+baidu/ERNIE-4.5-21B-A3B-PT,China,2,3,L2O3
+baidu/ERNIE-4.5-21B-A3B-Thinking,China,2,3,L2O3
+baidu/ERNIE-4.5-300B-A47B-PT,China,2,3,L2O3
+baidu/ERNIE-4.5-VL-28B-A3B-PT,China,3,3,L3O3
+baidu/ERNIE-4.5-VL-28B-A3B-Paddle,China,2,3,L2O3
+baidu/ERNIE-4.5-VL-28B-A3B-Thinking,China,2,3,L2O3
+baidu/ERNIE-4.5-VL-424B-A47B-Base-PT,China,2,3,L2O3
+baidu/ERNIE-4.5-VL-424B-A47B-Base-Paddle,China,2,3,L2O3
+baidu/ERNIE-4.5-VL-424B-A47B-PT,China,2,3,L2O3
+baidu/Qianfan-OCR,China,2,3,L2O3
+baidu/Qianfan-VL-3B,China,2,1,L2O1
+baidu/Qianfan-VL-70B,China,2,1,L2O1
+baidu/Qianfan-VL-8B,China,2,1,L2O1
+bharatgenai/Param2-17B-A2.4B-Thinking,India,2,1,L2O1
+bharatgenai/sooktam2,India,1,1,L1O1
+black-forest-labs/FLUX.1-Fill-dev,Germany,2,1,L2O1
+black-forest-labs/FLUX.1-Kontext-dev,Germany,2,1,L2O1
+black-forest-labs/FLUX.1-Krea-dev,Germany,2,1,L2O1
+black-forest-labs/FLUX.1-Redux-dev,Germany,1,1,L1O1
+black-forest-labs/FLUX.1-dev,Germany,2,1,L2O1
+black-forest-labs/FLUX.1-schnell,Germany,1,3,L1O3
+black-forest-labs/FLUX.2-dev,Germany,2,1,L2O1
+black-forest-labs/FLUX.2-klein-4B,Germany,2,3,L2O3
+black-forest-labs/FLUX.2-klein-9B,Germany,2,1,L2O1
+black-forest-labs/FLUX.2-klein-base-9B,Germany,2,1,L2O1
+bosonai/higgs-audio-v2-generation-3B-base,United States of America,2,1,L2O1
+briaai/FIBO,Israel,2,1,L2O1
+briaai/RMBG-2.0,Israel,2,1,L2O1
+bytedance-research/HuMo,China,2,1,L2O1
+bytedance-research/Phantom,China,2,3,L2O3
+canopylabs/orpheus-3b-0.1-ft,United States of America,1,3,L1O3
+chandar-lab/NeoBERT,Canada,3,3,L3O3
+comfyanonymous/flux_text_encoders,Unknown,1,2,L1O2
+coqui/XTTS-v2,Germany,2,1,L2O1
+datalab-to/chandra,Canada,2,1,L2O1
+deepseek-ai/DeepSeek-OCR,China,2,3,L2O3
+deepseek-ai/DeepSeek-OCR-2,China,2,3,L2O3
+deepseek-ai/DeepSeek-Prover-V2-671B,China,2,1,L2O1
+deepseek-ai/DeepSeek-Prover-V2-7B,China,2,3,L2O3
+deepseek-ai/DeepSeek-R1,China,2,3,L2O3
+deepseek-ai/DeepSeek-R1-0528,China,2,3,L2O3
+deepseek-ai/DeepSeek-R1-0528-Qwen3-8B,China,2,3,L2O3
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,China,2,3,L2O3
+deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B,China,2,3,L2O3
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,China,2,3,L2O3
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B,China,2,3,L2O3
+deepseek-ai/DeepSeek-V3,China,2,3,L2O3
+deepseek-ai/DeepSeek-V3-0324,China,2,3,L2O3
+deepseek-ai/DeepSeek-V3.1-Base,China,2,3,L2O3
+deepseek-ai/DeepSeek-V3.2,China,2,3,L2O3
+deepseek-ai/DeepSeek-V3.2-Exp,China,2,3,L2O3
+deepseek-ai/DeepSeek-V3.2-Speciale,China,2,3,L2O3
+deepseek-ai/DeepSeek-V4-Flash-0731,China,2,3,L2O3
+deepseek-ai/DeepSeek-V4-Flash-Base,China,2,3,L2O3
+deepseek-ai/DeepSeek-V4-Flash-Vision-Exp,China,2,3,L2O3
+deepseek-ai/DeepSeek-V4-Pro-0813,China,2,3,L2O3
+deepseek-ai/DeepSeek-V4-Pro-Base,China,2,3,L2O3
+deepseek-ai/DeepSeek-V4.1-Flash,China,2,3,L2O3
+deepseek-ai/Janus-Pro-7B,China,2,3,L2O3
+deepseek-ai/deepseek-vl2,China,2,1,L2O1
+depth-anything/DA3NESTED-GIANT-LARGE,China,2,1,L2O1
+distilbert/distilbert-base-uncased,United States of America,3,3,L3O3
+driaforall/mem-agent,Portugal,2,3,L2O3
+ekwek/Soprano-1.1-80M,Unknown,1,3,L1O3
+ekwek/Soprano-80M,Unknown,1,3,L1O3
+empero-ai/Qwythos-9B-v2,Germany,2,3,L2O3
+facebook/MobileLLM-Pro,United States of America,2,1,L2O1
+facebook/MobileLLM-R1-950M,United States of America,3,1,L3O1
+facebook/ODAC25,United States of America,1,1,L1O1
+facebook/OMol25,United States of America,1,1,L1O1
+facebook/Perception-LM-8B,United States of America,3,1,L3O1
+facebook/ShapeR,United States of America,2,1,L2O1
+facebook/UMA,United States of America,3,1,L3O1
+facebook/VGGT-Omega,United States of America,2,1,L2O1
+facebook/bart-large-mnli,United States of America,3,3,L3O3
+facebook/blt,United States of America,3,1,L3O1
+facebook/cwm,United States of America,2,1,L2O1
+facebook/dinov3-vit7b16-pretrain-lvd1689m,United States of America,3,1,L3O1
+facebook/dinov3-vitb16-pretrain-lvd1689m,United States of America,3,1,L3O1
+facebook/dinov3-vitl16-pretrain-lvd1689m,United States of America,3,1,L3O1
+facebook/dinov3-vits16-pretrain-lvd1689m,United States of America,3,1,L3O1
+facebook/map-anything,United States of America,3,1,L3O1
+facebook/mms-300m,United States of America,2,1,L2O1
+facebook/nllb-200-distilled-1.3B,United States of America,2,1,L2O1
+facebook/pe-av-large,United States of America,2,3,L2O3
+facebook/sam-3d-body-dinov3,United States of America,2,1,L2O1
+facebook/sam-3d-objects,United States of America,2,1,L2O1
+facebook/sam-audio-large,United States of America,2,1,L2O1
+facebook/sam-audio-small,United States of America,1,1,L1O1
+facebook/sam3,United States of America,2,1,L2O1
+fashn-ai/fashn-vton-1.5,United Kingdom,2,3,L2O3
+fastino/gliner2-base-v1,United States of America,2,3,L2O3
+foreverlasting1202/QuestA-Nemotron-1.5B,Unknown,3,3,L3O3
+ggerganov/whisper.cpp,Unknown,1,3,L1O3
+google-bert/bert-base-uncased,United States of America,2,3,L2O3
+google/alphagenome-all-folds,United States of America,3,1,L3O1
+google/embeddinggemma-300m,United States of America,2,1,L2O1
+google/flan-t5-base,United States of America,3,3,L3O3
+google/functiongemma-270m-it,United States of America,2,1,L2O1
+google/gemma-2-2b-it,United States of America,3,1,L3O1
+google/gemma-3-12b-it,United States of America,3,1,L3O1
+google/gemma-3-12b-it-qat-q4_0-unquantized,United States of America,3,1,L3O1
+google/gemma-3-1b-it,United States of America,3,1,L3O1
+google/gemma-3-270m,United States of America,3,1,L3O1
+google/gemma-3-270m-it,United States of America,3,1,L3O1
+google/gemma-3-27b-it,United States of America,3,1,L3O1
+google/gemma-3-4b-it,United States of America,3,1,L3O1
+google/gemma-3n-E2B-it,United States of America,3,1,L3O1
+google/gemma-3n-E2B-it-litert-preview,United States of America,3,1,L3O1
+google/gemma-3n-E4B-it,United States of America,2,1,L2O1
+google/gemma-3n-E4B-it-litert-lm,United States of America,2,1,L2O1
+google/gemma-3n-E4B-it-litert-preview,United States of America,3,1,L3O1
+google/medasr,United States of America,2,1,L2O1
+google/medgemma-1.5-4b-it,United States of America,2,1,L2O1
+google/medgemma-27b-it,United States of America,2,1,L2O1
+google/medgemma-27b-text-it,United States of America,3,1,L3O1
+google/medgemma-4b-it,United States of America,2,1,L2O1
+google/medgemma-4b-pt,United States of America,2,1,L2O1
+google/medsiglip-448,United States of America,3,1,L3O1
+google/t5gemma-2-1b-1b,United States of America,2,1,L2O1
+google/t5gemma-2-270m-270m,United States of America,2,1,L2O1
+google/t5gemma-2-4b-4b,United States of America,2,1,L2O1
+google/timesfm-2.5-200m-pytorch,United States of America,2,3,L2O3
+google/translategemma-12b-it,United States of America,2,1,L2O1
+google/translategemma-27b-it,United States of America,2,1,L2O1
+google/translategemma-4b-it,United States of America,2,1,L2O1
+google/vaultgemma-1b,United States of America,2,1,L2O1
+guidelabs/steerling-8b,United States of America,2,1,L2O1
+herimor/voxtream,Unknown,3,3,L3O3
+hexgrad/Kokoro-82M-v1.1-zh,Unknown,3,3,L3O3
+huaichang/PersonaLive,Unknown,2,3,L2O3
+iFlyBot/iFlyBotVLM,China,2,3,L2O3
+ibm-granite/granite-3.2-2b-instruct,United States of America,2,3,L2O3
+ibm-granite/granite-3.2-8b-instruct,United States of America,2,3,L2O3
+ibm-granite/granite-3.3-8b-instruct,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-1b-speech,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-h-1b,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-h-micro,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-h-micro-base,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-h-small,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-h-small-base,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-h-tiny,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-h-tiny-base,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-micro,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-micro-base,United States of America,2,3,L2O3
+ibm-granite/granite-4.0-tiny-preview,United States of America,2,3,L2O3
+ibm-granite/granite-docling-258M,United States of America,3,3,L3O3
+ibm-granite/granite-embedding-english-r2,United States of America,2,3,L2O3
+ibm-granite/granite-embedding-small-english-r2,United States of America,2,3,L2O3
+ibm-granite/granite-speech-3.2-8b,United States of America,2,2,L2O2
+ibm-granite/granite-timeseries-ttm-r2,United States of America,1,3,L1O3
+ibm-granite/granite-vision-3.2-2b,United States of America,2,3,L2O3
+inclusionAI/AReaL-1.5B-Preview-Stage-1,China,3,3,L3O3
+inclusionAI/AReaL-boba-2-14B,China,3,3,L3O3
+inclusionAI/AReaL-boba-2-14B-Open,China,3,3,L3O3
+inclusionAI/AReaL-boba-2-32B,China,3,3,L3O3
+inclusionAI/AReaL-boba-2-8B,China,3,3,L3O3
+inclusionAI/AReaL-boba-2-8B-Open,China,3,3,L3O3
+inclusionAI/LLaDA2.0-flash-preview,China,2,3,L2O3
+inclusionAI/LLaDA2.0-mini-preview,China,2,3,L2O3
+inclusionAI/LLaDA2.1-flash,China,2,3,L2O3
+inclusionAI/LLaDA2.1-mini,China,2,3,L2O3
+inclusionAI/Ling-1T,China,2,3,L2O3
+inclusionAI/Ling-2.5-1T,China,2,3,L2O3
+inclusionAI/Ling-Coder-lite,China,2,3,L2O3
+inclusionAI/Ling-Coder-lite-base,China,2,3,L2O3
+inclusionAI/Ling-flash-2.0,China,3,3,L3O3
+inclusionAI/Ling-lite,China,2,3,L2O3
+inclusionAI/Ling-lite-1.5,China,2,3,L2O3
+inclusionAI/Ling-lite-1.5-2506,China,2,3,L2O3
+inclusionAI/Ling-lite-1.5-2507,China,2,3,L2O3
+inclusionAI/Ling-lite-base,China,2,3,L2O3
+inclusionAI/Ling-lite-base-1.5,China,2,3,L2O3
+inclusionAI/Ling-mini-2.0,China,2,3,L2O3
+inclusionAI/Ling-plus,China,2,3,L2O3
+inclusionAI/Ling-plus-base,China,2,3,L2O3
+inclusionAI/Ming-Lite-Uni,China,2,3,L2O3
+inclusionAI/Ming-UniAudio-16B-A3B,China,2,3,L2O3
+inclusionAI/Ming-UniVision-16B-A3B,China,2,3,L2O3
+inclusionAI/Ming-flash-omni-2.0,China,2,3,L2O3
+inclusionAI/Ring-1T,China,2,3,L2O3
+inclusionAI/Ring-1T-preview,China,2,3,L2O3
+inclusionAI/Ring-2.5-1T,China,2,3,L2O3
+inclusionAI/Ring-flash-2.0,China,2,3,L2O3
+inclusionAI/Ring-flash-linear-2.0,China,2,3,L2O3
+inclusionAI/Ring-lite,China,2,3,L2O3
+inclusionAI/Ring-lite-2506,China,2,3,L2O3
+inclusionAI/Ring-lite-2507,China,2,3,L2O3
+inclusionAI/Ring-lite-distill-preview,China,2,3,L2O3
+inclusionAI/Ring-lite-linear-preview,China,3,3,L3O3
+inclusionAI/Ring-mini-2.0,China,2,3,L2O3
+inclusionAI/Ring-mini-linear-2.0,China,2,3,L2O3
+internlm/Intern-S1,China,2,3,L2O3
+internlm/Intern-S1-Pro,China,2,3,L2O3
+internlm/Intern-S1-mini,China,2,3,L2O3
+internlm/internlm3-8b-instruct,China,2,3,L2O3
+intfloat/multilingual-e5-large,Unknown,2,3,L2O3
+intfloat/multilingual-e5-large-instruct,Unknown,2,3,L2O3
+jdopensource/JoyAI-LLM-Flash,China,2,1,L2O1
+jhu-clsp/mmBERT-base,United States of America,2,3,L2O3
+jinaai/ReaderLM-v2,Germany,2,1,L2O1
+jinaai/jina-embeddings-v3,Germany,3,1,L3O1
+jinaai/jina-embeddings-v4,Germany,2,1,L2O1
+kakaocorp/kanana-1.5-8b-instruct-2505,South Korea,2,3,L2O3
+kakaocorp/kanana-2-30b-a3b-instruct,South Korea,2,1,L2O1
+kakaocorp/kanana-2-30b-a3b-thinking,South Korea,1,1,L1O1
+kakaocorp/kanana-2-30b-a3b-thinking-2601,South Korea,2,1,L2O1
+karpathy/nanochat-d32,Unknown,3,3,L3O3
+knowledgator/gliclass-instruct-large-v1.0,United Kingdom,2,3,L2O3
+kpsss34/Stable-Diffusion-3.5-Small-Preview1,Unknown,1,3,L1O3
+kugelaudio/kugelaudio-0-open,Germany,3,3,L3O3
+kyutai/mimi,France,2,3,L2O3
+kyutai/pocket-tts,France,2,3,L2O3
+kyutai/tts-1.6b-en_fr,France,2,2,L2O2
+lerobot/smolvla_base,France,3,3,L3O3
+lightonai/LightOnOCR-1B-1025,France,2,3,L2O3
+lightonai/LightOnOCR-2-1B,France,2,3,L2O3
+lightonai/Reason-ModernColBERT,France,3,1,L3O1
+lodestones/Chroma1-Base,Unknown,1,3,L1O3
+lodestones/Chroma1-HD,Unknown,1,3,L1O3
+maitrix-org/Voila-chat,Unknown,2,3,L2O3
+manifestai/Brumby-14B-Base,United States of America,2,3,L2O3
+marin-community/marin-32b-base,United States of America,3,3,L3O3
+maya-research/maya1,United States of America,2,3,L2O3
+meituan-longcat/LongCat-Flash-Chat,China,2,3,L2O3
+meituan-longcat/LongCat-Flash-Lite,China,2,3,L2O3
+meituan-longcat/LongCat-Flash-Omni,China,2,3,L2O3
+meituan-longcat/LongCat-Flash-Thinking-2601,China,2,3,L2O3
+meituan-longcat/LongCat-Image,China,2,3,L2O3
+meituan-longcat/LongCat-Image-Edit,China,2,3,L2O3
+meituan-longcat/LongCat-Video,China,2,3,L2O3
+meituan-longcat/LongCat-Video-Avatar,China,2,3,L2O3
+meta-llama/Llama-2-7b-chat-hf,United States of America,2,1,L2O1
+meta-llama/Llama-2-7b-hf,United States of America,2,1,L2O1
+meta-llama/Llama-3.1-8B,United States of America,2,1,L2O1
+meta-llama/Llama-3.1-8B-Instruct,United States of America,2,1,L2O1
+meta-llama/Llama-3.2-11B-Vision-Instruct,United States of America,2,1,L2O1
+meta-llama/Llama-3.2-1B,United States of America,2,1,L2O1
+meta-llama/Llama-3.2-1B-Instruct,United States of America,2,1,L2O1
+meta-llama/Llama-3.2-3B-Instruct,United States of America,2,1,L2O1
+meta-llama/Llama-3.3-70B-Instruct,United States of America,2,1,L2O1
+meta-llama/Llama-4-Maverick-17B-128E,United States of America,2,1,L2O1
+meta-llama/Llama-4-Maverick-17B-128E-Instruct,United States of America,2,1,L2O1
+meta-llama/Llama-4-Maverick-17B-128E-Original,United States of America,2,1,L2O1
+meta-llama/Llama-4-Scout-17B-16E,United States of America,2,1,L2O1
+meta-llama/Llama-4-Scout-17B-16E-Instruct,United States of America,2,1,L2O1
+meta-llama/Meta-Llama-3-8B,United States of America,2,1,L2O1
+meta-llama/Meta-Llama-3-8B-Instruct,United States of America,2,1,L2O1
+microsoft/BioGPT-Large,United States of America,2,3,L2O3
+microsoft/Fara-7B,United States of America,2,3,L2O3
+microsoft/Florence-2-large,United States of America,2,3,L2O3
+microsoft/Magma-8B,United States of America,3,3,L3O3
+microsoft/MediPhi-Instruct,United States of America,2,3,L2O3
+microsoft/OmniParser-v2.0,United States of America,2,3,L2O3
+microsoft/Phi-4-mini-flash-reasoning,United States of America,3,3,L3O3
+microsoft/Phi-4-mini-instruct,United States of America,3,3,L3O3
+microsoft/Phi-4-mini-reasoning,United States of America,3,3,L3O3
+microsoft/Phi-4-multimodal-instruct,United States of America,3,3,L3O3
+microsoft/Phi-4-reasoning,United States of America,2,3,L2O3
+microsoft/Phi-4-reasoning-plus,United States of America,2,3,L2O3
+microsoft/Phi-4-reasoning-vision-15B,United States of America,2,3,L2O3
+microsoft/TRELLIS.2-4B,United States of America,3,3,L3O3
+microsoft/VibeVoice-1.5B,United States of America,2,3,L2O3
+microsoft/VibeVoice-ASR,United States of America,2,3,L2O3
+microsoft/bitnet-b1.58-2B-4T,United States of America,2,3,L2O3
+microsoft/kosmos-2.5,United States of America,2,3,L2O3
+microsoft/phi-4,United States of America,2,3,L2O3
+microsoft/renderformer-v1.1-swin-large,United States of America,2,3,L2O3
+microsoft/wham,United States of America,2,1,L2O1
+mistralai/Devstral-2-123B-Instruct-2512,France,2,1,L2O1
+mistralai/Devstral-Small-2505,France,2,3,L2O3
+mistralai/Devstral-Small-2507,France,2,3,L2O3
+mistralai/Magistral-Small-2506,France,2,3,L2O3
+mistralai/Magistral-Small-2507,France,2,3,L2O3
+mistralai/Magistral-Small-2509,France,2,3,L2O3
+mistralai/Ministral-3-14B-Reasoning-2512,France,2,3,L2O3
+mistralai/Ministral-3-3B-Reasoning-2512,France,2,3,L2O3
+mistralai/Mistral-7B-Instruct-v0.1,France,2,3,L2O3
+mistralai/Mistral-7B-Instruct-v0.2,France,2,3,L2O3
+mistralai/Mistral-7B-Instruct-v0.3,France,1,3,L1O3
+mistralai/Mistral-7B-v0.1,France,2,3,L2O3
+mistralai/Mistral-Large-3-675B-Instruct-2512,France,2,3,L2O3
+mistralai/Mistral-Small-3.1-24B-Instruct-2503,France,2,3,L2O3
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,France,1,3,L1O3
+mistralai/Mixtral-8x7B-Instruct-v0.1,France,2,3,L2O3
+mistralai/Voxtral-Mini-3B-2507,France,2,3,L2O3
+mistralai/Voxtral-Mini-4B-Realtime-2602,France,2,3,L2O3
+mistralai/Voxtral-Small-24B-2507,France,2,3,L2O3
+moondream/moondream3-preview,United States of America,2,1,L2O1
+moonshotai/Kimi-Audio-7B,China,2,3,L2O3
+moonshotai/Kimi-Audio-7B-Instruct,China,2,3,L2O3
+moonshotai/Kimi-K2-Base,China,2,1,L2O1
+moonshotai/Kimi-K2-Instruct,China,2,1,L2O1
+moonshotai/Kimi-K2-Instruct-0905,China,2,1,L2O1
+moonshotai/Kimi-K2-Thinking,China,2,1,L2O1
+moonshotai/Kimi-K2.5,China,2,1,L2O1
+moonshotai/Kimi-Linear-48B-A3B-Base,China,2,3,L2O3
+moonshotai/Kimi-Linear-48B-A3B-Instruct,China,2,3,L2O3
+moonshotai/Kimi-VL-A3B-Instruct,China,2,3,L2O3
+moonshotai/Kimi-VL-A3B-Thinking,China,2,3,L2O3
+moonshotai/Kimi-VL-A3B-Thinking-2506,China,2,3,L2O3
+moonshotai/Moonlight-16B-A3B-Instruct,China,2,3,L2O3
+mrfakename/OpenF5-TTS-Base,Unknown,1,3,L1O3
+nari-labs/Dia-1.6B,South Korea,1,3,L1O3
+nari-labs/Dia2-2B,South Korea,1,3,L1O3
+nasa-ibm-ai4science/Surya-1.0,United States of America,3,3,L3O3
+naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B,South Korea,2,1,L2O1
+naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-1.5B,South Korea,2,1,L2O1
+naver-hyperclovax/HyperCLOVAX-SEED-Think-14B,South Korea,2,1,L2O1
+naver-hyperclovax/HyperCLOVAX-SEED-Think-32B,South Korea,2,1,L2O1
+naver-hyperclovax/HyperCLOVAX-SEED-Vision-Instruct-3B,South Korea,2,1,L2O1
+neuphonic/neucodec,United Kingdom,1,3,L1O3
+nineninesix/kani-tts-2-en,Kyrgyzstan,3,1,L3O1
+nineninesix/kani-tts-370m,Kyrgyzstan,3,3,L3O3
+nitrosocke/Ghibli-Diffusion,Unknown,1,1,L1O1
+nomic-ai/nomic-embed-text-v2-moe,United States of America,3,3,L3O3
+numind/NuMarkdown-8B-Thinking,United States of America,1,3,L1O3
+nvidia/AceReason-Nemotron-14B,United States of America,2,1,L2O1
+nvidia/Alpamayo-R1-10B,United States of America,2,1,L2O1
+nvidia/C-RADIOv4-H,United States of America,1,1,L1O1
+nvidia/Llama-3.1-Nemotron-8B-UltraLong-4M-Instruct,United States of America,2,1,L2O1
+nvidia/Llama-3.1-Nemotron-Nano-4B-v1.1,United States of America,2,1,L2O1
+nvidia/Llama-3.1-Nemotron-Nano-8B-v1,United States of America,2,1,L2O1
+nvidia/Llama-3.1-Nemotron-Nano-VL-8B-V1,United States of America,2,1,L2O1
+nvidia/Llama-3_1-Nemotron-Ultra-253B-v1,United States of America,3,1,L3O1
+nvidia/Llama-3_3-Nemotron-Super-49B-v1,United States of America,2,1,L2O1
+nvidia/Llama-3_3-Nemotron-Super-49B-v1_5,United States of America,2,1,L2O1
+nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16,United States of America,5,1,L5O1
+nvidia/NVIDIA-Nemotron-Nano-12B-v2,United States of America,3,1,L3O1
+nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16,United States of America,2,1,L2O1
+nvidia/NVIDIA-Nemotron-Nano-9B-v2,United States of America,4,1,L4O1
+nvidia/NVIDIA-Nemotron-Nano-9B-v2-Japanese,United States of America,4,1,L4O1
+nvidia/NVIDIA-Nemotron-Parse-v1.1,United States of America,2,1,L2O1
+nvidia/Nemotron-Elastic-12B,United States of America,2,1,L2O1
+nvidia/NitroGen,United States of America,2,1,L2O1
+nvidia/audio-flamingo-3,United States of America,3,1,L3O1
+nvidia/audio-flamingo-3-chat,United States of America,3,3,L3O3
+nvidia/audio-flamingo-3-hf,United States of America,3,1,L3O1
+nvidia/canary-1b,United States of America,3,1,L3O1
+nvidia/canary-1b-v2,United States of America,3,3,L3O3
+nvidia/diar_streaming_sortformer_4spk-v2,United States of America,1,3,L1O3
+nvidia/llama-embed-nemotron-8b,United States of America,2,1,L2O1
+nvidia/magpie_tts_multilingual_357m,United States of America,2,1,L2O1
+nvidia/multitalker-parakeet-streaming-0.6b-v1,United States of America,3,3,L3O3
+nvidia/music-flamingo-hf,United States of America,2,1,L2O1
+nvidia/nemotron-speech-streaming-en-0.6b,United States of America,3,1,L3O1
+nvidia/omni-embed-nemotron-3b,United States of America,2,1,L2O1
+nvidia/omnivinci,United States of America,2,3,L2O3
+nvidia/parakeet-ctc-0.6b-Vietnamese,United States of America,3,1,L3O1
+nvidia/parakeet-tdt-0.6b-v2,United States of America,3,3,L3O3
+nvidia/parakeet-tdt-0.6b-v3,United States of America,3,3,L3O3
+nvidia/parakeet_realtime_eou_120m-v1,United States of America,3,1,L3O1
+nvidia/prompt-task-and-complexity-classifier,United States of America,2,1,L2O1
+openai-community/gpt2,United States of America,2,1,L2O1
+openai/circuit-sparsity,United States of America,2,3,L2O3
+openai/clip-vit-large-patch14,United States of America,2,3,L2O3
+openai/gpt-oss-120b,United States of America,2,3,L2O3
+openai/gpt-oss-20b,United States of America,2,3,L2O3
+openai/gpt-oss-safeguard-20b,United States of America,2,3,L2O3
+openai/whisper-large-v3,United States of America,2,3,L2O3
+openai/whisper-large-v3-turbo,United States of America,2,3,L2O3
+openbmb/AgentCPM-GUI,China,2,3,L2O3
+openbmb/AgentCPM-Report,China,3,3,L3O3
+openbmb/MiniCPM-SALA,China,3,3,L3O3
+openbmb/MiniCPM-V-4,China,3,3,L3O3
+openbmb/MiniCPM-V-4_5,China,3,3,L3O3
+openbmb/MiniCPM-o-2_6,China,3,3,L3O3
+openbmb/MiniCPM-o-4_5,China,3,3,L3O3
+openbmb/MiniCPM4.1-8B,China,3,3,L3O3
+openbmb/VoxCPM-0.5B,China,2,3,L2O3
+openbmb/VoxCPM1.5,China,2,3,L2O3
+opendatalab/MinerU2.5-2509-1.2B,China,2,2,L2O2
+opendatalab/PDF-Extract-Kit-1.0,China,2,2,L2O2
+ornith-ai/Ornith-1.0-35B,United States of America,1,3,L1O3
+ornith-ai/Ornith-1.0-397B,United States of America,1,3,L1O3
+ornith-ai/Ornith-1.0-9B,United States of America,1,3,L1O3
+ostris/Flex.1-alpha-Redux,Unknown,1,3,L1O3
+ostris/Flex.2-preview,Unknown,1,3,L1O3
+perplexity-ai/pplx-embed-context-v1-0.6b,United States of America,2,3,L2O3
+perplexity-ai/pplx-embed-v1-0.6b,United States of America,2,3,L2O3
+perplexity-ai/pplx-embed-v1-4b,United States of America,2,3,L2O3
+pipecat-ai/smart-turn-v3,United States of America,3,3,L3O3
+pixai-labs/pixai-tagger-v0.9,Singapore,1,3,L1O3
+pyannote/segmentation-3.0,France,3,3,L3O3
+pyannote/speaker-diarization-3.1,France,1,3,L1O3
+pyannote/speaker-diarization-community-1,France,1,3,L1O3
+radicalnumerics/RND1-Base-0910,United Kingdom,2,3,L2O3
+rasbt/llama-3.2-from-scratch,Unknown,2,1,L2O1
+rednote-hilab/dots.llm1.base,China,2,3,L2O3
+rednote-hilab/dots.llm1.inst,China,2,3,L2O3
+rednote-hilab/dots.ocr,China,2,3,L2O3
+rednote-hilab/dots.vlm1.inst,China,2,3,L2O3
+rl-research/DR-Tulu-8B,United States of America,2,3,L2O3
+robbyant/lingbot-world-base-cam,China,1,3,L1O3
+rstar2-reproduce/rStar2-Agent-14B,Unknown,2,3,L2O3
+sand-ai/MAGI-1,China,2,3,L2O3
+sarvamai/sarvam-1,India,2,1,L2O1
+sarvamai/sarvam-105b,India,2,3,L2O3
+sarvamai/sarvam-30b,India,2,3,L2O3
+sentence-transformers/all-MiniLM-L6-v2,United States of America,3,3,L3O3
+sesame/csm-1b,United States of America,1,3,L1O3
+shallowdream204/BitDance-14B-64x,Unknown,2,3,L2O3
+shiyi0408/FlexiAct,Unknown,3,3,L3O3
+skt/A.X-K1,South Korea,2,3,L2O3
+stabilityai/stable-audio-open-1.0,United Kingdom,3,1,L3O1
+stabilityai/stable-audio-open-small,United Kingdom,3,1,L3O1
+stabilityai/stable-diffusion-3.5-large,United Kingdom,2,1,L2O1
+stabilityai/stable-diffusion-3.5-medium,United Kingdom,2,1,L2O1
+stabilityai/stable-diffusion-xl-base-1.0,United Kingdom,2,1,L2O1
+stabilityai/stable-video-diffusion-img2vid-xt,United Kingdom,2,1,L2O1
+stable-diffusion-v1-5/stable-diffusion-v1-5,Unknown,3,1,L3O1
+starvector/starvector-8b-im2svg,China,2,3,L2O3
+stdstu123/Yume-5B-720P,Unknown,3,3,L3O3
+stepfun-ai/NextStep-1-Large,China,2,3,L2O3
+stepfun-ai/NextStep-1-Large-Edit,China,2,3,L2O3
+stepfun-ai/Step-3.5-Flash,China,2,3,L2O3
+stepfun-ai/Step-Audio-2-mini,China,2,3,L2O3
+stepfun-ai/Step-Audio-Chat,China,2,3,L2O3
+stepfun-ai/Step-Audio-EditX,China,3,3,L3O3
+stepfun-ai/Step-Audio-R1,China,2,3,L2O3
+stepfun-ai/Step-Audio-R1.1,China,2,3,L2O3
+stepfun-ai/Step1X-3D,China,2,3,L2O3
+stepfun-ai/Step1X-Edit,China,2,3,L2O3
+stepfun-ai/Step1X-Edit-v1p2,China,2,3,L2O3
+stepfun-ai/Step3-VL-10B,China,2,3,L2O3
+stepfun-ai/Step3-VL-10B-Base,China,2,3,L2O3
+stepfun-ai/step3,China,2,3,L2O3
+stepfun-ai/stepvideo-t2v,China,3,3,L3O3
+suno/bark,United States of America,1,3,L1O3
+swiss-ai/Apertus-70B-2509,Switzerland,3,3,L3O3
+swiss-ai/Apertus-70B-Instruct-2509,Switzerland,3,3,L3O3
+swiss-ai/Apertus-8B-2509,Switzerland,2,3,L2O3
+swiss-ai/Apertus-8B-Instruct-2509,Switzerland,3,3,L3O3
+t-tech/T-one,Japan,3,3,L3O3
+tahoebio/Tahoe-x1,United States of America,2,3,L2O3
+tanaos/tanaos-text-anonymizer-v1,France,2,3,L2O3
+tarteel-ai/whisper-base-ar-quran,United States of America,2,3,L2O3
+tencent/HY-MT1.5-1.8B,China,2,1,L2O1
+tencent/HY-MT1.5-7B,China,2,1,L2O1
+tencent/HY-Motion-1.0,China,2,1,L2O1
+tencent/HY-WorldPlay,China,3,1,L3O1
+tencent/Hunyuan-1.8B-Instruct,China,3,1,L3O1
+tencent/Hunyuan-7B-Instruct,China,2,1,L2O1
+tencent/Hunyuan-GameCraft-1.0,China,2,1,L2O1
+tencent/Hunyuan-MT-7B,China,2,1,L2O1
+tencent/Hunyuan3D-2,China,2,1,L2O1
+tencent/Hunyuan3D-2.1,China,2,1,L2O1
+tencent/Hunyuan3D-Omni,China,2,1,L2O1
+tencent/Hunyuan3D-Part,China,2,1,L2O1
+tencent/HunyuanCustom,China,2,1,L2O1
+tencent/HunyuanImage-2.1,China,2,1,L2O1
+tencent/HunyuanImage-3.0,China,2,1,L2O1
+tencent/HunyuanImage-3.0-Instruct,China,2,1,L2O1
+tencent/HunyuanOCR,China,2,2,L2O2
+tencent/HunyuanVideo,China,2,1,L2O1
+tencent/HunyuanVideo-1.5,China,2,1,L2O1
+tencent/HunyuanVideo-Avatar,China,2,1,L2O1
+tencent/HunyuanVideo-Foley,China,2,1,L2O1
+tencent/HunyuanWorld-Mirror,China,3,1,L3O1
+tencent/HunyuanWorld-Voyager,China,3,1,L3O1
+tencent/POINTS-Reader,China,2,3,L2O3
+tencent/SRPO,China,3,1,L3O1
+tencent/WeDLM-8B-Instruct,China,3,3,L3O3
+tencent/Youtu-Embedding,China,2,1,L2O1
+tencent/Youtu-LLM-2B,China,2,1,L2O1
+tencent/Youtu-VL-4B-Instruct,China,2,1,L2O1
+tensorart/stable-diffusion-3.5-large-TurboX,China,1,1,L1O1
+thilina/mt5-sinhalese-english,Unknown,2,2,L2O2
+tiiuae/Falcon-H1R-7B,United Arab Emirates,2,1,L2O1
+trillionlabs/gWorld-32B,South Korea,2,3,L2O3
+trillionlabs/gWorld-8B,South Korea,2,3,L2O3
+upstage/Solar-Open-100B,South Korea,2,1,L2O1
+utter-project/EuroLLM-1.7B,Unknown,2,3,L2O3
+utter-project/EuroLLM-9B,Unknown,2,3,L2O3
+vibevoice/VibeVoice-7B,Unknown,2,3,L2O3
+vidore/colqwen-omni-v0.1,France,4,3,L4O3
+vidore/colqwen2-v1.0-hf,France,4,3,L4O3
+vikhyatk/moondream2,Unknown,1,3,L1O3
+vita-video-gen/svi-model,Unknown,3,3,L3O3
+vngrs-ai/Kumru-2B,Turkey,2,3,L2O3
+voyageai/voyage-4-nano,United States of America,2,3,L2O3
+wushuang98/Direct3D-S2,Unknown,2,3,L2O3
+xai-org/grok-1,United States of America,1,3,L1O3
+xai-org/grok-2,United States of America,1,1,L1O1
+xgen-universe/Capybara,Unknown,2,3,L2O3
+xiabs/DreamOmni2,Unknown,2,3,L2O3
+xinsir/controlnet-union-sdxl-1.0,Unknown,1,3,L1O3
+yandex/YandexGPT-5-Lite-8B-pretrain,Russia,2,1,L2O1
+yonigozlan/EdgeTAM-hf,Unknown,2,3,L2O3
+ytu-ce-cosmos/Turkish-Gemma-9b-T1,Turkey,2,1,L2O1
+zai-org/AutoGLM-Phone-9B,China,2,3,L2O3
+zai-org/AutoGLM-Phone-9B-Multilingual,China,2,3,L2O3
+zai-org/GLM-4.5,China,2,3,L2O3
+zai-org/GLM-4.5-Air,China,2,3,L2O3
+zai-org/GLM-4.5V,China,2,3,L2O3
+zai-org/GLM-4.6,China,2,3,L2O3
+zai-org/GLM-4.6V,China,2,3,L2O3
+zai-org/GLM-4.6V-Flash,China,2,3,L2O3
+zai-org/GLM-4.7,China,2,3,L2O3
+zai-org/GLM-4.7-Flash,China,2,3,L2O3
+zai-org/GLM-5,China,2,3,L2O3
+zai-org/GLM-ASR-Nano-2512,China,1,3,L1O3
+zai-org/GLM-Image,China,2,3,L2O3
+zai-org/GLM-OCR,China,2,3,L2O3
+zai-org/GLM-TTS,China,2,3,L2O3
+zai-org/SCAIL-Preview,China,3,3,L3O3
+zju-community/matchanything_eloftr,China,2,3,L2O3

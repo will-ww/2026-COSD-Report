@@ -1,0 +1,794 @@
+{
+ "opentenbase": {
+  "name": "OpenTenBase",
+  "registry": {
+   "title": "OpenTenBase",
+   "stage": "孵化期项目",
+   "domain": "数据库与存储",
+   "contributeSubject": "",
+   "donorSubject": "腾讯云计算（北京）有限责任公司",
+   "projectCode": "https://atomgit.com/opentenbase-org/OpenTenBase",
+   "externalLink": "https://www.opentenbase.org/"
+  },
+  "tag_commit": "74112500b974044c6c2ab7e90b8627eda23cbec6",
+  "urls": {
+   "meta": "https://oss.open-digger.cn/companies/tencent/opentenbase/meta.json",
+   "openrank": "https://oss.open-digger.cn/companies/tencent/opentenbase/openrank.json",
+   "activity": "https://oss.open-digger.cn/companies/tencent/opentenbase/activity.json",
+   "participants": "https://oss.open-digger.cn/companies/tencent/opentenbase/participants.json",
+   "issues_and_change_request_active": "https://oss.open-digger.cn/companies/tencent/opentenbase/issues_and_change_request_active.json",
+   "contributors": "https://oss.open-digger.cn/companies/tencent/opentenbase/contributors.json",
+   "issues_new": "https://oss.open-digger.cn/companies/tencent/opentenbase/issues_new.json",
+   "issues_closed": "https://oss.open-digger.cn/companies/tencent/opentenbase/issues_closed.json",
+   "issue_comments": "https://oss.open-digger.cn/companies/tencent/opentenbase/issue_comments.json",
+   "change_requests": "https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests.json",
+   "change_requests_accepted": "https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests_accepted.json",
+   "change_requests_reviews": "https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests_reviews.json",
+   "community_openrank_details": "https://oss.open-digger.cn/companies/tencent/opentenbase/community_openrank_details.json",
+   "release": "https://www.opentenbase.org/event/event-post-18/",
+   "event": "https://www.openatom.org/journalism/detail/Fz0929fC1PNM",
+   "extra": "https://www.opentenbase.org/news/news-post-6/",
+   "label": "https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/tencent/opentenbase.yml",
+   "profile": "https://open-share.com/insight/companies/tencent/opentenbase?scope=Global&unit=Project&timeType=month&time=2026-11&search=&page=1",
+   "registry": "https://www.openatom.org/projects",
+   "method": "https://open-digger.cn/docs/user_docs/metrics/global_openrank"
+  },
+  "series": {
+   "openrank": [
+    1.56,
+    0.3,
+    0.63,
+    null,
+    0.74,
+    2.44,
+    null,
+    1.39,
+    6.53,
+    8.19,
+    13.18
+   ],
+   "activity": [
+    3.9,
+    2.92,
+    0.72,
+    null,
+    1.49,
+    10.22,
+    null,
+    2.02,
+    101.17,
+    133.23,
+    108.56
+   ],
+   "participants": [
+    2,
+    2,
+    2,
+    null,
+    1,
+    7,
+    3,
+    2,
+    33,
+    38,
+    48
+   ],
+   "issues_and_change_request_active": [
+    1,
+    2,
+    2,
+    null,
+    1,
+    8,
+    9,
+    2,
+    127,
+    210,
+    154
+   ]
+  },
+  "flow": [
+   {
+    "name": "新建议题",
+    "a": 11,
+    "b": 22,
+    "y": 50,
+    "src": "https://oss.open-digger.cn/companies/tencent/opentenbase/issues_new.json"
+   },
+   {
+    "name": "一般评论",
+    "a": 79,
+    "b": 98,
+    "y": 233,
+    "src": "https://oss.open-digger.cn/companies/tencent/opentenbase/issue_comments.json"
+   },
+   {
+    "name": "关闭议题",
+    "a": 2,
+    "b": 1,
+    "y": 5,
+    "src": "https://oss.open-digger.cn/companies/tencent/opentenbase/issues_closed.json"
+   },
+   {
+    "name": "发起 PR",
+    "a": 123,
+    "b": 35,
+    "y": 237,
+    "src": "https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests.json"
+   },
+   {
+    "name": "评审评论",
+    "a": null,
+    "b": null,
+    "y": null,
+    "src": "https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests_reviews.json"
+   },
+   {
+    "name": "合并 PR",
+    "a": 8,
+    "b": 2,
+    "y": 24,
+    "src": "https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests_accepted.json"
+   }
+  ],
+  "openrank": {
+   "2025-Jan-Nov_months_with_data": 11,
+   "2025-Jan-Nov_sum_of_published_months": "32.14",
+   "2026-Jan-Nov_period_value": 34.96,
+   "relative_change_percent": "8.774113254511512134411947700"
+  }
+ },
+ "openharmony": {
+  "name": "开源鸿蒙",
+  "registry": {
+   "title": "开源鸿蒙",
+   "stage": "毕业项目",
+   "domain": "系统软件与硬件适配",
+   "contributeSubject": "华为终端有限公司",
+   "donorSubject": "",
+   "projectCode": "https://atomgit.com/openharmony",
+   "externalLink": "https://www.openharmony.cn"
+  },
+  "tag_commit": "74112500b974044c6c2ab7e90b8627eda23cbec6",
+  "urls": {
+   "meta": "https://oss.open-digger.cn/companies/huawei/openharmony/meta.json",
+   "openrank": "https://oss.open-digger.cn/companies/huawei/openharmony/openrank.json",
+   "activity": "https://oss.open-digger.cn/companies/huawei/openharmony/activity.json",
+   "participants": "https://oss.open-digger.cn/companies/huawei/openharmony/participants.json",
+   "issues_and_change_request_active": "https://oss.open-digger.cn/companies/huawei/openharmony/issues_and_change_request_active.json",
+   "contributors": "https://oss.open-digger.cn/companies/huawei/openharmony/contributors.json",
+   "issues_new": "https://oss.open-digger.cn/companies/huawei/openharmony/issues_new.json",
+   "issues_closed": "https://oss.open-digger.cn/companies/huawei/openharmony/issues_closed.json",
+   "issue_comments": "https://oss.open-digger.cn/companies/huawei/openharmony/issue_comments.json",
+   "change_requests": "https://oss.open-digger.cn/companies/huawei/openharmony/change_requests.json",
+   "change_requests_accepted": "https://oss.open-digger.cn/companies/huawei/openharmony/change_requests_accepted.json",
+   "change_requests_reviews": "https://oss.open-digger.cn/companies/huawei/openharmony/change_requests_reviews.json",
+   "community_openrank_details": "https://oss.open-digger.cn/companies/huawei/openharmony/community_openrank_details.json",
+   "activity_details": "https://oss.open-digger.cn/companies/huawei/openharmony/activity_details.json",
+   "release": "https://www.xinhuanet.com/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html",
+   "event": "https://gitee.com/OpenHarmony?skip_mobile=true",
+   "extra": "https://www.openatom.org/journalism/detail/L0BmdtLsbEg9",
+   "label": "https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openharmony.yml",
+   "profile": "https://open-share.com/insight/companies/huawei/openharmony?scope=Global&unit=Project&timeType=month&time=2026-11&search=&page=1",
+   "registry": "https://www.openatom.org/projects",
+   "method": "https://open-digger.cn/docs/user_docs/metrics/global_openrank"
+  },
+  "series": {
+   "openrank": [
+    5594.66,
+    5753.83,
+    6176.81,
+    6285.13,
+    6203,
+    6214.53,
+    6289.6,
+    6282.51,
+    5921.66,
+    5851.21,
+    5974.36
+   ],
+   "activity": [
+    37493.76,
+    27297.13,
+    34522.57,
+    33573.38,
+    30552.41,
+    32726.58,
+    34556.44,
+    30462.03,
+    27362.54,
+    27340.23,
+    33412.61
+   ],
+   "participants": [
+    3322,
+    2830,
+    3177,
+    2962,
+    2823,
+    2859,
+    2919,
+    2706,
+    2522,
+    2607,
+    2724
+   ],
+   "issues_and_change_request_active": [
+    49585,
+    39592,
+    47569,
+    43317,
+    41838,
+    64569,
+    54088,
+    45809,
+    39469,
+    41800,
+    49482
+   ]
+  },
+  "flow": [
+   {
+    "name": "新建议题",
+    "a": 12735,
+    "b": 16977,
+    "y": 172511,
+    "src": "https://oss.open-digger.cn/companies/huawei/openharmony/issues_new.json"
+   },
+   {
+    "name": "一般评论",
+    "a": 11212,
+    "b": 16341,
+    "y": 166079,
+    "src": "https://oss.open-digger.cn/companies/huawei/openharmony/issue_comments.json"
+   },
+   {
+    "name": "关闭议题",
+    "a": 1526,
+    "b": 2348,
+    "y": 65385,
+    "src": "https://oss.open-digger.cn/companies/huawei/openharmony/issues_closed.json"
+   },
+   {
+    "name": "发起 PR",
+    "a": 27742,
+    "b": 30338,
+    "y": 246833,
+    "src": "https://oss.open-digger.cn/companies/huawei/openharmony/change_requests.json"
+   },
+   {
+    "name": "评审评论",
+    "a": 45408,
+    "b": 129382,
+    "y": 837830,
+    "src": "https://oss.open-digger.cn/companies/huawei/openharmony/change_requests_reviews.json"
+   },
+   {
+    "name": "合并 PR",
+    "a": 15264,
+    "b": 17384,
+    "y": 156131,
+    "src": "https://oss.open-digger.cn/companies/huawei/openharmony/change_requests_accepted.json"
+   }
+  ],
+  "openrank": {
+   "2025-Jan-Nov_months_with_data": 11,
+   "2025-Jan-Nov_sum_of_published_months": "77388.67",
+   "2026-Jan-Nov_period_value": 66547.3,
+   "relative_change_percent": "-14.00898865428233874545201513"
+  }
+ },
+ "linglong": {
+  "name": "如意玲珑",
+  "registry": {
+   "title": "如意玲珑/Linyaps",
+   "stage": "孵化期项目",
+   "domain": "系统软件与硬件适配",
+   "contributeSubject": "",
+   "donorSubject": "统信软件技术有限公司",
+   "projectCode": "https://atomgit.com/linyaps/linglong",
+   "externalLink": "https://linyaps.org.cn/"
+  },
+  "tag_commit": "74112500b974044c6c2ab7e90b8627eda23cbec6",
+  "urls": {
+   "meta": "https://oss.open-digger.cn/companies/deepin/linglong/meta.json",
+   "openrank": "https://oss.open-digger.cn/companies/deepin/linglong/openrank.json",
+   "activity": "https://oss.open-digger.cn/companies/deepin/linglong/activity.json",
+   "participants": "https://oss.open-digger.cn/companies/deepin/linglong/participants.json",
+   "issues_and_change_request_active": "https://oss.open-digger.cn/companies/deepin/linglong/issues_and_change_request_active.json",
+   "contributors": "https://oss.open-digger.cn/companies/deepin/linglong/contributors.json",
+   "issues_new": "https://oss.open-digger.cn/companies/deepin/linglong/issues_new.json",
+   "issues_closed": "https://oss.open-digger.cn/companies/deepin/linglong/issues_closed.json",
+   "issue_comments": "https://oss.open-digger.cn/companies/deepin/linglong/issue_comments.json",
+   "change_requests": "https://oss.open-digger.cn/companies/deepin/linglong/change_requests.json",
+   "change_requests_accepted": "https://oss.open-digger.cn/companies/deepin/linglong/change_requests_accepted.json",
+   "change_requests_reviews": "https://oss.open-digger.cn/companies/deepin/linglong/change_requests_reviews.json",
+   "community_openrank_details": "https://oss.open-digger.cn/companies/deepin/linglong/community_openrank_details.json",
+   "release": "https://www.deepin.org.cn/zh/linyaps-agents-v3/",
+   "event": "https://www.deepin.org.cn/zh/oadc-2026/",
+   "extra": "https://linyaps.org.cn/archives/3378",
+   "label": "https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/deepin/linglong.yml",
+   "profile": "https://open-share.com/insight/companies/deepin/linglong?scope=Global&unit=Project&timeType=month&time=2026-11&search=&page=1",
+   "registry": "https://www.openatom.org/projects",
+   "method": "https://open-digger.cn/docs/user_docs/metrics/global_openrank"
+  },
+  "series": {
+   "openrank": [
+    9.44,
+    9.55,
+    5.54,
+    6.56,
+    3.27,
+    5.13,
+    null,
+    6.63,
+    7.89,
+    8.48,
+    8
+   ],
+   "activity": [
+    45.41,
+    33.04,
+    19.49,
+    10.13,
+    5.26,
+    3.73,
+    1.59,
+    36.7,
+    156.37,
+    175.72,
+    52.34
+   ],
+   "participants": [
+    15,
+    13,
+    8,
+    6,
+    4,
+    3,
+    3,
+    9,
+    36,
+    44,
+    20
+   ],
+   "issues_and_change_request_active": [
+    43,
+    35,
+    34,
+    16,
+    7,
+    6,
+    14,
+    40,
+    361,
+    439,
+    170
+   ]
+  },
+  "flow": [
+   {
+    "name": "新建议题",
+    "a": 66,
+    "b": 1,
+    "y": 108,
+    "src": "https://oss.open-digger.cn/companies/deepin/linglong/issues_new.json"
+   },
+   {
+    "name": "一般评论",
+    "a": 384,
+    "b": 124,
+    "y": 963,
+    "src": "https://oss.open-digger.cn/companies/deepin/linglong/issue_comments.json"
+   },
+   {
+    "name": "关闭议题",
+    "a": 13,
+    "b": 6,
+    "y": 28,
+    "src": "https://oss.open-digger.cn/companies/deepin/linglong/issues_closed.json"
+   },
+   {
+    "name": "发起 PR",
+    "a": 131,
+    "b": 34,
+    "y": 385,
+    "src": "https://oss.open-digger.cn/companies/deepin/linglong/change_requests.json"
+   },
+   {
+    "name": "评审评论",
+    "a": null,
+    "b": null,
+    "y": 79,
+    "src": "https://oss.open-digger.cn/companies/deepin/linglong/change_requests_reviews.json"
+   },
+   {
+    "name": "合并 PR",
+    "a": 29,
+    "b": 50,
+    "y": 146,
+    "src": "https://oss.open-digger.cn/companies/deepin/linglong/change_requests_accepted.json"
+   }
+  ],
+  "openrank": {
+   "2025-Jan-Nov_months_with_data": 11,
+   "2025-Jan-Nov_sum_of_published_months": "130.72",
+   "2026-Jan-Nov_period_value": 70.49,
+   "relative_change_percent": "-46.07558139534883720930232558"
+  }
+ },
+ "openeuler": {
+  "name": "开源欧拉",
+  "registry": {
+   "title": "开源欧拉/openEuler",
+   "stage": "毕业项目",
+   "domain": "系统软件与硬件适配",
+   "contributeSubject": "华为技术有限公司",
+   "donorSubject": "",
+   "projectCode": "https://atomgit.com/openeuler",
+   "externalLink": "https://www.openeuler.org/zh/"
+  },
+  "tag_commit": "74112500b974044c6c2ab7e90b8627eda23cbec6",
+  "urls": {
+   "meta": "https://oss.open-digger.cn/companies/huawei/openeuler/meta.json",
+   "openrank": "https://oss.open-digger.cn/companies/huawei/openeuler/openrank.json",
+   "activity": "https://oss.open-digger.cn/companies/huawei/openeuler/activity.json",
+   "participants": "https://oss.open-digger.cn/companies/huawei/openeuler/participants.json",
+   "issues_and_change_request_active": "https://oss.open-digger.cn/companies/huawei/openeuler/issues_and_change_request_active.json",
+   "contributors": "https://oss.open-digger.cn/companies/huawei/openeuler/contributors.json",
+   "issues_new": "https://oss.open-digger.cn/companies/huawei/openeuler/issues_new.json",
+   "issues_closed": "https://oss.open-digger.cn/companies/huawei/openeuler/issues_closed.json",
+   "issue_comments": "https://oss.open-digger.cn/companies/huawei/openeuler/issue_comments.json",
+   "change_requests": "https://oss.open-digger.cn/companies/huawei/openeuler/change_requests.json",
+   "change_requests_accepted": "https://oss.open-digger.cn/companies/huawei/openeuler/change_requests_accepted.json",
+   "change_requests_reviews": "https://oss.open-digger.cn/companies/huawei/openeuler/change_requests_reviews.json",
+   "community_openrank_details": "https://oss.open-digger.cn/companies/huawei/openeuler/community_openrank_details.json",
+   "release": "https://www.openeuler.org/zh/news/20261114-openEuler%20Summit%202026/20261114-openEuler%20Summit%202026",
+   "event": "https://www.openeuler.org/zh/blog/20251217-openeulerMigrate/20151217-openeulerMigrate",
+   "extra": "https://www.openatom.org/journalism/detail/L0BmdtLsbEg9",
+   "label": "https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openeuler.yml",
+   "profile": "https://open-share.com/insight/companies/huawei/openeuler?scope=Global&unit=Project&timeType=month&time=2026-11&search=&page=1",
+   "registry": "https://www.openatom.org/projects",
+   "method": "https://open-digger.cn/docs/user_docs/metrics/global_openrank"
+  },
+  "series": {
+   "openrank": [
+    868.12,
+    924.72,
+    1247.83,
+    1438.89,
+    1534.82,
+    1918.55,
+    2161.32,
+    2193.21,
+    2206.38,
+    1923.36,
+    2222.99
+   ],
+   "activity": [
+    11844.78,
+    7588.77,
+    11513.43,
+    12453.26,
+    13728.54,
+    16560.83,
+    23574.29,
+    24701.65,
+    20896.45,
+    17940.85,
+    26470.41
+   ],
+   "participants": [
+    881,
+    756,
+    1046,
+    1049,
+    1027,
+    1153,
+    1310,
+    1239,
+    1221,
+    942,
+    1274
+   ],
+   "issues_and_change_request_active": [
+    11440,
+    9062,
+    13839,
+    14729,
+    19788,
+    24471,
+    31776,
+    26401,
+    25109,
+    26177,
+    39965
+   ]
+  },
+  "flow": [
+   {
+    "name": "新建议题",
+    "a": 4006,
+    "b": 6129,
+    "y": 43742,
+    "src": "https://oss.open-digger.cn/companies/huawei/openeuler/issues_new.json"
+   },
+   {
+    "name": "一般评论",
+    "a": 38103,
+    "b": 66004,
+    "y": 316415,
+    "src": "https://oss.open-digger.cn/companies/huawei/openeuler/issue_comments.json"
+   },
+   {
+    "name": "关闭议题",
+    "a": 2732,
+    "b": 2910,
+    "y": 24072,
+    "src": "https://oss.open-digger.cn/companies/huawei/openeuler/issues_closed.json"
+   },
+   {
+    "name": "发起 PR",
+    "a": 18636,
+    "b": 31011,
+    "y": 160434,
+    "src": "https://oss.open-digger.cn/companies/huawei/openeuler/change_requests.json"
+   },
+   {
+    "name": "评审评论",
+    "a": 3023,
+    "b": 14790,
+    "y": 124764,
+    "src": "https://oss.open-digger.cn/companies/huawei/openeuler/change_requests_reviews.json"
+   },
+   {
+    "name": "合并 PR",
+    "a": 12764,
+    "b": 23700,
+    "y": 122382,
+    "src": "https://oss.open-digger.cn/companies/huawei/openeuler/change_requests_accepted.json"
+   }
+  ],
+  "openrank": {
+   "2025-Jan-Nov_months_with_data": 11,
+   "2025-Jan-Nov_sum_of_published_months": "14478.41",
+   "2026-Jan-Nov_period_value": 18640.18,
+   "relative_change_percent": "28.74466187930857048529500130"
+  }
+ },
+ "openkylin": {
+  "name": "openKylin",
+  "registry": {
+   "title": "openKylin",
+   "stage": "孵化期项目",
+   "domain": "系统软件与硬件适配",
+   "contributeSubject": "",
+   "donorSubject": "麒麟软件有限公司",
+   "projectCode": "https://gitee.com/openkylin/",
+   "externalLink": "https://www.openkylin.top/"
+  },
+  "tag_commit": "74112500b974044c6c2ab7e90b8627eda23cbec6",
+  "urls": {
+   "meta": "https://oss.open-digger.cn/companies/openkylin/openkylin/meta.json",
+   "openrank": "https://oss.open-digger.cn/companies/openkylin/openkylin/openrank.json",
+   "activity": "https://oss.open-digger.cn/companies/openkylin/openkylin/activity.json",
+   "participants": "https://oss.open-digger.cn/companies/openkylin/openkylin/participants.json",
+   "issues_and_change_request_active": "https://oss.open-digger.cn/companies/openkylin/openkylin/issues_and_change_request_active.json",
+   "contributors": "https://oss.open-digger.cn/companies/openkylin/openkylin/contributors.json",
+   "issues_new": "https://oss.open-digger.cn/companies/openkylin/openkylin/issues_new.json",
+   "issues_closed": "https://oss.open-digger.cn/companies/openkylin/openkylin/issues_closed.json",
+   "issue_comments": "https://oss.open-digger.cn/companies/openkylin/openkylin/issue_comments.json",
+   "change_requests": "https://oss.open-digger.cn/companies/openkylin/openkylin/change_requests.json",
+   "change_requests_accepted": "https://oss.open-digger.cn/companies/openkylin/openkylin/change_requests_accepted.json",
+   "change_requests_reviews": "https://oss.open-digger.cn/companies/openkylin/openkylin/change_requests_reviews.json",
+   "community_openrank_details": "https://oss.open-digger.cn/companies/openkylin/openkylin/community_openrank_details.json",
+   "release": "https://www.openkylin.top/news/4256-cn.html",
+   "event": "https://news.atomgit.com/news/b0e03b40566c65fcd3f5eff718e7098c",
+   "extra": "https://www.openkylin.top/news/4204-cn.html",
+   "label": "https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/openkylin/openkylin.yml",
+   "profile": "https://open-share.com/insight/companies/openkylin/openkylin?scope=Global&unit=Project&timeType=month&time=2026-11&search=&page=1",
+   "registry": "https://www.openatom.org/projects",
+   "method": "https://open-digger.cn/docs/user_docs/metrics/global_openrank"
+  },
+  "series": {
+   "openrank": [
+    51.25,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "activity": [
+    40,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "participants": [
+    24,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "issues_and_change_request_active": [
+    67,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "flow": [],
+  "openrank": {
+   "2025-Jan-Nov_months_with_data": 11,
+   "2025-Jan-Nov_sum_of_published_months": "2901.62",
+   "2026-Jan-Nov_period_value": 51.25,
+   "relative_change_percent": "-98.23374528711547342519006624"
+  }
+ },
+ "kwdb": {
+  "name": "KWDB",
+  "registry": {
+   "title": "KWDB",
+   "stage": "孵化期项目",
+   "domain": "数据库与存储",
+   "contributeSubject": "",
+   "donorSubject": "上海沄熹科技有限公司（浪潮）",
+   "projectCode": "https://atomgit.com/kwdb",
+   "externalLink": "https://kwdb.openatom.tech"
+  },
+  "tag_commit": "74112500b974044c6c2ab7e90b8627eda23cbec6",
+  "urls": {
+   "meta": "https://oss.open-digger.cn/companies/inspur/kwdb/meta.json",
+   "openrank": "https://oss.open-digger.cn/companies/inspur/kwdb/openrank.json",
+   "activity": "https://oss.open-digger.cn/companies/inspur/kwdb/activity.json",
+   "participants": "https://oss.open-digger.cn/companies/inspur/kwdb/participants.json",
+   "issues_and_change_request_active": "https://oss.open-digger.cn/companies/inspur/kwdb/issues_and_change_request_active.json",
+   "contributors": "https://oss.open-digger.cn/companies/inspur/kwdb/contributors.json",
+   "issues_new": "https://oss.open-digger.cn/companies/inspur/kwdb/issues_new.json",
+   "issues_closed": "https://oss.open-digger.cn/companies/inspur/kwdb/issues_closed.json",
+   "issue_comments": "https://oss.open-digger.cn/companies/inspur/kwdb/issue_comments.json",
+   "change_requests": "https://oss.open-digger.cn/companies/inspur/kwdb/change_requests.json",
+   "change_requests_accepted": "https://oss.open-digger.cn/companies/inspur/kwdb/change_requests_accepted.json",
+   "change_requests_reviews": "https://oss.open-digger.cn/companies/inspur/kwdb/change_requests_reviews.json",
+   "community_openrank_details": "https://oss.open-digger.cn/companies/inspur/kwdb/community_openrank_details.json",
+   "release": "https://www.kaiwudb.com/blog/101535021775643137",
+   "event": "https://www.kaiwudb.com/uploads/soft/20250415/1-25041510541NJ.pdf",
+   "extra": "https://kwdb.tech/docs/guides/multi-model-database-guide",
+   "label": "https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/inspur/kwdb.yml",
+   "profile": "https://open-share.com/insight/companies/inspur/kwdb?scope=Global&unit=Project&timeType=month&time=2026-11&search=&page=1",
+   "registry": "https://www.openatom.org/projects",
+   "method": "https://open-digger.cn/docs/user_docs/metrics/global_openrank"
+  },
+  "series": {
+   "openrank": [
+    81.02,
+    79.7,
+    82.52,
+    81.72,
+    80.08,
+    79.9,
+    74.52,
+    43.55,
+    29.15,
+    26.39,
+    53.58
+   ],
+   "activity": [
+    136.93,
+    118.38,
+    141.34,
+    155.35,
+    146.26,
+    157.39,
+    134.02,
+    34.98,
+    49.75,
+    57.92,
+    175.31
+   ],
+   "participants": [
+    42,
+    38,
+    44,
+    47,
+    43,
+    47,
+    34,
+    18,
+    17,
+    18,
+    39
+   ],
+   "issues_and_change_request_active": [
+    150,
+    131,
+    166,
+    206,
+    171,
+    213,
+    194,
+    35,
+    53,
+    78,
+    272
+   ]
+  },
+  "flow": [
+   {
+    "name": "新建议题",
+    "a": null,
+    "b": 30,
+    "y": 78,
+    "src": "https://oss.open-digger.cn/companies/inspur/kwdb/issues_new.json"
+   },
+   {
+    "name": "一般评论",
+    "a": 13,
+    "b": 48,
+    "y": 467,
+    "src": "https://oss.open-digger.cn/companies/inspur/kwdb/issue_comments.json"
+   },
+   {
+    "name": "关闭议题",
+    "a": 2,
+    "b": 83,
+    "y": 268,
+    "src": "https://oss.open-digger.cn/companies/inspur/kwdb/issues_closed.json"
+   },
+   {
+    "name": "发起 PR",
+    "a": 51,
+    "b": 117,
+    "y": 1020,
+    "src": "https://oss.open-digger.cn/companies/inspur/kwdb/change_requests.json"
+   },
+   {
+    "name": "评审评论",
+    "a": 1,
+    "b": 1,
+    "y": 4,
+    "src": "https://oss.open-digger.cn/companies/inspur/kwdb/change_requests_reviews.json"
+   },
+   {
+    "name": "合并 PR",
+    "a": 52,
+    "b": 87,
+    "y": 692,
+    "src": "https://oss.open-digger.cn/companies/inspur/kwdb/change_requests_accepted.json"
+   }
+  ],
+  "openrank": {
+   "2025-Jan-Nov_months_with_data": 11,
+   "2025-Jan-Nov_sum_of_published_months": "728.86",
+   "2026-Jan-Nov_period_value": 712.1,
+   "relative_change_percent": "-2.299481381884038086875394450"
+  }
+ }
+}

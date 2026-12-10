@@ -1,0 +1,54 @@
+﻿display,layer_name,relationship,path,id,url,why
+Linux 6.6,内核与硬件适配,随 7.0 发布,openharmony/kernel_linux_6.6,4364710,https://atomgit.com/openharmony/kernel_linux_6.6,标准系统的一种内核选择，配套编译配置与板级支持共同决定设备能否运行。
+LiteOS-M,内核与硬件适配,随 7.0 发布,openharmony/kernel_liteos_m,4432633,https://atomgit.com/openharmony/kernel_liteos_m,面向微控制器的小型内核，用于资源受限终端。
+LiteOS-A,内核与硬件适配,随 7.0 发布,openharmony/kernel_liteos_a,4432692,https://atomgit.com/openharmony/kernel_liteos_a,面向轻量应用处理器的内核实现，与 LiteOS-M 分仓维护。
+HDF 驱动框架,内核与硬件适配,随 7.0 发布,openharmony/drivers_hdf_core,4432859,https://atomgit.com/openharmony/drivers_hdf_core,统一驱动开发与设备接入接口，连接不同硬件和上层服务。
+Rockchip 芯片适配,内核与硬件适配,随 7.0 发布,openharmony/device_soc_rockchip,4381997,https://atomgit.com/openharmony/device_soc_rockchip,保存芯片平台支持代码，补充通用内核所需的芯片差异。
+HiHope 开发板,内核与硬件适配,随 7.0 发布,openharmony/device_board_hihope,4381123,https://atomgit.com/openharmony/device_board_hihope,以板级目录承接特定开发板的启动和外设配置。
+QEMU 虚拟板,内核与硬件适配,随 7.0 发布,openharmony/device_qemu,4431346,https://atomgit.com/openharmony/device_qemu,将虚拟板级配置纳入发布，使部分开发工作可在模拟环境进行。
+分布式软总线,系统服务与分布式协作,随 7.0 发布,openharmony/communication_dsoftbus,4408730,https://atomgit.com/openharmony/communication_dsoftbus,为设备发现、连接和传输提供共用通信能力。
+分布式设备管理,系统服务与分布式协作,随 7.0 发布,openharmony/distributedhardware_device_manager,4402462,https://atomgit.com/openharmony/distributedhardware_device_manager,在分布式硬件体系中管理设备关系与发现。
+IPC 进程通信,系统服务与分布式协作,随 7.0 发布,openharmony/communication_ipc,4408529,https://atomgit.com/openharmony/communication_ipc,提供进程间、跨进程服务调用的基础接口。
+关系型数据存储,系统服务与分布式协作,随 7.0 发布,openharmony/distributeddatamgr_relational_store,4367484,https://atomgit.com/openharmony/distributeddatamgr_relational_store,向上层提供本地关系型存储访问能力。
+图形子系统,系统服务与分布式协作,随 7.0 发布,openharmony/graphic_graphic_2d,4433528,https://atomgit.com/openharmony/graphic_graphic_2d,为窗口合成与二维图形渲染提供系统能力。
+相机框架,系统服务与分布式协作,随 7.0 发布,openharmony/multimedia_camera_framework,4407671,https://atomgit.com/openharmony/multimedia_camera_framework,向应用提供相机控制与采集的系统接口。
+访问令牌管理,系统服务与分布式协作,随 7.0 发布,openharmony/security_access_token,4390047,https://atomgit.com/openharmony/security_access_token,在系统侧记录并核验访问权限。
+SQLite 系统依赖,系统服务与分布式协作,随 7.0 发布,openharmony/third_party_sqlite,4403043,https://atomgit.com/openharmony/third_party_sqlite,随发布集成的上游数据库引擎，按系统依赖归类。
+ArkUI 界面引擎,应用框架与语言,随 7.0 发布,openharmony/arkui_ace_engine,4418603,https://atomgit.com/openharmony/arkui_ace_engine,实现声明式用户界面的布局与渲染，承接应用界面。
+方舟运行时,应用框架与语言,随 7.0 发布,openharmony/arkcompiler_ets_runtime,4399986,https://atomgit.com/openharmony/arkcompiler_ets_runtime,执行 ArkTS 等编译产物所需的运行时。
+Ability 运行框架,应用框架与语言,随 7.0 发布,openharmony/ability_ability_runtime,4421702,https://atomgit.com/openharmony/ability_ability_runtime,管理应用组件的运行与生命周期。
+Node-API 原生接口,应用框架与语言,随 7.0 发布,openharmony/arkui_napi,4409271,https://atomgit.com/openharmony/arkui_napi,让上层应用代码调用原生模块。
+原生 C 接口,应用框架与语言,随 7.0 发布,openharmony/interface_sdk_c,4379443,https://atomgit.com/openharmony/interface_sdk_c,为应用开发者提供面向 C 的系统接口定义。
+ArkTS 前端,应用框架与语言,随 7.0 发布,openharmony/arkcompiler_ets_frontend,4399383,https://atomgit.com/openharmony/arkcompiler_ets_frontend,将应用语言源码转换为后续编译或运行需要的表示。
+Flutter for OpenHarmony,跨平台框架与三方组件,生态维护,CPF-Flutter/flutter_flutter,4369624,https://atomgit.com/CPF-Flutter/flutter_flutter,适配 Flutter SDK 与渲染引擎，让已有 Flutter 工程接入鸿蒙目标。
+React Native for OpenHarmony,跨平台框架与三方组件,生态维护,CPF-RN/ohos_react_native,4370111,https://atomgit.com/CPF-RN/ohos_react_native,提供原生桥接与渲染后端，让 React Native 组件调用鸿蒙界面能力。
+Kotlin / Compose Multiplatform,跨平台框架与三方组件,生态维护,CPF-KMP-CMP/compose-multiplatform-core,9020164,https://atomgit.com/CPF-KMP-CMP/compose-multiplatform-core,将共享 Kotlin 业务逻辑及 Compose 声明式界面接入鸿蒙平台。
+Cordova for OpenHarmony,跨平台框架与三方组件,生态维护,CPF-Cordova/cordova-openharmony,7980435,https://atomgit.com/CPF-Cordova/cordova-openharmony,提供平台桥接，让网页应用经插件调用设备能力。
+ArkUI-X,跨平台框架与三方组件,生态维护,arkui-x/arkui_for_android,4373637,https://atomgit.com/arkui-x/arkui_for_android,将 ArkUI 能力带到 Android；同组织另有 iOS 端，形成与外部框架移入相反的复用方向。
+ImageKnife Pro,跨平台框架与三方组件,生态维护,CPF-ApplicationTPC/imageknifepro,5438637,https://atomgit.com/CPF-ApplicationTPC/imageknifepro,提供 ArkTS 和原生接口的图片加载组件，由旧版 ImageKnife 的维护说明引导迁移。
+IJKPlayer 适配,跨平台框架与三方组件,生态维护,CPF-ApplicationTPC/ohos_ijkplayer,4369878,https://atomgit.com/CPF-ApplicationTPC/ohos_ijkplayer,为开发者提供媒体播放组件。
+WebRTC 适配,跨平台框架与三方组件,生态维护,CPF-ApplicationTPC/ohos_webrtc,4366101,https://atomgit.com/CPF-ApplicationTPC/ohos_webrtc,支持在鸿蒙侧开发实时音视频通信应用。
+C/C++ 三方库构建,跨平台框架与三方组件,生态维护,CPF-ApplicationTPC/tpc_c_cplusplus,4367519,https://atomgit.com/CPF-ApplicationTPC/tpc_c_cplusplus,一个工程可以承载多套上游库的交叉编译与适配。
+系统桌面,应用、示例与桌面工具,随 7.0 发布,openharmony/applications_launcher,4429883,https://atomgit.com/openharmony/applications_launcher,系统应用，提供桌面与应用入口。
+系统相机,应用、示例与桌面工具,随 7.0 发布,openharmony/applications_camera,4401760,https://atomgit.com/openharmony/applications_camera,可由用户操作的系统相机，依赖下层相机框架。
+系统设置,应用、示例与桌面工具,随 7.0 发布,openharmony/applications_settings,4429860,https://atomgit.com/openharmony/applications_settings,面向设备用户的系统设置应用。
+应用示例集,应用、示例与桌面工具,随 7.0 发布,openharmony/applications_app_samples,4402823,https://atomgit.com/openharmony/applications_app_samples,演示接口调用与开发方式，可作为试用起点。
+OpenBlock,应用、示例与桌面工具,生态维护,openharmony-sig/openblock,4368153,https://atomgit.com/openharmony-sig/openblock,图形化编程环境，为青少年及教学设备提供开发入口。
+GitNext,应用、示例与桌面工具,生态维护,OpenHarmonyPCDeveloper/GitNext,7270331,https://atomgit.com/OpenHarmonyPCDeveloper/GitNext,在鸿蒙桌面提供 Git 客户端操作。
+PC 软件构建,应用、示例与桌面工具,生态维护,OpenHarmonyPCDeveloper/build_in_harmonyos,9320602,https://atomgit.com/OpenHarmonyPCDeveloper/build_in_harmonyos,将现有开源软件编译、打包到鸿蒙 PC 目标，体现桌面软件迁移工作。
+电鸿 OpenAtom PowerOS,行业发行与设备方案,下游或其组件,power-iot/dianhong,8406402,https://atomgit.com/power-iot/dianhong,南方电网以开源鸿蒙和开源欧拉定制电力物联操作系统，由独立项目维护。
+Eclipse Oniro,行业发行与设备方案,下游或其组件,https://github.com/eclipse-oniro4openharmony/manifest/blob/204f377680d9c210dfa5334dbb7df0720fa26678/oniro.xml,,https://github.com/eclipse-oniro4openharmony/manifest/blob/204f377680d9c210dfa5334dbb7df0720fa26678/oniro.xml,Eclipse 下游维护独立清单，复用 OpenHarmony 并叠加设备适配。
+RoboOH,行业发行与设备方案,生态维护,openharmony-robot/manifest,8755351,https://atomgit.com/openharmony-robot/manifest,开源鸿蒙具身智能项目群清单，串起机器人中间件、仿真与硬件。
+M-Robots,行业发行与设备方案,下游或其组件,m-robots/mrobots_manifest,10219657,https://atomgit.com/m-robots/mrobots_manifest,基金会另列的机器人项目，以开源鸿蒙为底座，有独立清单。
+OneConnect,行业发行与设备方案,生态维护,ohos-oneconnect/manifest,4702759,https://atomgit.com/ohos-oneconnect/manifest,统一互联项目的组成清单，用于跨设备、跨厂商协作。
+ROS 2 基础库适配,行业发行与设备方案,生态维护,openharmony-robot/ros_ros2_base,7213161,https://atomgit.com/openharmony-robot/ros_ros2_base,适配 ROS 2 基础中间件，连接机器人软件与操作系统。
+OH Robot Sim,行业发行与设备方案,生态维护,openharmony-robot/oh_robot_sim,8542968,https://atomgit.com/openharmony-robot/oh_robot_sim,面向具身智能的仿真工具，服务于机器人开发与验证。
+PRISM 机器人运行时,行业发行与设备方案,下游或其组件,m-robots/mrobots_app_prism,11350207,https://atomgit.com/m-robots/mrobots_app_prism,M-Robots 项目中承载机器人策略运行的应用侧工程。
+设备平台 1.0,行业发行与设备方案,生态维护,https://www.xinhuanet.com/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html,,https://www.xinhuanet.com/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html,项目群 11 月公开发布，面向两轮车和家电等品类提供通用板级方案。
+系统构建,研发、验证与治理,随 7.0 发布,openharmony/build,4422307,https://atomgit.com/openharmony/build,组织版本源码的编译工具与构建策略。
+设备调试工具,研发、验证与治理,随 7.0 发布,openharmony/developtools_hdc,4422088,https://atomgit.com/openharmony/developtools_hdc,建立开发主机与终端间的调试和部署通道。
+软件兼容性测试,研发、验证与治理,随 7.0 发布,openharmony/xts_acts,4431757,https://atomgit.com/openharmony/xts_acts,以用例验证应用编程接口等软件兼容性要求。
+硬件抽象测试,研发、验证与治理,随 7.0 发布,openharmony/xts_hats,4392786,https://atomgit.com/openharmony/xts_hats,针对硬件抽象接口开展测试，补充软件兼容性检查。
+OpenHarmony 发布清单,研发、验证与治理,生态维护,openharmony/manifest,4433857,https://atomgit.com/openharmony/manifest,清单记录整套源码的仓库、版本和取出路径，作为审计入口。
+社区治理与 SIG,研发、验证与治理,生态维护,openharmony/community,4433108,https://atomgit.com/openharmony/community,记录兴趣组、治理文件与协作规则，供贡献者辨别维护职责。
+版本发布管理,研发、验证与治理,生态维护,openharmony/release-management,4402357,https://atomgit.com/openharmony/release-management,查看版本发布进程、维护分支和生命周期安排。

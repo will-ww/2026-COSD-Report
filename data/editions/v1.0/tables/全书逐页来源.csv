@@ -1,0 +1,1119 @@
+﻿印刷页码,PDF页序,所属篇目,对应图表或文中位置,来源站点,来源网址
+i,2,序言,图表及原始记录,paper.people.com.cn,https://paper.people.com.cn/rmrb/pad/content/202603/14/content_30145235.html
+vi,7,执行摘要,求索模型生成训练材料，继续训练千问数学模型。,huggingface.co,https://huggingface.co/blog/open-r1/update-2
+vi,7,执行摘要,图表及原始记录,paper.people.com.cn,https://paper.people.com.cn/rmrb/pad/content/202603/14/content_30145235.html
+vi,7,执行摘要,图表及原始记录,sdgs.un.org,https://sdgs.un.org/2030agenda
+vi,7,执行摘要,图表及原始记录,www.un.org,https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact
+vii,8,三种观察，三种分布,实际月榜,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json
+viii,9,全球开源的八大变化 01—04｜开发活动、资源供给与参与,01自动化作业的增幅超过代码提交,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/annual-changes/v1/shared/chart-data.json
+ix,10,全球开源的八大变化 05—08｜模型、企业、基金会与工具,08智能体工具的前三名在一年间全部更替,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/annual-changes/v1/shared/chart-data.json
+x,11,中国开源的八个切面 01—04｜城市、发布机构与社区,➁机构下载明细,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json
+x,11,中国开源的八个切面 01—04｜城市、发布机构与社区,➂基金会1 月榜,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20261/data.json
+x,11,中国开源的八个切面 01—04｜城市、发布机构与社区,2 月榜,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20262/data.json
+x,11,中国开源的八个切面 01—04｜城市、发布机构与社区,➃全球项目11 月榜,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json
+xi,12,中国开源的八个切面 05—08｜算力软件、训练材料与跨国复用,31 个数据集,insights.inclusion-ai.org,https://insights.inclusion-ai.org/presentations/260807_CommunityOverCode
+xi,12,中国开源的八个切面 05—08｜算力软件、训练材料与跨国复用,数据集底表,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/cf424104f5b9b677b16faf4f38a188edf072687e/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/51/data/supply-observation.json
+xi,12,中国开源的八个切面 05—08｜算力软件、训练材料与跨国复用,其中8 个还提供了再训练所需的材料。,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/pages.json
+xiii,14,中国牵头的标准研制与国际合作,图表及原始记录,opensourceway.blog,https://opensourceway.blog/tags/daily/#:~:text=On%202026-11-20%2C%20at%20the%20third
+xiv,15,一套共同的观察语言,月均OpenRank 分654.66894.21+36.6%,oss.open-digger.cn,https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json
+xiv,15,一套共同的观察语言,"三个月获合入的修改请求10,167 次7,115 次−30.0%",oss.open-digger.cn,https://oss.open-digger.cn/atomgit/openharmony/docs/change_requests_accepted.json
+xv,16,公共投入形成的成果，怎样开放？,图表及原始记录,www.samr.gov.cn,https://www.samr.gov.cn/jjz/ywdt/art/2025/art_e8096b6082cd4c8894b5d16a66dad017.html
+xv,16,公共投入形成的成果，怎样开放？,图表及原始记录,www.mee.gov.cn,https://www.mee.gov.cn/zcwj/zyygwj/202410/t20241010_1087779.shtml
+xv,16,公共投入形成的成果，怎样开放？,图表及原始记录,app.www.gov.cn,https://app.www.gov.cn/govdata/gov/202206/23/486412/article.html
+xv,16,公共投入形成的成果，怎样开放？,图表及原始记录,www.cac.gov.cn,https://www.cac.gov.cn/2025-10/10/c_1761819469929310.htm
+xv,16,公共投入形成的成果，怎样开放？,托维护或向社会发布。,opensource.org,https://opensource.org/osd
+2,19,政府部门能共享的数据，企业能用于训练吗？,图表及原始记录,nxca.miit.gov.cn,https://nxca.miit.gov.cn/zwgk/zcwj/wjfb/art/2025/art_6018aa56617b40bba8d58745718e66ae.html
+2,19,政府部门能共享的数据，企业能用于训练吗？,图表及原始记录,www.mee.gov.cn,https://www.mee.gov.cn/zcwj/zyygwj/202410/t20241010_1087779.shtml
+2,19,政府部门能共享的数据，企业能用于训练吗？,图表及原始记录,www.gov.cn,https://www.gov.cn/zhengce/zhengceku/202501/P020250121384936317065.pdf
+2,19,政府部门能共享的数据，企业能用于训练吗？,图表及原始记录,doi.org,https://doi.org/10.3724/j.issn.1000-3045.20241130004
+2,19,政府部门能共享的数据，企业能用于训练吗？,中央企业参与授权运营，哪些信息要披露？,www.nda.gov.cn,https://www.nda.gov.cn/sjj/ywpd/sjzy/0429/ff808081-9b5e8626-019d-d86d1ac9-115b.pdf
+2,19,政府部门能共享的数据，企业能用于训练吗？,资源登记平台披露上年情况。,www.nda.gov.cn,https://www.nda.gov.cn/sjj/zwgk/tzgg/0210/20260210160454974499283_pc.html
+3,20,一张兼容性证书能证明什么？,证书的张数来统计吗？,jxj.wuhan.gov.cn,https://jxj.wuhan.gov.cn/xxgk_9/wjcx/gfxwjsjk/202604/P020260413553590230668.pdf
+3,20,一张兼容性证书能证明什么？,图表及原始记录,static.cninfo.com.cn,https://static.cninfo.com.cn/finalpage/2021-09-03/1210964792.PDF#page=1
+3,20,一张兼容性证书能证明什么？,OpenHarmony 3.1 Release。,aithinker-static.oss-cn-shenzhen.aliyuncs.com,https://aithinker-static.oss-cn-shenzhen.aliyuncs.com/docs/Certificate/Ai-WB1-12F%E6%A8%A1%E7%BB%84%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99%E8%AF%81%E4%B9%A6.pdf
+3,20,一张兼容性证书能证明什么？,图表及原始记录,www.openatom.org,https://www.openatom.org/journalism/detail/L0BmdtLsbEg9
+3,20,一张兼容性证书能证明什么？,图表及原始记录,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/project/month/202611/data.json
+3,20,一张兼容性证书能证明什么？,测评流程,forums.openharmony.cn,https://forums.openharmony.cn/forum.php?mod=viewthread&tid=4452
+4,21,开源开放怎样让人工智能惠及更多人？,图表及原始记录,www.court.gov.cn,https://www.court.gov.cn/zixun/xiangqing/484561.html
+4,21,开源开放怎样让人工智能惠及更多人？,09,www.un.org,https://www.un.org/sustainabledevelopment/zh/sustainable-development-goals/
+4,21,开源开放怎样让人工智能惠及更多人？,03,www.digitalpublicgoods.net,https://www.digitalpublicgoods.net/standard
+4,21,开源开放怎样让人工智能惠及更多人？,图表及原始记录,creativecommons.org,https://creativecommons.org/licenses/by-sa/4.0/
+4,21,开源开放怎样让人工智能惠及更多人？,图表及原始记录,www.mfa.gov.cn,https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202607/t20260717_11984704.shtml
+4,21,开源开放怎样让人工智能惠及更多人？,怎样看出合作伙伴具备了自主开发和维护的能力？,www.mfa.gov.cn,https://www.mfa.gov.cn/gjhdq_676201/gjhdqzz_681964/zgzyjz_148206/zywj_688970/202607/t20260717_11984707.shtml
+4,21,开源开放怎样让人工智能惠及更多人？,图表及原始记录,www.mfa.gov.cn,https://www.mfa.gov.cn/web/zyxw/202507/t20250726_11677829.shtml
+4,21,开源开放怎样让人工智能惠及更多人？,图表及原始记录,www.mfa.gov.cn,https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202607/t20260716_11984399.shtml
+4,21,开源开放怎样让人工智能惠及更多人？,6 日，全国人大常委会决定批准该协定。,politics.people.com.cn,https://politics.people.com.cn/n1/2026/1106/c461001-40829328.html
+5,22,地方政策怎样支持开源项目长期发展？,图表及原始记录,www.cac.gov.cn,https://www.cac.gov.cn/2025-08/27/c_1758018277755538.htm
+5,22,地方政策怎样支持开源项目长期发展？,图表及原始记录,www.shanghai.gov.cn,https://www.shanghai.gov.cn/nw12344/20251225/7ccd262a2d094d5792a13fa896a892a2.html
+5,22,地方政策怎样支持开源项目长期发展？,图表及原始记录,www.zjb.zj.gov.cn,https://www.zjb.zj.gov.cn/zwgk/fdzdgknr/zczx/art/2026/art_11b35923fda743c49bfa069165a97096.html
+5,22,地方政策怎样支持开源项目长期发展？,少于5 个。,www.beijing.gov.cn,https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260507_4639888.html
+5,22,地方政策怎样支持开源项目长期发展？,图表及原始记录,www.wuhan.gov.cn,https://www.wuhan.gov.cn/zwgk/xxgk/zfwj/gfxwj/202410/P020241014657626600970.pdf
+5,22,地方政策怎样支持开源项目长期发展？,参与供给复用治理公共价值,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/front-chapter1/v0.3/source/content/pages.json#L240
+5,22,地方政策怎样支持开源项目长期发展？,图表及原始记录,github.com,https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/osdi-crosswalk.csv
+5,22,地方政策怎样支持开源项目长期发展？,他企业少做了重复工作，还需查使用授权、外部采用记录和实际成本。,wap.sasac.gov.cn,https://wap.sasac.gov.cn/n2588020/n2588072/n2590902/n2590904/c35690985/content.html
+6,23,人才评价怎样认定一次开源贡献？,图表及原始记录,www.shanghai.gov.cn,https://www.shanghai.gov.cn/nw12344/20251225/7ccd262a2d094d5792a13fa896a892a2.html
+6,23,人才评价怎样认定一次开源贡献？,图表及原始记录,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEwMTY5OQ%28eq%29%28eq%29#page=2
+6,23,人才评价怎样认定一次开源贡献？,T/CESA 1270.3—2023社区治理框架,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNjk5#page=21
+6,23,人才评价怎样认定一次开源贡献？,T/CESA 1270.4—2023项目评估模型,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsODY2MjA%28eq%29#page=1
+6,23,人才评价怎样认定一次开源贡献？,IEEE P4209开源项目评价模型,standards.ieee.org,https://standards.ieee.org/ieee/4209/12744/
+6,23,人才评价怎样认定一次开源贡献？,IEEE P4210开源贡献者评估模型,standards.ieee.org,https://standards.ieee.org/ieee/4210/12745/
+6,23,人才评价怎样认定一次开源贡献？,页用一个文档仓库演示怎样比较两年的得分。,www.miit.gov.cn,https://www.miit.gov.cn/xwfb/xwfbh/bxwfbh/art/2026/art_95c0b992336a4cb1b87ec3ccc576a669.html
+7,24,怎样选用 OSDI 的 29 项候选指标？,图表及原始记录,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/front-chapter1/v0.3/source/content/indicators.json
+7,24,怎样选用 OSDI 的 29 项候选指标？,高开放度许可占比,github.com,https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/osdi-crosswalk.csv
+7,24,怎样选用 OSDI 的 29 项候选指标？,53.8%,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv
+7,24,怎样选用 OSDI 的 29 项候选指标？,COSD 指标词典,github.com,https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/osdi-dictionary.csv
+8,25,协作影响力上升，维护工作能交接吗？,图表及原始记录,github.com,https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/docs/national-monitoring.md
+8,25,协作影响力上升，维护工作能交接吗？,图表及原始记录,oss.open-digger.cn,https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json
+8,25,协作影响力上升，维护工作能交接吗？,M01活跃开发者账号规模,github.com,https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/osdi-dictionary.csv
+8,25,协作影响力上升，维护工作能交接吗？,OpenDigger 项目,github.com,https://github.com/X-lab2017/open-digger
+8,25,协作影响力上升，维护工作能交接吗？,OpenRank 算法,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/openrank
+9,26,怎样判断一项开源投入值不值得延续？,行维护经费的重要依据。,www.cac.gov.cn,https://www.cac.gov.cn/2020-01/22/c_1581231256888477.htm
+9,26,怎样判断一项开源投入值不值得延续？,M08,github.com,https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/data/osdi-dictionary.csv
+9,26,怎样判断一项开源投入值不值得延续？,监测建议,github.com,https://github.com/will-ww/2026-COSD-Report/blob/519b551d4e4f062f681579c7b67577680697fe33/docs/national-monitoring.md
+11,28,读图指南　同一次协作的四种信息,OpenDigger 活跃度,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/activity
+11,28,读图指南　同一次协作的四种信息,OpenRank 方法,doi.org,https://doi.org/10.1016/j.ins.2025.122893
+12,29,中国有多少活跃开发者账号？,OpenShare 地区年度表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/openshare/overview/developers.json
+12,29,中国有多少活跃开发者账号？,全球参与序列,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter2/v0.2/source/data/participation.json
+12,29,中国有多少活跃开发者账号？,地区估算方法,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/dataProduction/openshareOverview.ts
+13,30,京沪粤占全国活跃账号的一半以上,OpenShare 省级年度表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/openshare/overview/CN/developers.json
+13,30,京沪粤占全国活跃账号的一半以上,国家统计局地区划分,www.stats.gov.cn,https://www.stats.gov.cn/zt_18555/zthd/sjtjr/dejtjkfr/tjkp/202302/t20230216_1909741.htm
+13,30,京沪粤占全国活跃账号的一半以上,地图底图,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/chapters/02/v0.2/data/china-drawing-geometry.json
+14,31,跨平台估算怎样扣除重复账号？,开源社年度报告,github.com,https://github.com/kaiyuanshe/2025-China-Open-Source-Report/blob/92b01f5128a6cf80318803f8bab3304338b54017/data.md
+14,31,跨平台估算怎样扣除重复账号？,平台活跃仓库表,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/round2-v2.0/source/chapters/02/modules/02/data/25/raw/platform_active_repositories.csv
+14,31,跨平台估算怎样扣除重复账号？,跨年参与估计,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter2/v0.2/source/data/participation.json
+14,31,跨平台估算怎样扣除重复账号？,地区基准计算,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/dataProduction/openshareOverview.ts
+15,32,参与规模越大，贡献就越多吗？,OpenShare 贡献表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/openshare/overview/contribution.json
+15,32,参与规模越大，贡献就越多吗？,活跃账号表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/openshare/overview/developers.json
+15,32,参与规模越大，贡献就越多吗？,年度汇总方法,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/dataProduction/openshareOverview.ts
+16,33,贡献总量和平均贡献，哪些地区居前？,省级贡献表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/openshare/overview/CN/contribution.json
+16,33,贡献总量和平均贡献，哪些地区居前？,省级活跃账号表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/openshare/overview/CN/developers.json
+17,34,在 AtomGit 上，一项修改怎样被采纳？,"超1,200 万注册用户",www.miit.gov.cn,https://www.miit.gov.cn/xwfb/xwfbh/bxwfbh/art/2026/art_95c0b992336a4cb1b87ec3ccc576a669.html
+17,34,在 AtomGit 上，一项修改怎样被采纳？,样的反馈，再写明设备型号、软件版本和复现步骤。,docs.openharmony.cn,https://docs.openharmony.cn/
+17,34,在 AtomGit 上，一项修改怎样被采纳？,试结果一并提交，邀请项目维护者审核。,atomcode.atomgit.com,https://atomcode.atomgit.com/docs/zh/login.html
+17,34,在 AtomGit 上，一项修改怎样被采纳？,正式文档。后来者可以查到谁提出问题、谁验证、谁采纳。,atomgit-api-doc.atomgit.com,https://atomgit-api-doc.atomgit.com/
+17,34,在 AtomGit 上，一项修改怎样被采纳？,图表及原始记录,atomgit.com,https://atomgit.com/
+17,34,在 AtomGit 上，一项修改怎样被采纳？,图表及原始记录,competitions.atomgit.com,https://competitions.atomgit.com/
+17,34,在 AtomGit 上，一项修改怎样被采纳？,基金会发布,openatom.cn,https://openatom.cn/journalism/detail/Q5U5ZPm9veBs
+18,35,浙江关联项目的国内贡献，过半来自省外,中国项目来源,oss.open-digger.cn,https://oss.open-digger.cn/divisions/CN/meta.json
+18,35,浙江关联项目的国内贡献，过半来自省外,美国项目来源,oss.open-digger.cn,https://oss.open-digger.cn/divisions/US/meta.json
+18,35,浙江关联项目的国内贡献，过半来自省外,汇总方法,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/cron/tasks/monthlyExport.ts#L404-L420
+19,36,中国项目在全球协作中处于什么位置？,全域OpenRank,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+19,36,中国项目在全球协作中处于什么位置？,地区标签,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/divisions
+19,36,中国项目在全球协作中处于什么位置？,项目月表,oss.open-digger.cn,https://oss.open-digger.cn/divisions/CN/openrank.json
+20,37,中美项目影响分的差距为何缩小？,OpenDigger 中国项目月表,oss.open-digger.cn,https://oss.open-digger.cn/divisions/CN/openrank.json
+20,37,中美项目影响分的差距为何缩小？,美国项目月表,oss.open-digger.cn,https://oss.open-digger.cn/divisions/US/openrank.json
+21,38,项目迁到 AtomGit，维护工作怎样接续？,开源欧拉迁移公告,www.openeuler.org,https://www.openeuler.org/zh/blog/20251217-openeulerMigrate/20151217-openeulerMigrate
+21,38,项目迁到 AtomGit，维护工作怎样接续？,仓库名录,oss.open-digger.cn,https://oss.open-digger.cn/repo_list.csv
+21,38,项目迁到 AtomGit，维护工作怎样接续？,中国仓库榜,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/repo/year/2026/data.json
+21,38,项目迁到 AtomGit，维护工作怎样接续？,地域标签,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/divisions/CN/index.yml
+22,39,哪些项目汇集了最多的协作？,中国项目年榜,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json
+22,39,哪些项目汇集了最多的协作？,11 月项目榜,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/month/202611/data.json
+22,39,哪些项目汇集了最多的协作？,基金会毕业公告,www.openatom.org,https://www.openatom.org/journalism/detail/L0BmdtLsbEg9
+23,40,哪些地方聚集了更多高影响力开发者？,7 月地区快照,raw.githubusercontent.com,https://raw.githubusercontent.com/will-ww/2026-GOSD-Report/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/round2-v2.0/source/chapters/02/modules/02/data/24/raw/global_talent.csv
+23,40,哪些地方聚集了更多高影响力开发者？,五组地区序列,raw.githubusercontent.com,https://raw.githubusercontent.com/will-ww/2026-GOSD-Report/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/round2-v2.0/source/chapters/02/modules/02/data/24/raw/five_region_talent.csv
+23,40,哪些地方聚集了更多高影响力开发者？,个人全域OpenRank,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+24,41,十座城市的人才规模、净增量与增速,固定十城序列,raw.githubusercontent.com,https://raw.githubusercontent.com/will-ww/2026-GOSD-Report/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/round2-v2.0/source/chapters/02/modules/02/data/24/raw/ten_city_talent.csv
+24,41,十座城市的人才规模、净增量与增速,城市定位表,raw.githubusercontent.com,https://raw.githubusercontent.com/X-lab2017/2026-Global-Open-Source-Development-Report/03a9314d8cb5d03913f16fb9e1af345818e63924/data/processed/chapter2/table-2-4-1_china_city_talent_top10.csv
+24,41,十座城市的人才规模、净增量与增速,地图底图,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/chapters/02/v0.2/data/china-drawing-geometry.json
+25,42,分数线变动，会多选出多少账号？,个人全域OpenRank,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+25,42,分数线变动，会多选出多少账号？,数据说明,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/metrics_usage_guide
+25,42,分数线变动，会多选出多少账号？,公开名录,oss.open-digger.cn,https://oss.open-digger.cn/user_list.csv
+28,45,读榜方法　一项改进如何进入六类榜单,个人与仓库影响分,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+28,45,读榜方法　一项改进如何进入六类榜单,榜单计算程序,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/scripts/leaderboardNext.ts
+28,45,读榜方法　一项改进如何进入六类榜单,社区贡献分,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/openrank/community_openrank
+28,45,读榜方法　一项改进如何进入六类榜单,开源之夏,open-digger.cn,https://open-digger.cn/blog/2026-01-25-ospp-2025-analysis
+29,46,北京、上海和杭州占上榜城市总分的六成,119 座城市的协作影响力,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+29,46,北京、上海和杭州占上榜城市总分的六成,OpenDigger 个人名录,oss.open-digger.cn,https://oss.open-digger.cn/user_list.csv
+30,47,两座城市的协作影响分为何拉开差距？,120 座城市放在同一标尺上,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+30,47,两座城市的协作影响分为何拉开差距？,榜单程序,github.com,https://github.com/X-lab2017/open-digger/blob/ce3390cba956cbf5c4be5629c87a04ca7add69e2/src/dataProduction/leaderborads.ts#L33-L112
+31,48,地方支持开源，怎样判断哪里需要投入？,全年活跃,www.stats.gov.cn,https://www.stats.gov.cn/zt_18555/zthd/lhfw/2021/rdwt/202302/t20230214_1903926.html
+31,48,地方支持开源，怎样判断哪里需要投入？,个人影响分,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+32,49,中国企业发起的项目吸引了多少协作？,1中国企业前20 位,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/initiator/year/2026/data.json
+32,49,中国企业发起的项目吸引了多少协作？,OpenDigger 榜单程序,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/scripts/leaderboardNext.ts
+33,50,华为的月度得分和累计得分何时升至第一？,1两家企业发起项目的月度协作影响,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/initiator/month/20263/data.json
+33,50,华为的月度得分和累计得分何时升至第一？,2从月度领先到累计领先,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/initiator/month/202611/data.json
+33,50,华为的月度得分和累计得分何时升至第一？,3全球企业前10 位,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/initiator/year/2026/data.json
+33,50,华为的月度得分和累计得分何时升至第一？,4中国企业在全球百强有几席？,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/initiator/year/2025/data.json
+34,51,企业发起项目之后，谁来共同维护？,1从五家中国企业追到六组项目,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json
+34,51,企业发起项目之后，谁来共同维护？,8—11 月　12 个账号参与，92 项修改获采纳,www.openeuler.org,https://www.openeuler.org/zh/news/20261104-openEuler-Monthly-Bulletin-10/20261104-openEuler-Monthly-Bulletin-10
+34,51,企业发起项目之后，谁来共同维护？,1—11 月　项目有114 个账号参与,www.openatom.org,https://www.openatom.org/journalism/detail/Fz0929fC1PNM
+34,51,企业发起项目之后，谁来共同维护？,Witty 记录,oss.open-digger.cn,https://oss.open-digger.cn/atomgit/openeuler/witty-agents/change_requests_accepted.json
+35,52,开放原子在全球基金会榜上位居第二,1全球基金会前20 组,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/foundation/year/2026/data.json
+35,52,开放原子在全球基金会榜上位居第二,2前三组的五年位置,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/foundation/year/2025/data.json
+35,52,开放原子在全球基金会榜上位居第二,3Linux 为何合成一组？,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/linux_foundation/index.yml
+35,52,开放原子在全球基金会榜上位居第二,OpenInfra 公告,openinfra.org,https://openinfra.org/blog/openinfra-joins-linux-foundation/
+36,53,中国发起的项目怎样走向国际共建？,1两家基金会关联项目的月度得分,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20262/data.json
+36,53,中国发起的项目怎样走向国际共建？,"3 月累计领先1,568 分",selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/foundation/month/20263/data.json
+36,53,中国发起的项目怎样走向国际共建？,3两家项目各有多少账号参与？,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/foundation/year/2026/data.json
+36,53,中国发起的项目怎样走向国际共建？,4国际基金会里的中国项目,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/foundation/year/2026/data.json
+36,53,中国发起的项目怎样走向国际共建？,Doris,news.apache.org,https://news.apache.org/foundation/entry/the-apache-software-foundation-announces81
+36,53,中国发起的项目怎样走向国际共建？,KubeEdge,www.cncf.io,https://www.cncf.io/announcements/2024/10/15/cloud-native-computing-foundation-announces-kubeedge-graduation/
+36,53,中国发起的项目怎样走向国际共建？,Oniro,projects.eclipse.org,https://projects.eclipse.org/projects/oniro.oniro4openharmony/governance
+36,53,中国发起的项目怎样走向国际共建？,归档说明,github.com,https://github.com/igrigorik/gharchive.org/issues/323
+37,54,项目从基金会毕业，下一版由谁维护？,1从基金会找到具体项目,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json
+37,54,项目从基金会毕业，下一版由谁维护？,2协作集中在哪些项目？,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/openatom/index.yml
+37,54,项目从基金会毕业，下一版由谁维护？,7 月31 日　6.1 长期支持版发布,github.com,https://github.com/openharmony/release-management/blob/master/OpenHarmony%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E8%AF%84%E5%AE%A1%E8%A7%84%E8%8C%83%20-%20V2.0.md
+37,54,项目从基金会毕业，下一版由谁维护？,9 月30 日　26.09 版发布,mailweb.openeuler.org,https://mailweb.openeuler.org/archives/list/tc@openeuler.org/thread/KLGG3AUZAEZRU7RGCSSROTNG2JTGC6P6/
+37,54,项目从基金会毕业，下一版由谁维护？,毕业公告,www.openatom.org,https://www.openatom.org/journalism/detail/L0BmdtLsbEg9
+37,54,项目从基金会毕业，下一版由谁维护？,版本记录,github.com,https://github.com/openharmony/docs/blob/master/zh-cn/release-notes/Readme.md
+37,54,项目从基金会毕业，下一版由谁维护？,下载页,www.openeuler.org,https://www.openeuler.org/zh/download/?scenario=ISO
+38,55,中国开源项目影响力百强,"开源鸿蒙OpenHarmony智能终端操作系统72,820",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openharmony.yml
+38,55,中国开源项目影响力百强,"CANN人工智能异构计算43,086",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/cann.yml
+38,55,中国开源项目影响力百强,"Ascend昇腾软件与开发工具24,998",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/ascend.yml
+38,55,中国开源项目影响力百强,"04 openEuler20,974.3",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openeuler.yml
+38,55,中国开源项目影响力百强,"05 开源九问6,564.5",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openjiuwen.yml
+38,55,中国开源项目影响力百强,"06 openUBMC6,239.1",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openubmc.yml
+38,55,中国开源项目影响力百强,"07 仓颉5,785.5",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/cangjie.yml
+38,55,中国开源项目影响力百强,"08 MindSpore4,635.5",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/mindspore.yml
+38,55,中国开源项目影响力百强,"09 PaddlePaddle2,992.1",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/baidu/paddle.yml
+38,55,中国开源项目影响力百强,"10 openGauss2,473.6",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/opengauss.yml
+38,55,中国开源项目影响力百强,"11 Milvus2,266.6",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/zilliz/milvus.yml
+38,55,中国开源项目影响力百强,"12 AgentScope1,880.4",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/agent_scope.yml
+38,55,中国开源项目影响力百强,"13 Ant Design1,872.9",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/antd.yml
+38,55,中国开源项目影响力百强,"14 FlagOS1,795.8",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/baai/flagos.yml
+38,55,中国开源项目影响力百强,"15 DeerFlow1,782.4",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/deer_flow.yml
+38,55,中国开源项目影响力百强,"16 openFuyao1,702.9",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openfuyao.yml
+38,55,中国开源项目影响力百强,"17 Apache Doris1,622.6",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/baidu/doris.yml
+38,55,中国开源项目影响力百强,"18 OpenViking1,562.4",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/openviking.yml
+38,55,中国开源项目影响力百强,"19 TiDB1,553.9",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/pingcap/tidb.yml
+38,55,中国开源项目影响力百强,"20 Lark1,547.1",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/lark.yml
+38,55,中国开源项目影响力百强,"21 香山处理器1,365.3",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/cas/xiangshan.yml
+38,55,中国开源项目影响力百强,"22 1Panel1,363.0",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/1panel.yml
+38,55,中国开源项目影响力百强,"23 StarRocks1,300.0",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/starrocks/starrocks.yml
+38,55,中国开源项目影响力百强,"24 inclusionAI1,252.4",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/inclusionai.yml
+38,55,中国开源项目影响力百强,"25 魔搭ModelScope 1,166.9",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/modelscope.yml
+38,55,中国开源项目影响力百强,"26 Lark CLI1,139.1",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/lark_cli.yml
+38,55,中国开源项目影响力百强,"27 RAGFlow1,011.9",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/infiniflow/ragflow.yml
+38,55,中国开源项目影响力百强,28 verl937.3,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/verl.yml
+38,55,中国开源项目影响力百强,29 Qwen Code936.9,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/qwen_code.yml
+38,55,中国开源项目影响力百强,30 OceanBase891.7,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/oceanbase.yml
+38,55,中国开源项目影响力百强,31 TileLang879.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/pku/tilelang.yml
+38,55,中国开源项目影响力百强,32 Asterinas832.3,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/asterinas.yml
+38,55,中国开源项目影响力百强,33 Volcano796.2,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/volcano.yml
+38,55,中国开源项目影响力百强,34 Apache Ozone772.2,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/tencent/ozone.yml
+38,55,中国开源项目影响力百强,35 QwenPaw769.9,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/qwenpaw.yml
+38,55,中国开源项目影响力百强,36 KWDB768.4,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/inspur/kwdb.yml
+38,55,中国开源项目影响力百强,37 EMQX709.5,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/emq/emqx.yml
+38,55,中国开源项目影响力百强,38 AtomCode649.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/atomgit/atomcode.yml
+38,55,中国开源项目影响力百强,39 Apache Flink648.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/flink.yml
+38,55,中国开源项目影响力百强,40 Galacean643.5,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/galacean.yml
+38,55,中国开源项目影响力百强,41 Higress638.0,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/higress.yml
+38,55,中国开源项目影响力百强,42 Mooncake635.8,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/thu/kvcache/mooncake.yml
+38,55,中国开源项目影响力百强,43 Nanobot633.8,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/hku/nanobot.yml
+38,55,中国开源项目影响力百强,44 AntV600.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/antv.yml
+38,55,中国开源项目影响力百强,45 DataEase563.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/dataease.yml
+38,55,中国开源项目影响力百强,46 TDengine542.5,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/taos/tdengine.yml
+38,55,中国开源项目影响力百强,47 Coze536.3,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/coze.yml
+38,55,中国开源项目影响力百强,48 CloudWeGo521.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/cloudwego.yml
+38,55,中国开源项目影响力百强,49 TiKV505.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/pingcap/tikv.yml
+38,55,中国开源项目影响力百强,50 MoonBit487.5,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/idea/moonbit.yml
+38,55,中国开源项目影响力百强,51 GPUStack483.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/gpustack/gpustack.yml
+38,55,中国开源项目影响力百强,52 Kata Containers469.7,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/kata_container.yml
+38,55,中国开源项目影响力百强,53 MatrixOne461.3,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/matrix_origin/matrixone.yml
+38,55,中国开源项目影响力百强,54 Astron456.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/iflytek/astron.yml
+38,55,中国开源项目影响力百强,55 SeekDB453.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/seekdb.yml
+38,55,中国开源项目影响力百强,56 Apache Paimon444.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/paimon.yml
+38,55,中国开源项目影响力百强,57 ms-swift436.9,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/ms_swift.yml
+38,55,中国开源项目影响力百强,58 React Component428.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/react_component.yml
+38,55,中国开源项目影响力百强,59 OpenTiny423.2,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/opentiny.yml
+38,55,中国开源项目影响力百强,60 Databend407.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/databend/databend.yml
+38,55,中国开源项目影响力百强,61 Apache IoTDB399.8,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/timecho/iotdb.yml
+38,55,中国开源项目影响力百强,62 Kimi Code397.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/moonshot/kimi_code.yml
+38,55,中国开源项目影响力百强,63 Apache Pulsar392.7,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/yahoo/pulsar.yml
+38,55,中国开源项目影响力百强,64 Apache Dubbo375.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/dubbo.yml
+38,55,中国开源项目影响力百强,65 AReaL369.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/areal.yml
+38,55,中国开源项目影响力百强,66 JumpServer367.3,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/jumpserver.yml
+38,55,中国开源项目影响力百强,67 Coze Loop355.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/coze_loop.yml
+38,55,中国开源项目影响力百强,68 Nacos336.3,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/nacos.yml
+38,55,中国开源项目影响力百强,69 MaxKB329.0,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/maxkb.yml
+38,55,中国开源项目影响力百强,70 LMDeploy328.0,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/sh_ai_lab/internlm/lmdeploy.yml
+38,55,中国开源项目影响力百强,71 Seed319.0,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/seed.yml
+38,55,中国开源项目影响力百强,72 JuiceFS305.4,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/juicedata/juicefs.yml
+38,55,中国开源项目影响力百强,73 Apache APISIX304.7,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/api7/apisix.yml
+38,55,中国开源项目影响力百强,74 RT-Thread300.7,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/rtthread/rtthread.yml
+38,55,中国开源项目影响力百强,75 SecretFlow299.8,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/secretflow.yml
+38,55,中国开源项目影响力百强,76 OpenBMB292.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/modelbest/openbmb.yml
+38,55,中国开源项目影响力百强,77 FastGPT284.2,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huanjiyun/fastgpt.yml
+38,55,中国开源项目影响力百强,Apache78282.4ShardingSphere,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/sphereex/shardingsphere.yml
+38,55,中国开源项目影响力百强,ShardingSphere79 VSAG281.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/vsag.yml
+38,55,中国开源项目影响力百强,80 Jeandle273.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/jeandle.yml
+38,55,中国开源项目影响力百强,81 Apache RocketMQ260.6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/rocketmq.yml
+38,55,中国开源项目影响力百强,82 OpenSandbox249.7,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/opensandbox.yml
+38,55,中国开源项目影响力百强,83 OpenKruise247.5,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/openkruise.yml
+38,55,中国开源项目影响力百强,84 Dragonfly243.5,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/dragonfly.yml
+38,55,中国开源项目影响力百强,85 Karmada242.3,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/karmada.yml
+38,55,中国开源项目影响力百强,86 Utoo229.0,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/utoo.yml
+38,55,中国开源项目影响力百强,87 Apache SkyWalking227.4,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/skywalking.yml
+38,55,中国开源项目影响力百强,Open Cluster88225.8Management,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/ocm.yml
+38,55,中国开源项目影响力百强,图表及原始记录,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/daocloud/public_image_mirror.yml
+38,55,中国开源项目影响力百强,Image Mirror90 Harbor213.7,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/vmware/harbor.yml
+38,55,中国开源项目影响力百强,91 Ant Design X202.4,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/ant_design_x.yml
+38,55,中国开源项目影响力百强,92 agentUniverse187.4,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/agent_universe.yml
+38,55,中国开源项目影响力百强,93 Xinference184.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/xorbits/xinference.yml
+38,55,中国开源项目影响力百强,94 Kimi CLI180.3,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/moonshot/kimi_cli.yml
+38,55,中国开源项目影响力百强,95 DTVM177.7,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/dtvm.yml
+38,55,中国开源项目影响力百强,Apache Dolphin96177.2Scheduler,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/whaleops/dolphinscheduler.yml
+38,55,中国开源项目影响力百强,Scheduler97 Apache Seata174.0,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/seata.yml
+38,55,中国开源项目影响力百强,98 KubeEdge172.1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/kubeedge.yml
+38,55,中国开源项目影响力百强,99 Halo162.2,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/halo.yml
+38,55,中国开源项目影响力百强,100 DB-GPT160.9,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/dbgpt.yml
+38,55,中国开源项目影响力百强,OpenDigger 中国项目年表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json
+39,56,全球开源项目影响力百强,"01OpenHarmony72,8207,531",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openharmony.yml
+39,56,全球开源项目影响力百强,"02CANN43,08614,345",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/cann.yml
+39,56,全球开源项目影响力百强,"03OpenClaw26,08026,391",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/openclaw.yml
+39,56,全球开源项目影响力百强,"04Ascend24,9986,675",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/ascend.yml
+39,56,全球开源项目影响力百强,"05Azure21,3198,251",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/microsoft/azure.yml
+39,56,全球开源项目影响力百强,"06openEuler20,9743,481",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openeuler.yml
+39,56,全球开源项目影响力百强,"07vLLM20,02711,217",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/uc_berkeley/vllm.yml
+39,56,全球开源项目影响力百强,"08PyTorch18,1414,588",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/meta/pytorch.yml
+39,56,全球开源项目影响力百强,"09C# / .NET17,1356,304",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/microsoft/dotnet.yml
+39,56,全球开源项目影响力百强,"10LLVM16,3505,301",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/illinois/llvm.yml
+39,56,全球开源项目影响力百强,"11NixOS14,5287,338",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/nixos/nixos.yml
+39,56,全球开源项目影响力百强,"12Datadog13,3903,262",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/datadog/datadog.yml
+39,56,全球开源项目影响力百强,"13OpenShift12,8792,308",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/redhat/openshift.yml
+39,56,全球开源项目影响力百强,"14SGLang12,1115,064",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/uc_berkeley/sglang.yml
+39,56,全球开源项目影响力百强,"15Hermes Agent10,87922,838",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/nousresearch/hermes_agent.yml
+39,56,全球开源项目影响力百强,"16Rust10,5164,329",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/mozilla/rust.yml
+39,56,全球开源项目影响力百强,"17VS Code9,66315,735",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/microsoft/vscode.yml
+39,56,全球开源项目影响力百强,"18Claude Code9,62744,698",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/anthropic/claude_code.yml
+39,56,全球开源项目影响力百强,"19Odoo9,3761,793",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/odoo/odoo.yml
+39,56,全球开源项目影响力百强,"20OpenTelemetry8,8354,212",github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/google/opentelemetry.yml
+39,56,全球开源项目影响力百强,21 Home Assistant,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/nabucasa/home_assistant.yml
+39,56,全球开源项目影响力百强,22 Swift,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/apple/swift.yml
+39,56,全球开源项目影响力百强,23 Python,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/python/python.yml
+39,56,全球开源项目影响力百强,24 JavaScript / TypeScript,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/technology/programming_language/javascript.yml
+39,56,全球开源项目影响力百强,25 Codex,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/openai/codex.yml
+39,56,全球开源项目影响力百强,26 Zephyr,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/linux_foundation/zephyr.yml
+39,56,全球开源项目影响力百强,27 Conda Forge,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/conda_forge.yml
+39,56,全球开源项目影响力百强,28 开源九问,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openjiuwen.yml
+39,56,全球开源项目影响力百强,29 Kubernetes,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/linux_foundation/cncf/kubernetes.yml
+39,56,全球开源项目影响力百强,30 openUBMC,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openubmc.yml
+39,56,全球开源项目影响力百强,31 OpenCode,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/anomaly/opencode.yml
+39,56,全球开源项目影响力百强,32 NextCloud,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/nextcloud/nextcloud.yml
+39,56,全球开源项目影响力百强,33 Cloudflare,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/cloudflare/cloudflare.yml
+39,56,全球开源项目影响力百强,34 LiteLLM,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/berriai/litellm.yml
+39,56,全球开源项目影响力百强,35 Expensify,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/expensify/expensify.yml
+39,56,全球开源项目影响力百强,36 LangChain,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/langchain/langchain.yml
+39,56,全球开源项目影响力百强,37 仓颉,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/cangjie.yml
+39,56,全球开源项目影响力百强,38 Dynamo,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/nvidia/dynamo.yml
+39,56,全球开源项目影响力百强,39 Kibana,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/elastic/kibana.yml
+39,56,全球开源项目影响力百强,40 n8n,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/n8n/n8n.yml
+39,56,全球开源项目影响力百强,41 Java,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/oracle/java.yml
+39,56,全球开源项目影响力百强,42 MetaMask,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/consensys/metamask.yml
+39,56,全球开源项目影响力百强,43 ClickHouse,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/yandex/clickhouse.yml
+39,56,全球开源项目影响力百强,44 is-a.dev,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/is_a_dev.yml
+39,56,全球开源项目影响力百强,45 MindSpore,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/mindspore.yml
+39,56,全球开源项目影响力百强,46 SONiC,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/linux_foundation/sonic.yml
+39,56,全球开源项目影响力百强,47 OpenSearch,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/amazon/opensearch.yml
+39,56,全球开源项目影响力百强,48 TT-Metal,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/tenstorrent/tt_metal.yml
+39,56,全球开源项目影响力百强,49 Supabase,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/supabase/supabase.yml
+39,56,全球开源项目影响力百强,50 Flutter,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/google/flutter.yml
+39,56,全球开源项目影响力百强,51 Dify,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/dify_ai/dify.yml
+39,56,全球开源项目影响力百强,52 Zed,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/zed/zed.yml
+39,56,全球开源项目影响力百强,53 ESLint,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/linux_foundation/openjs/eslint.yml
+39,56,全球开源项目影响力百强,54 T3 Code,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/pingdotgg/t3code.yml
+39,56,全球开源项目影响力百强,55 OpenVINO,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/intel/openvino.yml
+39,56,全球开源项目影响力百强,56 Dart,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/google/dart.yml
+39,56,全球开源项目影响力百强,57 Kotlin,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/jetbrains/kotlin.yml
+39,56,全球开源项目影响力百强,58 Grafana,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/grafana/grafana.yml
+39,56,全球开源项目影响力百强,59 Rancher,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/rancher/rancher.yml
+39,56,全球开源项目影响力百强,60 Godot Engine,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/godot/godot_engine.yml
+39,56,全球开源项目影响力百强,61 Pydantic,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/pydantic.yml
+39,56,全球开源项目影响力百强,62 Prometheus,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/soundcloud/prometheus.yml
+39,56,全球开源项目影响力百强,63 OpenWrt,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/openwrt.yml
+39,56,全球开源项目影响力百强,64 Paperclip,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/paperclip.yml
+39,56,全球开源项目影响力百强,65 New Relic,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/newrelic/newrelic.yml
+39,56,全球开源项目影响力百强,66 Bitwarden,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bitwarden/bitwarden.yml
+39,56,全球开源项目影响力百强,67 Camunda,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/camunda/camunda.yml
+39,56,全球开源项目影响力百强,68 Elasticsearch,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/elastic/elasticsearch.yml
+39,56,全球开源项目影响力百强,69 Brave,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/brave/brave.yml
+39,56,全球开源项目影响力百强,70 FlashInfer,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/uw/flashinfer.yml
+39,56,全球开源项目影响力百强,71 webpack,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/linux_foundation/openjs/webpack.yml
+39,56,全球开源项目影响力百强,72 Orca,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/stablyai/orca.yml
+39,56,全球开源项目影响力百强,73 Spring,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/meta/spring_projects.yml
+39,56,全球开源项目影响力百强,74 TensorRT,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/nvidia/tensorrt.yml
+39,56,全球开源项目影响力百强,75 PaddlePaddle,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/baidu/paddle.yml
+39,56,全球开源项目影响力百强,76 Ceph,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/redhat/ceph.yml
+39,56,全球开源项目影响力百强,77 YDB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/yandex/ydb.yml
+39,56,全球开源项目影响力百强,78 Node.js,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/linux_foundation/openjs/node.js.yml
+39,56,全球开源项目影响力百强,79 Comfy UI,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/comfyui.yml
+39,56,全球开源项目影响力百强,80 Ruby,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/ruby/ruby.yml
+39,56,全球开源项目影响力百强,81 Model Context Protocol,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/anthropic/modelcontextprotocol.yml
+39,56,全球开源项目影响力百强,82 llama.cpp,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/ggml.ai/llama.cpp.yml
+39,56,全球开源项目影响力百强,83 Go,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/google/go.yml
+39,56,全球开源项目影响力百强,84 Redis,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/redis/redis.yml
+39,56,全球开源项目影响力百强,85 Coder,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/coder/coder.yml
+39,56,全球开源项目影响力百强,86 WooCommerce,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/woo/woocommerce.yml
+39,56,全球开源项目影响力百强,87 ScyllaDB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/scylladb/scylladb.yml
+39,56,全球开源项目影响力百强,88 DefiLlama,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/llama_corp/defillama.yml
+39,56,全球开源项目影响力百强,89 openGauss,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/opengauss.yml
+39,56,全球开源项目影响力百强,90 Homebrew,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/homebrew.yml
+39,56,全球开源项目影响力百强,91 Open WebUI,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/open_webui.yml
+39,56,全球开源项目影响力百强,92 Cilium,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/isovalent/cilium.yml
+39,56,全球开源项目影响力百强,93 DuckDB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/duckdb/duckdb.yml
+39,56,全球开源项目影响力百强,94 Ruff,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/astral/ruff.yml
+39,56,全球开源项目影响力百强,95 Expo,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/650_industries/expo.yml
+39,56,全球开源项目影响力百强,96 Apache Airflow,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/airbnb/airflow.yml
+39,56,全球开源项目影响力百强,97 Cherry Studio,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/cherry_studio.yml
+39,56,全球开源项目影响力百强,98 Milvus,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/zilliz/milvus.yml
+39,56,全球开源项目影响力百强,99 Apache Arrow,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/apache/arrow.yml
+39,56,全球开源项目影响力百强,100 Transformers,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huggingface/transformers.yml
+39,56,全球开源项目影响力百强,OpenDigger 全球项目年表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/project/year/2026/data.json
+40,57,两榜重合项目为何从 10 项增至 11 项？,OpenHarmony中国1全球1,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openharmony.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,CANN中国2全球2,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/cann.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,Ascend中国3全球4,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/ascend.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,openEuler中国4全球6,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openeuler.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,开源九问中国5全球28,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openjiuwen.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,openUBMC中国6全球30,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openubmc.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,仓颉中国7全球37,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/cangjie.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,MindSpore中国8全球45,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/mindspore.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,PaddlePaddle中国9全球75,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/baidu/paddle.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,openGauss中国10全球89,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/opengauss.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,Milvus中国11全球98,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/zilliz/milvus.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,AgentScope中国12全球126,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/agent_scope.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,Ant Design中国13全球128,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/antd.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,FlagOS中国14全球135,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/baai/flagos.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,DeerFlow中国15全球136,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/deer_flow.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,openFuyao中国16全球144,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openfuyao.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,Apache Doris中国17全球149,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/baidu/doris.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,OpenViking中国18全球155,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/openviking.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,TiDB中国19全球158,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/pingcap/tidb.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,Lark中国20全球159,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/lark.yml
+40,57,两榜重合项目为何从 10 项增至 11 项？,估计12 月，全年名次就可能互换。,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/month/202611/data.json
+40,57,两榜重合项目为何从 10 项增至 11 项？,中国项目,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json
+40,57,两榜重合项目为何从 10 项增至 11 项？,全球项目,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/project/year/2026/data.json
+40,57,两榜重合项目为何从 10 项增至 11 项？,Milvus 文档,milvus.io,https://milvus.io/docs/v2.5.x/overview.md
+41,58,开源鸿蒙的显示问题由谁修复和验证？,图表及原始记录,github.com,https://github.com/openharmony/window_window_manager/blob/8b0d8fe1b973d865904c942c286b3d2a3b9b08e7/bundle.json
+41,58,开源鸿蒙的显示问题由谁修复和验证？,图表及原始记录,github.com,https://github.com/openharmony/graphic_graphic_2d/blob/ecb0a15ee4bc5696e83ddff2259a5929ef96c23e/bundle.json
+41,58,开源鸿蒙的显示问题由谁修复和验证？,可以沿这条关系找到共同评审方。,github.com,https://github.com/openharmony/community/blob/af4dba4f7c432befe4f20ee2a7a4ac734781f1c3/sig/sig_graphics/sig_graphics_cn.md
+41,58,开源鸿蒙的显示问题由谁修复和验证？,核心框架仓　843 项修改获采纳,github.com,https://github.com/openJiuwen-ai/agent-core/releases/tag/v0.1.21
+41,58,开源鸿蒙的显示问题由谁修复和验证？,"集成配置仓　1,971 项修改获采纳",www.openubmc.cn,https://www.openubmc.cn/zh/download/community/detail/openUBMC%2026.09
+41,58,开源鸿蒙的显示问题由谁修复和验证？,评审分工,github.com,https://github.com/openJiuwen-ai/agent-core/blob/c96446ee1b0c0c5b0429a0d08583669689e5bb1d/COMMITTER
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/openJiuwen/jiuwenswarm
+42,59,中国新建开源仓库三十强,"cann-outreach022,452.54,153cann",atomgit.com,https://atomgit.com/cann/cann-outreach
+42,59,中国新建开源仓库三十强,图表及原始记录,github.com,https://github.com/volcengine/OpenViking
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/OpenHarmonyPCDeveloper/build_in_harmonyos
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/cann/cann-ops-competitions
+42,59,中国新建开源仓库三十强,"cli061,139.11,009larksuite",github.com,https://github.com/larksuite/cli
+42,59,中国新建开源仓库三十强,"QwenPaw07769.91,275agentscope-ai",github.com,https://github.com/agentscope-ai/QwenPaw
+42,59,中国新建开源仓库三十强,cannbot-skills08747.1606cann,atomgit.com,https://atomgit.com/cann/cannbot-skills
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/cann/cann-learning-hub
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/atomgit_atomcode/atomcode
+42,59,中国新建开源仓库三十强,"nanobot11633.81,206HKUDS",github.com,https://github.com/HKUDS/nanobot
+42,59,中国新建开源仓库三十强,MindIE-Motor12615.0220Ascend,atomgit.com,https://atomgit.com/Ascend/MindIE-Motor
+42,59,中国新建开源仓库三十强,torchtitan-npu13545.9153cann,atomgit.com,https://atomgit.com/cann/torchtitan-npu
+42,59,中国新建开源仓库三十强,ops-blas14505.8401cann,atomgit.com,https://atomgit.com/cann/ops-blas
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/openharmony-sig/deveco-code
+42,59,中国新建开源仓库三十强,model-agent16441.2363Ascend,atomgit.com,https://atomgit.com/Ascend/model-agent
+42,59,中国新建开源仓库三十强,kimi-code17397.1751MoonshotAI,github.com,https://github.com/MoonshotAI/kimi-code
+42,59,中国新建开源仓库三十强,Avernet18394.9113inclusionAI,github.com,https://github.com/inclusionAI/Avernet
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/openJiuwen/agent-solution
+42,59,中国新建开源仓库三十强,picoclaw20341.5614sipeed,github.com,https://github.com/sipeed/picoclaw
+42,59,中国新建开源仓库三十强,ros221337.4156OpenHUTB,github.com,https://github.com/OpenHUTB/ros2
+42,59,中国新建开源仓库三十强,pypto-gym22326.4144cann,atomgit.com,https://atomgit.com/cann/pypto-gym
+42,59,中国新建开源仓库三十强,Octop23290.8597TencentCloud,github.com,https://github.com/TencentCloud/Octop
+42,59,中国新建开源仓库三十强,cann-launch-camp24276.3711cann,atomgit.com,https://atomgit.com/cann/cann-launch-camp
+42,59,中国新建开源仓库三十强,ops-tensor25273.5151cann,atomgit.com,https://atomgit.com/cann/ops-tensor
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/openharmony-sig/deveco-cli
+42,59,中国新建开源仓库三十强,图表及原始记录,github.com,https://github.com/TencentCloud/CubeSandbox
+42,59,中国新建开源仓库三十强,图表及原始记录,atomgit.com,https://atomgit.com/Ascend/Triton-distributed-ascend
+42,59,中国新建开源仓库三十强,fbgemm-ascend29237.576Ascend,atomgit.com,https://atomgit.com/Ascend/fbgemm-ascend
+42,59,中国新建开源仓库三十强,"feedback30225.41,117zai-org",github.com,https://github.com/zai-org/feedback
+42,59,中国新建开源仓库三十强,中国仓库年表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/repo/year/2026/data.json
+43,60,九个新仓库，为什么只算一个 CANN？,"CANN9 仓7,031.4",atomgit.com,https://atomgit.com/cann/cann-outreach
+43,60,九个新仓库，为什么只算一个 CANN？,"开源九问2 仓3,084.1",atomgit.com,https://atomgit.com/openJiuwen/jiuwenswarm
+43,60,九个新仓库，为什么只算一个 CANN？,"开源鸿蒙3 仓1,974.0",atomgit.com,https://atomgit.com/OpenHarmonyPCDeveloper/build_in_harmonyos
+43,60,九个新仓库，为什么只算一个 CANN？,"OpenViking1 仓1,562.4",github.com,https://github.com/volcengine/OpenViking
+43,60,九个新仓库，为什么只算一个 CANN？,"Ascend4 仓1,545.9",atomgit.com,https://atomgit.com/Ascend/MindIE-Motor
+44,61,CANN 的新仓库交付了哪些可复用的工具？,"4,153 个账号参与　・　4,102 项修改获采纳",atomgit.com,https://atomgit.com/cann/cann-outreach
+44,61,CANN 的新仓库交付了哪些可复用的工具？,"401 个账号参与　・　1,010 项修改获采纳",atomgit.com,https://atomgit.com/cann/ops-blas
+44,61,CANN 的新仓库交付了哪些可复用的工具？,CANN 公开目录,gitcode.com,https://gitcode.com/org/CANN/repos
+44,61,CANN 的新仓库交付了哪些可复用的工具？,活动作品记录,oss.open-digger.cn,https://oss.open-digger.cn/atomgit/cann/cann-outreach/change_requests_accepted.json
+44,61,CANN 的新仓库交付了哪些可复用的工具？,计算工具记录,oss.open-digger.cn,https://oss.open-digger.cn/atomgit/cann/ops-blas/change_requests_accepted.json
+45,62,百强项目分布在哪些技术领域？,OpenHarmony,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openharmony.yml
+45,62,百强项目分布在哪些技术领域？,openEuler,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openeuler.yml
+45,62,百强项目分布在哪些技术领域？,openUBMC,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openubmc.yml
+45,62,百强项目分布在哪些技术领域？,香山,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/cas/xiangshan.yml
+45,62,百强项目分布在哪些技术领域？,Asterinas,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/asterinas.yml
+45,62,百强项目分布在哪些技术领域？,RT-Thread,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/rtthread/rtthread.yml
+45,62,百强项目分布在哪些技术领域？,CANN,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/cann.yml
+45,62,百强项目分布在哪些技术领域？,Ascend,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/ascend.yml
+45,62,百强项目分布在哪些技术领域？,MindSpore,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/mindspore.yml
+45,62,百强项目分布在哪些技术领域？,PaddlePaddle,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/baidu/paddle.yml
+45,62,百强项目分布在哪些技术领域？,FlagOS,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/baai/flagos.yml
+45,62,百强项目分布在哪些技术领域？,verl,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/verl.yml
+45,62,百强项目分布在哪些技术领域？,TileLang,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/pku/tilelang.yml
+45,62,百强项目分布在哪些技术领域？,Mooncake,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/thu/kvcache/mooncake.yml
+45,62,百强项目分布在哪些技术领域？,GPUStack,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/gpustack/gpustack.yml
+45,62,百强项目分布在哪些技术领域？,ms-swift,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/ms_swift.yml
+45,62,百强项目分布在哪些技术领域？,AReaL,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/areal.yml
+45,62,百强项目分布在哪些技术领域？,LMDeploy,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/sh_ai_lab/internlm/lmdeploy.yml
+45,62,百强项目分布在哪些技术领域？,Xinference,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/xorbits/xinference.yml
+45,62,百强项目分布在哪些技术领域？,开源九问,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openjiuwen.yml
+45,62,百强项目分布在哪些技术领域？,AgentScope,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/agent_scope.yml
+45,62,百强项目分布在哪些技术领域？,DeerFlow,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/deer_flow.yml
+45,62,百强项目分布在哪些技术领域？,OpenViking,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/openviking.yml
+45,62,百强项目分布在哪些技术领域？,inclusionAI,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/inclusionai.yml
+45,62,百强项目分布在哪些技术领域？,ModelScope,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/modelscope.yml
+45,62,百强项目分布在哪些技术领域？,RAGFlow,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/infiniflow/ragflow.yml
+45,62,百强项目分布在哪些技术领域？,Qwen Code,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/qwen_code.yml
+45,62,百强项目分布在哪些技术领域？,QwenPaw,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/qwenpaw.yml
+45,62,百强项目分布在哪些技术领域？,AtomCode,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/atomgit/atomcode.yml
+45,62,百强项目分布在哪些技术领域？,nanobot,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/universities/hku/nanobot.yml
+45,62,百强项目分布在哪些技术领域？,Coze,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/coze.yml
+45,62,百强项目分布在哪些技术领域？,Astron,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/iflytek/astron.yml
+45,62,百强项目分布在哪些技术领域？,Kimi Code,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/moonshot/kimi_code.yml
+45,62,百强项目分布在哪些技术领域？,Coze Loop,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/coze_loop.yml
+45,62,百强项目分布在哪些技术领域？,MaxKB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/maxkb.yml
+45,62,百强项目分布在哪些技术领域？,Seed,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/seed.yml
+45,62,百强项目分布在哪些技术领域？,OpenBMB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/modelbest/openbmb.yml
+45,62,百强项目分布在哪些技术领域？,FastGPT,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huanjiyun/fastgpt.yml
+45,62,百强项目分布在哪些技术领域？,OpenSandbox,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/opensandbox.yml
+45,62,百强项目分布在哪些技术领域？,agentUniverse,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/agent_universe.yml
+45,62,百强项目分布在哪些技术领域？,Kimi CLI,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/moonshot/kimi_cli.yml
+45,62,百强项目分布在哪些技术领域？,DB-GPT,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/dbgpt.yml
+45,62,百强项目分布在哪些技术领域？,openGauss,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/opengauss.yml
+45,62,百强项目分布在哪些技术领域？,Milvus,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/zilliz/milvus.yml
+45,62,百强项目分布在哪些技术领域？,Doris,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/baidu/doris.yml
+45,62,百强项目分布在哪些技术领域？,TiDB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/pingcap/tidb.yml
+45,62,百强项目分布在哪些技术领域？,StarRocks,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/starrocks/starrocks.yml
+45,62,百强项目分布在哪些技术领域？,OceanBase,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/oceanbase.yml
+45,62,百强项目分布在哪些技术领域？,KWDB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/inspur/kwdb.yml
+45,62,百强项目分布在哪些技术领域？,Flink,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/flink.yml
+45,62,百强项目分布在哪些技术领域？,DataEase,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/dataease.yml
+45,62,百强项目分布在哪些技术领域？,TDengine,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/taos/tdengine.yml
+45,62,百强项目分布在哪些技术领域？,TiKV,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/pingcap/tikv.yml
+45,62,百强项目分布在哪些技术领域？,MatrixOne,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/matrix_origin/matrixone.yml
+45,62,百强项目分布在哪些技术领域？,SeekDB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/seekdb.yml
+45,62,百强项目分布在哪些技术领域？,Paimon,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/paimon.yml
+45,62,百强项目分布在哪些技术领域？,Databend,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/databend/databend.yml
+45,62,百强项目分布在哪些技术领域？,IoTDB,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/timecho/iotdb.yml
+45,62,百强项目分布在哪些技术领域？,SecretFlow,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/secretflow.yml
+45,62,百强项目分布在哪些技术领域？,ShardingSphere,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/sphereex/shardingsphere.yml
+45,62,百强项目分布在哪些技术领域？,VSAG,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/vsag.yml
+45,62,百强项目分布在哪些技术领域？,DolphinScheduler,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/whaleops/dolphinscheduler.yml
+45,62,百强项目分布在哪些技术领域？,仓颉,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/cangjie.yml
+45,62,百强项目分布在哪些技术领域？,Ant Design,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/antd.yml
+45,62,百强项目分布在哪些技术领域？,Lark,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/lark.yml
+45,62,百强项目分布在哪些技术领域？,Lark CLI,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/lark_cli.yml
+45,62,百强项目分布在哪些技术领域？,Galacean,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/galacean.yml
+45,62,百强项目分布在哪些技术领域？,AntV,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/antv.yml
+45,62,百强项目分布在哪些技术领域？,MoonBit,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/institutions/idea/moonbit.yml
+45,62,百强项目分布在哪些技术领域？,React Component,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/react_component.yml
+45,62,百强项目分布在哪些技术领域？,OpenTiny,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/opentiny.yml
+45,62,百强项目分布在哪些技术领域？,Jeandle,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/jeandle.yml
+45,62,百强项目分布在哪些技术领域？,Utoo,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/utoo.yml
+45,62,百强项目分布在哪些技术领域？,Ant Design X,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/ant_design_x.yml
+45,62,百强项目分布在哪些技术领域？,DTVM,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/dtvm.yml
+45,62,百强项目分布在哪些技术领域？,Halo,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/halo.yml
+45,62,百强项目分布在哪些技术领域？,openFuyao,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/openfuyao.yml
+45,62,百强项目分布在哪些技术领域？,1Panel,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/1panel.yml
+45,62,百强项目分布在哪些技术领域？,Volcano,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/volcano.yml
+45,62,百强项目分布在哪些技术领域？,Ozone,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/tencent/ozone.yml
+45,62,百强项目分布在哪些技术领域？,EMQX,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/emq/emqx.yml
+45,62,百强项目分布在哪些技术领域？,Higress,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/higress.yml
+45,62,百强项目分布在哪些技术领域？,CloudWeGo,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/bytedance/cloudwego.yml
+45,62,百强项目分布在哪些技术领域？,Kata Containers,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/antgroup/kata_container.yml
+45,62,百强项目分布在哪些技术领域？,Pulsar,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/yahoo/pulsar.yml
+45,62,百强项目分布在哪些技术领域？,Dubbo,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/dubbo.yml
+45,62,百强项目分布在哪些技术领域？,JumpServer,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/fit2cloud/jumpserver.yml
+45,62,百强项目分布在哪些技术领域？,Nacos,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/nacos.yml
+45,62,百强项目分布在哪些技术领域？,JuiceFS,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/juicedata/juicefs.yml
+45,62,百强项目分布在哪些技术领域？,APISIX,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/api7/apisix.yml
+45,62,百强项目分布在哪些技术领域？,RocketMQ,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/rocketmq.yml
+45,62,百强项目分布在哪些技术领域？,OpenKruise,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/openkruise.yml
+45,62,百强项目分布在哪些技术领域？,Dragonfly,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/dragonfly.yml
+45,62,百强项目分布在哪些技术领域？,Karmada,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/karmada.yml
+45,62,百强项目分布在哪些技术领域？,SkyWalking,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/projects/skywalking.yml
+45,62,百强项目分布在哪些技术领域？,OCM,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/ocm.yml
+45,62,百强项目分布在哪些技术领域？,DaoCloud 镜像,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/daocloud/public_image_mirror.yml
+45,62,百强项目分布在哪些技术领域？,Harbor,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/vmware/harbor.yml
+45,62,百强项目分布在哪些技术领域？,Seata,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/alibaba/seata.yml
+45,62,百强项目分布在哪些技术领域？,KubeEdge,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/huawei/kubeedge.yml
+45,62,百强项目分布在哪些技术领域？,中国项目年表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json
+46,63,高校贡献榜怎样记录学生的工作？,开源之夏2025 分析,open-digger.cn,https://open-digger.cn/blog/2026-01-25-ospp-2025-analysis#%E5%B9%B4%E5%BA%A6%E8%B4%A1%E7%8C%AE%E5%BA%A6%E5%88%86%E6%9E%90
+46,63,高校贡献榜怎样记录学生的工作？,高校贡献数据,open-digger.cn,https://open-digger.cn/blog/2026-01-25-ospp-2025-analysis#ospp-2025-%E5%AE%8F%E8%A7%82%E6%95%B0%E6%8D%AE
+46,63,高校贡献榜怎样记录学生的工作？,社区OpenRank,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/openrank/community_openrank
+46,63,高校贡献榜怎样记录学生的工作？,项目规则,docs2026.summer.ospp.ac.cn,https://docs2026.summer.ospp.ac.cn/help/FAQ
+47,64,哪些高校连续三届进入前二十？,2023 届,open-digger.cn,https://open-digger.cn/blog/2024-08-26-ospp-2023-analysis
+47,64,哪些高校连续三届进入前二十？,2024 届,open-digger.cn,https://open-digger.cn/blog/2025-07-16-ospp-2024-analysis
+47,64,哪些高校连续三届进入前二十？,2025 届,open-digger.cn,https://open-digger.cn/blog/2026-01-25-ospp-2025-analysis
+48,65,结项后，还有多少人的修改被社区采纳？,2024.08quickcheck #1　新增测试运行器,github.com,https://github.com/moonbitlang/quickcheck/pull/1
+48,65,结项后，还有多少人的修改被社区采纳？,2026.10core #4386　修正随机数实现,github.com,https://github.com/moonbitlang/core/pull/4386
+48,65,结项后，还有多少人的修改被社区采纳？,2026.11moonyacc #96　补充后端文档,github.com,https://github.com/moonbitlang/moonyacc/pull/96
+48,65,结项后，还有多少人的修改被社区采纳？,2023 公示,summer.ospp.ac.cn,https://summer.ospp.ac.cn/2023/final
+48,65,结项后，还有多少人的修改被社区采纳？,2024 公示,summer.ospp.ac.cn,https://summer.ospp.ac.cn/2024/final
+48,65,结项后，还有多少人的修改被社区采纳？,2025 公示,summer.ospp.ac.cn,https://summer.ospp.ac.cn/2025/final
+49,66,本章回望　谁负责把一次修改交到用户手中？,开放原子项目名录,www.openatom.org,https://www.openatom.org/projects
+51,68,百强项目与基金会名录，各能说明什么？,26 项有直接标签,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/openatom/index.yml
+51,68,百强项目与基金会名录，各能说明什么？,开放原子项目名录,www.openatom.org,https://www.openatom.org/projects
+51,68,百强项目与基金会名录，各能说明什么？,OpenRank,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/openrank
+52,69,开放原子的 77 个项目覆盖哪些技术？,2开源鸿蒙,atomgit.com,https://atomgit.com/openharmony
+52,69,开放原子的 77 个项目覆盖哪些技术？,2开源欧拉,atomgit.com,https://atomgit.com/openeuler
+52,69,开放原子的 77 个项目覆盖哪些技术？,TobudOS,atomgit.com,https://atomgit.com/tobudos
+52,69,开放原子的 77 个项目覆盖哪些技术？,RT-TKern,github.com,https://github.com/RT-Thread/rtthread-nano
+52,69,开放原子的 77 个项目覆盖哪些技术？,openKylin,gitee.com,https://gitee.com/openkylin/
+52,69,开放原子的 77 个项目覆盖哪些技术？,如意玲珑,atomgit.com,https://atomgit.com/linyaps/linglong
+52,69,开放原子的 77 个项目覆盖哪些技术？,EasyAda,atomgit.com,https://atomgit.com/easyada
+52,69,开放原子的 77 个项目覆盖哪些技术？,BlueKernel,github.com,https://github.com/vivoblueos
+52,69,开放原子的 77 个项目覆盖哪些技术？,OurBMC,gitee.com,https://gitee.com/ourbmc
+52,69,开放原子的 77 个项目覆盖哪些技术？,LAT,github.com,https://github.com/lat-opensource/lat
+52,69,开放原子的 77 个项目覆盖哪些技术？,龙蜥,gitee.com,https://gitee.com/organizations/src-anolis-os/projects
+52,69,开放原子的 77 个项目覆盖哪些技术？,OpenCloudOS,atomgit.com,https://atomgit.com/opencloudos
+52,69,开放原子的 77 个项目覆盖哪些技术？,AliOS Things,atomgit.com,https://atomgit.com/OpenAtomFoundation/AliOS-Things
+52,69,开放原子的 77 个项目覆盖哪些技术？,PikiwiDB,github.com,https://github.com/OpenAtomFoundation/pika
+52,69,开放原子的 77 个项目覆盖哪些技术？,Vearch,atomgit.com,https://atomgit.com/vearch
+52,69,开放原子的 77 个项目覆盖哪些技术？,GreatSQL,gitee.com,https://gitee.com/GreatSQL
+52,69,开放原子的 77 个项目覆盖哪些技术？,OpenTenBase,atomgit.com,https://atomgit.com/opentenbase-org/OpenTenBase
+52,69,开放原子的 77 个项目覆盖哪些技术？,PYSTOR DBS,atomgit.com,https://atomgit.com/pystor-dbs/Documents
+52,69,开放原子的 77 个项目覆盖哪些技术？,KWDB,atomgit.com,https://atomgit.com/kwdb
+52,69,开放原子的 77 个项目覆盖哪些技术？,IvorySQL,github.com,https://github.com/IvorySQL/IvorySQL
+52,69,开放原子的 77 个项目覆盖哪些技术？,Cantian,gitee.com,https://gitee.com/openeuler/cantian
+52,69,开放原子的 77 个项目覆盖哪些技术？,UBSICE,atomgit.com,https://atomgit.com/ubsice-org
+52,69,开放原子的 77 个项目覆盖哪些技术？,QUICKPOOL,atomgit.com,https://atomgit.com/quickpool/quickpool
+52,69,开放原子的 77 个项目覆盖哪些技术？,OpenNJet,atomgit.com,https://atomgit.com/OpenNJet/OpenNJet
+52,69,开放原子的 77 个项目覆盖哪些技术？,Onps,atomgit.com,https://atomgit.com/onps/open-npstack
+52,69,开放原子的 77 个项目覆盖哪些技术？,DKapture,atomgit.com,https://atomgit.com/DKapture/
+52,69,开放原子的 77 个项目覆盖哪些技术？,Space AICOS,github.com,https://github.com/stateioc/
+52,69,开放原子的 77 个项目覆盖哪些技术？,Kindling,github.com,https://github.com/harmonycloud/kindling
+52,69,开放原子的 77 个项目覆盖哪些技术？,TKEStack,github.com,https://github.com/tkestack
+52,69,开放原子的 77 个项目覆盖哪些技术？,CrowdOS,github.com,https://github.com/crowdosNWPU/CrowdOS
+52,69,开放原子的 77 个项目覆盖哪些技术？,Kurator,github.com,https://github.com/kurator-dev/kurator
+52,69,开放原子的 77 个项目覆盖哪些技术？,EasyDarwin,github.com,https://github.com/easydarwin
+52,69,开放原子的 77 个项目覆盖哪些技术？,OPIC,github.com,https://github.com/Project-Opic
+52,69,开放原子的 77 个项目覆盖哪些技术？,hapjs,atomgit.com,https://atomgit.com/hapjs-org
+52,69,开放原子的 77 个项目覆盖哪些技术？,狮偶,gitee.com,https://gitee.com/roarlang
+52,69,开放原子的 77 个项目覆盖哪些技术？,源师兄,atomgit.com,https://atomgit.com/yuanshixiong
+52,69,开放原子的 77 个项目覆盖哪些技术？,UBML,atomgit.com,https://atomgit.com/ubml
+52,69,开放原子的 77 个项目覆盖哪些技术？,OpenKona,atomgit.com,https://atomgit.com/openkona
+52,69,开放原子的 77 个项目覆盖哪些技术？,SmartIDE,github.com,https://github.com/smartide
+52,69,开放原子的 77 个项目覆盖哪些技术？,miniweblink,gitee.com,https://gitee.com/OpenAtom-Admin/miniblink57
+52,69,开放原子的 77 个项目覆盖哪些技术？,Dora SSR,atomgit.com,https://atomgit.com/ippclub/Dora-SSR
+52,69,开放原子的 77 个项目覆盖哪些技术？,吉特联鲨,atomgit.com,https://atomgit.com/openlinksaas-org
+52,69,开放原子的 77 个项目覆盖哪些技术？,Codeya IDE,atomgit.com,https://atomgit.com/codeya-ide
+52,69,开放原子的 77 个项目覆盖哪些技术？,Taro,atomgit.com,https://atomgit.com/NervJS/taro
+52,69,开放原子的 77 个项目覆盖哪些技术？,openInula,gitee.com,https://gitee.com/openInula/inula
+52,69,开放原子的 77 个项目覆盖哪些技术？,Mobius,ai.atomgit.com,https://ai.atomgit.com/mobius-org/Mobius
+52,69,开放原子的 77 个项目覆盖哪些技术？,GeniusAI,atomgit.com,https://atomgit.com/geniusaiplatform
+52,69,开放原子的 77 个项目覆盖哪些技术？,LLMOne,github.com,https://github.com/EM-GeekLab/LLMOne
+52,69,开放原子的 77 个项目覆盖哪些技术？,HalerockHealth,atomgit.com,https://atomgit.com/inspurhairuo/HaiRuo-72B-Health
+52,69,开放原子的 77 个项目覆盖哪些技术？,Aideportal,atomgit.com,https://atomgit.com/aog-chat
+52,69,开放原子的 77 个项目覆盖哪些技术？,JoySafety,github.com,https://github.com/JoySafety/JoySafety
+52,69,开放原子的 77 个项目覆盖哪些技术？,xLLM,github.com,https://github.com/xLLM-AI/xllm
+52,69,开放原子的 77 个项目覆盖哪些技术？,AISHPerf,gitee.com,https://gitee.com/aishperf-caict/aishperf_openness/
+52,69,开放原子的 77 个项目覆盖哪些技术？,Infinity AI Gateway,github.com,https://github.com/yf-networks/ai-gateway
+52,69,开放原子的 77 个项目覆盖哪些技术？,OpenLoong,atomgit.com,https://atomgit.com/openloong
+52,69,开放原子的 77 个项目覆盖哪些技术？,NXROS,atomgit.com,https://atomgit.com/nxrobo1
+52,69,开放原子的 77 个项目覆盖哪些技术？,M-Robots,atomgit.com,https://atomgit.com/m-robots
+52,69,开放原子的 77 个项目覆盖哪些技术？,3OpenLET,atomgit.com,https://atomgit.com/lejurobot
+52,69,开放原子的 77 个项目覆盖哪些技术？,3ExusData,ai.atomgit.com,https://ai.atomgit.com/psibot-ai/SynData
+52,69,开放原子的 77 个项目覆盖哪些技术？,RoboFusion,github.com,https://github.com/Tencent-Hunyuan/Hy-Embodied-RoboFusion
+52,69,开放原子的 77 个项目覆盖哪些技术？,AGIROS,gitee.com,https://gitee.com/agiros
+52,69,开放原子的 77 个项目覆盖哪些技术？,元遨Carsmos,github.com,https://github.com/carsmos
+52,69,开放原子的 77 个项目覆盖哪些技术？,openDACS,atomgit.com,https://atomgit.com/opendacs
+52,69,开放原子的 77 个项目覆盖哪些技术？,TOMs,github.com,https://github.com/ganweisoft
+52,69,开放原子的 77 个项目覆盖哪些技术？,OPENIOTGO,github.com,https://github.com/iot-ecology/go-iot-platform
+52,69,开放原子的 77 个项目覆盖哪些技术？,OpenFascae,atomgit.com,https://atomgit.com/fastcaecodebase
+52,69,开放原子的 77 个项目覆盖哪些技术？,2电鸿,atomgit.com,https://atomgit.com/power-iot
+52,69,开放原子的 77 个项目覆盖哪些技术？,Open supOS,atomgit.com,https://atomgit.com/supos-community-edition
+52,69,开放原子的 77 个项目覆盖哪些技术？,OpenV2X,github.com,https://github.com/open-v2x
+52,69,开放原子的 77 个项目覆盖哪些技术？,开源小满,atomgit.com,https://atomgit.com/easyxmen
+52,69,开放原子的 77 个项目覆盖哪些技术？,XuperCore,atomgit.com,https://atomgit.com/OpenAtomFoundation/xupercore
+52,69,开放原子的 77 个项目覆盖哪些技术？,铜锁,atomgit.com,https://atomgit.com/tongsuo-org
+52,69,开放原子的 77 个项目覆盖哪些技术？,OpenHairuoBC,atomgit.com,https://atomgit.com/openibc
+52,69,开放原子的 77 个项目覆盖哪些技术？,HyperBench,atomgit.com,https://atomgit.com/OpenAtomFoundation/hyperbench
+52,69,开放原子的 77 个项目覆盖哪些技术？,ZTDBP,atomgit.com,https://atomgit.com/ztdbp
+52,69,开放原子的 77 个项目覆盖哪些技术？,CPQCTorchKit,github.com,https://github.com/qboson/kaiwu-pytorch-plugin
+52,69,开放原子的 77 个项目覆盖哪些技术？,WUYUEQbit,gitee.com,https://gitee.com/openwuyue
+52,69,开放原子的 77 个项目覆盖哪些技术？,公开名录,www.openatom.org,https://www.openatom.org/projects
+52,69,开放原子的 77 个项目覆盖哪些技术？,捐赠公告,openatom.org,https://openatom.org/journalism/detail/0uZHDVIiwISV
+52,69,开放原子的 77 个项目覆盖哪些技术？,南网数字披露,static.cninfo.com.cn,https://static.cninfo.com.cn/finalpage/2026-09-04/1225548162.PDF#page=2
+53,70,项目数量与协作影响分集中在哪些领域？,"66,547.3072,820.386,273.08",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/openrank.json
+53,70,项目数量与协作影响分集中在哪些领域？,"18,640.1820,974.322,334.14",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/openrank.json
+53,70,项目数量与协作影响分集中在哪些领域？,712.10768.3656.26,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/openrank.json
+53,70,项目数量与协作影响分集中在哪些领域？,70.4979.028.53,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/openrank.json
+53,70,项目数量与协作影响分集中在哪些领域？,51.25——,oss.open-digger.cn,https://oss.open-digger.cn/companies/openkylin/openkylin/openrank.json
+53,70,项目数量与协作影响分集中在哪些领域？,34.9648.8013.84,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/openrank.json
+53,70,项目数量与协作影响分集中在哪些领域？,铜锁,atomgit.com,https://atomgit.com/tongsuo-org
+53,70,项目数量与协作影响分集中在哪些领域？,27.7832.224.44,oss.open-digger.cn,https://oss.open-digger.cn/companies/antgroup/tongsuo/openrank.json
+53,70,项目数量与协作影响分集中在哪些领域？,量子计算,www.openatom.org,https://www.openatom.org/projects
+53,70,项目数量与协作影响分集中在哪些领域？,图表及原始记录,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/foundations/openatom/index.yml
+53,70,项目数量与协作影响分集中在哪些领域？,迁移公告,www.openeuler.org,https://www.openeuler.org/zh/blog/20251217-openeulerMigrate/20151217-openeulerMigrate
+54,71,谁在评审开源鸿蒙的修改？,图表及原始记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/openrank.json
+54,71,谁在评审开源鸿蒙的修改？,"协作活跃度（分）33,412.61较10 月+22.2%",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/activity.json
+54,71,谁在评审开源鸿蒙的修改？,"参与账号（个）2,724较10 月+4.5%",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/participants.json
+54,71,谁在评审开源鸿蒙的修改？,"活跃议题及PR（项）49,482较10 月+18.4%",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/issues_and_change_request_active.json
+54,71,谁在评审开源鸿蒙的修改？,"27,74230,338246,833发起PR",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/change_requests.json
+54,71,谁在评审开源鸿蒙的修改？,"15,26417,384156,131合并PR",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/change_requests_accepted.json
+54,71,谁在评审开源鸿蒙的修改？,"45,408129,382837,830评审评论",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/change_requests_reviews.json
+54,71,谁在评审开源鸿蒙的修改？,"1,7121,9804,944获合并作者",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/contributors.json
+54,71,谁在评审开源鸿蒙的修改？,14 万余套电鸿系列产品在南方电网的累计应用量,static.cninfo.com.cn,https://static.cninfo.com.cn/finalpage/2026-09-04/1225548162.PDF#page=2
+54,71,谁在评审开源鸿蒙的修改？,"5,000 余个跨平台框架已支持的应用",www.xinhuanet.com,https://www.xinhuanet.com/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html
+54,71,谁在评审开源鸿蒙的修改？,图表及原始记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openharmony/community_openrank_details.json
+54,71,谁在评审开源鸿蒙的修改？,图表及原始记录,atomgit.com,https://atomgit.com/openharmony
+54,71,谁在评审开源鸿蒙的修改？,迁移回顾,openharmonycrossplatform.csdn.net,https://openharmonycrossplatform.csdn.net/6b078c99e5f4ca4eff93d0d4.html
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,开源电鸿电力物联终端,atomgit.com,https://atomgit.com/power-iot/dianhong
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Eclipse Oniro国际下游发行,github.com,https://github.com/eclipse-oniro4openharmony/manifest/blob/204f377680d9c210dfa5334dbb7df0720fa26678/oniro.xml
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,RoboOH具身智能平台,atomgit.com,https://atomgit.com/openharmony-robot/manifest
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,M-Robots机器人系统,atomgit.com,https://atomgit.com/m-robots/mrobots_manifest
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,OneConnect设备统一互联,atomgit.com,https://atomgit.com/ohos-oneconnect/manifest
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,设备平台1.0通用板级方案,www.xinhuanet.com,https://www.xinhuanet.com/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,PRISM机器人策略运行,atomgit.com,https://atomgit.com/m-robots/mrobots_app_prism
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,ROS 2 适配机器人中间件,atomgit.com,https://atomgit.com/openharmony-robot/ros_ros2_base
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,OH Robot Sim机器人仿真,atomgit.com,https://atomgit.com/openharmony-robot/oh_robot_sim
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Launcher系统桌面,atomgit.com,https://atomgit.com/openharmony/applications_launcher
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,系统相机拍照与录像,atomgit.com,https://atomgit.com/openharmony/applications_camera
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,系统设置设备设置,atomgit.com,https://atomgit.com/openharmony/applications_settings
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,应用示例集开发入门样例,atomgit.com,https://atomgit.com/openharmony/applications_app_samples
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,狮偶OpenBlock图形化编程,atomgit.com,https://atomgit.com/openharmony-sig/openblock
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,GitNext桌面Git 客户端,atomgit.com,https://atomgit.com/OpenHarmonyPCDeveloper/GitNext
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,PC 构建工具移植桌面软件,atomgit.com,https://atomgit.com/OpenHarmonyPCDeveloper/build_in_harmonyos
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,FlutterDart 跨端框架,atomgit.com,https://atomgit.com/CPF-Flutter/flutter_flutter
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,React Native原生界面桥接,atomgit.com,https://atomgit.com/CPF-RN/ohos_react_native
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,KMP / CMP跨端逻辑与界面,atomgit.com,https://atomgit.com/CPF-KMP-CMP/compose-multiplatform-core
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Cordova网页调用设备,atomgit.com,https://atomgit.com/CPF-Cordova/cordova-openharmony
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,ArkUI-XArkUI 跨端,atomgit.com,https://atomgit.com/arkui-x/arkui_for_android
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,ImageKnife Pro图片加载,atomgit.com,https://atomgit.com/CPF-ApplicationTPC/imageknifepro
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,IJKPlayer媒体播放,atomgit.com,https://atomgit.com/CPF-ApplicationTPC/ohos_ijkplayer
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,WebRTC实时音视频,atomgit.com,https://atomgit.com/CPF-ApplicationTPC/ohos_webrtc
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,TPC C/C++多库构建,atomgit.com,https://atomgit.com/CPF-ApplicationTPC/tpc_c_cplusplus
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,ArkUI声明式界面引擎,atomgit.com,https://atomgit.com/openharmony/arkui_ace_engine
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,方舟运行时运行ArkTS 程序,atomgit.com,https://atomgit.com/openharmony/arkcompiler_ets_runtime
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Ability 框架管理应用生命周期,atomgit.com,https://atomgit.com/openharmony/ability_ability_runtime
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Node-API连接应用与原生库,atomgit.com,https://atomgit.com/openharmony/arkui_napi
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,原生C 接口应用开发接口,atomgit.com,https://atomgit.com/openharmony/interface_sdk_c
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,ArkTS 前端语言编译,atomgit.com,https://atomgit.com/openharmony/arkcompiler_ets_frontend
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,分布式软总线设备发现与传输,atomgit.com,https://atomgit.com/openharmony/communication_dsoftbus
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,设备管理发现与管理设备,atomgit.com,https://atomgit.com/openharmony/distributedhardware_device_manager
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,IPC进程间通信,atomgit.com,https://atomgit.com/openharmony/communication_ipc
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,RDB关系型数据存储,atomgit.com,https://atomgit.com/openharmony/distributeddatamgr_relational_store
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Graphic 2D系统图形渲染,atomgit.com,https://atomgit.com/openharmony/graphic_graphic_2d
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,相机框架提供采集接口,atomgit.com,https://atomgit.com/openharmony/multimedia_camera_framework
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,AccessToken系统权限管理,atomgit.com,https://atomgit.com/openharmony/security_access_token
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,SQLite嵌入式数据库,atomgit.com,https://atomgit.com/openharmony/third_party_sqlite
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Linux 6.6标准设备内核,atomgit.com,https://atomgit.com/openharmony/kernel_linux_6.6
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,LiteOS-M微控制器内核,atomgit.com,https://atomgit.com/openharmony/kernel_liteos_m
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,LiteOS-A轻量设备内核,atomgit.com,https://atomgit.com/openharmony/kernel_liteos_a
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,HDF统一驱动接口,atomgit.com,https://atomgit.com/openharmony/drivers_hdf_core
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Rockchip瑞芯微芯片适配,atomgit.com,https://atomgit.com/openharmony/device_soc_rockchip
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,HiHope开发板适配,atomgit.com,https://atomgit.com/openharmony/device_board_hihope
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,QEMU虚拟开发板,atomgit.com,https://atomgit.com/openharmony/device_qemu
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Build系统构建,atomgit.com,https://atomgit.com/openharmony/build
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,HDC设备调试,atomgit.com,https://atomgit.com/openharmony/developtools_hdc
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,XTS / ACTS软件兼容性验证,atomgit.com,https://atomgit.com/openharmony/xts_acts
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,XTS / HATS硬件抽象验证,atomgit.com,https://atomgit.com/openharmony/xts_hats
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Manifest源码版本清单,atomgit.com,https://atomgit.com/openharmony/manifest
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,社区与SIG兴趣组与治理,atomgit.com,https://atomgit.com/openharmony/community
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,发布管理版本生命周期,atomgit.com,https://atomgit.com/openharmony/release-management
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,系统架构,atomgit.com,https://atomgit.com/openharmony/docs/blob/master/zh-cn/OpenHarmony-Overview_zh.md
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,7.0 发布清单,atomgit.com,https://atomgit.com/openharmony/manifest/blob/2cf9dc1ee5c1738f1aa5ef31a96c4de705e8bd1f/default.xml
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,项目名录,www.openatom.org,https://www.openatom.org/projects
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,南网数字披露,static.cninfo.com.cn,https://static.cninfo.com.cn/finalpage/2026-09-04/1225548162.PDF#page=2
+55,72,开源鸿蒙的七层生态，怎样支撑一款应用？,Oniro 构建指南,docs.oniroproject.org,https://docs.oniroproject.org/device-development/building-oniro/
+56,73,开源鸿蒙的增长来自哪些环节？,3 月499→6.1 Release,atomgit.com,https://atomgit.com/openharmony/manifest/blob/51585d3ad15dde0c809fafa0b0dcf07da3b8aecf/default.xml
+56,73,开源鸿蒙的增长来自哪些环节？,7 月508→6.1 LTS,atomgit.com,https://atomgit.com/openharmony/manifest/blob/2929176279e011ade6df28357566d95fa3829e9c/default.xml
+56,73,开源鸿蒙的增长来自哪些环节？,8 月5187.0 Release,atomgit.com,https://atomgit.com/openharmony/manifest/blob/2cf9dc1ee5c1738f1aa5ef31a96c4de705e8bd1f/default.xml
+56,73,开源鸿蒙的增长来自哪些环节？,条长表示包数。网络、媒体、工具库占55.6%。,atomgit.com,https://atomgit.com/CPF-ApplicationTPC/docs/blob/3ea31a75bcd71d203dc9714cdca189a9a67722a9/README.md
+56,73,开源鸿蒙的增长来自哪些环节？,KMP / CMP+610371981,api.atomgit.com,https://api.atomgit.com/api/v5/org/CPF-KMP-CMP/pull_requests?state=all&created_after=2026-11-01T00%3A00%3A00%2B08%3A00&created_before=2026-12-01T00%3A00%3A00%2B08%3A00&per_page=100&page=1
+56,73,开源鸿蒙的增长来自哪些环节？,"4681,039+571原生三方库",api.atomgit.com,https://api.atomgit.com/api/v5/org/CPF-ApplicationTPC/pull_requests?state=all&created_after=2026-11-01T00%3A00%3A00%2B08%3A00&created_before=2026-12-01T00%3A00%3A00%2B08%3A00&per_page=100&page=1
+56,73,开源鸿蒙的增长来自哪些环节？,"Flutter8901,275+385",api.atomgit.com,https://api.atomgit.com/api/v5/org/CPF-Flutter/pull_requests?state=all&created_after=2026-11-01T00%3A00%3A00%2B08%3A00&created_before=2026-12-01T00%3A00%3A00%2B08%3A00&per_page=100&page=1
+56,73,开源鸿蒙的增长来自哪些环节？,"React Native+1162,3412,457",api.atomgit.com,https://api.atomgit.com/api/v5/org/CPF-RN/pull_requests?state=all&created_after=2026-11-01T00%3A00%3A00%2B08%3A00&created_before=2026-12-01T00%3A00%3A00%2B08%3A00&per_page=100&page=1
+56,73,开源鸿蒙的增长来自哪些环节？,Cordova68+2,api.atomgit.com,https://api.atomgit.com/api/v5/org/CPF-Cordova/pull_requests?state=all&created_after=2026-11-01T00%3A00%3A00%2B08%3A00&created_before=2026-12-01T00%3A00%3A00%2B08%3A00&per_page=100&page=1
+56,73,开源鸿蒙的增长来自哪些环节？,AtomGit 协作接口,atomgit-api-doc.atomgit.com,https://atomgit-api-doc.atomgit.com/en/5.pull_requests/114.organization_pull_request_list.html
+57,74,开源鸿蒙怎样进入电网和办公软件？,图表及原始记录,atomgit.com,https://atomgit.com/openharmony
+57,74,开源鸿蒙怎样进入电网和办公软件？,按电力业务定制南方电网在两套开源系统基础上开发行业系统。,static.cninfo.com.cn,https://static.cninfo.com.cn/finalpage/2026-09-04/1225548162.PDF#page=2
+57,74,开源鸿蒙怎样进入电网和办公软件？,统计单位　应用,www.xinhuanet.com,https://www.xinhuanet.com/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html
+58,75,迁移平台后，谁在维护开源欧拉？,图表及原始记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/openrank.json
+58,75,迁移平台后，谁在维护开源欧拉？,"协作活跃度（分）26,470.41较10 月+47.5%",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/activity.json
+58,75,迁移平台后，谁在维护开源欧拉？,"参与账号（个）1,274较10 月+35.2%",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/participants.json
+58,75,迁移平台后，谁在维护开源欧拉？,"活跃议题及PR（项）39,965较10 月+52.7%",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/issues_and_change_request_active.json
+58,75,迁移平台后，谁在维护开源欧拉？,"18,63631,011160,434发起PR",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/change_requests.json
+58,75,迁移平台后，谁在维护开源欧拉？,"12,76423,700122,382合并PR",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/change_requests_accepted.json
+58,75,迁移平台后，谁在维护开源欧拉？,"2,7322,91024,072关闭议题",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/issues_closed.json
+58,75,迁移平台后，谁在维护开源欧拉？,"6018872,143获合并作者",oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/contributors.json
+58,75,迁移平台后，谁在维护开源欧拉？,图表及原始记录,www.openeuler.org,https://www.openeuler.org/zh/news/20261114-openEuler%20Summit%202026/20261114-openEuler%20Summit%202026
+58,75,迁移平台后，谁在维护开源欧拉？,图表及原始记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/community_openrank_details.json
+58,75,迁移平台后，谁在维护开源欧拉？,图表及原始记录,atomgit.com,https://atomgit.com/openeuler
+58,75,迁移平台后，谁在维护开源欧拉？,迁移公告,www.openeuler.org,https://www.openeuler.org/zh/blog/20251217-openeulerMigrate/20151217-openeulerMigrate
+59,76,训练效率提高一成，能节省多少时间？,图表及原始记录,atomgit.com,https://atomgit.com/openeuler
+59,76,训练效率提高一成，能节省多少时间？,判断能否升级，要看设备和版本。,www.openeuler.org,https://www.openeuler.org/zh/news/20261114-openEuler%20Summit%202026/20261114-openEuler%20Summit%202026
+59,76,训练效率提高一成，能节省多少时间？,维护记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/huawei/openeuler/change_requests_accepted.json
+60,77,换了平台，怎样追踪开放麒麟的维护？,有效PR（项）973较10 月-12.8%,www.openkylin.top,https://www.openkylin.top/news/4256-cn.html
+60,77,换了平台，怎样追踪开放麒麟的维护？,129210新发起PR,api.atomgit.com,https://api.atomgit.com/api/v5/org/openkylin/pull_requests?state=all&created_after=2026-11-01T00%3A00%3A00%2B08%3A00&created_before=2026-12-01T00%3A00%3A00%2B08%3A00&per_page=100&page=1
+60,77,换了平台，怎样追踪开放麒麟的维护？,内核改动可核对linux #174、#171 及#177。,atomgit.com,https://atomgit.com/openkylin/linux/merge_requests/177
+60,77,换了平台，怎样追踪开放麒麟的维护？,图表及原始记录,gitee.com,https://gitee.com/openkylin/
+60,77,换了平台，怎样追踪开放麒麟的维护？,10 月社区月报,www.openkylin.top,https://www.openkylin.top/news/4204-cn.html
+60,77,换了平台，怎样追踪开放麒麟的维护？,AtomGit 组织,atomgit.com,https://atomgit.com/org/openkylin/
+60,77,换了平台，怎样追踪开放麒麟的维护？,内核#174,atomgit.com,https://atomgit.com/openkylin/linux/merge_requests/174
+60,77,换了平台，怎样追踪开放麒麟的维护？,内核#171,atomgit.com,https://atomgit.com/openkylin/linux/merge_requests/171
+60,77,换了平台，怎样追踪开放麒麟的维护？,旧标签,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/openkylin/openkylin.yml
+61,78,新硬件何时能用上开放麒麟？,图表及原始记录,gitee.com,https://gitee.com/openkylin/
+61,78,新硬件何时能用上开放麒麟？,图表及原始记录,atomgit.com,https://atomgit.com/openkylin/linux/merge_requests/171
+61,78,新硬件何时能用上开放麒麟？,图表及原始记录,www.openkylin.top,https://www.openkylin.top/news/4256-cn.html
+61,78,新硬件何时能用上开放麒麟？,图表及原始记录,atomgit.com,https://atomgit.com/openkylin/linux/merge_requests/174
+62,79,谁在改进如意玲珑的应用安装工具？,OpenRank 影响力（分）8.00较10 月-5.7%,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/openrank.json
+62,79,谁在改进如意玲珑的应用安装工具？,协作活跃度（分）52.34较10 月-70.2%,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/activity.json
+62,79,谁在改进如意玲珑的应用安装工具？,参与账号（个）20较10 月-54.5%,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/participants.json
+62,79,谁在改进如意玲珑的应用安装工具？,活跃议题及PR（项）170较10 月-61.3%,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/issues_and_change_request_active.json
+62,79,谁在改进如意玲珑的应用安装工具？,13134385发起PR,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/change_requests.json
+62,79,谁在改进如意玲珑的应用安装工具？,2950146合并PR,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/change_requests_accepted.json
+62,79,谁在改进如意玲珑的应用安装工具？,13628关闭议题,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/issues_closed.json
+62,79,谁在改进如意玲珑的应用安装工具？,384124963一般评论,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/issue_comments.json
+62,79,谁在改进如意玲珑的应用安装工具？,"7,000 余款应用社区公布的玲珑格式应用数",www.deepin.org.cn,https://www.deepin.org.cn/zh/oadc-2026/
+62,79,谁在改进如意玲珑的应用安装工具？,图表及原始记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/community_openrank_details.json
+62,79,谁在改进如意玲珑的应用安装工具？,图表及原始记录,atomgit.com,https://atomgit.com/linyaps/linglong
+62,79,谁在改进如意玲珑的应用安装工具？,主仓标签,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/deepin/linglong.yml
+62,79,谁在改进如意玲珑的应用安装工具？,打包工具发布,www.deepin.org.cn,https://www.deepin.org.cn/zh/linyaps-agents-v3/
+63,80,同一款应用，怎样装上不同电脑？,图表及原始记录,atomgit.com,https://atomgit.com/linyaps/linglong
+63,80,同一款应用，怎样装上不同电脑？,图表及原始记录,www.deepin.org.cn,https://www.deepin.org.cn/zh/linyaps-agents-v3/
+63,80,同一款应用，怎样装上不同电脑？,图表及原始记录,www.deepin.org.cn,https://www.deepin.org.cn/zh/oadc-2026/
+63,80,同一款应用，怎样装上不同电脑？,代码更新,oss.open-digger.cn,https://oss.open-digger.cn/companies/deepin/linglong/change_requests_accepted.json
+64,81,KWDB 怎样把设备读数送上监控看板？,OpenRank 影响力（分）53.58较10 月+103.0%,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/openrank.json
+64,81,KWDB 怎样把设备读数送上监控看板？,协作活跃度（分）175.31较10 月+202.7%,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/activity.json
+64,81,KWDB 怎样把设备读数送上监控看板？,参与账号（个）39较10 月+116.7%,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/participants.json
+64,81,KWDB 怎样把设备读数送上监控看板？,活跃议题及PR（项）272较10 月+248.7%,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/issues_and_change_request_active.json
+64,81,KWDB 怎样把设备读数送上监控看板？,"511171,020发起PR",oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/change_requests.json
+64,81,KWDB 怎样把设备读数送上监控看板？,5287692合并PR,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/change_requests_accepted.json
+64,81,KWDB 怎样把设备读数送上监控看板？,283268关闭议题,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/issues_closed.json
+64,81,KWDB 怎样把设备读数送上监控看板？,92959获合并作者,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/contributors.json
+64,81,KWDB 怎样把设备读数送上监控看板？,图表及原始记录,www.kaiwudb.com,https://www.kaiwudb.com/blog/101535021775643137
+64,81,KWDB 怎样把设备读数送上监控看板？,图表及原始记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/community_openrank_details.json
+64,81,KWDB 怎样把设备读数送上监控看板？,图表及原始记录,atomgit.com,https://atomgit.com/kwdb
+65,82,读数没有变化，还是设备没有上报？,图表及原始记录,atomgit.com,https://atomgit.com/kwdb
+65,82,读数没有变化，还是设备没有上报？,来源为厂商客户案例。,www.kaiwudb.com,https://www.kaiwudb.com/case/powerchinajx
+65,82,读数没有变化，还是设备没有上报？,支持KWDB 开源版和企业版。,www.kaiwudb.com,https://www.kaiwudb.com/blog/101535021775643137
+65,82,读数没有变化，还是设备没有上报？,项目协作记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/inspur/kwdb/openrank.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,OpenRank 影响力（分）13.18较10 月+60.9%,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/openrank.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,协作活跃度（分）108.56较10 月-18.5%,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/activity.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,参与账号（个）48较10 月+26.3%,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/participants.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,活跃议题及PR（项）154较10 月-26.7%,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/issues_and_change_request_active.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,12335237发起PR,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,8224合并PR,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests_accepted.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,112250新建议题,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/issues_new.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,7998233一般评论,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/issue_comments.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,图表及原始记录,www.opentenbase.org,https://www.opentenbase.org/event/event-post-18/
+66,83,OpenTenBase 捐赠后，谁在继续开发？,图表及原始记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/community_openrank_details.json
+66,83,OpenTenBase 捐赠后，谁在继续开发？,图表及原始记录,atomgit.com,https://atomgit.com/opentenbase-org/OpenTenBase
+66,83,OpenTenBase 捐赠后，谁在继续开发？,项目标签,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/tencent/opentenbase.yml
+66,83,OpenTenBase 捐赠后，谁在继续开发？,捐赠沿革,www.openatom.org,https://www.openatom.org/journalism/detail/Fz0929fC1PNM
+67,84,超过 50 万个节点，部署的是哪个版本？,图表及原始记录,atomgit.com,https://atomgit.com/opentenbase-org/OpenTenBase
+67,84,超过 50 万个节点，部署的是哪个版本？,查发布清单、安装包和维护记录。,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/tencent/opentenbase.yml
+67,84,超过 50 万个节点，部署的是哪个版本？,查产品版本和使用单位的运行记录。,www.opentenbase.org,https://www.opentenbase.org/event/event-post-18/
+67,84,超过 50 万个节点，部署的是哪个版本？,捐赠沿革,www.openatom.org,https://www.openatom.org/journalism/detail/Fz0929fC1PNM
+67,84,超过 50 万个节点，部署的是哪个版本？,代码记录,oss.open-digger.cn,https://oss.open-digger.cn/companies/tencent/opentenbase/change_requests_accepted.json
+68,85,企业榜前五家的项目集中在哪些领域？,DeerFlow　15 位,github.com,https://github.com/bytedance/deer-flow
+68,85,企业榜前五家的项目集中在哪些领域？,OpenViking　18 位,github.com,https://github.com/volcengine/OpenViking
+68,85,企业榜前五家的项目集中在哪些领域？,企业标签,github.com,https://github.com/X-lab2017/open-digger/tree/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies
+69,86,从 20 个代表项目看五家企业的开源分工,开源鸿蒙,www.openharmony.cn,https://www.openharmony.cn/
+69,86,从 20 个代表项目看五家企业的开源分工,开源欧拉,www.openeuler.org,https://www.openeuler.org/zh/
+69,86,从 20 个代表项目看五家企业的开源分工,CANN,www.hiascend.com,https://www.hiascend.com/cann
+69,86,从 20 个代表项目看五家企业的开源分工,昇思,www.mindspore.cn,https://www.mindspore.cn/
+69,86,从 20 个代表项目看五家企业的开源分工,通义千问,github.com,https://github.com/QwenLM/Qwen3
+69,86,从 20 个代表项目看五家企业的开源分工,魔搭,github.com,https://github.com/modelscope/modelscope
+69,86,从 20 个代表项目看五家企业的开源分工,AgentScope,github.com,https://github.com/agentscope-ai/agentscope
+69,86,从 20 个代表项目看五家企业的开源分工,Higress,www.cncf.io,https://www.cncf.io/projects/higress/
+69,86,从 20 个代表项目看五家企业的开源分工,Ant Design,ant.design,https://ant.design/docs/react/introduce-cn
+69,86,从 20 个代表项目看五家企业的开源分工,百灵Ling,github.com,https://github.com/inclusionAI/Ling
+69,86,从 20 个代表项目看五家企业的开源分工,AReaL,github.com,https://github.com/areal-project/AReaL
+69,86,从 20 个代表项目看五家企业的开源分工,AWorld,github.com,https://github.com/inclusionAI/AWorld
+69,86,从 20 个代表项目看五家企业的开源分工,OpenTenBase,github.com,https://github.com/OpenTenBase/OpenTenBase
+69,86,从 20 个代表项目看五家企业的开源分工,TDesign,github.com,https://github.com/Tencent/tdesign
+69,86,从 20 个代表项目看五家企业的开源分工,ncnn,github.com,https://github.com/Tencent/ncnn
+69,86,从 20 个代表项目看五家企业的开源分工,混元3D,github.com,https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+69,86,从 20 个代表项目看五家企业的开源分工,开放麒麟,www.openkylin.top,https://www.openkylin.top/
+69,86,从 20 个代表项目看五家企业的开源分工,UKUI 控制中心,github.com,https://github.com/ukui/ukui-control-center
+69,86,从 20 个代表项目看五家企业的开源分工,KMRE,www.kylinos.cn,https://www.kylinos.cn/about/news/1943512226102579201.html
+69,86,从 20 个代表项目看五家企业的开源分工,软件商店,github.com,https://github.com/openkylin/kylin-software-center
+69,86,从 20 个代表项目看五家企业的开源分工,TiKV,tikv.org,https://tikv.org/community/community/
+69,86,从 20 个代表项目看五家企业的开源分工,Apache Dubbo,dubbo.apache.org,https://dubbo.apache.org/en/contact/committer/release-guide/java-sdk/
+69,86,从 20 个代表项目看五家企业的开源分工,毕业公告,www.openatom.org,https://www.openatom.org/journalism/detail/L0BmdtLsbEg9
+69,86,从 20 个代表项目看五家企业的开源分工,CNCF 公告,www.cncf.io,https://www.cncf.io/announcements/2020/09/02/cloud-native-computing-foundation-announces-tikv-graduation/
+69,86,从 20 个代表项目看五家企业的开源分工,Apache 公告,news.apache.org,https://news.apache.org/foundation/entry/the-apache-software-foundation-announces52
+70,87,华为开源　操作系统与人工智能计算,开源鸿蒙智能终端让不同厂商的设备使用共同的系统接口。,www.openharmony.cn,https://www.openharmony.cn/
+70,87,华为开源　操作系统与人工智能计算,开源欧拉服务器在不同处理器上运行后台业务。,www.openeuler.org,https://www.openeuler.org/zh/
+70,87,华为开源　操作系统与人工智能计算,CANN昇腾计算为昇腾芯片提供模型计算所需的基础程序。,www.hiascend.com,https://www.hiascend.com/cann
+70,87,华为开源　操作系统与人工智能计算,昇思MindSporeAI 框架组织模型训练，运行训练好的模型。,www.mindspore.cn,https://www.mindspore.cn/
+70,87,华为开源　操作系统与人工智能计算,14 万余套电鸿系列产品累计应用,static.cninfo.com.cn,https://static.cninfo.com.cn/finalpage/2026-09-04/1225548162.PDF#page=2
+70,87,华为开源　操作系统与人工智能计算,61%社区外部开发者占比,www.huawei.com,https://www.huawei.com/cn/news/2026/9/hc-wang-keynote
+70,87,华为开源　操作系统与人工智能计算,"1,010 项计算库获采纳修改",oss.open-digger.cn,https://oss.open-digger.cn/atomgit/cann/ops-blas/change_requests_accepted.json
+71,88,阿里开源　从通义千问到企业模型服务,通义千问Qwen3开放模型下载公开权重，按需调整模型。,github.com,https://github.com/QwenLM/Qwen3
+71,88,阿里开源　从通义千问到企业模型服务,魔搭ModelScope模型社区查找模型、数据集和使用示例。,github.com,https://github.com/modelscope/modelscope
+71,88,阿里开源　从通义千问到企业模型服务,AgentScope智能体把复杂任务拆给多个智能体协作完成。,github.com,https://github.com/agentscope-ai/agentscope
+71,88,阿里开源　从通义千问到企业模型服务,Higress模型网关统一管理多个业务系统对模型的调用。,www.cncf.io,https://www.cncf.io/projects/higress/
+71,88,阿里开源　从通义千问到企业模型服务,ms‑swift第57 位继续训练,github.com,https://github.com/modelscope/ms-swift
+71,88,阿里开源　从通义千问到企业模型服务,阿里云技术说明　・　2026 年11 月,www.alibabacloud.com,https://www.alibabacloud.com/blog/agentscope-service-open-source-agent-control-plane-with-deepseek-harness-support_603768
+71,88,阿里开源　从通义千问到企业模型服务,携程技术分享,higress.ai,https://higress.ai/blog/higress-gvr7dx_awbbpb_gi01wdalqztg58z3/
+71,88,阿里开源　从通义千问到企业模型服务,Higress 月报,higress.ai,https://higress.ai/en/blog/higress-community-2026-10
+72,89,蚂蚁开源　inclusionAI 的技术版图,图表及原始记录,www.inclusion-ai.org,https://www.inclusion-ai.org/
+72,89,蚂蚁开源　inclusionAI 的技术版图,图表及原始记录,ant.design,https://ant.design/docs/react/introduce-cn
+72,89,蚂蚁开源　inclusionAI 的技术版图,百灵Ling开放模型让模型理解文字，完成问答和推理任务。,github.com,https://github.com/inclusionAI/Ling
+72,89,蚂蚁开源　inclusionAI 的技术版图,AReaL模型训练让模型根据任务结果改进下一次回答。,github.com,https://github.com/areal-project/AReaL
+72,89,蚂蚁开源　inclusionAI 的技术版图,AWorld智能体组织智能体执行多步任务，检验完成情况。,github.com,https://github.com/inclusionAI/AWorld
+72,89,蚂蚁开源　inclusionAI 的技术版图,通义千问Qwen3.54B 与9B 基础版本作为继续训练的起点,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-4B
+72,89,蚂蚁开源　inclusionAI 的技术版图,蚂蚁集团ZoomGain发布两种规模的模型公开训练数据与评测代码,github.com,https://github.com/inclusionAI/ZoomGain
+72,89,蚂蚁开源　inclusionAI 的技术版图,图表及原始记录,huggingface.co,https://huggingface.co/spaces/hugging-apps/zoomgain-4b
+72,89,蚂蚁开源　inclusionAI 的技术版图,技术全景,www.inclusion-ai.org,https://www.inclusion-ai.org/landscape/
+72,89,蚂蚁开源　inclusionAI 的技术版图,4B 模型卡,huggingface.co,https://huggingface.co/inclusionAI/ZoomGain-4B
+72,89,蚂蚁开源　inclusionAI 的技术版图,9B 模型卡,huggingface.co,https://huggingface.co/inclusionAI/ZoomGain-9B
+72,89,蚂蚁开源　inclusionAI 的技术版图,原图例题,github.com,https://github.com/inclusionAI/ZoomGain/blob/main/docs/figures/zoomgain-overview.png
+73,90,腾讯开源　数据库、应用界面与多端智能,OpenTenBase数据库让多台服务器共同存储和处理业务数据。,github.com,https://github.com/OpenTenBase/OpenTenBase
+73,90,腾讯开源　数据库、应用界面与多端智能,TDesign界面组件在网页和小程序中复用相同的界面设计。,github.com,https://github.com/Tencent/tdesign
+73,90,腾讯开源　数据库、应用界面与多端智能,ncnn端侧计算让手机等设备在本地运行神经网络模型。,github.com,https://github.com/Tencent/ncnn
+73,90,腾讯开源　数据库、应用界面与多端智能,混元3D 2.0三维生成根据图片生成三维物体的形状和纹理。,github.com,https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+73,90,腾讯开源　数据库、应用界面与多端智能,2023 年底腾讯云捐赠项目,www.openatom.org,https://www.openatom.org/journalism/detail/Fz0929fC1PNM
+73,90,腾讯开源　数据库、应用界面与多端智能,openEuler,github.com,https://github.com/CDUESTC-OpenAtom-Open-Source-Club/OpenTenBase-Packages
+73,90,腾讯开源　数据库、应用界面与多端智能,年度技术论坛,www.opentenbase.org,https://www.opentenbase.org/event/event-post-18/
+74,91,麒麟开源　让桌面系统适配硬件和应用,图表及原始记录,www.openkylin.top,https://www.openkylin.top/
+74,91,麒麟开源　让桌面系统适配硬件和应用,UKUI 控制中心桌面设置集中调整屏幕、声音和网络等设置。,github.com,https://github.com/ukui/ukui-control-center
+74,91,麒麟开源　让桌面系统适配硬件和应用,麒麟移动运行环境KMRE让安卓应用在Linux 桌面上运行。,www.kylinos.cn,https://www.kylinos.cn/about/news/1943512226102579201.html
+74,91,麒麟开源　让桌面系统适配硬件和应用,软件商店应用分发在桌面上查找、安装和管理应用。,github.com,https://github.com/openkylin/kylin-software-center
+74,91,麒麟开源　让桌面系统适配硬件和应用,应用与工具,www.openkylin.top,https://www.openkylin.top/news/4211-cn.html
+74,91,麒麟开源　让桌面系统适配硬件和应用,麒麟软件披露,www.kylinos.cn,https://www.kylinos.cn/about/news/2096765590484127746.html
+74,91,麒麟开源　让桌面系统适配硬件和应用,开放麒麟月报,www.openkylin.top,https://www.openkylin.top/news/4256-cn.html
+74,91,麒麟开源　让桌面系统适配硬件和应用,应用图标,github.com,https://github.com/openKylin/openkylin-theme
+75,92,杭州的人工智能产业，谁在提供开放资源？,杭政办函〔2026〕9 号,zfgb.hangzhou.gov.cn,https://zfgb.hangzhou.gov.cn/10/104220263/t101220263044/530342.shtml
+77,94,携程怎样让各业务部门共用一个模型入口？,Higress按配置转送请求汇总各业务的使用量,higress.ai,https://higress.ai/blog/higress-gvr7dx_awbbpb_gi01wdalqztg58z3/
+77,94,携程怎样让各业务部门共用一个模型入口？,统都会读取最新配置。,github.com,https://github.com/higress-group/higress-console/pull/549
+77,94,携程怎样让各业务部门共用一个模型入口？,图表及原始记录,higress.ai,https://higress.ai/en/blog/higress-community-2026-10
+77,94,携程怎样让各业务部门共用一个模型入口？,2.1.6 版,github.com,https://github.com/higress-group/higress/blob/main/release-notes/2.1.6/README_ZH.md
+77,94,携程怎样让各业务部门共用一个模型入口？,CNCF,www.cncf.io,https://www.cncf.io/projects/higress/
+79,96,机器人叠衣服的数据，后来谁用来训练？,双臂协作　／　俯视示意,huggingface.co,https://huggingface.co/datasets/unitreerobotics/Z1_Dual_Dex1_FoldClothes_Dataset
+79,96,机器人叠衣服的数据，后来谁用来训练？,图表及原始记录,huggingface.co,https://huggingface.co/Flameyyyyy/diffusion_Z1_Dual_Dex1_FoldClothes_policy
+79,96,机器人叠衣服的数据，后来谁用来训练？,杭州市机器人行动方案,zfgb.hangzhou.gov.cn,https://zfgb.hangzhou.gov.cn/11/101220263/t104220263014/530113.shtml
+79,96,机器人叠衣服的数据，后来谁用来训练？,数据集说明,huggingface.co,https://huggingface.co/datasets/unitreerobotics/Z1_Dual_Dex1_FoldClothes_Dataset/blob/main/meta/info.json
+80,97,一座城市怎样检验开源投入的成效？,观察项目如何进入社区、谁负责维护,zfgb.hangzhou.gov.cn,https://zfgb.hangzhou.gov.cn/10/104220263/t101220263044/530342.shtml
+81,98,本章回望　从产业应用追到模型的两种贡献,图表及原始记录,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-Math-7B-Instruct
+81,98,本章回望　从产业应用追到模型的两种贡献,DeepSeek‑R1生成数学解题过程，供筛选训练样本,huggingface.co,https://huggingface.co/datasets/open-r1/OpenR1-Math-220k
+81,98,本章回望　从产业应用追到模型的两种贡献,图表及原始记录,huggingface.co,https://huggingface.co/open-r1/OpenR1-Qwen-7B
+81,98,本章回望　从产业应用追到模型的两种贡献,Open R1 团队训练记录,huggingface.co,https://huggingface.co/blog/open-r1/update-2
+83,100,模型读图指南　中美模型能力阶梯图,Epoch AI ・2026.12.09,epoch.ai,https://epoch.ai/eci
+83,100,模型读图指南　中美模型能力阶梯图,模型明细,epoch.ai,https://epoch.ai/data/eci_scores.csv
+83,100,模型读图指南　中美模型能力阶梯图,CC BY 4.0,creativecommons.org,https://creativecommons.org/licenses/by/4.0/
+83,100,模型读图指南　中美模型能力阶梯图,Palanor 月表,palanor.com,https://palanor.com/charts/best-ai-model-us-vs-china
+84,101,哪些中国团队同时发布模型和数据集？,腾讯模型仓数据集仓tencent17322,huggingface.co,https://huggingface.co/tencent
+84,101,哪些中国团队同时发布模型和数据集？,蚂蚁集团模型仓数据集仓inclusionAI16922,huggingface.co,https://huggingface.co/inclusionAI
+84,101,哪些中国团队同时发布模型和数据集？,OpenBMB模型仓数据集仓03openbmb10021,huggingface.co,https://huggingface.co/openbmb
+84,101,哪些中国团队同时发布模型和数据集？,百度飞桨模型仓数据集仓PaddlePaddle922,huggingface.co,https://huggingface.co/PaddlePaddle
+84,101,哪些中国团队同时发布模型和数据集？,固定账号名录,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/publishers.csv
+84,101,哪些中国团队同时发布模型和数据集？,模型创建日,huggingface.co,https://huggingface.co/api/models?author=Qwen&expand=createdAt
+84,101,哪些中国团队同时发布模型和数据集？,数据集创建日,huggingface.co,https://huggingface.co/api/datasets?author=Qwen&expand=createdAt
+85,102,千问和深度求索占样本模型下载量近 54%,通义千问38.23Qwen,huggingface.co,https://huggingface.co/Qwen
+85,102,千问和深度求索占样本模型下载量近 54%,北京智源19.88BAAI,huggingface.co,https://huggingface.co/BAAI
+85,102,千问和深度求索占样本模型下载量近 54%,深度求索4.03deepseek-ai,huggingface.co,https://huggingface.co/deepseek-ai
+85,102,千问和深度求索占样本模型下载量近 54%,智谱1.75zai-org,huggingface.co,https://huggingface.co/zai-org
+85,102,千问和深度求索占样本模型下载量近 54%,阿里巴巴1.53Alibaba-NLP,huggingface.co,https://huggingface.co/Alibaba-NLP
+85,102,千问和深度求索占样本模型下载量近 54%,机器人研究团队01434.8InternRobotics,huggingface.co,https://huggingface.co/InternRobotics
+85,102,千问和深度求索占样本模型下载量近 54%,视觉研究团队357.7OpenGVLab,huggingface.co,https://huggingface.co/OpenGVLab
+85,102,千问和深度求索占样本模型下载量近 54%,OpenBMB04305.5openbmb,huggingface.co,https://huggingface.co/openbmb
+85,102,千问和深度求索占样本模型下载量近 54%,发布账号名录,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/publishers.csv
+85,102,千问和深度求索占样本模型下载量近 54%,省级汇总,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/supply-province.csv
+85,102,千问和深度求索占样本模型下载量近 54%,全球地区表,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/region-supply.csv
+86,103,中国模型全景图,阿里巴巴通义千问Qwen3-14B通用问答,huggingface.co,https://huggingface.co/Qwen/Qwen3-14B
+86,103,中国模型全景图,深度求索DeepSeekDeepSeek-R1多步推理,huggingface.co,https://huggingface.co/deepseek-ai/DeepSeek-R1
+86,103,中国模型全景图,月之暗面KimiKimi-K2.5综合推理,huggingface.co,https://huggingface.co/moonshotai/Kimi-K2.5
+86,103,中国模型全景图,智谱GLMGLM-4.7-Flash对话与推理,huggingface.co,https://huggingface.co/zai-org/GLM-4.7-Flash
+86,103,中国模型全景图,北京智源BGEbge-m3多语言检索,huggingface.co,https://huggingface.co/BAAI/bge-m3
+86,103,中国模型全景图,字节跳动DolphinDolphin文档版面解析,huggingface.co,https://huggingface.co/ByteDance/Dolphin
+86,103,中国模型全景图,腾讯混元OCRHunyuanOCR文字识别,huggingface.co,https://huggingface.co/tencent/HunyuanOCR
+86,103,中国模型全景图,百度文心ERNIE4.5-VL-28B-A3B-PT图文理解,huggingface.co,https://huggingface.co/baidu/ERNIE-4.5-VL-28B-A3B-PT
+86,103,中国模型全景图,蚂蚁集团LingLing-Coder-lite代码生成,huggingface.co,https://huggingface.co/inclusionAI/Ling-Coder-lite
+86,103,中国模型全景图,图表及原始记录,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct
+86,103,中国模型全景图,稀宇科技MiniMaxMiniMax-M2.5编程与工具调用,huggingface.co,https://huggingface.co/MiniMaxAI/MiniMax-M2.5
+86,103,中国模型全景图,字节跳动UI-TARSUI-TARS-1.5-7B图形界面操作,huggingface.co,https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B
+86,103,中国模型全景图,上海人工智能实验室书生万象InternVL3-8B图像理解,huggingface.co,https://huggingface.co/OpenGVLab/InternVL3-8B
+86,103,中国模型全景图,阶跃星辰Step3-VLStep3-VL-10B视觉推理,huggingface.co,https://huggingface.co/stepfun-ai/Step3-VL-10B
+86,103,中国模型全景图,小米MiMoAudio-7B-Instruct语音交互,huggingface.co,https://huggingface.co/XiaomiMiMo/MiMo-Audio-7B-Instruct
+86,103,中国模型全景图,腾讯混元3DHunyuan3D-2三维生成,huggingface.co,https://huggingface.co/tencent/Hunyuan3D-2
+86,103,中国模型全景图,OpenGauge 版本清单,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-grid.json
+86,103,中国模型全景图,发布者归属,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-889.json
+87,104,在文本和图文样本中，中国模型下载量均过半,Qwen3-8B,huggingface.co,https://huggingface.co/Qwen/Qwen3-8B
+87,104,在文本和图文样本中，中国模型下载量均过半,bge-m3,huggingface.co,https://huggingface.co/BAAI/bge-m3
+87,104,在文本和图文样本中，中国模型下载量均过半,Qwen3.5-9B,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-9B
+87,104,在文本和图文样本中，中国模型下载量均过半,videomae-base,huggingface.co,https://huggingface.co/MCG-NJU/videomae-base
+87,104,在文本和图文样本中，中国模型下载量均过半,Qwen3-ASR-1.7B,huggingface.co,https://huggingface.co/Qwen/Qwen3-ASR-1.7B
+87,104,在文本和图文样本中，中国模型下载量均过半,任务图册,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter4/v0.4/source/data/4.2/六月任务图册.csv
+87,104,在文本和图文样本中，中国模型下载量均过半,千强任务,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter4/v0.4/source/data/4.2/千强任务扩展明细.csv
+87,104,在文本和图文样本中，中国模型下载量均过半,参数分档,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter4/v0.4/source/data/4.2/六月尺寸目录.csv
+87,104,在文本和图文样本中，中国模型下载量均过半,扩展样本,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter4/v0.4/source/data/4.2/千强尺寸扩展汇总.csv
+87,104,在文本和图文样本中，中国模型下载量均过半,魔搭文件,modelscope.cn,https://modelscope.cn/api/v1/models/Qwen/Qwen3-8B/repo/files?Revision=master&Recursive=false
+87,104,在文本和图文样本中，中国模型下载量均过半,HF 文件,huggingface.co,https://huggingface.co/api/models/Qwen/Qwen3-8B/tree/b968826d9c46dd6066d109eabc6255188de91218?recursive=true&expand=false
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,Qwen3.8-27B,huggingface.co,https://huggingface.co/Qwen/Qwen3.8-27B
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,Qwen3.5-9B-Base,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-9B-Base
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,Llama-3.1-8B,huggingface.co,https://huggingface.co/meta-llama/Llama-3.1-8B
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,Qwen2.5-7B,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-7B
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,Qwen3-14B,huggingface.co,https://huggingface.co/Qwen/Qwen3-14B
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,smolvla_base,huggingface.co,https://huggingface.co/lerobot/smolvla_base
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,月榜分层,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rank-months.csv
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,一月百强,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/modelrank/modelrank-2026-01-top100.raw.json
+88,105,中国模型在全球复用百强中从 7 席增至 46 席,八月百强,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/modelrank/modelrank-2026-08-top100.raw.json
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3.8-27B图文,huggingface.co,https://huggingface.co/Qwen/Qwen3.8-27B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3.5-9B-Base图文,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-9B-Base
+89,106,全球模型复用榜前二十，千问占十六席,MetaLlama-3.1-8B文本,huggingface.co,https://huggingface.co/meta-llama/Llama-3.1-8B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen2.5-7B文本,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-7B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen2.5-7B-Instruct文本,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+89,106,全球模型复用榜前二十，千问占十六席,MetaLlama-3.1-8B-Instruct文本,huggingface.co,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3-14B文本,huggingface.co,https://huggingface.co/Qwen/Qwen3-14B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3-8B-Base文本,huggingface.co,https://huggingface.co/Qwen/Qwen3-8B-Base
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3-8B文本,huggingface.co,https://huggingface.co/Qwen/Qwen3-8B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen2.5-VL-3B-Instruct图文,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct
+89,106,全球模型复用榜前二十，千问占十六席,LeRobotsmolvla_base机器人,huggingface.co,https://huggingface.co/lerobot/smolvla_base
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3-14B-Base文本,huggingface.co,https://huggingface.co/Qwen/Qwen3-14B-Base
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3.5-9B图文,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-9B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3.5-4B-Base图文,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-4B-Base
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3.5-4B图文,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-4B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3.6-27B图文,huggingface.co,https://huggingface.co/Qwen/Qwen3.6-27B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen2.5-3B文本,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-3B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen2.5-1.5B文本,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-1.5B
+89,106,全球模型复用榜前二十，千问占十六席,千问Qwen3-0.6B-Base文本,huggingface.co,https://huggingface.co/Qwen/Qwen3-0.6B-Base
+89,106,全球模型复用榜前二十，千问占十六席,KreaKrea-2-Raw文生图,huggingface.co,https://huggingface.co/krea/Krea-2-Raw
+89,106,全球模型复用榜前二十，千问占十六席,阿里巴巴Qwen41 席,huggingface.co,https://huggingface.co/Qwen
+89,106,全球模型复用榜前二十，千问占十六席,MiniMaxMiniMaxAI1 席,huggingface.co,https://huggingface.co/MiniMaxAI
+89,106,全球模型复用榜前二十，千问占十六席,MiniMax-H3全球第40 名,huggingface.co,https://huggingface.co/MiniMaxAI/MiniMax-H3
+89,106,全球模型复用榜前二十，千问占十六席,深度求索deepseek-ai2 席,huggingface.co,https://huggingface.co/deepseek-ai
+89,106,全球模型复用榜前二十，千问占十六席,DeepSeek-V4-Flash-0731全球第51 名,huggingface.co,https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731
+89,106,全球模型复用榜前二十，千问占十六席,智谱zai-org1 席,huggingface.co,https://huggingface.co/zai-org
+89,106,全球模型复用榜前二十，千问占十六席,GLM-5.3-Flash全球第83 名,huggingface.co,https://huggingface.co/zai-org/GLM-5.3-Flash
+89,106,全球模型复用榜前二十，千问占十六席,阿里通义Tongyi-MAI1 席,huggingface.co,https://huggingface.co/Tongyi-MAI
+89,106,全球模型复用榜前二十，千问占十六席,Z-Image-Turbo全球第100 名,huggingface.co,https://huggingface.co/Tongyi-MAI/Z-Image-Turbo
+89,106,全球模型复用榜前二十，千问占十六席,八月榜,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/print-v1.1/upstream-source/GOSD_2026_Chapter5_Merged_Source_v0.2/GOSD_2026_Chapter5_Merged_Source_v0.2/inputs/53/data/modelrank/modelrank-2026-08-top100.raw.json
+89,106,全球模型复用榜前二十，千问占十六席,计分方法,github.com,https://github.com/zhingoll/ModelRank/blob/96fae4d097354939720e206c5470294a03c33641/scoring.py
+90,107,为什么衍生版本少，复用排名反而高？,千问通用版Qwen2.5-7B,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-7B
+90,107,为什么衍生版本少，复用排名反而高？,千问数学版Qwen2.5-Math-7B,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-Math-7B/blob/b101308fe89651ea5ce025f25317fea6fc07e96e/README.md
+90,107,为什么衍生版本少，复用排名反而高？,英伟达数学模型OpenMath-Nemotron-7B,huggingface.co,https://huggingface.co/nvidia/OpenMath-Nemotron-7B/blob/ae96272a10a973161ce1e9940d10b920ced87da1/README.md
+90,107,为什么衍生版本少，复用排名反而高？,Qwen3.8-27B227,huggingface.co,https://huggingface.co/Qwen/Qwen3.8-27B
+90,107,为什么衍生版本少，复用排名反而高？,Qwen3.8-Flash-Next123,huggingface.co,https://huggingface.co/Qwen/Qwen3.8-Flash-Next
+90,107,为什么衍生版本少，复用排名反而高？,MiniMax-H3118,huggingface.co,https://huggingface.co/MiniMaxAI/MiniMax-H3
+90,107,为什么衍生版本少，复用排名反而高？,Qwen3.5-4B94,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-4B
+90,107,为什么衍生版本少，复用排名反而高？,Qwen3.5-9B81,huggingface.co,https://huggingface.co/Qwen/Qwen3.5-9B
+90,107,为什么衍生版本少，复用排名反而高？,Qwen-Image-2.166,huggingface.co,https://huggingface.co/Qwen/Qwen-Image-2.1
+90,107,为什么衍生版本少，复用排名反而高？,节点,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/network-nodes.csv
+90,107,为什么衍生版本少，复用排名反而高？,关系,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/network-edges.csv
+90,107,为什么衍生版本少，复用排名反而高？,固定模型卡,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/model-family.csv
+90,107,为什么衍生版本少，复用排名反而高？,六月榜,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/print-v1.1/upstream-source/GOSD_2026_Chapter3_Merged_v0.1_Source/GOSD_2026_Chapter3_Merged_v0.1/upstream/36/data/36/modelrank_2026-06_top100.csv
+90,107,为什么衍生版本少，复用排名反而高？,评分实现,github.com,https://github.com/zhingoll/ModelRank/blob/96fae4d097354939720e206c5470294a03c33641/scoring.py
+91,108,可识别的跨国复用中，过半以中国模型为基础,跨国关系对,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv
+91,108,可识别的跨国复用中，过半以中国模型为基础,方向矩阵,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-groups.csv
+91,108,可识别的跨国复用中，过半以中国模型为基础,各地汇总,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-countries.csv
+92,109,千问与深度求索如何共同支持一次训练？,DeepSeek-R1生成解题过程，供团队筛选。,huggingface.co,https://huggingface.co/deepseek-ai/DeepSeek-R1
+92,109,千问与深度求索如何共同支持一次训练？,图表及原始记录,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-Math-7B-Instruct
+92,109,千问与深度求索如何共同支持一次训练？,图表及原始记录,huggingface.co,https://huggingface.co/open-r1/OpenR1-Qwen-7B
+92,109,千问与深度求索如何共同支持一次训练？,固定数据卡,huggingface.co,https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/blob/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md
+92,109,千问与深度求索如何共同支持一次训练？,项目评测,huggingface.co,https://huggingface.co/blog/open-r1/update-2#performance-comparison-with-deepseek-distill-qwen-7b
+92,109,千问与深度求索如何共同支持一次训练？,夏季统计,huggingface.co,https://huggingface.co/blog/state-of-open-models-summer-2026
+92,109,千问与深度求索如何共同支持一次训练？,秋季原图,cdn-uploads.huggingface.co,https://cdn-uploads.huggingface.co/production/uploads/63a369d98c0c89dcae3b8329/CiWUJH_CU0RF3LK2Akfsc.png
+93,110,拿到模型后，能改到哪一步？,BAAI/bge-m3,huggingface.co,https://huggingface.co/BAAI/bge-m3
+93,110,拿到模型后，能改到哪一步？,deepseek-ai/DeepSeek-R1,huggingface.co,https://huggingface.co/deepseek-ai/DeepSeek-R1
+93,110,拿到模型后，能改到哪一步？,Qwen/Qwen2.5-3B-Instruct,huggingface.co,https://huggingface.co/Qwen/Qwen2.5-3B-Instruct
+93,110,拿到模型后，能改到哪一步？,标准公告,wap.miit.gov.cn,https://wap.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/30c01f53adfe417fb25bf86f4b8a20d0.pdf#page=134
+93,110,拿到模型后，能改到哪一步？,分级规范,github.com,https://github.com/X-lab2017/2026-Global-Open-Source-Development-Report/blob/03a9314d8cb5d03913f16fb9e1af345818e63924/preview/content/gosm/grading-specification-reference.pdf
+93,110,拿到模型后，能改到哪一步？,OpenGauge 记录,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-889.json
+93,110,拿到模型后，能改到哪一步？,早期交互示例,www.x-lab.info,https://www.x-lab.info/2026-Global-Open-Source-Development-Report/2026/zh/chapters/05/
+94,111,许可较开放的受评版本中，中国团队占 57.4%,逐版评级,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-grid.json
+94,111,许可较开放的受评版本中，中国团队占 57.4%,发布者记录,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-889.json
+94,111,许可较开放的受评版本中，中国团队占 57.4%,地区与团队,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/开放分级_地区与发布团队复算表.csv
+95,112,中国的 56 个“双高”版本由谁发布？,阿里巴巴16,huggingface.co,https://huggingface.co/AIDC-AI/Ovis2.5-2B
+95,112,中国的 56 个“双高”版本由谁发布？,书生11,huggingface.co,https://huggingface.co/OpenGVLab/InternVL3-14B
+95,112,中国的 56 个“双高”版本由谁发布？,inclusionAI8,huggingface.co,https://huggingface.co/inclusionAI/AReaL-1.5B-Preview-Stage-1
+95,112,中国的 56 个“双高”版本由谁发布？,OpenBMB7,huggingface.co,https://huggingface.co/openbmb/AgentCPM-Report
+95,112,中国的 56 个“双高”版本由谁发布？,北京智源3,huggingface.co,https://huggingface.co/BAAI/Video-XL-2
+95,112,中国的 56 个“双高”版本由谁发布？,逐版评级,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-grid.json
+95,112,中国的 56 个“双高”版本由谁发布？,发布者记录,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-889.json
+95,112,中国的 56 个“双高”版本由谁发布？,地区与团队,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/开放分级_地区与发布团队复算表.csv
+96,113,继续训练中国模型，最常缺的是数据,Ling-flash-2.0完整完整完整L3O3,huggingface.co,https://huggingface.co/inclusionAI/Ling-flash-2.0
+96,113,继续训练中国模型，最常缺的是数据,AReaL-boba-2-8B完整完整完整L3O3,huggingface.co,https://huggingface.co/inclusionAI/AReaL-boba-2-8B
+96,113,继续训练中国模型，最常缺的是数据,Ling-1T完整部分完整L2O3,huggingface.co,https://huggingface.co/inclusionAI/Ling-1T
+96,113,继续训练中国模型，最常缺的是数据,逐项材料证据,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-grid.json
+96,113,继续训练中国模型，最常缺的是数据,发布团队,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/开放分级_地区与发布团队复算表.csv
+96,113,继续训练中国模型，最常缺的是数据,评估要件,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/materials.csv
+99,116,谁在参与，谁在接手，谁从中受益？,全球版口径,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/%E5%8D%81%E4%BA%8C%E9%A1%B9%E6%B4%9E%E5%AF%9F%E7%9A%84%E5%87%BA%E5%A4%84%E4%B8%8E%E5%8F%A3%E5%BE%84.csv
+100,117,追踪贡献者，为什么要跨出原来的仓库？,十城序列,raw.githubusercontent.com,https://raw.githubusercontent.com/will-ww/2026-GOSD-Report/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/round2-v2.0/source/chapters/02/modules/02/data/24/raw/ten_city_talent.csv
+100,117,追踪贡献者，为什么要跨出原来的仓库？,测试工具,github.com,https://github.com/moonbitlang/quickcheck/pull/1
+100,117,追踪贡献者，为什么要跨出原来的仓库？,程序修正,github.com,https://github.com/moonbitlang/core/pull/4386
+100,117,追踪贡献者，为什么要跨出原来的仓库？,文档改进,github.com,https://github.com/moonbitlang/moonyacc/pull/96
+101,118,少数基础项目集中了多少协作？,项目年表,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json
+101,118,少数基础项目集中了多少协作？,毕业公告,www.openatom.org,https://www.openatom.org/journalism/detail/L0BmdtLsbEg9
+101,118,少数基础项目集中了多少协作？,发布规程,github.com,https://github.com/openharmony/release-management/blob/master/OpenHarmony%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E8%AF%84%E5%AE%A1%E8%A7%84%E8%8C%83%20-%20V2.0.md
+102,119,中国模型的优势体现在哪些方面？,Epoch AI,epoch.ai,https://epoch.ai/eci
+102,119,中国模型的优势体现在哪些方面？,关系对,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv
+102,119,中国模型的优势体现在哪些方面？,分级底表,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-grid.json
+103,120,从部署规模到使用成效，还缺什么证据？,宇树数据,huggingface.co,https://huggingface.co/datasets/unitreerobotics/Z1_Dual_Dex1_FoldClothes_Dataset
+103,120,从部署规模到使用成效，还缺什么证据？,后续模型,huggingface.co,https://huggingface.co/Flameyyyyy/diffusion_Z1_Dual_Dex1_FoldClothes_policy
+103,120,从部署规模到使用成效，还缺什么证据？,南网数字,static.cninfo.com.cn,https://static.cninfo.com.cn/finalpage/2026-09-04/1225548162.PDF#page=2
+103,120,从部署规模到使用成效，还缺什么证据？,社区论坛,www.opentenbase.org,https://www.opentenbase.org/event/event-post-18/
+104,121,2027 至 2030 年，怎样检验十项预测？,全球版预测及口径,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/%E5%8D%81%E5%A4%A7%E5%89%8D%E7%9E%BB%E9%A2%84%E6%B5%8B_%E7%BA%BF%E7%B4%A2%E4%B8%8E%E6%A0%B8%E9%AA%8C.csv
+104,121,2027 至 2030 年，怎样检验十项预测？,中国观察量,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/data/osdi-dictionary.csv
+105,122,更多人参与，协作会向哪些地方集中？,全球年度口径,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/%E5%8D%81%E4%BA%8C%E9%A1%B9%E6%B4%9E%E5%AF%9F%E7%9A%84%E5%87%BA%E5%A4%84%E4%B8%8E%E5%8F%A3%E5%BE%84.csv
+105,122,更多人参与，协作会向哪些地方集中？,预测核验表,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/%E5%8D%81%E5%A4%A7%E5%89%8D%E7%9E%BB%E9%A2%84%E6%B5%8B_%E7%BA%BF%E7%B4%A2%E4%B8%8E%E6%A0%B8%E9%AA%8C.csv
+105,122,更多人参与，协作会向哪些地方集中？,人才快照,raw.githubusercontent.com,https://raw.githubusercontent.com/will-ww/2026-GOSD-Report/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/reports/round2-v2.0/source/chapters/02/modules/02/data/24/raw/global_talent.csv
+106,123,哪些项目能吸引更多团队共同维护？,项目榜,selfoss.open-digger.cn,https://selfoss.open-digger.cn/open_leaderboard/global/project/year/2026/data.json
+106,123,哪些项目能吸引更多团队共同维护？,全球版基期,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/%E5%8D%81%E4%BA%8C%E9%A1%B9%E6%B4%9E%E5%AF%9F%E7%9A%84%E5%87%BA%E5%A4%84%E4%B8%8E%E5%8F%A3%E5%BE%84.csv
+106,123,哪些项目能吸引更多团队共同维护？,情景定义,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/%E5%8D%81%E5%A4%A7%E5%89%8D%E7%9E%BB%E9%A2%84%E6%B5%8B_%E7%BA%BF%E7%B4%A2%E4%B8%8E%E6%A0%B8%E9%AA%8C.csv
+107,124,中国模型走向全球，伙伴能否自主改进？,两向关系,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-groups.csv
+107,124,中国模型走向全球，伙伴能否自主改进？,发布地分组,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-countries.csv
+107,124,中国模型走向全球，伙伴能否自主改进？,分级表,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/%E5%BC%80%E6%94%BE%E5%88%86%E7%BA%A7_%E5%9C%B0%E5%8C%BA%E4%B8%8E%E5%8F%91%E5%B8%83%E5%9B%A2%E9%98%9F%E5%A4%8D%E7%AE%97%E8%A1%A8.csv
+107,124,中国模型走向全球，伙伴能否自主改进？,基期与复核,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/%E5%8D%81%E5%A4%A7%E5%89%8D%E7%9E%BB%E9%A2%84%E6%B5%8B_%E7%BA%BF%E7%B4%A2%E4%B8%8E%E6%A0%B8%E9%AA%8C.csv
+108,125,下一笔开源投入，优先支持什么？,“十五五”规划纲要,paper.people.com.cn,https://paper.people.com.cn/rmrb/pad/content/202603/14/content_30145235.html
+108,125,下一笔开源投入，优先支持什么？,国务院“人工智能+”意见,www.cac.gov.cn,https://www.cac.gov.cn/2025-08/27/c_1758018277755538.htm
+108,125,下一笔开源投入，优先支持什么？,监测建议,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/docs/national-monitoring.md
+109,126,国家怎样跟踪进展，城市怎样留住人才？,杭州政策第八项,zfgb.hangzhou.gov.cn,https://zfgb.hangzhou.gov.cn/10/104220263/t101220263044/530342.shtml
+109,126,国家怎样跟踪进展，城市怎样留住人才？,仓库月表,oss.open-digger.cn,https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json
+109,126,国家怎样跟踪进展，城市怎样留住人才？,观察量定义,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/data/osdi-dictionary.csv
+109,126,国家怎样跟踪进展，城市怎样留住人才？,分项试算,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/docs/national-monitoring.md
+110,127,谁为长期维护付费，谁来认定贡献？,上海实施方案,www.shanghai.gov.cn,https://www.shanghai.gov.cn/nw12344/20251225/7ccd262a2d094d5792a13fa896a892a2.html
+110,127,谁为长期维护付费，谁来认定贡献？,“人工智能+”意见,www.cac.gov.cn,https://www.cac.gov.cn/2025-08/27/c_1758018277755538.htm
+110,127,谁为长期维护付费，谁来认定贡献？,迁移公告,www.openeuler.org,https://www.openeuler.org/zh/blog/20251217-openeulerMigrate/20151217-openeulerMigrate
+111,128,把独立接手能力纳入项目验收,项目管理办法,www.cac.gov.cn,https://www.cac.gov.cn/2020-01/22/c_1581231256888477.htm
+111,128,把独立接手能力纳入项目验收,公共数据意见,www.mee.gov.cn,https://www.mee.gov.cn/zcwj/zyygwj/202410/t20241010_1087779.shtml
+111,128,把独立接手能力纳入项目验收,政务大模型指引,www.cac.gov.cn,https://www.cac.gov.cn/2025-10/10/c_1761819469929310.htm
+111,128,把独立接手能力纳入项目验收,合作主张,www.mfa.gov.cn,https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202607/t20260717_11984704.shtml
+112,129,结语　让更多使用者成为共同创造者,主旨讲话,www.mfa.gov.cn,https://www.mfa.gov.cn/web/ziliao_674904/zyjh_674906/202607/t20260717_11984704.shtml
+114,131,哪些评价方法有标准依据？,社区治理框架,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNjk5#page=21
+114,131,哪些评价方法有标准依据？,项目评估模型,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsODY2MjA%28eq%29
+114,131,哪些评价方法有标准依据？,开源贡献者评估模型,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNzA0
+114,131,哪些评价方法有标准依据？,大模型开源开放分级,www.miit.gov.cn,https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/30c01f53adfe417fb25bf86f4b8a20d0.pdf#page=134
+115,132,从公开协作记录到年度观察指标,OpenDigger 简介,open-digger.cn,https://open-digger.cn/docs/user_docs/intro
+115,132,从公开协作记录到年度观察指标,研究论文,doi.org,https://doi.org/10.1145/3774904.3792807
+115,132,从公开协作记录到年度观察指标,候选指标表,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/chapters/01/data/OSDI_29_candidates.csv
+116,133,十次协作，为什么只算一个活跃账号？,贡献者评估模型,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNzA0
+116,133,十次协作，为什么只算一个活跃账号？,活跃度说明,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/activity
+116,133,十次协作，为什么只算一个活跃账号？,权重与实现,github.com,https://github.com/X-lab2017/open-digger/blob/d4430271a33da148676a0119d4c2c41e85dd3c40/src/metrics/indices.ts#L217-L226
+116,133,十次协作，为什么只算一个活跃账号？,研究论文,doi.org,https://doi.org/10.1109/APSEC57359.2022.00013
+117,134,一个人参与两个仓库，贡献怎样相加？,社区治理框架,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNjk5#page=21
+117,134,一个人参与两个仓库，贡献怎样相加？,网络评价方法,www.ttbz.org.cn,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAxNzA0
+117,134,一个人参与两个仓库，贡献怎样相加？,OpenRank 论文,doi.org,https://doi.org/10.1016/j.ins.2025.122893
+118,135,中国项目的影响，怎样与开发者的贡献区分？,全域OpenRank,open-digger.cn,https://open-digger.cn/docs/user_docs/metrics/global_openrank
+118,135,中国项目的影响，怎样与开发者的贡献区分？,计算方法,doi.org,https://doi.org/10.1016/j.ins.2025.122893
+118,135,中国项目的影响，怎样与开发者的贡献区分？,跨年样本,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter6/v0.5/source/%E5%9B%BE%E8%A1%A8%E6%95%B0%E6%8D%AE/A_%E5%85%A8%E7%90%83%E5%8D%8F%E4%BD%9C.json
+119,136,如何核对 ModelRank 的月度排名？,ModelRank 论文,doi.org,https://doi.org/10.1145/3873126
+119,136,如何核对 ModelRank 的月度排名？,六月冻结月表,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rank-june.csv
+119,136,如何核对 ModelRank 的月度排名？,月榜方法,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rank-method.json
+120,137,模型能用到哪一步，许可允许做什么？,分级规范,www.miit.gov.cn,https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/30c01f53adfe417fb25bf86f4b8a20d0.pdf#page=134
+120,137,模型能用到哪一步，许可允许做什么？,分级要件,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/standard.json
+120,137,模型能用到哪一步，许可允许做什么？,原版模型卡,huggingface.co,https://huggingface.co/deepseek-ai/DeepSeek-R1
+121,138,415 个中国版本中，怎样找出 56 个“双高”？,逐版分级,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rating-889.json
+121,138,415 个中国版本中，怎样找出 56 个“双高”？,地区与发布方复算表,github.com,https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/%E5%BC%80%E6%94%BE%E5%88%86%E7%BA%A7_%E5%9C%B0%E5%8C%BA%E4%B8%8E%E5%8F%91%E5%B8%83%E5%9B%A2%E9%98%9F%E5%A4%8D%E7%AE%97%E8%A1%A8.csv
+122,139,跨平台估算与跨届追踪，怎样避免重复计数？,开源之夏2025 年分析,open-digger.cn,https://open-digger.cn/blog/2026-01-25-ospp-2025-analysis
+123,140,鸿蒙与欧拉合占 98.8% 还是 98.9%？,基金会名录,www.openatom.org,https://www.openatom.org/projects
+123,140,鸿蒙与欧拉合占 98.8% 还是 98.9%？,项目标签,github.com,https://github.com/X-lab2017/open-digger/tree/master/labeled_data
+124,141,同一个项目有三个入口，怎样避免漏算？,KWDBProject　项目标签跨平台归并后，再核对重复事件。,github.com,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/inspur/kwdb.yml
+124,141,同一个项目有三个入口，怎样避免漏算？,图表及原始记录,github.com,https://github.com/X-lab2017/open-digger/issues/new?template=submit_label_data.yml
+124,141,同一个项目有三个入口，怎样避免漏算？,标签库,github.com,https://github.com/X-lab2017/open-digger/tree/master/labeled_data
+125,142,怎样核对统计期、测算值和快照？,Epoch AI,epoch.ai,https://epoch.ai/eci
+125,142,怎样核对统计期、测算值和快照？,CC BY 4.0,creativecommons.org,https://creativecommons.org/licenses/by/4.0/
+125,142,怎样核对统计期、测算值和快照？,监测说明,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/docs/national-monitoring.md
+126,143,从 29 项候选指标到 18 项中国观察量,29 项候选指标,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/chapters/01/data/OSDI_29_candidates.csv
+126,143,从 29 项候选指标到 18 项中国观察量,对应关系,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/data/osdi-crosswalk.csv
+126,143,从 29 项候选指标到 18 项中国观察量,18 项指标字典,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/data/osdi-dictionary.csv
+127,144,谁在参与，项目主要在哪里协作？,观察量与计算规则,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/data/osdi-dictionary.csv
+127,144,谁在参与，项目主要在哪里协作？,国内监测建议,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/docs/national-monitoring.md
+128,145,谁能独立接手，哪些成果得到复用？,观察量与计算规则,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/data/osdi-dictionary.csv
+128,145,谁能独立接手，哪些成果得到复用？,国内监测建议,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/docs/national-monitoring.md
+129,146,怎样核实使用成效和长期投入？,观察量与计算规则,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/data/osdi-dictionary.csv
+129,146,怎样核实使用成效和长期投入？,国内监测建议,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/docs/national-monitoring.md
+130,147,开源鸿蒙文档仓库的 136.6 怎样算出？,公开仓库月表,oss.open-digger.cn,https://oss.open-digger.cn/atomgit/openharmony/docs/openrank.json
+130,147,开源鸿蒙文档仓库的 136.6 怎样算出？,六个读数,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/chapters/01/data/OpenHarmony_OSIDX_example.csv
+130,147,开源鸿蒙文档仓库的 136.6 怎样算出？,监测方法,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/docs/national-monitoring.md
+131,148,复核报告数据，怎样记录使用成效？,观察量字典,github.com,https://github.com/will-ww/2026-COSD-Report/blob/cc5c62b371f0dd64f8f214650f06deaaf355a488/data/osdi-dictionary.csv
+131,148,复核报告数据，怎样记录使用成效？,公开指标入口,open-digger.cn,https://open-digger.cn/docs/user_docs/intro
+134,151,版本与引用说明,图表及原始记录,www.openatom.org,https://www.openatom.org/projects
+134,151,版本与引用说明,图表及原始记录,open-digger.cn,https://open-digger.cn/docs/user_docs/intro

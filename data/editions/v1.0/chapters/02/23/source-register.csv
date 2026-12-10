@@ -1,0 +1,27 @@
+﻿资料或数据,原文或指标公开地址,冻结文件（frozen/）,冻结文件 SHA256,复核日期,说明
+编制宪法，COSD v0.4,https://github.com/will-ww/2026-COSD-Report/blob/93091ddf54a17cb401e72c2e9f77fc3ec5a7ebe8/docs/report-constitution.md,,,2026-12-08,自然年与证据基线
+主张地图,https://github.com/will-ww/2026-COSD-Report/blob/93091ddf54a17cb401e72c2e9f77fc3ec5a7ebe8/docs/claims-map.md,,,2026-12-08,中国项目生态的观察对象
+材料清单与评审记录,https://github.com/will-ww/2026-COSD-Report/blob/93091ddf54a17cb401e72c2e9f77fc3ec5a7ebe8/docs/material-inventory.md,,,2026-12-08,工作基线与章节职责
+GOSD 中文精要版 v1.12，正文 22—24 页,https://github.com/will-ww/2026-GOSD-Report,,,2026-12-08,对照内部工作底本，PDF SHA256 5fa8625357dc2de3ad1e93ec07bf8a50915146137575b5329d6348662a130cee
+全域 OpenRank 定义,https://open-digger.cn/docs/user_docs/metrics/global_openrank,,,2026-12-08,开发者与仓库的协作网络、节点影响
+仓库影响的计算,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/metrics/indices.ts#L26-L54,metric-definition.ts,f1d9623a793f8ab480a784fa84eb470efba07980b6007ce07db08d1ac6d23495,2026-12-08,getRepoOpenrank，仓库节点，按时间选取并汇总
+地域标签与仓库选择,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/metrics/basic.ts,basic-definition.ts,f45bc8d7e97333d4552a30da0a89f967f605051b1021b3d9dcf47834400c9460,2026-12-08,getLabelJoinClause；仓库、所属组织、项目等标签的选择
+标签对象与递归依赖,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/labelDataUtils.ts,label-definition.ts,629a42f9c9326102f4e4d91eaef10d2bd24564b5302cad75288a26a43507a351,2026-12-08,地区关联机构及项目，不是人员所在地
+组织项目月榜和年榜的生产,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/scripts/leaderboardNext.ts,leaderboard-definition.ts,e90d55faad6d00ed30b968250c3f80cc553a69d64ab3e800af53c484df53b0b9,2026-12-08,OpenRank、当期名次与参与账号分别核对
+指标导出,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/src/cron/tasks/monthlyExport.ts,export-definition.ts,405e7a94f8d525b656082fe52f067d89ed16b85b1b45d8e3c247dbce53725d52,2026-12-08,仓库指标、名录顺序与源字段
+中国项目地域标签,https://oss.open-digger.cn/divisions/CN/openrank.json,countries/CN.json,e54635f51d2fe4423ff32a590f58c8e0c0ddb139d917e9e881f8a7c585b307b6,2026-12-08,自然年及各月仓库影响
+美国项目地域标签,https://oss.open-digger.cn/divisions/US/openrank.json,countries/US.json,b6bf728a66cb65009f4e82112a40802e1130705ab0f474d1d6b677b4a410f2c1,2026-12-08,自然年及各月仓库影响
+顶层地区标签,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/divisions,all-country-availability.json,183aaa22b0da364941c486781e0ac402b2215102d901095fd1c4b00ae3fe9962,2026-12-08,246 个标签的取数状态，含分母覆盖筛选
+COSD 2.2 v0.3 地区表,https://selfoss.open-digger.cn/openshare/overview/,cosd-2.2-geography.csv,727999c23b956eb409aaf90d0970f2018b63bffb94d32af4f44d2c6661bf406c,2026-12-08,账号及开发者贡献，使用前节同版数据重新选取 28 个地区
+仓库名录,https://oss.open-digger.cn/repo_list.csv,dual-platform-frame-meta.json,d78430fc1472f668d308333277c1054deba97c1ad15d8e67821e3a5b6ae5860c,2026-12-08,原 CSV 完整哈希与固定名录构成见冻结说明
+地区、组织和项目标签,https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/divisions/CN/index.yml,dual-platform-frame.csv,2d730c8f325f97307a2297088c05a7ad9554a1a2d2a8f6c38f02c656dfe7974c,2026-12-08,"35,737 个仓库；含平台 ID、仓库名、归属与地区标识"
+分层仓库样本,https://oss.open-digger.cn/repo_list.csv,sample-design.csv,f8d0f25bec5b39d493059f28cd25627a3e157bfa16ea9c4d0c5e021e22bb8d19,2026-12-08,确定性抽样，含固定样本序号、分层和抽取规则
+逐仓 OpenRank 月表,https://oss.open-digger.cn/repo_list.csv,sample-repository-scores.csv,d356f8df87b0e456ae6283642052685ceb50b32ce2f349f9cad092e356bcdab3,2026-12-08,每行列明指标 URL、仓库月份、状态与源文件 SHA256
+2026 自然年中国项目榜,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2026/data.json,project/year-2026.json,5527c636ad58e7020e79c43b651bc684a0837a580f531c9f4b508d874732a69f,2026-12-08,公开年榜对象，截至 11 月。按各项目加上 12 月编制值并重排
+2025 自然年中国项目榜,https://selfoss.open-digger.cn/open_leaderboard/china/project/year/2025/data.json,project/year-2025.json,c0a93d9f2d34b676369a2571f6aecc3770a97431cc57f099f522358acff1b07c,2026-12-08,全年得分、上年名次
+11 月中国项目月榜,https://selfoss.open-digger.cn/open_leaderboard/china/project/month/202611/data.json,project/2026-11.json,723ebe9e0d3c1a83ed19168a14ccca217d17a3d5fa0850239bb90bdcf0e77e01,2026-12-08,名次、分值与当月去重参与账号
+11 月中国仓库榜,https://selfoss.open-digger.cn/open_leaderboard/china/repo/month/202611/data.json,repo/2026-11.json,7bf76456fb20206257cab062314acea3d1dccb4e823eef16c8e935389999c890,2026-12-08,结合 2025 与 2026 年仓库年榜选取固定核对组
+中国项目与仓库榜源文件清单,https://selfoss.open-digger.cn/open_leaderboard/china/,fetch-manifest.json,27e821d9719e598fb2e6638443b14e366381921eaae8b9ae359d10071180fb80,2026-12-08,逐项公开链接、日期与哈希；附件收入 2025/2026 年榜和 2026 年 1—11 月各月榜
+开源欧拉迁仓公告,https://www.openeuler.org/zh/blog/20251217-openeulerMigrate/20151217-openeulerMigrate,,,2026-12-08,2025 年 12 月 18 日，openEuler 项目群委员会决议和迁移流程
+开放原子两项目毕业公告,https://www.openatom.org/journalism/detail/L0BmdtLsbEg9,,,2026-12-08,2025 年 11 月 21 日，开源鸿蒙和开源欧拉列为首批毕业项目
+图 2-8 自然陆地底图,https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/,basemap/provenance.json,8beea47c44a08efa6ad026b71c5087d75eb1184d53f11fb2760c3665d1f2b898,2026-12-08,Natural Earth 陆地轮廓与标注位置；只画陆地，未画行政边界

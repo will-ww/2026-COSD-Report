@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.28pt" height="841.89pt" viewBox="0 0 595.28 841.89">
+<title>117　一个人参与两个仓库，贡献怎样相加？</title>
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.89)" d="M0 0H595.28V841.89H0Z"/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip_1)">
+<g clip-path="url(#clip_2)">
+<text x="52.001 61.6758 72.101 79.5514" y="46" fill="#38564e" font-size="13.4" font-family="Liberation Serif" font-weight="bold" xml:space="preserve">COSD</text>
+<text x="98.001 102.4965 106.992 111.4875 117.7974 125.8974 133.9974 142.0974 150.1974 158.2974 166.3974 174.4974" y="46" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">2026中国开源发展报告</text>
+<text x="436.783 444.983 455.0198 460.0054 468.2054 476.4054 484.6054 492.8054 501.0054 509.2054 517.4054 525.6054 533.8054" y="46" fill="#53645f" font-size="8.2" font-family="Noto Sans CJK SC" xml:space="preserve">附录A　指标体系与数据来源</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-38.08267H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M52.00066-38.08267H81.00102"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width="1.60002" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#bf0002" d="M84.00107-38.08267H90.00114"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-771.0921H542.00698"/>
+<text x="52.001 57.4458 63.7289 66.4679 72.6846 79.889 86.28 91.8161 96.9206 105.0214 110.2006 116.5916 122.8 128.4606 133.9054 140.894 146.8202 151.9247 157.0624 162.1669 166.6572 173.0482 178.5843 185.6642 190.7687 196.9854 204.0487 209.7093 214.8138 220.3499 226.7409 232.2521" y="811.01" fill="#38564e" font-size="8.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">CHINAOPENSOURCEDEVELOPMENTREPORT</text>
+<text x="522.57 529.049 535.528" y="811.01" fill="#38564e" font-size="11" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">117</text>
+<text x="52.001 62.301 74.9391 81.5414 91.8414 102.1414 112.4414 122.7414 133.0414 143.3414 153.6414" y="93.001" fill="#a53229" font-size="10.3" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">附录A　／　开发者贡献</text>
+<text x="402.718 407.851 410.6785 415.8115 424.5115 433.2115 441.9115 450.6115 459.3115 468.0115 476.7115 485.4115 490.5445 493.372 498.505 507.205 515.905 524.605 533.305" y="93.001" fill="#38564e" font-size="8.7" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2.2　贡献地图　／　2.4　人才地图</text>
+<text x="52.001 75.601 99.201 122.801 146.401 170.001 193.601 217.201 240.801 264.401 288.001 311.601 335.201 358.801 382.401 406.001 429.601" y="135.002" fill="#1f2c2a" font-size="23.6" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">一个人参与两个仓库，贡献怎样相加？</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551 284.101 294.651 305.201 315.751 326.301 336.851 347.401 357.9511 368.501 379.0511 389.601 400.151 410.701 421.251 431.801 442.351 452.901 463.451 474.0009 484.5509 495.1009 505.6509 516.2009 526.7509" y="163.002" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">一位工程师既帮甲仓库修改代码，又为乙仓库做评审。先看他在每个仓库中分得多少，再把两笔贡献记到</text>
+<text x="52.001 62.551 73.101 83.651 94.201 104.751 115.301 125.851 136.401 146.951 157.501 168.051 178.601 189.151 199.701 210.251 220.801 231.351 241.901 252.451 263.001 273.551" y="179.352" fill="#53645f" font-size="10.55" font-family="Noto Sans CJK SC" xml:space="preserve">他的账号上。贡献地图最后按开发者所在地加总。</text>
+<text x="52.001 64.101 76.201 88.301 100.401 112.501 124.601 136.701 148.801 160.901 173.001 185.101" y="207.003" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">一个账号在两个仓库的贡献</text>
+<text x="420.505 428.605 436.705 444.805 452.905 461.005 469.105 477.205 485.305 493.405 501.505 509.605 517.705 525.805 533.905" y="207.003" fill="#53645f" font-size="8.1" font-family="Noto Sans CJK SC" xml:space="preserve">同一个月　／　分值与份额为示例</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-200.08475V-259.0855H381.0049V-200.08475ZM381.0049-259.0855" fill="#f3f6f1"/>
+<text x="63.001 73.901 84.801" y="245.003" fill="#173c37" font-size="10.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">甲仓库</text>
+<text x="63.001 74.629 79.9015 87.302" y="266.003" fill="#53645f" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">共60分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M136.00174-214.08495V-227.08512H263.00337V-214.08495ZM263.00337-227.08512" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M136.00174-214.08495V-227.08512H178.33528V-214.08495ZM178.33528-227.08512" fill="#38564e"/>
+<text x="136.002 141.6908 149.6755 162.2215 167.9103 171.9283" y="267.003" fill="#1f2c2a" font-size="10.25" font-family="Noto Sans CJK SC" xml:space="preserve">60×1/3</text>
+<text x="331.501 340.2035 352.2542" y="258.003" fill="#38564e" font-size="14.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">20分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".84999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M381.0049-229.08513 404.0052-262.08558"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-265.0856V-324.08638H381.0049V-265.0856ZM381.0049-324.08638" fill="#f3f6f1"/>
+<text x="63.001 73.901 84.801" y="310.004" fill="#173c37" font-size="10.9" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">乙仓库</text>
+<text x="63.001 74.629 79.9015 87.302" y="331.004" fill="#53645f" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">共40分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M136.00174-279.0858V-292.08595H263.00337V-279.0858ZM263.00337-292.08595" fill="#dfeae2"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M136.00174-279.0858V-292.08595H167.75215V-279.0858ZM167.75215-292.08595" fill="#355b6d"/>
+<text x="136.002 141.6908 149.6755 162.2215 167.9103 171.9283" y="332.004" fill="#1f2c2a" font-size="10.25" font-family="Noto Sans CJK SC" xml:space="preserve">40×1/4</text>
+<text x="331.501 340.2035 352.2542" y="323.004" fill="#355b6d" font-size="14.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">10分</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".84999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M381.0049-294.08598 404.0052-262.08558"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M404.0052-262.08558H417.00538"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M413.0053-259.0855 417.00538-262.08558"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".9" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M413.0053-265.0856 417.00538-262.08558"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M421.0054-200.08475V-324.08638H542.00698V-200.08475ZM542.00698-324.08638" fill="#173c37"/>
+<text x="461.106 471.306 481.506 491.706" y="250.003" fill="#c8d8cf" font-size="10.2" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">个人合计</text>
+<text x="453.584 467.131 486.428" y="296.004" fill="#ffffff" font-size="23" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">30分</text>
+<text x="462.245 468.204 476.4557 488.8484 494.8074" y="326.004" fill="#ffffff" font-size="10.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">20＋10</text>
+<text x="52.001 60.351 68.701 77.051 85.401 93.751 102.101 110.451 118.801 127.151 135.501 143.851 152.201 160.551 168.901 177.251 185.601 193.951 202.301 210.651 219.001 227.351 235.701 244.051 254.2714 258.9056 265.4103 273.7603 282.1103 290.4603 298.8103 307.1603 315.5103 323.8603 334.0807 338.715 345.2197 353.5697 361.9197 370.2697 378.6197 386.9697 395.3197 403.6697 412.0197" y="367.005" fill="#53645f" font-size="8.35" font-family="Noto Sans CJK SC" xml:space="preserve">两条色带分别表示个人在该仓库的份额。甲仓库的其余40分、乙仓库的其余30分分给其他参与者。</text>
+<text x="52.001 64.101 76.201 91.0477 100.3647 108.1571 115.1872 122.9433 131.1108 138.2619 146.018 153.3264 165.4264 177.5264 189.6264 201.7264 213.8264 225.9264 238.0264 250.1264 262.2264 274.3264 286.4264" y="401.005" fill="#38564e" font-size="12.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">同样叫OpenRank，为什么还要分两种范围？</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-393.08726V-422.08763H542.00698V-393.08726ZM542.00698-422.08763" fill="#24463e"/>
+<text x="59.001 68.101 77.201 86.301" y="432.781" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">观察范围</text>
+<text x="163.002 172.102 181.202 190.302 199.402" y="432.781" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">看哪些联系</text>
+<text x="353.005 362.105 371.205 380.305 389.405 398.505" y="432.781" fill="#ffffff" font-size="9.1" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">用来回答什么</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-422.08763V-456.08808H542.00698V-422.08763ZM542.00698-456.08808" fill="#f3f6f1"/>
+<text x="59.001 68.501 78.001" y="464.426" fill="#173c37" font-size="9.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">社区内</text>
+<text x="163.002 172.502 182.002 191.502 201.002 210.502 220.002 229.502 239.002 248.502 258.002 267.502 277.002" y="464.426" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">同一仓库的议题、修改与评审</text>
+<text x="353.005 362.505 372.005 381.505 391.005 400.505 410.005 419.505 429.005 438.505 448.005 457.505" y="464.426" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">个人在这里分到多少贡献？</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" d="M52.00066-456.08808V-490.0885H542.00698V-456.08808ZM542.00698-490.0885" fill="#ffffff"/>
+<text x="59.001 68.501 78.001 87.501" y="498.426" fill="#173c37" font-size="9.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">全域网络</text>
+<text x="163.002 172.502 182.002 191.502 201.002 210.502 220.002 229.502 239.002 248.502 258.002 267.502 277.002" y="498.426" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">开发者与不同仓库之间的联系</text>
+<text x="353.005 362.505 372.005 381.505 391.005 400.505 410.005 419.505 429.005 438.505 448.005 457.505 467.005 476.505 486.005" y="498.426" fill="#1f2c2a" font-size="9.5" font-family="Noto Sans CJK SC" xml:space="preserve">个人或项目在协作网中影响多大？</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-490.0885H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-511.08879H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-529.789C67.65085-525.8401 64.44969-522.6389 60.50076-522.6389 56.55183-522.6389 53.35068-525.8401 53.35068-529.789 53.35068-533.7379 56.55183-536.9391 60.50076-536.9391 64.44969-536.9391 67.65085-533.7379 67.65085-529.789ZM60.50076-529.789"/>
+<text x="57.993" y="554.757" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">1</text>
+<text x="76.001 87.551 99.101 110.651 122.201 133.751 145.301 156.851 168.401 179.951 191.501" y="556.007" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">先核对每个仓库是否分完</text>
+<text x="76.001 86.421 99.5085 107.5007 114.1486 119.8484 126.6943 134.1446 139.9069 146.7945 155.7765 166.1965 176.6165 187.0365 197.4565 207.8765 218.2965 228.7165 239.1365 249.5565 259.9765 270.3965 280.8165 291.2365 301.6565 312.0765 322.4965 332.9165 343.3365 353.7565 364.1765 374.5965 385.0165 395.4365 405.8565 416.2765 426.6965 437.1165 447.5366 457.9566 468.3766 478.7966 489.2166 499.6366 510.0566 520.4767" y="576.807" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">社区OpenRank可用于计算个人在仓内的相对份额。部分仓库用活跃度占比近似分配，复算时要标</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 148.941 159.361 169.781 180.201 190.621 201.041 211.461 221.881 232.301 242.721 255.8085 261.5395 267.2705 273.0015 282.6192" y="592.808" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">明方法。同一仓库的个人份额合计应为100%。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-619.09017H542.00698"/>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".71999" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#38564e" d="M67.65085-637.7904C67.65085-633.84146 64.44969-630.6403 60.50076-630.6403 56.55183-630.6403 53.35068-633.84146 53.35068-637.7904 53.35068-641.7393 56.55183-644.9405 60.50076-644.9405 64.44969-644.9405 67.65085-641.7393 67.65085-637.7904ZM60.50076-637.7904"/>
+<text x="57.993" y="662.758" fill="#38564e" font-size="8.5" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">2</text>
+<text x="76.001 82.804 92.4944 104.0444 115.5944 127.1444 138.6944 150.2444 161.7944 173.3444 184.8944 196.4444 207.9944 219.5444 231.0944 242.6444 254.1944 265.7444 277.2944" y="664.008" fill="#38564e" font-size="11.55" font-family="Noto Serif CJK SC" font-weight="bold" xml:space="preserve">30分能说明这位工程师进入人才样本吗？</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 148.941 159.361 169.781 180.201 190.621 201.041 211.461 221.881 232.301 242.721 253.141 263.561 273.981 284.401 294.821 307.9085 313.6395 325.9247 336.3447 346.7647 357.1847 367.6047 378.0247 388.4447 398.8647 409.2847 419.7047 430.1247 443.2123 448.9432 457.3417 467.7618 478.1818 488.6018 499.0218 509.4418 519.8618" y="684.809" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">人才地图按个人在全域网络中的影响力选取排名前5%的账号。只凭两仓分得的30分，无法判断他</text>
+<text x="76.001 86.421 96.841 107.261 117.681 128.101 138.521 148.941 159.361 169.781" y="700.809" fill="#1f2c2a" font-size="10.42" font-family="Noto Serif CJK SC" xml:space="preserve">在整张网络中的位置。</text>
+<path transform="matrix(1,0,0,-1,0,21.917969)" stroke-width=".55" stroke-linecap="butt" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#cbd4ca" d="M52.00066-737.0917H542.00698"/>
+</g>
+</g>
+<g clip-path="url(#clip_3)">
+<g clip-path="url(#clip_4)">
+<text x="52.001 60.381" y="777.01" fill="#38564e" font-size="8.38" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">资料</text>
+<text x="82.001 86.126 89.2692 94.5328 99.392 104.309 111.1647 115.7435 120.3222 124.901 129.4797 131.7733 136.352 143.7275 148.3063 152.885 157.4638 162.0425 170.2925 178.5425 186.7925 195.0425 203.2925 211.5425 219.7925 229.8905 236.012 241.127 245.6975 250.73 255.944 260.5888 265.6213 272.015 280.265 288.515 296.765" y="777.01" fill="#53645f" font-size="8.25" font-family="Noto Sans CJK SC" xml:space="preserve">T/CESA1270.3—2023、网络评价方法与OpenRank研究论文</text>
+<text x="511.205 519.955 525.1175 532.2662" y="555.507" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第15页</text>
+<text x="511.205 519.955 525.1175 532.2662" y="663.508" fill="#38564e" font-size="8.75" font-family="Noto Sans CJK SC" font-weight="bold" xml:space="preserve">第23页</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,5 @@
+{
+  "sha": "edace7265c24da1680d271f9743bf7e21f3561f3",
+  "url": "https://github.com/X-lab2017/open-digger/blob/74112500b974044c6c2ab7e90b8627eda23cbec6/labeled_data/companies/inspur/kwdb.yml",
+  "text": "name: KWDB\ndescription: KWDB is a distributed multi-model database for AIoT scenarios.\ndescription_zh: KWDB 是一款面向 AIoT 场景的分布式多模数据库\ntype: Project\ndata:\n  platforms:\n    - name: Gitee\n      type: Code Hosting\n      orgs:\n        - id: 13578710\n          name: kwdb\n    - name: GitHub\n      type: Code Hosting\n      orgs:\n        - id: 187484914\n          name: kwdb\n    - name: AtomGit\n      type: Code Hosting\n      orgs:\n        - id: 8508621\n          name: KWDB\n"
+}

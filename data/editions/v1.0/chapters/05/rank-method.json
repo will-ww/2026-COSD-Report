@@ -1,0 +1,22 @@
+{
+  "reference_title": "Beyond Download and Derivative Counts: Identifying Technical Starting Points in Open Model Ecosystems",
+  "reference_authors": [
+    "Zhen Zhang",
+    "Jiaheng Peng",
+    "Fanyu Han",
+    "Feiyang Pan",
+    "Wei Wang"
+  ],
+  "reference": "作者提供的 ModelRank 研究稿，第 4.3 节和图 2，按稿件版本引述。",
+  "paper_panel": "2024-07 至 2026-02",
+  "report_june_table": "本报告 2026-06 月榜另见 modelrank_top100.json。",
+  "repo_commit": "96fae4d097354939720e206c5470294a03c33641",
+  "source": "https://github.com/zhingoll/ModelRank/blob/96fae4d097354939720e206c5470294a03c33641/scoring.py",
+  "repo_readme": "https://github.com/zhingoll/ModelRank/blob/96fae4d097354939720e206c5470294a03c33641/README.md",
+  "verified_files": {
+    "README.md": "01bad5b8e1687a3eb0c53cf8fe23736c699955cbddb383ba39b944c2b109176c",
+    "scoring.py": "3f6df906ee17b1d35848654dd5ea83431fbc73d3113d8c012cd47850f9161da1"
+  },
+  "method": "下游下载和点赞提供关注线索。派生类型与基座参数规模用于调整派生事件，信号从子模型传向基座，月度分值继承历史信息。",
+  "public_version": "仓库自述的论文标题和面板清理版本与作者提供稿略有更新。采用稿件和公开代码可核对的方法层面信息。研究面板与六月发表用冻结榜各自独立。"
+}

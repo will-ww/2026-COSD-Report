@@ -1,0 +1,92 @@
+[
+  {
+    "owner": "Qwen",
+    "profile": "https://huggingface.co/Qwen",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/6215ca5692c0ecfba9186921/hrRM50-6XcdWgg2AKpENG.jpeg",
+    "sha256_original": "0c74f4f564ec24d5fd552b63efd43a9a85214ab4f6c7951e53c0d4328e5967d0"
+  },
+  {
+    "owner": "deepseek-ai",
+    "profile": "https://huggingface.co/deepseek-ai",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/6538815d1bdb3c40db94fbfa/xMBly9PUMphrFVMxLX4kq.png",
+    "sha256_original": "4cd5dd62104f4bfa1caa6bfa3a13e06b1577d24ea03bfd1e78e4c5aea8ceed9f"
+  },
+  {
+    "owner": "BAAI",
+    "profile": "https://huggingface.co/BAAI",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/1664511063789-632c234f42c386ebd2710434.png",
+    "sha256_original": "040009347018bca8bc98d8a2a43a42baa215df58c6c1307d8face6c1bdafebee"
+  },
+  {
+    "owner": "inclusionAI",
+    "profile": "https://huggingface.co/inclusionAI",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/662e1f9da266499277937d33/fyKuazRifqiaIO34xrhhm.jpeg",
+    "sha256_original": "db77bc249eeb77362c57ddebbb6efbf730e08e19fd1702952f8b327c6827361b"
+  },
+  {
+    "owner": "meta-llama",
+    "profile": "https://huggingface.co/meta-llama",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/646cf8084eefb026fb8fd8bc/oCTqufkdTkjyGodsx1vo1.png",
+    "sha256_original": "b202ff7373a9f14706f9cd4afd55cbb4c513e0f53763675dd93552693a623bf8"
+  },
+  {
+    "owner": "lerobot",
+    "profile": "https://huggingface.co/lerobot",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/631ce4b244503b72277fc89f/pcLUTLsvMQiR-ujlTgLYF.png",
+    "sha256_original": "6f850e7134bace508aba68d016c16c208f97c25d1d41acb97428124d4392dda2"
+  },
+  {
+    "owner": "google",
+    "profile": "https://huggingface.co/google",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/5dd96eb166059660ed1ee413/WtA3YYitedOr9n02eHfJe.png",
+    "sha256_original": "edc0c5c2cfc7c55342343b5d5da24fe18a4deb2f70655082155c9fae3716aa36"
+  },
+  {
+    "owner": "MiniMaxAI",
+    "profile": "https://huggingface.co/MiniMaxAI",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/676e38ad04af5bec20bc9faf/dUd-LsZEX0H_d4qefO_g6.jpeg",
+    "sha256_original": "4620fb75bcb082cf052911e3e89cb956178a9ad05509539adb8e3b46d3cf0a96"
+  },
+  {
+    "owner": "zai-org",
+    "profile": "https://huggingface.co/zai-org",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/62dc173789b4cf157d36ebee/i_pxzM2ZDo3Ub-BEgIkE9.png",
+    "sha256_original": "4e99514652b98edf65295a07269125e6eab777df376623c2e5ab1ce7d58ba72b"
+  },
+  {
+    "owner": "Tongyi-MAI",
+    "profile": "https://huggingface.co/Tongyi-MAI",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/64379d79fac5ea753f1c10f3/fxHO6QoYjdv9_LTyiUD3g.jpeg",
+    "sha256_original": "b33921fceef45fab79daa26a1e970bffc6a8df2d4e25bcc92212c88fca318437"
+  },
+  {
+    "owner": "nvidia",
+    "profile": "https://huggingface.co/nvidia",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/65df9200dc3292a8983e5017/Vs5FPVCH-VZBipV3qKTuy.png",
+    "sha256_original": "75f85aa1b5c95694f9199ae163b0a42ccd45c8ef2870d7dc494c1733b869444d"
+  },
+  {
+    "owner": "open-r1",
+    "profile": "https://huggingface.co/open-r1",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/651e96991b97c9f33d26bde6/QG_uzb2VV3OeKO0c61ynh.png",
+    "sha256_original": "10f5bc18a52ce661605615fbc15a2d73d2c5530c7b3d391ad46691d98cc6ce5d"
+  },
+  {
+    "owner": "OpenGVLab",
+    "profile": "https://huggingface.co/OpenGVLab",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/64006c09330a45b03605bba3/FvdxiTkTqH8rKDOzGZGUE.jpeg",
+    "sha256_original": "da853c687dbb8076f51435f4bd28b416230ec882c1bdaf3352bc16e3936ff2f8"
+  },
+  {
+    "owner": "sentence-transformers",
+    "profile": "https://huggingface.co/sentence-transformers",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/1609621322398-5eff4688ff69163f6f59e66c.png",
+    "sha256_original": "ba01a220c0a1c6d4880df8ab137c72506fa0e4a407541401c6edb7c55667510d"
+  },
+  {
+    "owner": "black-forest-labs",
+    "profile": "https://huggingface.co/black-forest-labs",
+    "asset": "https://cdn-avatars.huggingface.co/v1/production/uploads/633f7a8f4be90e06da248e0f/m5YoF33abJ09vcwFxt1Mj.png",
+    "sha256_original": "e801e13ded60e19fcebb71e9017d9c87e6217135be8e45b76c301909f51dcab2"
+  }
+]
